@@ -1,6 +1,6 @@
 {
-  "version": "1.04",
-  "lastUpdate": "2026-11-27 23:55",
+  "version": "1.05",
+  "lastUpdate": "2026-11-28 00:09",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -8,18 +8,18 @@
     "dashboardId": "blkEYDQV9iBTideY"
   },
   "stats": {
-    "noOfFlights": 20,
+    "noOfFlights": 21,
     "totalTickets": 22,
     "successful": 15,
-    "successRate": 0.75,
-    "avgBooked": 0.9199,
-    "avgStaffPercent": 0.0436,
-    "avgStaffCount": 15.05,
-    "avgDiscount": 0.8811,
+    "successRate": 0.7143,
+    "avgBooked": 0.9237,
+    "avgStaffPercent": 0.0421,
+    "avgStaffCount": 14.52,
+    "avgDiscount": 0.8392,
     "statusDist": [
       {
         "status": "Rejected",
-        "count": 2
+        "count": 3
       },
       {
         "status": "Accepted",
@@ -111,6 +111,10 @@
     {
       "time": "2026-11-06 18:25",
       "prob": 0.825
+    },
+    {
+      "time": "2026-11-27 22:45",
+      "prob": 0.785714286
     }
   ],
   "staffTrend": [
@@ -999,9 +1003,9 @@
       "endTime": "2026-11-28 05:15",
       "planeModel": "Airbus A330-300 (33P)",
       "capacity": 317.0,
-      "booked": 316.0,
-      "checkedIn": 292.0,
-      "bookedPercent": 0.996845426,
+      "booked": 317.0,
+      "checkedIn": 317.0,
+      "bookedPercent": 1.0,
       "p25": 1.0,
       "p27": 2.0,
       "p29": null,
@@ -1009,14 +1013,14 @@
       "p33": null,
       "noOfStaff": 4.0,
       "staffPercent": 0.012461059,
-      "yHk": null,
+      "yHk": 396.0,
       "yListedHk": null,
       "yMilesHk": null,
       "discount": 0.0,
       "asiaMilesUsed": 13000.0,
-      "finalStatus": null,
-      "finalStatusProb": null,
-      "rollingProb": null,
+      "finalStatus": "Rejected",
+      "finalStatusProb": 0.0,
+      "rollingProb": 0.785714286,
       "outport": "{\"full_address\": \"BagmatiKathmandu\", \"lat\": 27.6966, \"lng\": 85.3591}",
       "passengers": [
         "鄭家瑩"
