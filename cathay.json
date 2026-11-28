@@ -1,6 +1,6 @@
 {
-  "version": "1.06",
-  "lastUpdate": "2026-11-28 20:40",
+  "version": "1.07",
+  "lastUpdate": "2026-11-28 20:45",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -13,8 +13,8 @@
     "successful": 15,
     "successRate": 0.6818,
     "avgBooked": 0.9264,
-    "avgStaffPercent": 0.0409,
-    "avgStaffCount": 14.09,
+    "avgStaffPercent": 0.0412,
+    "avgStaffCount": 14.18,
     "avgDiscount": 0.801,
     "statusDist": [
       {
@@ -208,7 +208,7 @@
     },
     {
       "time": "2026-11-28 22:45",
-      "staff": 5.0
+      "staff": 7.0
     },
     {
       "time": "2026-12-01 11:10",
@@ -234,8 +234,8 @@
       "p29": null,
       "p31": 2.0,
       "p33": null,
-      "noOfStaff": 5.0,
-      "staffPercent": 0.01552795,
+      "noOfStaff": 7.0,
+      "staffPercent": 0.021604938,
       "yHk": 396.0,
       "yListedHk": null,
       "yMilesHk": null,
@@ -1091,8 +1091,8 @@
       "p29": null,
       "p31": 2.0,
       "p33": null,
-      "noOfStaff": 5.0,
-      "staffPercent": 0.01552795,
+      "noOfStaff": 7.0,
+      "staffPercent": 0.021604938,
       "yHk": 396.0,
       "yListedHk": null,
       "yMilesHk": null,
