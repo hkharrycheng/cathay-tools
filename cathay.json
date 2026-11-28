@@ -1,6 +1,6 @@
 {
-  "version": "1.05",
-  "lastUpdate": "2026-11-28 00:09",
+  "version": "1.06",
+  "lastUpdate": "2026-11-28 20:40",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -8,14 +8,14 @@
     "dashboardId": "blkEYDQV9iBTideY"
   },
   "stats": {
-    "noOfFlights": 21,
-    "totalTickets": 22,
+    "noOfFlights": 22,
+    "totalTickets": 23,
     "successful": 15,
-    "successRate": 0.7143,
-    "avgBooked": 0.9237,
-    "avgStaffPercent": 0.0421,
-    "avgStaffCount": 14.52,
-    "avgDiscount": 0.8392,
+    "successRate": 0.6818,
+    "avgBooked": 0.9264,
+    "avgStaffPercent": 0.0409,
+    "avgStaffCount": 14.09,
+    "avgDiscount": 0.801,
     "statusDist": [
       {
         "status": "Rejected",
@@ -27,7 +27,7 @@
       },
       {
         "status": "No Show",
-        "count": 3
+        "count": 4
       }
     ]
   },
@@ -115,6 +115,10 @@
     {
       "time": "2026-11-27 22:45",
       "prob": 0.785714286
+    },
+    {
+      "time": "2026-11-28 22:45",
+      "prob": 0.772727273
     }
   ],
   "staffTrend": [
@@ -203,11 +207,51 @@
       "staff": 4.0
     },
     {
+      "time": "2026-11-28 22:45",
+      "staff": 5.0
+    },
+    {
       "time": "2026-12-01 11:10",
       "staff": 0.0
     }
   ],
   "upcoming": [
+    {
+      "id": "reczz28f6JPcyFQG",
+      "displayName": "CX640 KTM > HKG",
+      "flightNumber": "CX640",
+      "from": "KTM",
+      "to": "HKG",
+      "startTime": "2026-11-28 22:45",
+      "endTime": "2026-11-29 05:15",
+      "planeModel": "Airbus A330-300 (33P)",
+      "capacity": 317.0,
+      "booked": 312.0,
+      "checkedIn": 122.0,
+      "bookedPercent": 0.984227129,
+      "p25": 2.0,
+      "p27": 1.0,
+      "p29": null,
+      "p31": 2.0,
+      "p33": null,
+      "noOfStaff": 5.0,
+      "staffPercent": 0.01552795,
+      "yHk": 396.0,
+      "yListedHk": null,
+      "yMilesHk": null,
+      "discount": 0.0,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "No Show",
+      "finalStatusProb": 0.5,
+      "rollingProb": 0.772727273,
+      "outport": "{\"full_address\": \"BagmatiKathmandu\", \"lat\": 27.6966, \"lng\": 85.3591}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": [
+        "screenshots/CX640_20261128.jpg"
+      ]
+    },
     {
       "id": "recvvV5BR651Sv",
       "displayName": "CX162 SYD > HKG",
@@ -1028,6 +1072,42 @@
       "screenshots": [
         "screenshots/CX640_20261127.png"
       ]
+    },
+    {
+      "id": "reczz28f6JPcyFQG",
+      "displayName": "CX640 KTM > HKG",
+      "flightNumber": "CX640",
+      "from": "KTM",
+      "to": "HKG",
+      "startTime": "2026-11-28 22:45",
+      "endTime": "2026-11-29 05:15",
+      "planeModel": "Airbus A330-300 (33P)",
+      "capacity": 317.0,
+      "booked": 312.0,
+      "checkedIn": 122.0,
+      "bookedPercent": 0.984227129,
+      "p25": 2.0,
+      "p27": 1.0,
+      "p29": null,
+      "p31": 2.0,
+      "p33": null,
+      "noOfStaff": 5.0,
+      "staffPercent": 0.01552795,
+      "yHk": 396.0,
+      "yListedHk": null,
+      "yMilesHk": null,
+      "discount": 0.0,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "No Show",
+      "finalStatusProb": 0.5,
+      "rollingProb": 0.772727273,
+      "outport": "{\"full_address\": \"BagmatiKathmandu\", \"lat\": 27.6966, \"lng\": 85.3591}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": [
+        "screenshots/CX640_20261128.jpg"
+      ]
     }
   ],
   "passengers": [
@@ -1425,7 +1505,7 @@
   "topFlyers": [
     {
       "name": "鄭家瑩",
-      "flights": 13,
+      "flights": 14,
       "avatar": "pax-avatars/鄭家瑩.jpg"
     },
     {
