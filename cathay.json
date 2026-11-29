@@ -1,6 +1,6 @@
 {
-  "version": "1.09",
-  "lastUpdate": "2026-11-29 16:32",
+  "version": "1.10",
+  "lastUpdate": "2026-11-29 16:33",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -12,9 +12,9 @@
     "totalTickets": 23,
     "successful": 16,
     "successRate": 0.7273,
-    "avgBooked": 0.9264,
-    "avgStaffPercent": 0.0412,
-    "avgStaffCount": 14.18,
+    "avgBooked": 0.9273,
+    "avgStaffPercent": 0.0411,
+    "avgStaffCount": 14.14,
     "avgDiscount": 0.8879,
     "statusDist": [
       {
@@ -208,7 +208,7 @@
     },
     {
       "time": "2026-11-28 22:45",
-      "staff": 7.0
+      "staff": 6.0
     },
     {
       "time": "2026-12-01 11:10",
@@ -1047,16 +1047,16 @@
       "endTime": "2026-11-29 05:15",
       "planeModel": "Airbus A330-300 (33P)",
       "capacity": 317.0,
-      "booked": 312.0,
-      "checkedIn": 122.0,
-      "bookedPercent": 0.984227129,
+      "booked": 318.0,
+      "checkedIn": 316.0,
+      "bookedPercent": 1.003154574,
       "p25": 2.0,
-      "p27": 1.0,
+      "p27": 2.0,
       "p29": null,
       "p31": 2.0,
       "p33": null,
-      "noOfStaff": 7.0,
-      "staffPercent": 0.021604938,
+      "noOfStaff": 6.0,
+      "staffPercent": 0.018575851,
       "yHk": 396.0,
       "yListedHk": 8900.0,
       "yMilesHk": null,
@@ -1070,7 +1070,7 @@
         "鄭家瑩"
       ],
       "screenshots": [
-        "screenshots/CX640_20261128.jpg"
+        "screenshots/image.png"
       ]
     }
   ],
