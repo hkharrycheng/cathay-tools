@@ -1,6 +1,6 @@
 {
-  "version": "1.10",
-  "lastUpdate": "2026-11-29 16:33",
+  "version": "1.11",
+  "lastUpdate": "2026-11-30 12:04",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -8,22 +8,22 @@
     "dashboardId": "blkEYDQV9iBTideY"
   },
   "stats": {
-    "noOfFlights": 22,
-    "totalTickets": 23,
-    "successful": 16,
-    "successRate": 0.7273,
-    "avgBooked": 0.9273,
-    "avgStaffPercent": 0.0411,
-    "avgStaffCount": 14.14,
-    "avgDiscount": 0.8879,
+    "noOfFlights": 24,
+    "totalTickets": 25,
+    "successful": 17,
+    "successRate": 0.7083,
+    "avgBooked": 0.9302,
+    "avgStaffPercent": 0.0402,
+    "avgStaffCount": 13.96,
+    "avgDiscount": 0.8874,
     "statusDist": [
       {
         "status": "Rejected",
-        "count": 3
+        "count": 4
       },
       {
         "status": "Accepted",
-        "count": 16
+        "count": 17
       },
       {
         "status": "No Show",
@@ -119,6 +119,14 @@
     {
       "time": "2026-11-28 22:45",
       "prob": 0.795454545
+    },
+    {
+      "time": "2026-11-30 08:55",
+      "prob": 0.760869565
+    },
+    {
+      "time": "2026-11-30 10:30",
+      "prob": 0.770833333
     }
   ],
   "staffTrend": [
@@ -208,6 +216,14 @@
     },
     {
       "time": "2026-11-28 22:45",
+      "staff": 6.0
+    },
+    {
+      "time": "2026-11-30 08:55",
+      "staff": 18.0
+    },
+    {
+      "time": "2026-11-30 10:30",
       "staff": 6.0
     },
     {
@@ -1072,6 +1088,78 @@
       "screenshots": [
         "screenshots/image.png"
       ]
+    },
+    {
+      "id": "reczz28fkZ6e5NCB",
+      "displayName": "CX548 HKG > HND",
+      "flightNumber": "CX548",
+      "from": "HKG",
+      "to": "HND",
+      "startTime": "2026-11-30 08:55",
+      "endTime": "2026-11-30 13:45",
+      "planeModel": "Boeing 777-300 (77J)",
+      "capacity": 361.0,
+      "booked": 352.0,
+      "checkedIn": 352.0,
+      "bookedPercent": 0.975069252,
+      "p25": 11.0,
+      "p27": 3.0,
+      "p29": 2.0,
+      "p31": null,
+      "p33": 2.0,
+      "noOfStaff": 18.0,
+      "staffPercent": 0.047493404,
+      "yHk": 505.0,
+      "yListedHk": 4298.0,
+      "yMilesHk": 459.0,
+      "discount": 0.88250349,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Rejected",
+      "finalStatusProb": 0.0,
+      "rollingProb": 0.760869565,
+      "outport": "",
+      "passengers": [
+        "沖舅父"
+      ],
+      "screenshots": [
+        "screenshots/CX548_20261130_full.jpg"
+      ]
+    },
+    {
+      "id": "reczz28fkZ6e6IPc",
+      "displayName": "CX520 HKG > NRT",
+      "flightNumber": "CX520",
+      "from": "HKG",
+      "to": "NRT",
+      "startTime": "2026-11-30 10:30",
+      "endTime": "2026-11-30 15:30",
+      "planeModel": "Boeing 777-300 (77P)",
+      "capacity": 438.0,
+      "booked": 416.0,
+      "checkedIn": 403.0,
+      "bookedPercent": 0.949771689,
+      "p25": 3.0,
+      "p27": 2.0,
+      "p29": null,
+      "p31": 1.0,
+      "p33": null,
+      "noOfStaff": 6.0,
+      "staffPercent": 0.013513514,
+      "yHk": 505.0,
+      "yListedHk": 4298.0,
+      "yMilesHk": 459.0,
+      "discount": 0.88250349,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.770833333,
+      "outport": "",
+      "passengers": [
+        "沖舅父"
+      ],
+      "screenshots": [
+        "screenshots/CX520_20261130_full.jpg"
+      ]
     }
   ],
   "passengers": [
@@ -1483,6 +1571,11 @@
       "avatar": "pax-avatars/Father.jpg"
     },
     {
+      "name": "沖舅父",
+      "flights": 4,
+      "avatar": "pax-avatars/沖舅父.jpg"
+    },
+    {
       "name": "老婆",
       "flights": 4,
       "avatar": "pax-avatars/老婆.jpg"
@@ -1501,11 +1594,6 @@
       "name": "我",
       "flights": 4,
       "avatar": "pax-avatars/我.jpg"
-    },
-    {
-      "name": "沖舅父",
-      "flights": 2,
-      "avatar": "pax-avatars/沖舅父.jpg"
     }
   ]
 }
