@@ -1,6 +1,6 @@
 {
-  "version": "1.13",
-  "lastUpdate": "2026-12-04 21:43",
+  "version": "1.14",
+  "lastUpdate": "2026-12-04 21:53",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -15,7 +15,7 @@
     "avgBooked": 0.9323,
     "avgStaffPercent": 0.0407,
     "avgStaffCount": 14.36,
-    "avgDiscount": 0.8519,
+    "avgDiscount": 0.8884,
     "statusDist": [
       {
         "status": "Rejected",
@@ -1116,10 +1116,10 @@
       "p33": null,
       "noOfStaff": 24.0,
       "staffPercent": 0.052060738,
-      "yHk": null,
-      "yListedHk": null,
+      "yHk": 456.0,
+      "yListedHk": 5100.0,
       "yMilesHk": 549.0,
-      "discount": 0.0,
+      "discount": 0.910588235,
       "asiaMilesUsed": 13000.0,
       "finalStatus": "Accepted",
       "finalStatusProb": 1.0,
