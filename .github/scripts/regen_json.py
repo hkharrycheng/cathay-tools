@@ -260,6 +260,51 @@ result = {
     'topFlyers': top_flyers,
 }
 
+# ===== 中國航點（旅遊推介要求）→ chinaAirports，含航空公司（CX/UO）=====
+REQ_TABLE = os.environ.get('REQ_TABLE', 'tblsRYPi1RrCfokq')
+china_airports = {}
+try:
+    req_rows = list_records(token, REQ_TABLE)
+    if not req_rows:
+        req_rows = list_records(get_token(), REQ_TABLE)
+    for it in req_rows:
+        f = it.get('fields', {}) or {}
+        code = str(opt(f.get('詳細')) or '').strip().upper()
+        if not re.match(r'^[A-Z]{3}$', code):
+            continue
+        lat, lng, hrs = num(opt(f.get('緯度'))), num(opt(f.get('經度'))), num(opt(f.get('約需時數')))
+        if lat is None or lng is None or hrs is None:
+            continue
+        city = str(opt(f.get('城市中文')) or '').strip() or str(opt(f.get('文本')) or '').split('-')[-1].strip()
+        al_txt = str(opt(f.get('航空公司')) or '').strip()
+        label = str(opt(f.get('文本')) or '')
+        if al_txt == '國泰航空':
+            airlines = ['CX']
+        elif al_txt == '香港快運':
+            airlines = ['UO']
+        elif '兩者' in al_txt:
+            airlines = ['CX', 'UO']
+        elif '香港快運' in label:
+            airlines = ['UO']
+        else:
+            airlines = ['CX']
+        if code in china_airports:
+            for a in airlines:
+                if a not in china_airports[code]['al']:
+                    china_airports[code]['al'].append(a)
+            china_airports[code]['al'].sort()
+            continue
+        china_airports[code] = {
+            'city': city,
+            'name': str(opt(f.get('機場全名')) or '').strip(),
+            'lat': lat, 'lng': lng, 'hrs': hrs,
+            'al': sorted(airlines),
+        }
+    print(f'chinaAirports: {len(china_airports)}')
+except Exception as e:
+    print(f'WARN chinaAirports failed: {e}')
+result['chinaAirports'] = china_airports
+
 with open('cathay.json', 'w', encoding='utf-8') as fp:
     json.dump(result, fp, ensure_ascii=False, indent=2)
 print(f'Wrote cathay.json: {len(tickets)} tickets, {len(with_status)} with status')

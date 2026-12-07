@@ -14,6 +14,7 @@ from datetime import datetime
 BASE_TOKEN = "C2x4byTkEaN3Ths9FXwcagDSn5e"
 TICKETS_TABLE = "tbl97F6lmemjat8V"
 PASSENGERS_TABLE = "tbleF9mFy3Kfyo77"
+RECOMMEND_TABLE = "tblsRYPi1RrCfokq"   # 旅遊推介要求（國泰航班城市-機場 航點資料）
 DASHBOARD_ID = "blkEYDQV9iBTideY"
 
 def run_lark_cli(args):
@@ -208,6 +209,64 @@ def main():
             print(f"⚠️ 解析Passengers失敗（繼續用空list）: {e}")
             passenger_rows = []
     print(f"讀取 {len(passenger_rows)} 個乘客")
+
+    # 2b. 讀取 旅遊推介要求 → 中國航點（代碼/全名/座標/約需時數）
+    china_airports = {}
+    stdout_cn, stderr_cn, rc_cn = run_lark_cli([
+        "base", "+record-list",
+        "--base-token", BASE_TOKEN,
+        "--table-id", RECOMMEND_TABLE,
+        "--format", "json"
+    ])
+    if rc_cn != 0:
+        print(f"⚠️ 讀取旅遊推介要求失敗（chinaAirports 留空）: {stderr_cn[:200]}")
+    else:
+        try:
+            cn_rows = parse_json_matrix(stdout_cn)
+            for row in cn_rows:
+                code = str(row.get('詳細') or '').strip().upper()
+                if not re.match(r'^[A-Z]{3}$', code):
+                    continue
+                lat = parse_num(row.get('緯度'))
+                lng = parse_num(row.get('經度'))
+                hrs = parse_num(row.get('約需時數'))
+                if lat is None or lng is None or hrs is None:
+                    continue
+                city = str(row.get('城市中文') or '').strip()
+                if not city:
+                    city = str(row.get('文本') or '').split('-')[-1].strip()
+                # 航空公司：優先讀「航空公司」select 欄，否則用文本前綴判斷
+                raw_al = row.get('航空公司')
+                if isinstance(raw_al, list):
+                    raw_al = raw_al[0] if raw_al else None
+                al_text = str(raw_al or '').strip()
+                label = str(row.get('文本') or '')
+                if al_text in ('國泰航空', '香港快運'):
+                    airline = 'CX' if al_text == '國泰航空' else 'UO'
+                elif '兩者' in al_text:
+                    airline = 'BOTH'
+                elif '香港快運' in label:
+                    airline = 'UO'
+                else:
+                    airline = 'CX'
+                airlines = ['CX', 'UO'] if airline == 'BOTH' else [airline]
+                if code in china_airports:
+                    for a in airlines:
+                        if a not in china_airports[code]['al']:
+                            china_airports[code]['al'].append(a)
+                    china_airports[code]['al'].sort()
+                    continue
+                china_airports[code] = {
+                    "city": city,
+                    "name": str(row.get('機場全名') or '').strip(),
+                    "lat": lat,
+                    "lng": lng,
+                    "hrs": hrs,
+                    "al": sorted(airlines)
+                }
+            print(f"讀取 {len(china_airports)} 個中國航點")
+        except Exception as e:
+            print(f"⚠️ 解析旅遊推介要求失敗（chinaAirports 留空）: {e}")
     
     # 3. 構建 passengers（下載 Profile Pict）
     avatar_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pax-avatars')
@@ -403,6 +462,7 @@ def main():
         "staffTrend": staff_trend,
         "upcoming": upcoming,
         "tickets": tickets,
+        "chinaAirports": china_airports,
         "passengers": passengers,
         "topFlyers": top_flyers
     }

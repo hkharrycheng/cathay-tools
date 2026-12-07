@@ -221,6 +221,16 @@ body {
 .pax-link { color: var(--accent); cursor: pointer; text-decoration: underline; }
 .pax-link:active { color: #7eb0ff; }
 .map-filters { margin-bottom: 12px; }
+.map-mode-row { margin-bottom: 10px; }
+.seg { display: inline-flex; background: var(--card2); border: 1px solid var(--border); border-radius: 12px; padding: 3px; gap: 3px; }
+.seg-btn {
+  background: transparent; border: none; color: var(--sub); font-size: 12px; font-weight: 600;
+  padding: 6px 12px; border-radius: 9px; cursor: pointer; transition: all .18s; white-space: nowrap;
+}
+.seg-btn.active { background: var(--accent); color: #fff; }
+.map-hint { font-size: 11px; color: var(--sub); margin: -2px 0 10px 2px; }
+.map-hint b { color: var(--accent); }
+.cn-hrs { color: var(--green); font-weight: 700; }
 .filter-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
 .fl-label { font-size: 12px; color: var(--sub); white-space: nowrap; flex-shrink: 0; font-weight: 600; }
 .month-slider { flex: 1; min-width: 80px; max-width: 150px; accent-color: var(--accent); }
@@ -530,7 +540,22 @@ body {
     </div>
     <div class="section-title" style="margin-top:18px">🌍 世界地圖 · 乘客航線</div>
     <div class="map-filters">
-      <div class="filter-row">
+      <div class="filter-row map-mode-row">
+        <div class="seg" id="mapModeSeg">
+          <button class="seg-btn active" data-mode="mine" onclick="setMapMode('mine')">🌍 我的航線</button>
+          <button class="seg-btn" data-mode="china" onclick="setMapMode('china')">🇨🇳 中國航線（國泰／快運）</button>
+        </div>
+      </div>
+      <div class="filter-row" id="chinaAirlineRow" style="display:none">
+        <span class="fl-label">✈️ 航空公司</span>
+        <div class="seg" id="chinaAirlineSeg">
+          <button class="seg-btn active" data-al="ALL" onclick="setChinaAirline('ALL')">全部</button>
+          <button class="seg-btn" data-al="CX" onclick="setChinaAirline('CX')">🔶 國泰航空</button>
+          <button class="seg-btn" data-al="UO" onclick="setChinaAirline('UO')">🟣 香港快運</button>
+        </div>
+      </div>
+      <div class="map-hint" id="chinaHint" style="display:none">點擊 <b>內地機場</b> → 畫出與 HKG 的直線，並顯示約需時數</div>
+      <div class="filter-row" id="mineFiltersRow1">
         <span class="fl-label">👥 乘客</span>
         <select id="paxSelect" class="combo">
           <option value="">（無）不顯示航線</option>
@@ -540,7 +565,7 @@ body {
           <option value="ALL">全部</option>
         </select>
       </div>
-      <div class="filter-row">
+      <div class="filter-row" id="mineFiltersRow2">
         <span class="fl-label">🗓 月份</span>
         <input type="range" id="monthSlider" class="month-slider" min="0" max="0" value="0">
         <span id="monthLabel" class="month-label">全部</span>
@@ -682,6 +707,14 @@ const AIRPORTS = {
   SYD: { name: '金斯福德·史密斯機場', city: '雪梨', lat: -33.9461, lng: 151.1772, region: 'SEA' }
 };
 const REGION_LABEL = { SEA: '東南亞及澳洲', NEA: '東北亞', EU: '歐洲', MEA: '中東及非洲', AM: '美洲' };
+
+// 國泰在中國內地的航點：由 Base「旅遊推介要求」→ cathay.json (chinaAirports) 提供
+let CHINA_AIRPORTS = {};
+function syncChinaAirports() {
+  if (typeof DATA !== 'undefined' && DATA && DATA.chinaAirports && Object.keys(DATA.chinaAirports).length) {
+    CHINA_AIRPORTS = DATA.chinaAirports;
+  }
+}
 const PLANE_PATH = 'M21,16v-2l-8,-5V3.5C13,2.67 12.33,2 11.5,2S10,2.67 10,3.5V9l-8,5v2l8,-2.5V19l-2,1.5V22l3.5,-1 3.5,1v-1.5L13,19v-5.5L21,16z';
 let mapChart = null;
 let mapHasGeo = true;
@@ -689,6 +722,23 @@ let selectedPax = null;
 let selectedAirportCode = 'ALL';
 let selectedRegion = 'ALL';
 let selectedMonth = null;
+let mapMode = 'mine';          // 'mine' = 我的航線 / 'china' = 中國航線（國泰+香港快運）
+let selectedChinaCode = null;  // 中國航線模式下被點選的機場
+let chinaAirlineFilter = 'ALL'; // 'ALL' = 全部 / 'CX' = 只國泰 / 'UO' = 只香港快運
+const AIRLINE_META = {
+  CX:   { name: '國泰航空', color: '#ffc53d' },
+  UO:   { name: '香港快運', color: '#b07cff' },
+  BOTH: { name: '國泰＋快運', color: '#4fd1c5' }
+};
+function chinaAirportAirlines(code) {
+  const a = CHINA_AIRPORTS[code];
+  const al = (a && a.al) || ['CX'];
+  return al.length > 1 ? 'BOTH' : al[0];
+}
+function chinaAirlineLabel(code) {
+  const k = chinaAirportAirlines(code);
+  return AIRLINE_META[k] ? AIRLINE_META[k].name : '國泰航空';
+}
 let monthsList = [];
 
 async function loadData() {
@@ -1100,6 +1150,8 @@ function renderMap() {
 }
 
 function buildMapOption(hasGeo) {
+  syncChinaAirports();
+  if (mapMode === 'china') { buildChinaMapOption(hasGeo); return; }
   const airportStats = getAirportStats(selectedMonth);
   const visCodes = visibleAirportCodes();
   const visSet = new Set(visCodes);
@@ -1162,6 +1214,154 @@ function buildMapOption(hasGeo) {
 }
 
 function refreshMapLines() { if (!mapChart) return; buildMapOption(mapHasGeo); }
+
+/* ============ 國泰中國航線模式 ============ */
+function setMapMode(mode) {
+  if (mapMode === mode) return;
+  mapMode = mode;
+  selectedChinaCode = null;
+  document.querySelectorAll('#mapModeSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+  const chinaOn = mode === 'china';
+  document.getElementById('chinaHint').style.display = chinaOn ? 'block' : 'none';
+  const alRow = document.getElementById('chinaAirlineRow');
+  if (alRow) alRow.style.display = chinaOn ? 'flex' : 'none';
+  ['mineFiltersRow1', 'mineFiltersRow2'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.style.display = chinaOn ? 'none' : 'flex';
+  });
+  document.getElementById('airportDetail').classList.remove('show');
+  const mc = document.getElementById('mapChart');
+  if (mc) mc.style.height = chinaOn ? '520px' : '360px';
+  buildMapOption(mapHasGeo);
+  if (mapChart) mapChart.resize();
+}
+
+function setChinaAirline(al) {
+  if (chinaAirlineFilter === al) return;
+  chinaAirlineFilter = al;
+  document.querySelectorAll('#chinaAirlineSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.al === al));
+  if (selectedChinaCode) {
+    const list = (CHINA_AIRPORTS[selectedChinaCode] || {}).al || ['CX'];
+    if (al !== 'ALL' && list.indexOf(al) < 0) selectedChinaCode = null;
+  }
+  if (mapMode === 'china') buildMapOption(mapHasGeo);
+}
+
+function chinaPassFilter(code) {
+  if (chinaAirlineFilter === 'ALL') return true;
+  const list = (CHINA_AIRPORTS[code] || {}).al || ['CX'];
+  return list.indexOf(chinaAirlineFilter) >= 0;
+}
+
+function haversineKm(lat1, lng1, lat2, lng2) {
+  const R = 6371, rad = d => d * Math.PI / 180;
+  const dLat = rad(lat2 - lat1), dLng = rad(lng2 - lng1);
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+
+// 若本表有實際飛過 HKG→該機場，用實際 block time；否則用航點表估算
+function chinaBlockHours(code) {
+  const a = CHINA_AIRPORTS[code];
+  const hkg = AIRPORTS.HKG;
+  let actual = null;
+  if (typeof DATA !== 'undefined' && DATA && DATA.tickets) {
+    const arr = DATA.tickets
+      .filter(t => t.from === 'HKG' && t.to === code && t.startTime && t.endTime)
+      .sort((x, y) => String(y.startTime).localeCompare(String(x.startTime)));
+    if (arr.length) {
+      const t = arr[0];
+      const d = (new Date(t.endTime.replace(' ', 'T')) - new Date(t.startTime.replace(' ', 'T'))) / 3600000;
+      if (d > 0.3 && d < 15) actual = { hrs: d, fn: t.flightNumber, date: String(t.startTime).slice(0, 10) };
+    }
+  }
+  const km = haversineKm(hkg.lat, hkg.lng, a.lat, a.lng);
+  const hrs = actual ? actual.hrs : a.hrs;
+  return { hrs: hrs, source: actual ? ('實際 ' + actual.fn + ' ' + actual.date) : '航點估算', km: km };
+}
+
+function buildChinaMapOption(hasGeo) {
+  const hkg = AIRPORTS.HKG;
+  const codes = Object.keys(CHINA_AIRPORTS).filter(chinaPassFilter);
+  if (!codes.length) {
+    mapChart.setOption({ backgroundColor: 'transparent', title: { text: '此航空公司暫無中國航點（請切換「全部」）', left: 'center', top: 'middle', textStyle: { color: '#8fa0b8', fontSize: 13, fontWeight: 400 } } }, true);
+    mapChart.off('click');
+    return;
+  }
+  const pts = codes.map(code => {
+    const a = CHINA_AIRPORTS[code];
+    const b = chinaBlockHours(code);
+    const sel = code === selectedChinaCode;
+    const dim = !!selectedChinaCode && !sel;
+    const ak = chinaAirportAirlines(code);
+    return { name: code, value: [a.lng, a.lat, b.hrs], city: a.city, airport: a.name, hrs: b.hrs, km: b.km, src: b.source, sel: sel, dim: dim, al: chinaAirlineLabel(code), alColor: AIRLINE_META[ak].color, label: { color: dim ? 'rgba(232,236,244,.42)' : (sel ? '#ffb37a' : '#e8ecf4') } };
+  });
+  const hkgPt = { name: 'HKG', value: [hkg.lng, hkg.lat, 0], city: '香港', airport: hkg.name, hrs: 0, sel: false, isHome: true };
+  const allPts = [hkgPt].concat(pts);
+
+  let lineData = [];
+  let midLabel = [];
+  if (selectedChinaCode) {
+    const a = CHINA_AIRPORTS[selectedChinaCode];
+    const b = chinaBlockHours(selectedChinaCode);
+    lineData = [{ fromName: 'HKG', toName: selectedChinaCode, coords: [[hkg.lng, hkg.lat], [a.lng, a.lat]], hrs: b.hrs, name: a.city }];
+    midLabel = [{ name: selectedChinaCode, value: [(hkg.lng + a.lng) / 2, (hkg.lat + a.lat) / 2, b.hrs], hrs: b.hrs }];
+  }
+
+  const option = {
+    backgroundColor: 'transparent',
+    tooltip: {
+      trigger: 'item',
+      formatter: p => {
+        if (p.seriesType === 'scatter') {
+          if (p.data.isHome) return '<b>HKG 香港國際機場</b><br>所有中國航線的起點';
+          const tag = p.data.sel ? ' ⭐ 已選' : '';
+          return `<b>${p.name}</b>${tag} — ${p.data.city}<br><span style="color:${p.data.alColor}">● ${p.data.al}</span><br>${p.data.airport}<br>HKG 直線：約 <b>${p.data.hrs.toFixed(1)} 小時</b>（${Math.round(p.data.km)} km · ${p.data.src}）<br><span style="opacity:.7">點擊即畫線</span>`;
+        }
+        if (p.seriesType === 'lines') return `HKG ↔ ${p.data.fromName === 'HKG' ? p.data.toName : p.data.fromName}<br>約 <b>${p.data.hrs.toFixed(1)} 小時</b>（直線距離）`;
+        return p.name;
+      }
+    },
+    geo: hasGeo ? { map: 'world', roam: true, zoom: 4.8, center: [110.5, 30.0], itemStyle: { areaColor: '#1a2233', borderColor: '#2e3a55', borderWidth: 0.5 }, emphasis: { itemStyle: { areaColor: '#212c42' }, label: { show: false } }, label: { show: false } } : null,
+    series: [
+      { name: '中國航線', type: 'lines', coordinateSystem: hasGeo ? 'geo' : undefined, polyline: false, symbol: ['none', 'arrow'], symbolSize: 7, zlevel: 2, effect: { show: true, period: 3.2, trailLength: 0.35, symbol: 'arrow', symbolSize: 6, color: '#7eb0ff' }, lineStyle: { color: '#4f8cff', width: 3, opacity: 0.95, curveness: 0.18 }, data: lineData },
+      { name: '時數', type: 'scatter', coordinateSystem: hasGeo ? 'geo' : undefined, symbolSize: 1, itemStyle: { color: 'transparent' }, zlevel: 3, label: { show: true, formatter: p => p.data.hrs.toFixed(1) + ' 小時', position: 'top', color: '#7eb0ff', fontSize: 12, fontWeight: 700, backgroundColor: 'rgba(15,20,32,.82)', padding: [4, 7], borderRadius: 6, borderColor: '#2c3648', borderWidth: 1 }, data: midLabel },
+      { name: '中國機場', type: 'scatter', coordinateSystem: hasGeo ? 'geo' : undefined, symbol: 'path://' + PLANE_PATH, symbolSize: (v, params) => (allPts[params.dataIndex] && allPts[params.dataIndex].sel) ? 30 : 18, itemStyle: { color: params => { const d = allPts[params.dataIndex]; if (!d) return '#ffc53d'; if (d.isHome) return '#ff5d5d'; if (d.dim) return 'rgba(160,170,190,.26)'; return d.sel ? '#ff8c42' : (d.alColor || '#ffc53d'); }, shadowBlur: params => { const d = allPts[params.dataIndex]; if (!d || d.dim) return 0; return d.sel ? 18 : 10; }, shadowColor: params => { const d = allPts[params.dataIndex]; if (!d) return 'rgba(255,197,61,.55)'; if (d.sel) return 'rgba(255,140,66,.8)'; return (d.alColor || '#ffc53d') + '99'; } }, label: { show: true, formatter: p => p.data.isHome ? 'HKG' : p.name, position: 'bottom', distance: 6, color: '#e8ecf4', fontSize: 10.5, fontWeight: 600 }, labelLayout: { hideOverlap: true }, emphasis: { label: { show: true, fontSize: 12, color: '#fff' } }, data: allPts }
+    ]
+  };
+  if (!hasGeo) {
+    option.xAxis = { type: 'value', min: 70, max: 140, axisLabel: { color: '#8fa0b8' }, splitLine: { lineStyle: { color: '#1a2233' } } };
+    option.yAxis = { type: 'value', min: 15, max: 50, axisLabel: { color: '#8fa0b8' }, splitLine: { lineStyle: { color: '#1a2233' } } };
+  }
+  mapChart.setOption(option, true);
+  mapChart.off('click');
+  mapChart.on('click', p => {
+    if (p.seriesType !== 'scatter' || !p.data) return;
+    if (p.data.isHome) { selectedChinaCode = null; buildMapOption(mapHasGeo); document.getElementById('airportDetail').classList.remove('show'); return; }
+    selectedChinaCode = p.data.name;
+    buildMapOption(mapHasGeo);
+    showChinaAirport(p.data.name);
+  });
+}
+
+function showChinaAirport(code) {
+  const a = CHINA_AIRPORTS[code];
+  if (!a) return;
+  const b = chinaBlockHours(code);
+  const panel = document.getElementById('airportDetail');
+  let flown = 0;
+  if (typeof DATA !== 'undefined' && DATA && DATA.tickets) flown = DATA.tickets.filter(t => t.from === 'HKG' && t.to === code).length;
+  panel.innerHTML = `
+    <div class="adp-title">🛫 ${code} — ${a.name}</div>
+    <div class="adp-row"><span>城市</span><b>${a.city}</b></div>
+    <div class="adp-row"><span>航空公司</span><b style="color:${(AIRLINE_META[chinaAirportAirlines(code)]||{}).color||'#ffc53d'}">${chinaAirlineLabel(code)}</b></div>
+    <div class="adp-row"><span>HKG 直線</span><b>${Math.round(b.km)} km</b></div>
+    <div class="adp-row"><span>約需時數</span><b class="cn-hrs">${b.hrs.toFixed(1)} 小時</b></div>
+    <div class="adp-row"><span>時數來源</span><b>${b.source}</b></div>
+    <div class="adp-row"><span>本表已飛</span><b>${flown ? flown + ' 班（HKG→' + code + '）' : '未搭過'}</b></div>
+    <div class="adp-flights"><div class="adp-flight" style="border:none;padding:4px 0;color:var(--sub)">點擊其他機場可切換航線；點 HKG 可清除。</div></div>`;
+  panel.classList.add('show');
+}
 
 function showAirportDetail(code) {
   const airportStats = getAirportStats(selectedMonth);
