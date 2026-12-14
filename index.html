@@ -349,6 +349,9 @@ body {
 .trip-head .th-chip.green{background:rgba(61,214,140,.15);color:var(--green);border-color:rgba(61,214,140,.35)}
 .trip-head .th-sub{color:var(--sub);font-size:12px;margin-bottom:7px}
 .trip-head .th-chips{display:flex;gap:6px;flex-wrap:wrap}
+.trip-head .th-shots{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.trip-head .th-shot{width:150px;height:110px;object-fit:cover;border-radius:8px;border:1px solid var(--border);cursor:pointer;background:#1b2433}
+.trip-head .th-onedrive{margin-top:6px;color:var(--sub);font-size:11px}
 .tagpill{font-size:11px;color:var(--sub);border:1px solid var(--border);border-radius:10px;padding:3px 9px;background:var(--card2)}
 .prog-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-bottom:12px}
 .prog-inner{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
@@ -483,7 +486,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.24</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.25</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -1652,6 +1655,11 @@ function renderTripHeader() {
   const total = ITEMS.length;
   const done = ITEMS.filter(i => i.status === 'Completed').length;
   const natures = [...new Set(ITEMS.map(i => i.nature).filter(Boolean))];
+  const shots = TRIP.shots || [];
+  const shotsHtml = shots.length
+    ? shots.map(s => '<img class="th-shot" src="' + J09_WORKER + '/api/media?token=' + encodeURIComponent(s.token) + '" onclick="openLightbox(this.src)" alt="' + esc(s.name || '') + '" loading="lazy">').join('')
+    : (TRIP.mapUrl ? '<img class="th-shot" src="' + esc(TRIP.mapUrl) + '" onclick="openLightbox(this.src)" alt="地圖截圖" loading="lazy">' : '');
+  const oneDriveHtml = TRIP.oneDrive ? '<div class="th-onedrive">📁 ' + esc(TRIP.oneDrive) + '</div>' : '';
   el.innerHTML =
     '<div class="th-row1">' +
       '<div class="th-dates">' + esc(TRIP.label || '行程') + '</div>' +
@@ -1664,7 +1672,9 @@ function renderTripHeader() {
       natures.map(n => '<span class="tagpill">' + esc(n) + '</span>').join('') +
       (m.food ? '<span class="tagpill">🍽 ' + esc(m.food) + '</span>' : '') +
       (m.mode ? '<span class="tagpill">🚗 ' + esc(m.mode) + '</span>' : '') +
-    '</div>';
+    '</div>' +
+    (shotsHtml ? '<div class="th-shots">' + shotsHtml + '</div>' : '') +
+    oneDriveHtml;
 }
 
 function renderTripProgress() {
