@@ -1,6 +1,6 @@
 {
-  "version": "1.08",
-  "lastUpdate": "2026-12-14 23:33",
+  "version": "1.09",
+  "lastUpdate": "2026-12-14 23:41",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -932,7 +932,10 @@
         }
       ],
       "itemsCount": 19,
-      "completedCount": 19
+      "completedCount": 19,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YZK0CykgJ",
@@ -2669,7 +2672,10 @@
         }
       ],
       "itemsCount": 35,
-      "completedCount": 35
+      "completedCount": 35,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YZK4WBpof",
@@ -4193,7 +4199,10 @@
         }
       ],
       "itemsCount": 32,
-      "completedCount": 32
+      "completedCount": 32,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YZK6h2Ivd",
@@ -5180,7 +5189,10 @@
         }
       ],
       "itemsCount": 20,
-      "completedCount": 20
+      "completedCount": 20,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YP3AuAP6c",
@@ -7617,7 +7629,10 @@
         }
       ],
       "itemsCount": 46,
-      "completedCount": 46
+      "completedCount": 46,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YZK2Sn6Bk",
@@ -9299,7 +9314,10 @@
         }
       ],
       "itemsCount": 36,
-      "completedCount": 36
+      "completedCount": 36,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YZK8nOsE4",
@@ -10145,7 +10163,10 @@
         }
       ],
       "itemsCount": 17,
-      "completedCount": 17
+      "completedCount": 17,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YYriOFZSk",
@@ -12364,7 +12385,10 @@
         }
       ],
       "itemsCount": 14,
-      "completedCount": 14
+      "completedCount": 14,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28YYriODx7v",
@@ -15314,7 +15338,10 @@
         }
       ],
       "itemsCount": 20,
-      "completedCount": 20
+      "completedCount": 20,
+      "shots": [],
+      "mapUrl": "",
+      "oneDrive": ""
     },
     {
       "id": "reczz28lT16H803C",
@@ -17699,7 +17726,21 @@
         }
       ],
       "itemsCount": 46,
-      "completedCount": 0
+      "completedCount": 0,
+      "shots": [
+        {
+          "token": "YHUlbSZbaouJ3ZxMRQWc11t2nug",
+          "name": "itinerary_planc_web.png",
+          "type": ""
+        },
+        {
+          "token": "SsJgbOXNfoJ7OsxJWlCcMy6Onch",
+          "name": "map_planc_web.png",
+          "type": ""
+        }
+      ],
+      "mapUrl": "https://aka.doubaocdn.com/s/VGaVCUmoJO",
+      "oneDrive": "OneDrive\\Operation Family\\08B External Trip"
     }
   ],
   "tripId": "reczz28lT16H803C",
