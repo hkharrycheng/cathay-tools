@@ -145,6 +145,11 @@
 1. **手機天數進度改 4 欄卡片格**：`max-width:760px` 下 `.prog-days` 由橫向 flex 改 `grid` + `repeat(auto-fit,minmax(60px,1fr))`；8 天＝4×2、14 天＝4×4，每格保留「第N天」、完成／總數與完成率柱高，只須上下滾動，不再橫向溢出
 2. **版本／時間**：首頁右上角 `v1.24`，時間跟隨最新重生 JSON 的 `lastUpdate`
 
+**v1.25 更新（2026-12-14）**：
+1. **行程標題列顯示總表截圖**：行程 header 新增「行程截圖」縮圖列（表格＋地圖，經 Worker `/api/media` 載入，點擊放大 lightbox）；無附件截圖時退回「地圖截圖」CDN 直連
+2. **OneDrive 行程資料夾路徑**：標題列底部顯示所屬 OneDrive 主資料夾路徑（`OneDrive\Operation Family\08B External Trip`）
+3. **版本／時間**：首頁右上角 `v1.25`，時間跟隨最新重生 JSON 的 `lastUpdate`
+
 ---
 
 ## JSON Structure
