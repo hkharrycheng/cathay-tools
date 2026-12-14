@@ -81,6 +81,13 @@ def parse_xhs(v):
     return m.group(0) if m else s
 
 
+def md_text(v):
+    """Markdown 連結 [text](url) 取連結文字；否則純文字"""
+    s = txt(v)
+    m = re.match(r"^\[(.*?)\]\((.*?)\)$", s)
+    return m.group(1).strip() if m else s
+
+
 def place_of(v):
     if not isinstance(v, dict):
         return None
@@ -249,6 +256,9 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
             "days": days,
             "itemsCount": len(items),
             "completedCount": sum(1 for i in items if i["status"] == "Completed"),
+            "shots": images_of(f.get("行程截圖")),
+            "mapUrl": parse_xhs(f.get("地圖截圖")),
+            "oneDrive": md_text(f.get("Onedrive行程計劃主Folder")),
             "trip": {
                 "name": (f"{dates[0]} → {dates[-1]}" if dates else ""),
                 "start": dates[0] if dates else start,
@@ -307,6 +317,7 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
             "startDate": t["startDate"], "planCount": t["planCount"],
             "trip": t["trip"], "days": t["days"], "items": t["items"],
             "itemsCount": t["itemsCount"], "completedCount": t["completedCount"],
+            "shots": t["shots"], "mapUrl": t["mapUrl"], "oneDrive": t["oneDrive"],
         } for t in trips],
     }
 
