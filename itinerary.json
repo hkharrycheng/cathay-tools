@@ -1,6 +1,6 @@
 {
-  "version": "1.12",
-  "lastUpdate": "2026-12-15 22:46",
+  "version": "1.13",
+  "lastUpdate": "2026-12-15 23:07",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -15357,7 +15357,7 @@
       "label": "福州+廈門 2026 六天遊",
       "city": "廈門",
       "startDate": "2026-12-22",
-      "planCount": 48,
+      "planCount": 53,
       "trip": {
         "name": "2026-12-22 → 2026-12-27",
         "start": "2026-12-22",
@@ -15543,6 +15543,33 @@
               "statusRaw": "等待中"
             },
             {
+              "id": "reczz28lrsv5REf1",
+              "idx": 48,
+              "tripId": "reczz28lT16H803C",
+              "day": "第1天",
+              "date": "2026-12-22",
+              "slot": "中午",
+              "start": "2026-12-22 12:30",
+              "overnight": false,
+              "minutes": 750,
+              "order": 1,
+              "nature": "美食",
+              "activity": "平潭福记弄堂海鲜捞面（候選午餐）",
+              "plan": "",
+              "note": "海坛街道福胜路龙磹庄243號；10:00–20:00；¥21；評分 4.2",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2",
+              "images": [],
+              "place": {
+                "name": "海坛街道，福建福州平潭",
+                "lat": 25.504167,
+                "lng": 119.77837,
+                "address": "海坛街道，福建福州平潭"
+              },
+              "status": "Pending",
+              "statusRaw": "等待中"
+            },
+            {
               "id": "reczz28lrOKYszXF",
               "idx": 45,
               "tripId": "reczz28lT16H803C",
@@ -15649,15 +15676,64 @@
               },
               "status": "Pending",
               "statusRaw": "等待中"
+            },
+            {
+              "id": "reczz28lrsv5U15w",
+              "idx": 49,
+              "tripId": "reczz28lT16H803C",
+              "day": "第1天",
+              "date": "2026-12-22",
+              "slot": "傍晚",
+              "start": "2026-12-22 18:00",
+              "overnight": false,
+              "minutes": 1080,
+              "order": 3,
+              "nature": "美食",
+              "activity": "金福华海鲜火锅（候選晚餐）",
+              "plan": "",
+              "note": "候選晚餐；招牌：福华肥牛、鲜切吊龙、活虾，海鲜火锅双重满足；高德暫未查到門市地址，待補",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
+              "images": [],
+              "place": null,
+              "status": "Pending",
+              "statusRaw": "等待中"
             }
           ],
           "completed": 0,
-          "total": 8
+          "total": 10
         },
         {
           "label": "第2天",
           "date": "2026-12-23",
           "items": [
+            {
+              "id": "reczz28lrsv5SO9y",
+              "idx": 50,
+              "tripId": "reczz28lT16H803C",
+              "day": "第2天",
+              "date": "2026-12-23",
+              "slot": "上午",
+              "start": "2026-12-23 08:00",
+              "overnight": false,
+              "minutes": 480,
+              "order": 0,
+              "nature": "美食",
+              "activity": "潭式煎包（龍鳳頭店）（候選早餐）",
+              "plan": "",
+              "note": "龍華路130號(雅閣酒店旁)；05:00–19:30；¥19；評分 4.6",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
+              "images": [],
+              "place": {
+                "name": "古谷快捷酒店，福建福州平潭",
+                "lat": 25.498624,
+                "lng": 119.80366,
+                "address": "古谷快捷酒店，福建福州平潭"
+              },
+              "status": "Pending",
+              "statusRaw": "等待中"
+            },
             {
               "id": "reczz28lSyTWj78k",
               "idx": 5,
@@ -15745,6 +15821,60 @@
                 "name": "君山镇，福建福州平潭",
                 "lat": 25.584804,
                 "lng": 119.828741,
+                "address": "君山镇，福建福州平潭"
+              },
+              "status": "Pending",
+              "statusRaw": "等待中"
+            },
+            {
+              "id": "reczz28lrsv5RBwB",
+              "idx": 51,
+              "tripId": "reczz28lT16H803C",
+              "day": "第2天",
+              "date": "2026-12-23",
+              "slot": "中午",
+              "start": "2026-12-23 12:30",
+              "overnight": false,
+              "minutes": 750,
+              "order": 1,
+              "nature": "美食",
+              "activity": "岭上海岛菜·渔家海景餐厅（候選午餐）",
+              "plan": "",
+              "note": "君山镇北岚岭64號(最美環島路)；10:30–21:30；¥98；評分 4.6",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+              "images": [],
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.598453,
+                "lng": 119.83584,
+                "address": "君山镇，福建福州平潭"
+              },
+              "status": "Pending",
+              "statusRaw": "等待中"
+            },
+            {
+              "id": "reczz28lrsv5TF3w",
+              "idx": 52,
+              "tripId": "reczz28lT16H803C",
+              "day": "第2天",
+              "date": "2026-12-23",
+              "slot": "中午",
+              "start": "2026-12-23 12:30",
+              "overnight": false,
+              "minutes": 750,
+              "order": 1,
+              "nature": "美食",
+              "activity": "Sea U 云顶海景餐厅（最美环岛路店）（候選午餐）",
+              "plan": "",
+              "note": "北岚岭98號；10:00–22:00；¥85；評分 4.5；招牌：北岚岭花房露台看风车日落、好拍照，融合海鲜小炒也好吃",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+              "images": [],
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.601314,
+                "lng": 119.831947,
                 "address": "君山镇，福建福州平潭"
               },
               "status": "Pending",
@@ -15855,7 +15985,7 @@
             }
           ],
           "completed": 0,
-          "total": 7
+          "total": 10
         },
         {
           "label": "第3天",
@@ -16804,6 +16934,33 @@
           "statusRaw": "等待中"
         },
         {
+          "id": "reczz28lrsv5REf1",
+          "idx": 48,
+          "tripId": "reczz28lT16H803C",
+          "day": "第1天",
+          "date": "2026-12-22",
+          "slot": "中午",
+          "start": "2026-12-22 12:30",
+          "overnight": false,
+          "minutes": 750,
+          "order": 1,
+          "nature": "美食",
+          "activity": "平潭福记弄堂海鲜捞面（候選午餐）",
+          "plan": "",
+          "note": "海坛街道福胜路龙磹庄243號；10:00–20:00；¥21；評分 4.2",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2",
+          "images": [],
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.504167,
+            "lng": 119.77837,
+            "address": "海坛街道，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
           "id": "reczz28lrOKYszXF",
           "idx": 45,
           "tripId": "reczz28lT16H803C",
@@ -16912,6 +17069,55 @@
           "statusRaw": "等待中"
         },
         {
+          "id": "reczz28lrsv5U15w",
+          "idx": 49,
+          "tripId": "reczz28lT16H803C",
+          "day": "第1天",
+          "date": "2026-12-22",
+          "slot": "傍晚",
+          "start": "2026-12-22 18:00",
+          "overnight": false,
+          "minutes": 1080,
+          "order": 3,
+          "nature": "美食",
+          "activity": "金福华海鲜火锅（候選晚餐）",
+          "plan": "",
+          "note": "候選晚餐；招牌：福华肥牛、鲜切吊龙、活虾，海鲜火锅双重满足；高德暫未查到門市地址，待補",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
+          "images": [],
+          "place": null,
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lrsv5SO9y",
+          "idx": 50,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-23",
+          "slot": "上午",
+          "start": "2026-12-23 08:00",
+          "overnight": false,
+          "minutes": 480,
+          "order": 0,
+          "nature": "美食",
+          "activity": "潭式煎包（龍鳳頭店）（候選早餐）",
+          "plan": "",
+          "note": "龍華路130號(雅閣酒店旁)；05:00–19:30；¥19；評分 4.6",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
+          "images": [],
+          "place": {
+            "name": "古谷快捷酒店，福建福州平潭",
+            "lat": 25.498624,
+            "lng": 119.80366,
+            "address": "古谷快捷酒店，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
           "id": "reczz28lSyTWj78k",
           "idx": 5,
           "tripId": "reczz28lT16H803C",
@@ -16998,6 +17204,60 @@
             "name": "君山镇，福建福州平潭",
             "lat": 25.584804,
             "lng": 119.828741,
+            "address": "君山镇，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lrsv5RBwB",
+          "idx": 51,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-23",
+          "slot": "中午",
+          "start": "2026-12-23 12:30",
+          "overnight": false,
+          "minutes": 750,
+          "order": 1,
+          "nature": "美食",
+          "activity": "岭上海岛菜·渔家海景餐厅（候選午餐）",
+          "plan": "",
+          "note": "君山镇北岚岭64號(最美環島路)；10:30–21:30；¥98；評分 4.6",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+          "images": [],
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.598453,
+            "lng": 119.83584,
+            "address": "君山镇，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lrsv5TF3w",
+          "idx": 52,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-23",
+          "slot": "中午",
+          "start": "2026-12-23 12:30",
+          "overnight": false,
+          "minutes": 750,
+          "order": 1,
+          "nature": "美食",
+          "activity": "Sea U 云顶海景餐厅（最美环岛路店）（候選午餐）",
+          "plan": "",
+          "note": "北岚岭98號；10:00–22:00；¥85；評分 4.5；招牌：北岚岭花房露台看风车日落、好拍照，融合海鲜小炒也好吃",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+          "images": [],
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.601314,
+            "lng": 119.831947,
             "address": "君山镇，福建福州平潭"
           },
           "status": "Pending",
@@ -17904,7 +18164,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "itemsCount": 48,
+      "itemsCount": 53,
       "completedCount": 0,
       "shots": [
         {
@@ -17990,7 +18250,7 @@
     "tips": []
   },
   "nextId": "reczz28lSyTWgrKz",
-  "itemsCount": 48,
+  "itemsCount": 53,
   "completedCount": 0,
   "days": [
     {
@@ -18113,6 +18373,33 @@
           "statusRaw": "等待中"
         },
         {
+          "id": "reczz28lrsv5REf1",
+          "idx": 48,
+          "tripId": "reczz28lT16H803C",
+          "day": "第1天",
+          "date": "2026-12-22",
+          "slot": "中午",
+          "start": "2026-12-22 12:30",
+          "overnight": false,
+          "minutes": 750,
+          "order": 1,
+          "nature": "美食",
+          "activity": "平潭福记弄堂海鲜捞面（候選午餐）",
+          "plan": "",
+          "note": "海坛街道福胜路龙磹庄243號；10:00–20:00；¥21；評分 4.2",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2",
+          "images": [],
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.504167,
+            "lng": 119.77837,
+            "address": "海坛街道，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
           "id": "reczz28lrOKYszXF",
           "idx": 45,
           "tripId": "reczz28lT16H803C",
@@ -18219,15 +18506,64 @@
           },
           "status": "Pending",
           "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lrsv5U15w",
+          "idx": 49,
+          "tripId": "reczz28lT16H803C",
+          "day": "第1天",
+          "date": "2026-12-22",
+          "slot": "傍晚",
+          "start": "2026-12-22 18:00",
+          "overnight": false,
+          "minutes": 1080,
+          "order": 3,
+          "nature": "美食",
+          "activity": "金福华海鲜火锅（候選晚餐）",
+          "plan": "",
+          "note": "候選晚餐；招牌：福华肥牛、鲜切吊龙、活虾，海鲜火锅双重满足；高德暫未查到門市地址，待補",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
+          "images": [],
+          "place": null,
+          "status": "Pending",
+          "statusRaw": "等待中"
         }
       ],
       "completed": 0,
-      "total": 8
+      "total": 10
     },
     {
       "label": "第2天",
       "date": "2026-12-23",
       "items": [
+        {
+          "id": "reczz28lrsv5SO9y",
+          "idx": 50,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-23",
+          "slot": "上午",
+          "start": "2026-12-23 08:00",
+          "overnight": false,
+          "minutes": 480,
+          "order": 0,
+          "nature": "美食",
+          "activity": "潭式煎包（龍鳳頭店）（候選早餐）",
+          "plan": "",
+          "note": "龍華路130號(雅閣酒店旁)；05:00–19:30；¥19；評分 4.6",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
+          "images": [],
+          "place": {
+            "name": "古谷快捷酒店，福建福州平潭",
+            "lat": 25.498624,
+            "lng": 119.80366,
+            "address": "古谷快捷酒店，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
         {
           "id": "reczz28lSyTWj78k",
           "idx": 5,
@@ -18315,6 +18651,60 @@
             "name": "君山镇，福建福州平潭",
             "lat": 25.584804,
             "lng": 119.828741,
+            "address": "君山镇，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lrsv5RBwB",
+          "idx": 51,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-23",
+          "slot": "中午",
+          "start": "2026-12-23 12:30",
+          "overnight": false,
+          "minutes": 750,
+          "order": 1,
+          "nature": "美食",
+          "activity": "岭上海岛菜·渔家海景餐厅（候選午餐）",
+          "plan": "",
+          "note": "君山镇北岚岭64號(最美環島路)；10:30–21:30；¥98；評分 4.6",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+          "images": [],
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.598453,
+            "lng": 119.83584,
+            "address": "君山镇，福建福州平潭"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lrsv5TF3w",
+          "idx": 52,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-23",
+          "slot": "中午",
+          "start": "2026-12-23 12:30",
+          "overnight": false,
+          "minutes": 750,
+          "order": 1,
+          "nature": "美食",
+          "activity": "Sea U 云顶海景餐厅（最美环岛路店）（候選午餐）",
+          "plan": "",
+          "note": "北岚岭98號；10:00–22:00；¥85；評分 4.5；招牌：北岚岭花房露台看风车日落、好拍照，融合海鲜小炒也好吃",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+          "images": [],
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.601314,
+            "lng": 119.831947,
             "address": "君山镇，福建福州平潭"
           },
           "status": "Pending",
@@ -18425,7 +18815,7 @@
         }
       ],
       "completed": 0,
-      "total": 7
+      "total": 10
     },
     {
       "label": "第3天",
@@ -19374,6 +19764,33 @@
       "statusRaw": "等待中"
     },
     {
+      "id": "reczz28lrsv5REf1",
+      "idx": 48,
+      "tripId": "reczz28lT16H803C",
+      "day": "第1天",
+      "date": "2026-12-22",
+      "slot": "中午",
+      "start": "2026-12-22 12:30",
+      "overnight": false,
+      "minutes": 750,
+      "order": 1,
+      "nature": "美食",
+      "activity": "平潭福记弄堂海鲜捞面（候選午餐）",
+      "plan": "",
+      "note": "海坛街道福胜路龙磹庄243號；10:00–20:00；¥21；評分 4.2",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2",
+      "images": [],
+      "place": {
+        "name": "海坛街道，福建福州平潭",
+        "lat": 25.504167,
+        "lng": 119.77837,
+        "address": "海坛街道，福建福州平潭"
+      },
+      "status": "Pending",
+      "statusRaw": "等待中"
+    },
+    {
       "id": "reczz28lrOKYszXF",
       "idx": 45,
       "tripId": "reczz28lT16H803C",
@@ -19482,6 +19899,55 @@
       "statusRaw": "等待中"
     },
     {
+      "id": "reczz28lrsv5U15w",
+      "idx": 49,
+      "tripId": "reczz28lT16H803C",
+      "day": "第1天",
+      "date": "2026-12-22",
+      "slot": "傍晚",
+      "start": "2026-12-22 18:00",
+      "overnight": false,
+      "minutes": 1080,
+      "order": 3,
+      "nature": "美食",
+      "activity": "金福华海鲜火锅（候選晚餐）",
+      "plan": "",
+      "note": "候選晚餐；招牌：福华肥牛、鲜切吊龙、活虾，海鲜火锅双重满足；高德暫未查到門市地址，待補",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
+      "images": [],
+      "place": null,
+      "status": "Pending",
+      "statusRaw": "等待中"
+    },
+    {
+      "id": "reczz28lrsv5SO9y",
+      "idx": 50,
+      "tripId": "reczz28lT16H803C",
+      "day": "第2天",
+      "date": "2026-12-23",
+      "slot": "上午",
+      "start": "2026-12-23 08:00",
+      "overnight": false,
+      "minutes": 480,
+      "order": 0,
+      "nature": "美食",
+      "activity": "潭式煎包（龍鳳頭店）（候選早餐）",
+      "plan": "",
+      "note": "龍華路130號(雅閣酒店旁)；05:00–19:30；¥19；評分 4.6",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
+      "images": [],
+      "place": {
+        "name": "古谷快捷酒店，福建福州平潭",
+        "lat": 25.498624,
+        "lng": 119.80366,
+        "address": "古谷快捷酒店，福建福州平潭"
+      },
+      "status": "Pending",
+      "statusRaw": "等待中"
+    },
+    {
       "id": "reczz28lSyTWj78k",
       "idx": 5,
       "tripId": "reczz28lT16H803C",
@@ -19568,6 +20034,60 @@
         "name": "君山镇，福建福州平潭",
         "lat": 25.584804,
         "lng": 119.828741,
+        "address": "君山镇，福建福州平潭"
+      },
+      "status": "Pending",
+      "statusRaw": "等待中"
+    },
+    {
+      "id": "reczz28lrsv5RBwB",
+      "idx": 51,
+      "tripId": "reczz28lT16H803C",
+      "day": "第2天",
+      "date": "2026-12-23",
+      "slot": "中午",
+      "start": "2026-12-23 12:30",
+      "overnight": false,
+      "minutes": 750,
+      "order": 1,
+      "nature": "美食",
+      "activity": "岭上海岛菜·渔家海景餐厅（候選午餐）",
+      "plan": "",
+      "note": "君山镇北岚岭64號(最美環島路)；10:30–21:30；¥98；評分 4.6",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+      "images": [],
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.598453,
+        "lng": 119.83584,
+        "address": "君山镇，福建福州平潭"
+      },
+      "status": "Pending",
+      "statusRaw": "等待中"
+    },
+    {
+      "id": "reczz28lrsv5TF3w",
+      "idx": 52,
+      "tripId": "reczz28lT16H803C",
+      "day": "第2天",
+      "date": "2026-12-23",
+      "slot": "中午",
+      "start": "2026-12-23 12:30",
+      "overnight": false,
+      "minutes": 750,
+      "order": 1,
+      "nature": "美食",
+      "activity": "Sea U 云顶海景餐厅（最美环岛路店）（候選午餐）",
+      "plan": "",
+      "note": "北岚岭98號；10:00–22:00；¥85；評分 4.5；招牌：北岚岭花房露台看风车日落、好拍照，融合海鲜小炒也好吃",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
+      "images": [],
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.601314,
+        "lng": 119.831947,
         "address": "君山镇，福建福州平潭"
       },
       "status": "Pending",
