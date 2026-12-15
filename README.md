@@ -150,6 +150,12 @@
 2. **OneDrive 行程資料夾路徑**：標題列底部顯示所屬 OneDrive 主資料夾路徑（`OneDrive\Operation Family\08B External Trip`）
 3. **版本／時間**：首頁右上角 `v1.25`，時間跟隨最新重生 JSON 的 `lastUpdate`
 
+**v1.26 更新（2026-12-15）**：
+1. **表格截圖／地圖截圖分開**：行程 header 分別渲染「行程截圖」（表格）與「地圖截圖」（mapShots 附件），不再混用 CDN 直連欄位
+2. **OneDrive 雲端連結**：資料夾連結改由 Microsoft Graph API 解析的 `webUrl`，標題列顯示為可點擊連結（另保留本地資料夾名稱作文字）
+3. **修復行程時間軸破圖**：行程項目縮圖改為直接 `src`（native `loading="lazy"`），移除失效的 IntersectionObserver 分批載入路徑；離屏圖片隨滾動載入，失敗加 `img-fail` 樣式
+4. **版本／時間**：首頁右上角 `v1.26`，時間跟隨最新重生 JSON 的 `lastUpdate`
+
 ---
 
 ## JSON Structure
@@ -178,6 +184,7 @@
 
 | 版本 | 日期 | 更新內容 |
 |------|------|----------|
+| v1.26 | 2026-12-14 | 表格截圖與地圖截圖分開渲染（mapShots 附件）；OneDrive 改 Graph API 解析 webUrl，標題列可點擊；首頁版本升 v1.26 |
 | v1.24 | 2026-11-12 | 手機天數進度改 4 欄卡片格（8 天 4×2、14 天 4×4），只須上下滾動、不再橫向溢出；首頁版本升 v1.24 |
 | v1.23 | 2026-11-12 | 修復行程圖片大量破圖（分批載入＋自動重試）、航班卡票價面板改橫向比例條、統計圖表移除 fadeIn 並只在可見時初始化、首頁版本時間更新、行程下拉恢復 10 個行程（full snapshot sync） |
 | v1.22 | 2026-11-11 | 設計行程六項優化：行程圖 popup 改暗淡色系、移除地圖下方詳細清單、新增「活動性質」FILTER（Timeline 與地圖聯動）、Timeline 可整條刪除／新增活動並即時寫回飛書＋重生 JSON、圖片上傳後改 8 秒輪詢 lastUpdate（不再固定 105 秒 reload 清掉本地預覽）、移除「點擊日子可過濾」提示；修正重複 panel-tripmap；Worker 新增 plan-create／plan-delete／plan-sync，所有 mutation 自動 snapshot＋dispatch；首頁版本時間顯示最新數據時間 |
