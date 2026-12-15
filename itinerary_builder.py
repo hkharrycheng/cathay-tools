@@ -88,6 +88,13 @@ def md_text(v):
     return m.group(1).strip() if m else s
 
 
+def md_url(v):
+    """Markdown 連結 [text](url) 取網址；否則回傳純網址"""
+    s = txt(v)
+    m = re.match(r"^\[(.*?)\]\((.*?)\)$", s)
+    return m.group(2).strip() if m else s
+
+
 def place_of(v):
     if not isinstance(v, dict):
         return None
@@ -257,8 +264,9 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
             "itemsCount": len(items),
             "completedCount": sum(1 for i in items if i["status"] == "Completed"),
             "shots": images_of(f.get("行程截圖")),
-            "mapUrl": parse_xhs(f.get("地圖截圖")),
+            "mapShots": images_of(f.get("地圖截圖")),
             "oneDrive": md_text(f.get("Onedrive行程計劃主Folder")),
+            "oneDriveUrl": md_url(f.get("Onedrive行程計劃主Folder")),
             "trip": {
                 "name": (f"{dates[0]} → {dates[-1]}" if dates else ""),
                 "start": dates[0] if dates else start,
@@ -317,7 +325,8 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
             "startDate": t["startDate"], "planCount": t["planCount"],
             "trip": t["trip"], "days": t["days"], "items": t["items"],
             "itemsCount": t["itemsCount"], "completedCount": t["completedCount"],
-            "shots": t["shots"], "mapUrl": t["mapUrl"], "oneDrive": t["oneDrive"],
+            "shots": t["shots"], "mapShots": t["mapShots"],
+            "oneDrive": t["oneDrive"], "oneDriveUrl": t["oneDriveUrl"],
         } for t in trips],
     }
 
