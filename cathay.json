@@ -1,17 +1,16 @@
 {
-  "version": "1.18",
-  "lastUpdate": "2026-12-15 00:01",
+  "version": "1.19",
+  "lastUpdate": "2026-12-17T21:29:09",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
-    "passengersTable": "tbleF9mFy3Kfyo77",
-    "dashboardId": "blkEYDQV9iBTideY"
+    "passengersTable": "tbleF9mFy3Kfyo77"
   },
   "stats": {
-    "noOfFlights": 27,
+    "noOfFlights": 25,
     "totalTickets": 27,
-    "successful": 20,
-    "successRate": 0.7407,
+    "successful": 18,
+    "successRate": 0.72,
     "avgBooked": 0.8632,
     "avgStaffPercent": 0.0377,
     "avgStaffCount": 13.2963,
@@ -19,7 +18,7 @@
     "statusDist": [
       {
         "status": "Accepted",
-        "count": 20
+        "count": 18
       },
       {
         "status": "Rejected",
@@ -1172,7 +1171,7 @@
       "yMilesHk": 318.0,
       "discount": 0.0,
       "asiaMilesUsed": 7000.0,
-      "finalStatus": "Accepted",
+      "finalStatus": null,
       "finalStatusProb": 1.0,
       "rollingProb": 0.788461538,
       "outport": "{\"full_address\": \"福州长乐国际机场，福建福州长乐空港大道\", \"lat\": 25.928974, \"lng\": 119.674067}",
@@ -1212,7 +1211,7 @@
       "yMilesHk": 262.0,
       "discount": 0.0,
       "asiaMilesUsed": 7000.0,
-      "finalStatus": "Accepted",
+      "finalStatus": null,
       "finalStatusProb": 1.0,
       "rollingProb": 0.796296296,
       "outport": "{\"full_address\": \"厦门高崎国际机场，福建厦门湖里枋钟路\", \"lat\": 24.539495, \"lng\": 118.13709}",
@@ -1250,7 +1249,7 @@
       "yMilesHk": 318.0,
       "discount": 0.0,
       "asiaMilesUsed": 7000.0,
-      "finalStatus": "Accepted",
+      "finalStatus": null,
       "finalStatusProb": 1.0,
       "rollingProb": 0.788461538,
       "outport": "{\"full_address\": \"福州长乐国际机场，福建福州长乐空港大道\", \"lat\": 25.928974, \"lng\": 119.674067}",
@@ -1290,7 +1289,7 @@
       "yMilesHk": 262.0,
       "discount": 0.0,
       "asiaMilesUsed": 7000.0,
-      "finalStatus": "Accepted",
+      "finalStatus": null,
       "finalStatusProb": 1.0,
       "rollingProb": 0.796296296,
       "outport": "{\"full_address\": \"厦门高崎国际机场，福建厦门湖里枋钟路\", \"lat\": 24.539495, \"lng\": 118.13709}",
