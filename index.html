@@ -467,6 +467,9 @@ body {
 .leaflet-popup-content b{color:#fff}
 .leaflet-container a.leaflet-popup-close-button{color:#8b96a8 !important}
 .leaflet-container a.leaflet-popup-close-button:hover{color:#fff !important}
+/* J09 v1.27 美食候選點：日數圓點，不畫行程線 */
+.meal-badge{background:transparent;border:none}
+.meal-dot{width:22px;height:22px;border-radius:50%;background:#ff9f43;color:#fff;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;line-height:1}
 /* 新增活動 modal */
 .add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
 .add-grid label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#9aa6bb}
@@ -486,7 +489,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.26</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.27</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -758,6 +761,17 @@ async function loadData() {
 
 function fmtPct(v) { return (v * 100).toFixed(1) + '%'; }
 function fmtMoney(v) { return v != null && !isNaN(v) ? '$' + Number(v).toLocaleString() : null; }
+function fmtDeparture(iso) {
+  if (!iso) return '—';
+  const d = new Date(iso);
+  if (isNaN(d)) return iso;
+  const dd = String(d.getDate()).padStart(2, '0');
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const hh = String(d.getHours()).padStart(2, '0');
+  const mi = String(d.getMinutes()).padStart(2, '0');
+  const suf = (d.getFullYear() !== new Date().getFullYear()) ? '/' + String(d.getFullYear()).slice(2) : '';
+  return dd + '/' + mm + suf + ' ' + hh + ':' + mi;
+}
 
 function renderAll() {
   setHeaderTime(DATA.lastUpdate);
@@ -962,7 +976,7 @@ function ticketCard(t) {
         </div>
         <div class="tc-route">${t.from} → ${t.to}</div>
         <div class="tc-grid">
-          <div>🕐 起飛：<b>${t.startTime || '—'}</b></div>
+          <div>🕐 起飛：<b>${fmtDeparture(t.startTime)}</b></div>
           <div>✈️ 機型：<b>${t.planeModel || '—'}</b></div>
           <div>👥 Capacity：<b>${t.capacity != null ? t.capacity : '—'}</b></div>
           <div>📊 Booked：<b>${t.booked != null ? t.booked : '—'}</b></div>
@@ -1376,7 +1390,7 @@ function showAirportDetail(code) {
     .map(f => {
       const st = f.status ? f.status : '即將起飛';
       const badge = `<span class="status-badge status-${String(st).replace(' ', '-')}">${st}</span>`;
-      return `<div class="adp-flight"><span><b>${f.fn}</b> ${f.route} · ${f.time || '—'}</span>${badge}</div>`;
+      return `<div class="adp-flight"><span><b>${f.fn}</b> ${f.route} · ${fmtDeparture(f.time)}</span>${badge}</div>`;
     }).join('') || '<div class="adp-flight">暫無航班</div>';
   panel.innerHTML = `
     <div class="adp-title">🛫 ${code} — ${a.name}</div>
@@ -2106,21 +2120,36 @@ function renderTripMap() {
   tripMarkers = {};
   const list = (ITEMS || []).filter(it => it.place && it.place.lat != null && (!tripDay || it.day === tripDay) && (tripNature === 'ALL' || (it.nature || '') === tripNature));
   const pts = [];
+  const allPts = [];
   list.forEach(it => {
-    const col = it.status === 'Completed' ? '#3dd68c' : '#4f8cff';
-    const m = L.circleMarker([it.place.lat, it.place.lng], {
-      radius: 7, color: col, weight: 2, fillColor: col, fillOpacity: .85
-    }).addTo(tripLayerGroup);
-    m.bindPopup('<b>' + esc(it.activity) + '</b><br>' + esc(it.day) + ' · ' + esc(timeOf(it)) + '<br>' + esc(it.nature || '') +
-      (it.note ? '<br><span style="color:#ffd489">' + esc(it.note) + '</span>' : ''));
+    const isMeal = it.nature === '美食';
+    const popup = '<b>' + esc(it.activity) + '</b><br>' + esc(it.day) + ' · ' + esc(timeOf(it)) + '<br>' + esc(it.nature || '') +
+      (it.note ? '<br><span style="color:#ffd489">' + esc(it.note) + '</span>' : '');
+    let m;
+    if (isMeal) {
+      const dayNo = (it.day && it.day.match(/\d+/)) ? it.day.match(/\d+/)[0] : '·';
+      const icon = L.divIcon({
+        className: 'meal-badge',
+        html: '<div class="meal-dot">' + dayNo + '</div>',
+        iconSize: [22, 22], iconAnchor: [11, 11]
+      });
+      m = L.marker([it.place.lat, it.place.lng], { icon: icon }).addTo(tripLayerGroup);
+    } else {
+      const col = it.status === 'Completed' ? '#3dd68c' : '#4f8cff';
+      m = L.circleMarker([it.place.lat, it.place.lng], {
+        radius: 7, color: col, weight: 2, fillColor: col, fillOpacity: .85
+      }).addTo(tripLayerGroup);
+      pts.push([it.place.lat, it.place.lng]);
+    }
+    m.bindPopup(popup);
     m.on('click', () => { tripSel = it.id; });
     tripMarkers[it.id] = m;
-    pts.push([it.place.lat, it.place.lng]);
+    allPts.push([it.place.lat, it.place.lng]);
   });
   if (pts.length > 1) {
     L.polyline(pts, { color: '#4f8cff', weight: 1.4, dashArray: '5 7', opacity: .6 }).addTo(tripLayerGroup);
   }
-  if (pts.length) { tripMap.invalidateSize(); tripMap.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 14 }); }
+  if (allPts.length) { tripMap.invalidateSize(); tripMap.fitBounds(L.latLngBounds(allPts), { padding: [30, 30], maxZoom: 14 }); }
 }
 function focusPlace(id) {
   const it = ITEMS.find(x => x.id === id);
