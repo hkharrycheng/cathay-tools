@@ -503,7 +503,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.28</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.29</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -1733,12 +1733,13 @@ function renderTripProgress() {
 
 /* ---------- 下一個行程 ---------- */
 function timeOf(it) {
+  if (it.spare) return '備用';
   const s = String(it.start || '');
   const m = s.match(/(\d{2}):(\d{2})$/);
   if (m) return m[1] + ':' + m[2];
   return SLOT_HOUR[it.slot] || '09:00';
 }
-function nextItem() { return ITEMS.find(i => i.status !== 'Completed') || null; }
+function nextItem() { return ITEMS.find(i => i.status !== 'Completed' && !i.spare) || null; }
 function prevPlacedItem(it) {
   const idx = ITEMS.indexOf(it);
   for (let k = idx - 1; k >= 0; k--) { if (ITEMS[k].place) return ITEMS[k]; }
@@ -1914,14 +1915,14 @@ function tlItemHtml(it) {
 
   return '<div class="tl-item' + (it.status === 'Completed' ? ' done' : '') + '">' +
     '<div class="tl-card">' +
-      '<div class="tl-time">🕘 ' + esc(timeOf(it)) + (it.overnight ? ' <span style="color:#8899aa;font-weight:400">（至第2天上午）</span>' : '') +
+      '<div class="tl-time">' + (it.spare ? '🧩 ' : '🕘 ') + esc(timeOf(it)) + (it.overnight ? ' <span style="color:#8899aa;font-weight:400">（至第2天上午）</span>' : '') +
         (it.status === 'Completed' ? ' <span class="tl-draft ok">已完成</span>' : '') + edge + '</div>' +
       '<div class="tl-act">' + esc(it.activity) + '</div>' +
       '<div class="tl-chips">' + tlStatusChip(it) + (it.stay ? '<span class="tl-chip">⏱ ' + esc(it.stay) + '</span>' : '') + '</div>' +
       (it.plan ? '<div class="tl-plan">📋 ' + esc(it.plan) + '</div>' : '') +
       (it.note ? '<div class="tl-note">💡 ' + esc(it.note) + '</div>' : '') +
       (it.detail ? '<details class="tl-detail"><summary>📖 文字詳細（' + it.detail.length + ' 字）</summary><div>' + esc(it.detail) + '</div></details>' : '') +
-      (it.xhs ? '<div class="tl-plan">📕 <a href="' + esc(it.xhs) + '" target="_blank" rel="noopener" style="color:#ff8fab">小紅書參考連結</a></div>' : '') +
+      (/^https?:\/\//i.test(it.xhs || '') ? '<div class="tl-plan">📕 <a href="' + esc(it.xhs) + '" target="_blank" rel="noopener" style="color:#ff8fab">小紅書參考連結</a></div>' : '') +
       (bits.length ? '<div class="tl-meta">' + bits.map(b => '<span>' + b + '</span>').join('') + '</div>' : '') +
       (thumbs ? '<div class="tl-thumb">' + thumbs + '</div>' : '') +
       '<div class="tl-btns">' +
