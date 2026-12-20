@@ -435,6 +435,20 @@ body {
 .tl-act{font-size:15px;font-weight:700}
 .tl-plan{font-size:12px;color:var(--sub);margin-top:4px;line-height:1.55}
 .tl-note{font-size:11px;color:#ffd489;margin-top:6px;line-height:1.5}
+.tl-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tl-chip{font-size:10px;padding:2px 7px;border-radius:10px;border:1px solid #3a4a5f;color:#9fb3c8;background:#1b2534}
+.tl-chip.st-wait{color:#8fb3ff;border-color:#2f4a7a}
+.tl-chip.st-doing{color:#ffc46b;border-color:#6a4a1f;background:#2a2010}
+.tl-chip.st-done{color:#7ee0a8;border-color:#256b45;background:#12281d}
+.tl-chip.st-skip{color:#8899aa;border-color:#3a4450;text-decoration:line-through}
+.tl-chip.st-spare{color:#c9a6ff;border-color:#4b3a6b;background:#201830}
+.tl-detail{margin-top:6px;border-top:1px dashed #2c3a4d;padding-top:5px}
+.tl-detail>summary{font-size:11px;color:#7fd1d9;cursor:pointer;list-style:none}
+.tl-detail>summary::-webkit-details-marker{display:none}
+.tl-detail>summary::before{content:'▸ ';color:#5a6b7f}
+.tl-detail[open]>summary::before{content:'▾ '}
+.tl-detail>div{font-size:11px;color:#b7c6d6;line-height:1.65;margin-top:5px;white-space:pre-wrap;word-break:break-word}
+.tl-detail.open-hint>summary{color:#9fe6ec}
 .tl-meta{display:flex;gap:6px;flex-wrap:wrap;font-size:11px;color:var(--sub);margin-top:7px}
 .tl-meta span{background:var(--card2);border-radius:8px;padding:2px 8px}
 .tl-btns{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
@@ -489,7 +503,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.27</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.28</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -1872,6 +1886,16 @@ function renderTimeline() {
   observeTripImgs();
 }
 
+function tlStatusChip(it) {
+  const s = it.statusRaw || '';
+  const map = { '等待中': ['st-wait', '⏳ 等待中'], '進行中': ['st-doing', '▶️ 進行中'], '已完成': ['st-done', '✅ 已完成'], '跳過': ['st-skip', '⏭ 跳過'], '備用': ['st-spare', '🧩 備用'] };
+  const hit = map[s];
+  if (!hit) return '';
+  let out = '<span class="tl-chip ' + hit[0] + '">' + hit[1] + '</span>';
+  if (s === '備用' && it.day) out += '<span class="tl-chip">候補 · ' + esc(it.day) + '</span>';
+  return out;
+}
+
 function tlItemHtml(it) {
   const idx = ITEMS.indexOf(it);
   const isFirst = idx === 0;
@@ -1882,7 +1906,6 @@ function tlItemHtml(it) {
 
   const bits = [];
   if (it.nature) bits.push('🏷 ' + esc(it.nature));
-  if (it.stay) bits.push('⏱ ' + esc(it.stay));
   if (it.place && it.place.name) bits.push('📍 ' + esc(it.place.name));
 
   const thumbs = (it.images || []).map(im =>
@@ -1894,8 +1917,10 @@ function tlItemHtml(it) {
       '<div class="tl-time">🕘 ' + esc(timeOf(it)) + (it.overnight ? ' <span style="color:#8899aa;font-weight:400">（至第2天上午）</span>' : '') +
         (it.status === 'Completed' ? ' <span class="tl-draft ok">已完成</span>' : '') + edge + '</div>' +
       '<div class="tl-act">' + esc(it.activity) + '</div>' +
+      '<div class="tl-chips">' + tlStatusChip(it) + (it.stay ? '<span class="tl-chip">⏱ ' + esc(it.stay) + '</span>' : '') + '</div>' +
       (it.plan ? '<div class="tl-plan">📋 ' + esc(it.plan) + '</div>' : '') +
       (it.note ? '<div class="tl-note">💡 ' + esc(it.note) + '</div>' : '') +
+      (it.detail ? '<details class="tl-detail"><summary>📖 文字詳細（' + it.detail.length + ' 字）</summary><div>' + esc(it.detail) + '</div></details>' : '') +
       (it.xhs ? '<div class="tl-plan">📕 <a href="' + esc(it.xhs) + '" target="_blank" rel="noopener" style="color:#ff8fab">小紅書參考連結</a></div>' : '') +
       (bits.length ? '<div class="tl-meta">' + bits.map(b => '<span>' + b + '</span>').join('') + '</div>' : '') +
       (thumbs ? '<div class="tl-thumb">' + thumbs + '</div>' : '') +
