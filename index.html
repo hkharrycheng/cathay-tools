@@ -206,6 +206,11 @@ body {
 .status-Rejected { background: rgba(255,93,108,0.15); color: var(--red); }
 .status-No-Show { background: rgba(255,197,61,0.15); color: var(--yellow); }
 .status-null { background: rgba(79,140,255,0.15); color: var(--accent); }
+.status-select {
+  background: var(--card2); border: 1px solid var(--border); border-radius: 11px;
+  padding: 2px 6px; font-size: 11px; font-weight: 600; white-space: nowrap; cursor: pointer;
+}
+.status-select option { background: var(--card); color: var(--text); }
 .tc-bars { display: flex; flex-direction: column; align-items: stretch; justify-content: center; flex-shrink: 0; width: 156px; padding-left: 12px; border-left: 1px solid var(--border); }
 .fare-bars { display: flex; flex-direction: column; gap: 7px; width: 100%; }
 .fare-row { display: flex; align-items: center; gap: 6px; font-size: 9px; width: 100%; }
@@ -503,7 +508,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.29</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.30</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -898,8 +903,8 @@ function discOf(t) {
 function renderTickets(filter, search) {
   const list = document.getElementById('ticketList');
   let rows = [...DATA.tickets];
-  if (filter === 'upcoming') rows = rows.filter(t => !t.finalStatus);
-  else if (filter !== 'all') rows = rows.filter(t => (t.finalStatus || 'null') === filter);
+  if (filter === 'upcoming') rows = rows.filter(t => !effStatus(t));
+  else if (filter !== 'all') rows = rows.filter(t => (effStatus(t) || 'null') === filter);
   if (search) {
     const q = search.toLowerCase();
     rows = rows.filter(t =>
@@ -932,10 +937,13 @@ document.getElementById('sortSelect').addEventListener('change', e => {
 });
 
 function ticketCard(t) {
-  const st = t.finalStatus || 'null';
-  const badge = st === 'null'
-    ? '<span class="status-badge status-null">✈️ 即將起飛</span>'
-    : `<span class="status-badge status-${st.replace(' ', '-')}">${st}</span>`;
+  const st = effStatus(t);
+  const stPending = Object.prototype.hasOwnProperty.call(getStatusEdits(), t.id);
+  const badgeCls = 'status-' + (st || 'null').replace(' ', '-');
+  const badgeOpts = STATUS_OPTIONS.map(o =>
+    `<option value="${o}" ${st === o ? 'selected' : ''}>${STATUS_LABEL[o]}</option>`).join('');
+  const badge = `<select class="status-select ${badgeCls}" onchange="editStatus('${t.id.replace(/'/g, "\\'")}', this.value)">${badgeOpts}</select>`
+    + (stPending ? ' <span class="pending-tag">待推送</span>' : '');
   const pax = t.passengers.length
     ? t.passengers.map(p => {
         const paxObj = (DATA.passengers || []).find(x => x.name === p);
@@ -1461,6 +1469,28 @@ function getPaidEdits() {
   try { return JSON.parse(localStorage.getItem(PAID_EDIT_KEY)) || {}; }
   catch (e) { return {}; }
 }
+const STATUS_EDIT_KEY = 'cathayStatusEdits';
+const STATUS_OPTIONS = ['', 'Accepted', 'Rejected', 'No Show'];
+const STATUS_LABEL = { '': '✈️ 即將起飛', 'Accepted': 'Accepted', 'Rejected': 'Rejected', 'No Show': 'No Show' };
+function getStatusEdits() {
+  try { return JSON.parse(localStorage.getItem(STATUS_EDIT_KEY)) || {}; }
+  catch (e) { return {}; }
+}
+function effStatus(t) {
+  const e = getStatusEdits()[t.id];
+  return e != null ? e : (t.finalStatus || '');
+}
+function editStatus(recordId, val) {
+  const t = DATA.tickets.find(x => x.id === recordId) || (DATA.upcoming || []).find(x => x.id === recordId);
+  if (!t) return;
+  const edits = getStatusEdits();
+  const orig = t.finalStatus || '';
+  if (val === '' && !orig) { delete edits[recordId]; }
+  else { edits[recordId] = val; }
+  localStorage.setItem(STATUS_EDIT_KEY, JSON.stringify(edits));
+  updateActionBar();
+  renderTickets(currentFilter, currentSearch);
+}
 function editPaid(recordId) {
   const t = DATA.tickets.find(x => x.id === recordId);
   if (!t) return;
@@ -1479,7 +1509,7 @@ function editPaid(recordId) {
 const J09_WORKER = 'https://j09-cathay-proxy.hkharrycheng.workers.dev';
 
 function updateActionBar() {
-  const pending = Object.keys(getPaidEdits());
+  const pending = [...new Set([...Object.keys(getPaidEdits()), ...Object.keys(getStatusEdits())])];
   const pb = document.getElementById('pushBtn');
   pb.classList.toggle('has-pending', pending.length > 0);
   pb.textContent = pending.length
@@ -1489,10 +1519,11 @@ function updateActionBar() {
 }
 
 function resetEdits() {
-  const pending = Object.keys(getPaidEdits());
+  const pending = [...new Set([...Object.keys(getPaidEdits()), ...Object.keys(getStatusEdits())])];
   if (!pending.length) return;
-  if (!confirm(`確定清除 ${pending.length} 條未推送嘅實付修改？已推送嘅數值唔會受影響。`)) return;
+  if (!confirm(`確定清除 ${pending.length} 條未推送嘅修改（實付／狀態）？已推送嘅數值唔會受影響。`)) return;
   localStorage.setItem(PAID_EDIT_KEY, '{}');
+  localStorage.setItem(STATUS_EDIT_KEY, '{}');
   updateActionBar();
   renderTickets(currentFilter, currentSearch);
 }
@@ -1513,8 +1544,9 @@ async function manualRefresh() {
 
 async function pushToLark() {
   const edits = getPaidEdits();
-  const keys = Object.keys(edits);
-  if (!keys.length) { alert('⚠️ 冇待推送嘅實付價錢。請先喺航班卡按「✏️ 補實付」輸入。'); return; }
+  const statusEdits = getStatusEdits();
+  const keys = [...new Set([...Object.keys(edits), ...Object.keys(statusEdits)])];
+  if (!keys.length) { alert('⚠️ 冇待推送嘅修改（實付／狀態）。請先喺航班卡輸入實付或修改狀態。'); return; }
   document.getElementById('pushModal').classList.add('show');
   const st = document.getElementById('pushStatus');
   st.className = 'modal-status';
@@ -1523,17 +1555,19 @@ async function pushToLark() {
     const resp = await fetch(J09_WORKER + '/api/paid', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ records: edits, updatedAt: new Date().toISOString() }),
+      body: JSON.stringify({ records: edits, statuses: statusEdits, updatedAt: new Date().toISOString() }),
     });
     const j = await resp.json();
     if (j.ok > 0 && (!j.fail || j.fail === 0)) {
       st.className = 'modal-status ok';
       st.textContent = `✅ 全部成功！已更新 ${j.ok} 條記錄到飛書。`;
-      // 即時將新實付值寫入內存 DATA，UI 即刻反映
+      // 即時將新實付值／狀態寫入內存 DATA，UI 即刻反映
       [...(DATA.tickets||[]), ...(DATA.upcoming||[])].forEach(t => {
         if (edits[t.id] != null) t.yHk = Number(edits[t.id]);
+        if (statusEdits[t.id] != null) t.finalStatus = statusEdits[t.id] || null;
       });
       localStorage.setItem(PAID_EDIT_KEY, '{}');
+      localStorage.setItem(STATUS_EDIT_KEY, '{}');
       updateActionBar();
       renderTickets(currentFilter, currentSearch);
       setTimeout(closePushModal, 1500);
