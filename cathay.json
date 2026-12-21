@@ -1,6 +1,6 @@
 {
-  "version": "1.21",
-  "lastUpdate": "2026-12-17 22:52",
+  "version": "1.22",
+  "lastUpdate": "2026-12-21 23:26",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -11,9 +11,9 @@
     "totalTickets": 27,
     "successful": 18,
     "successRate": 0.72,
-    "avgBooked": 0.8632,
-    "avgStaffPercent": 0.0377,
-    "avgStaffCount": 13.2963,
+    "avgBooked": 0.8778,
+    "avgStaffPercent": 0.0385,
+    "avgStaffCount": 13.5556,
     "avgDiscount": 0.8844,
     "statusDist": [
       {
@@ -235,7 +235,7 @@
     },
     {
       "time": "2026-12-22T08:20:00.000+08:00",
-      "staff": 0.0
+      "staff": 7.0
     },
     {
       "time": "2026-12-27T12:15:00.000+08:00",
@@ -1146,18 +1146,18 @@
       "to": "FOC",
       "startTime": "2026-12-22T08:20:00.000+08:00",
       "endTime": "2026-12-22T10:05:00.000+08:00",
-      "planeModel": "Airbus A330",
-      "capacity": null,
-      "booked": null,
-      "checkedIn": null,
-      "bookedPercent": 0.0,
-      "p25": null,
-      "p27": null,
+      "planeModel": "Airbus A330-300 (33B)",
+      "capacity": 307.0,
+      "booked": 121.0,
+      "checkedIn": 101.0,
+      "bookedPercent": 0.394136808,
+      "p25": 1.0,
+      "p27": 3.0,
       "p29": null,
-      "p31": null,
+      "p31": 3.0,
       "p33": null,
-      "noOfStaff": 0.0,
-      "staffPercent": 0.0,
+      "noOfStaff": 7.0,
+      "staffPercent": 0.022292994,
       "yHk": 415.0,
       "yListedHk": 1919.0,
       "yMilesHk": 318.0,
@@ -1174,8 +1174,7 @@
         "妹妹"
       ],
       "screenshots": [
-        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=QOC6b7OYBodJD3xHcTfczKignxb",
-        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=FITPbVdNGoz4LbxuJgVc9CDjnNe"
+        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=F8yubMndroOZWexnrStcEhQ3nIf"
       ]
     },
     {
@@ -1224,18 +1223,18 @@
       "to": "FOC",
       "startTime": "2026-12-22T08:20:00.000+08:00",
       "endTime": "2026-12-22T10:05:00.000+08:00",
-      "planeModel": "Airbus A330",
-      "capacity": null,
-      "booked": null,
-      "checkedIn": null,
-      "bookedPercent": 0.0,
-      "p25": null,
-      "p27": null,
+      "planeModel": "Airbus A330-300 (33B)",
+      "capacity": 307.0,
+      "booked": 121.0,
+      "checkedIn": 101.0,
+      "bookedPercent": 0.394136808,
+      "p25": 1.0,
+      "p27": 3.0,
       "p29": null,
-      "p31": null,
+      "p31": 3.0,
       "p33": null,
-      "noOfStaff": 0.0,
-      "staffPercent": 0.0,
+      "noOfStaff": 7.0,
+      "staffPercent": 0.022292994,
       "yHk": 415.0,
       "yListedHk": 1919.0,
       "yMilesHk": 318.0,
