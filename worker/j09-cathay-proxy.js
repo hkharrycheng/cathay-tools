@@ -1,8 +1,8 @@
 // j09-cathay-proxy
 // Cloudflare Worker for Cathay Staff Tickets (J09)
 // - GET  /api/health          → ping
-// - POST /api/paid            → { records: { <record_id>: <yHk> }, updatedAt: iso }
-//                                Updates Tickets table "Y HK$" (number)
+// - POST /api/paid            → { records: { <record_id>: <yHk> }, statuses: { <record_id>: <status> }, updatedAt: iso }
+//                                Updates Tickets table "Y HK$" (number) and "Final Status" (select)
 //
 // Auth (ref J14 pattern): supports FEISHU_PAT first, then app_id/app_secret
 // Secrets (wrangler secret put):
@@ -172,25 +172,42 @@ export default {
         return new Response(JSON.stringify({ ok: false, error: 'bad json' }), { status: 400, headers: { ...CORS, 'Content-Type': 'application/json' } });
       }
       const records = body.records || {};
-      const ids = Object.keys(records);
-      if (!ids.length) return new Response(JSON.stringify({ ok: false, error: 'empty records' }), { status: 400, headers: { ...CORS, 'Content-Type': 'application/json' } });
+      const statuses = body.statuses || {};
+      const ids = [...new Set([...Object.keys(records), ...Object.keys(statuses)])];
+      if (!ids.length) return new Response(JSON.stringify({ ok: false, error: 'empty records/statuses' }), { status: 400, headers: { ...CORS, 'Content-Type': 'application/json' } });
 
       let token;
       try { token = await getFeishuToken(env); }
       catch (e) { return new Response(JSON.stringify({ ok: false, error: 'auth failed: ' + e.message }), { status: 500, headers: { ...CORS, 'Content-Type': 'application/json' } }); }
 
+      const statusAllowed = ['Accepted', 'Rejected', 'No Show', ''];
+      const statusField = env.STATUS_FIELD || 'Final Status';
+
       let ok = 0, fail = 0;
       const errors = [];
       for (const rid of ids) {
-        const v = Number(records[rid]);
-        if (isNaN(v) || v < 0) { fail++; errors.push(rid + ': bad value'); continue; }
+        const fields = {};
+        let valid = false;
+        if (records[rid] != null) {
+          const v = Number(records[rid]);
+          if (isNaN(v) || v < 0) { fail++; errors.push(rid + ': bad paid value'); continue; }
+          fields[env.Y_HK_FIELD] = v;
+          valid = true;
+        }
+        if (statuses[rid] != null) {
+          const s = String(statuses[rid]);
+          if (statusAllowed.indexOf(s) < 0) { fail++; errors.push(rid + ': bad status ' + s); continue; }
+          fields[statusField] = s === '' ? null : s;
+          valid = true;
+        }
+        if (!valid) continue;
         try {
           const r = await fetch(
             `https://open.feishu.cn/open-apis/bitable/v1/apps/${env.BASE_TOKEN}/tables/${env.TICKETS_TABLE}/records/${rid}`,
             {
               method: 'PUT',
               headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' },
-              body: JSON.stringify({ fields: { [env.Y_HK_FIELD]: v } }),
+              body: JSON.stringify({ fields }),
             });
           const j = await r.json();
           if (j.code === 0) ok++;
