@@ -169,6 +169,13 @@
 3. **備用不干擾進度**：「下一個行程」卡與每天「完成／總數」都剔走備用行（備用仍照樣顯示在時間軸）
 4. **小紅書連結防護**：`parse_xhs` 抽不到 `http(s)` 網址就留空，前端亦只渲染真連結（不再出現沒有 href 的紅色空連結）
 
+**v1.30 更新（2026-12-22）**：
+1. **Final Status 改下拉選單**：航班卡狀態由純靜態徽章改為 `<select>`，選項：即將起飛（清空）／Accepted／Rejected／No Show，配色沿用原四態徽章
+2. **同實付待推送模式**：改狀態先存 localStorage（`cathayStatusEdits`），卡片顯示「待推送」標籤；與實付修改合併在同一「📤 推送（n）」按鈕送出，「🗑 清除未推送」一併清兩類
+3. **Worker 擴充**：`/api/paid` 新增 `statuses` map，校驗 allowed 值後寫入 Tickets 表「Final Status」欄（空值＝清空），成功後照舊觸發 regen
+4. **篩選跟隨未推送狀態**：即將起飛／Accepted／Rejected／No Show 篩選按未推送的有效狀態計算，推送成功後即時寫入內存 DATA
+
+
 ---
 
 ## JSON Structure
@@ -197,6 +204,7 @@
 
 | 版本 | 日期 | 更新內容 |
 |------|------|----------|
+| v1.30 | 2026-12-22 | 航班卡 Final Status 改下拉選單（即將起飛/Accepted/Rejected/No Show），同實付模式先存 localStorage 待推送、合併同一推送按鈕；Worker /api/paid 加 statuses 寫入 Final Status；篩選跟隨未推送狀態；首頁版本升 v1.30 |
 | v1.29 | 2026-12-20 | 備用行程改排當天最後（23:59）並顯示「備用」而非 09:00；下一個行程與日進度剔除備用；小紅書只渲染真連結；首頁版本升 v1.29 |
 | v1.28 | 2026-12-20 | Timeline 反映全部專欄：新增「文字詳細」可展開區塊、五態狀態徽章（含備用／跳過）、建議停留時長改 chip；builder 加 detail 欄；首頁版本升 v1.28 |
 | v1.26 | 2026-12-14 | 表格截圖與地圖截圖分開渲染（mapShots 附件）；OneDrive 改 Graph API 解析 webUrl，標題列可點擊；首頁版本升 v1.26 |
