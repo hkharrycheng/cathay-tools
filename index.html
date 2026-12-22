@@ -509,7 +509,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.32</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.33</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -1621,6 +1621,7 @@ let pendingFields = {};  // rid → {activity,plan,note,xhs}
 let pendingEdit = {};    // rid → {day,time}
 let itinDirty = false;   // 有刪除/新增/圖片等待重生動作
 let itinFlushTimer = null;
+let itinFlushing = false; // 批次推送進行中，避免重複 POST
 
 // 行程狀態：內部代碼 ↔ 中文（對齊 Base「狀態」單選）
 const TRIP_STATUS_OPTIONS = [
@@ -1935,9 +1936,9 @@ function renderTimeline() {
   IMG_GEN++;
   IMG_Q = [];
   let list = ITEMS.slice();
-  const isClosed = i => i.status === 'Completed' || i.status === 'Skipped';
+  const isClosed = i => (i.status === 'Completed' || i.status === 'Skipped') && !isQueued(i.id);
   if (!showClosed && tripFilter !== 'done') list = list.filter(i => !isClosed(i));
-  if (tripFilter === 'pending') list = list.filter(i => i.status !== 'Completed');
+  if (tripFilter === 'pending') list = list.filter(i => i.status !== 'Completed' || isQueued(i.id));
   if (tripFilter === 'done') list = list.filter(i => i.status === 'Completed');
   if (tripDay) list = list.filter(i => i.day === tripDay);
   if (tripNature !== 'ALL') list = list.filter(i => (i.nature || '') === tripNature);
@@ -1966,6 +1967,7 @@ function tlStatusChip(it) {
 
 function tlItemHtml(it) {
   const idx = ITEMS.indexOf(it);
+  const q = isQueued(it.id);
   const isFirst = idx === 0;
   const isLast = idx === ITEMS.length - 1;
   let edge = '';
@@ -1985,7 +1987,7 @@ function tlItemHtml(it) {
       '<div class="tl-time">' + (it.spare ? '🧩 ' : '🕘 ') + esc(timeOf(it)) + (it.overnight ? ' <span style="color:#8899aa;font-weight:400">（至第2天上午）</span>' : '') +
         (it.status === 'Completed' ? ' <span class="tl-draft ok">已完成</span>' : '') + edge + '</div>' +
       '<div class="tl-act">' + esc(it.activity) + '</div>' +
-      '<div class="tl-chips">' + tlStatusChip(it) + (it.stay ? '<span class="tl-chip">⏱ ' + esc(it.stay) + '</span>' : '') + '</div>' +
+      '<div class="tl-chips">' + tlStatusChip(it) + (q ? ' <span class="pending-tag">⏳ 待推送</span>' : '') + (it.stay ? '<span class="tl-chip">⏱ ' + esc(it.stay) + '</span>' : '') + '</div>' +
       (it.plan ? '<div class="tl-plan">📋 ' + esc(it.plan) + '</div>' : '') +
       (it.note ? '<div class="tl-note">💡 ' + esc(it.note) + '</div>' : '') +
       (it.detail ? '<details class="tl-detail"><summary>📖 文字詳細（' + it.detail.length + ' 字）</summary><div>' + esc(it.detail) + '</div></details>' : '') +
@@ -2074,6 +2076,7 @@ async function apiPost(path, body) {
 function pendingCount() {
   return Object.keys(pendingStatus).length + Object.keys(pendingFields).length + Object.keys(pendingEdit).length + (itinDirty ? 1 : 0);
 }
+function isQueued(id) { return !!(pendingStatus[id] || pendingFields[id] || pendingEdit[id]); }
 
 function scheduleItinFlush() {
   clearTimeout(itinFlushTimer);
@@ -2082,21 +2085,35 @@ function scheduleItinFlush() {
 
 async function flushTripWrites() {
   itinFlushTimer = null;
+  if (itinFlushing) return;
   const recStatus = { ...pendingStatus }, recFields = { ...pendingFields }, recEdit = { ...pendingEdit };
   const n = Object.keys(recStatus).length + Object.keys(recFields).length + Object.keys(recEdit).length;
   if (!n && !itinDirty) return;
+  itinFlushing = true;
+  toast('📤 正在推送 ' + pendingCount() + ' 筆到多維表格…', 2000);
   try {
     if (Object.keys(recStatus).length) await apiPost('/api/plan-status', { records: recStatus, sync: false });
     if (Object.keys(recFields).length) await apiPost('/api/plan-fields', { records: recFields, sync: false });
     if (Object.keys(recEdit).length) await apiPost('/api/plan-edit', { records: recEdit, sync: false });
-    pendingStatus = {}; pendingFields = {}; pendingEdit = {}; itinDirty = false;
+    Object.keys(recStatus).forEach(k => delete pendingStatus[k]);
+    Object.keys(recFields).forEach(k => delete pendingFields[k]);
+    Object.keys(recEdit).forEach(k => delete pendingEdit[k]);
+    itinDirty = false;
     lsSetObj(ITIN_PENDING_KEY, pendingStatus);
-    await apiPost('/api/plan-sync', {}); // 一次性刷新快照＋重生 .json
-    startSyncPoll();
-    toast('✅ 已推送 ' + n + ' 筆更新到多維表格，雲端重生 .json 中…');
+    renderTripAll(); // 待推送徽章消失；已完成/跳過項目推送成功後先收起
+    toast('✅ 已成功寫入多維表格（' + n + ' 筆），已完成/跳過項目已收起', 3500);
+    if (pendingCount()) scheduleItinFlush(); // 推送期間又有新改動，排下一輪
+    try {
+      await apiPost('/api/plan-sync', {}); // 一次性刷新快照＋重生 .json
+      startSyncPoll();
+    } catch (e2) {
+      toast('⚠️ 表格已更新，但 .json 重生失敗：' + e2.message, 4000);
+    }
   } catch (e) {
-    toast('❌ 推送失敗：' + e.message, 4500);
+    toast('❌ 推送失敗：' + e.message + '（保留待送，稍後重試）', 4500);
     scheduleItinFlush(); // 保留待送佇列，稍後重試
+  } finally {
+    itinFlushing = false;
   }
 }
 
