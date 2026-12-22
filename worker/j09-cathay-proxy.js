@@ -157,7 +157,7 @@ export default {
       const tables = {
         [env.TICKETS_TABLE || 'tbl97F6lmemjat8V']: 'tickets',
         [env.PASSENGERS_TABLE || 'tbleF9mFy3Kfyo77']: 'passengers',
-        [env.PLAN_TABLE || 'tblQEnksbXxP2Wa8']: 'plan',
+        [env.PLAN_TABLE || 'tblCISrHCFswpWjv']: 'plan',
         [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
       };
       const snap = { generatedAt: new Date().toISOString(), baseToken: env.BASE_TOKEN, tables: {} };
@@ -259,7 +259,7 @@ export default {
       catch (e) { return new Response(JSON.stringify({ ok: false, error: 'auth failed: ' + e.message }), { status: 500, headers: { ...CORS, 'Content-Type': 'application/json' } }); }
 
       const allowed = ['Completed', 'Pending'];
-      const planTable = env.PLAN_TABLE || 'tblQEnksbXxP2Wa8';
+      const planTable = env.PLAN_TABLE || 'tblCISrHCFswpWjv';
       const statusField = env.PLAN_STATUS_FIELD || '\u72c0\u614b';
 
       let ok = 0, fail = 0;
@@ -299,7 +299,7 @@ export default {
       try { token = await getFeishuToken(env); }
       catch (e) { return new Response(JSON.stringify({ ok: false, error: 'auth failed: ' + e.message }), { status: 500, headers: { ...CORS, 'Content-Type': 'application/json' } }); }
 
-      const planTable = env.PLAN_TABLE || 'tblQEnksbXxP2Wa8';
+      const planTable = env.PLAN_TABLE || 'tblCISrHCFswpWjv';
       const dayField = env.PLAN_DAY_FIELD || '\u5929\u6578';
       const timeField = env.PLAN_TIME_FIELD || '\u6642\u9593';
 
