@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 06:36",
+  "lastUpdate": "2026-12-23 07:39",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16727,8 +16727,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "InProgress",
+              "statusRaw": "進行中"
             },
             {
               "id": "reczz28lSyTWgGcD",
@@ -18946,8 +18946,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWgGcD",
@@ -21229,8 +21229,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWgGcD",
@@ -23448,8 +23448,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "InProgress",
+      "statusRaw": "進行中"
     },
     {
       "id": "reczz28lSyTWgGcD",
