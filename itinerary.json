@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 06:33",
+  "lastUpdate": "2026-12-23 06:36",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16521,8 +16521,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfJTIvYzf",
@@ -18748,8 +18748,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIvYzf",
@@ -20745,7 +20745,7 @@
     },
     "tips": []
   },
-  "nextId": "reczz28nfByFuqNL",
+  "nextId": "reczz28nhNDfTfIG",
   "itemsCount": 82,
   "completedCount": 9,
   "days": [
@@ -21023,8 +21023,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIvYzf",
@@ -23250,8 +23250,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfJTIvYzf",
