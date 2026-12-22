@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-22 12:48",
+  "lastUpdate": "2026-12-22 16:49",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16365,8 +16365,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28nfJTIvNAg",
@@ -16698,7 +16698,7 @@
               "statusRaw": "等待中"
             }
           ],
-          "completed": 3,
+          "completed": 4,
           "total": 13
         },
         {
@@ -18592,8 +18592,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIvNAg",
@@ -20661,7 +20661,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 3,
+      "completedCount": 4,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -20745,9 +20745,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28nfYKxBCGr",
+  "nextId": "reczz28nfJTIvNAg",
   "itemsCount": 82,
-  "completedCount": 3,
+  "completedCount": 4,
   "days": [
     {
       "label": "第1天",
@@ -20867,8 +20867,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIvNAg",
@@ -21200,7 +21200,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "completed": 3,
+      "completed": 4,
       "total": 13
     },
     {
@@ -23094,8 +23094,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28nfJTIvNAg",
