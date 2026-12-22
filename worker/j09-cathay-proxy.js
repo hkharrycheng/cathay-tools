@@ -114,6 +114,41 @@ async function getFeishuToken(env) {
   throw new Error('No FEISHU_PAT or FEISHU_APP_ID/SECRET configured');
 }
 
+function getPlanTable(env) { return env.PLAN_TABLE || 'tblCISrHCFswpWjv'; }
+function getTripsTable(env) { return env.TRIPS_TABLE || 'tblW8jSdaVe6uF31'; }
+
+function xhsValue(v) {
+  if (!v) return null;
+  return { link: String(v), text: String(v) };
+}
+
+function jsonBody(obj, status) {
+  return new Response(JSON.stringify(obj), {
+    status: status || 200,
+    headers: { ...CORS, 'Content-Type': 'application/json' },
+  });
+}
+
+async function feishuRecord(env, token, tableId, method, rid, fields) {
+  const r = await fetch(
+    `https://open.feishu.cn/open-apis/bitable/v1/apps/${env.BASE_TOKEN}/tables/${tableId}/records/${rid || ''}`,
+    {
+      method,
+      headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' },
+      body: fields ? JSON.stringify({ fields }) : undefined,
+    });
+  return r.json();
+}
+
+// 讀取行程總表某記錄目前連結嘅計劃行程 record id 陣列
+async function tripLinkIds(env, token, tripId) {
+  const j = await feishuRecord(env, token, getTripsTable(env), 'GET', tripId);
+  const link = j.data && j.data.record && j.data.record.fields && j.data.record.fields['計劃行程'];
+  if (Array.isArray(link) && link.length && Array.isArray(link[0].record_ids)) return link[0].record_ids;
+  if (Array.isArray(link)) return link.map(x => (typeof x === 'object' ? x.id : x)).filter(Boolean);
+  return [];
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -329,6 +364,174 @@ export default {
       return new Response(JSON.stringify({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString() }), {
         headers: { ...CORS, 'Content-Type': 'application/json' },
       });
+    }
+
+    // v1.33: 修改行程文字（活動／行程／備註／小紅書連結）→ 寫回「計劃行程」表
+    if (url.pathname === '/api/plan-fields' && req.method === 'POST') {
+      let body;
+      try { body = await req.json(); } catch (e) { return jsonBody({ ok: false, error: 'bad json' }, 400); }
+      const records = body.records || {};
+      const ids = Object.keys(records);
+      if (!ids.length) return jsonBody({ ok: false, error: 'empty records' }, 400);
+
+      let token;
+      try { token = await getFeishuToken(env); }
+      catch (e) { return jsonBody({ ok: false, error: 'auth failed: ' + e.message }, 500); }
+
+      const planTable = getPlanTable(env);
+      const fieldMap = { activity: '活動', plan: '行程', note: '備註', xhs: '小紅書參考連結' };
+      let ok = 0, fail = 0;
+      const errors = [];
+      for (const rid of ids) {
+        const src = records[rid] || {};
+        const fields = {};
+        for (const k of Object.keys(fieldMap)) {
+          const v = src[k];
+          if (v === undefined) continue;
+          if (k === 'xhs') { fields[fieldMap[k]] = xhsValue(v); }
+          else { fields[fieldMap[k]] = (v === null || v === '') ? '' : String(v); }
+        }
+        try {
+          const j = await feishuRecord(env, token, planTable, 'PUT', rid, fields);
+          if (j.code === 0) ok++;
+          else { fail++; errors.push(rid + ': ' + (j.msg || j.code)); }
+        } catch (e) { fail++; errors.push(rid + ': ' + e.message); }
+      }
+      return jsonBody({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString() });
+    }
+
+    // v1.33: 上傳行程圖片附件 → 追加到「圖片詳細」欄
+    if (url.pathname === '/api/plan-image' && req.method === 'POST') {
+      let token;
+      try { token = await getFeishuToken(env); }
+      catch (e) { return jsonBody({ ok: false, error: 'auth failed: ' + e.message }, 500); }
+
+      let fd;
+      try { fd = await req.formData(); } catch (e) { return jsonBody({ ok: false, error: 'bad form' }, 400); }
+      const rid = fd.get('record_id');
+      const file = fd.get('file');
+      if (!rid || !file || !file.size) return jsonBody({ ok: false, error: 'missing record_id or file' }, 400);
+
+      const bytes = await file.arrayBuffer();
+      const fname = file.name || 'image.jpg';
+      const boundary = '----j09' + Math.random().toString(16).slice(2);
+      const head =
+        `--${boundary}\r\nContent-Disposition: form-data; name="file_name"\r\n\r\n${fname}\r\n` +
+        `--${boundary}\r\nContent-Disposition: form-data; name="parent_node"\r\n\r\n${env.BASE_TOKEN}\r\n` +
+        `--${boundary}\r\nContent-Disposition: form-data; name="parent_type"\r\n\r\nbitable_file\r\n` +
+        `--${boundary}\r\nContent-Disposition: form-data; name="size"\r\n\r\n${bytes.byteLength}\r\n` +
+        `--${boundary}\r\nContent-Disposition: form-data; name="file"; filename="${encodeURIComponent(fname)}"\r\nContent-Type: ${file.type || 'image/jpeg'}\r\n\r\n`;
+      const upBody = new Blob([head, bytes, `\r\n--${boundary}--\r\n`]);
+
+      const up = await fetch('https://open.feishu.cn/open-apis/drive/v1/medias/upload_all', {
+        method: 'POST',
+        headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': `multipart/form-data; boundary=${boundary}` },
+        body: upBody,
+      });
+      const upj = await up.json();
+      if (upj.code !== 0) return jsonBody({ ok: false, error: 'upload ' + (upj.msg || upj.code) }, 502);
+      const file_token = upj.data && upj.data.file_token;
+
+      const appBody = { attachments: { [rid]: { '圖片詳細': [{ file_token }] } } };
+      const ap = await fetch(`https://open.feishu.cn/open-apis/base/v3/bases/${env.BASE_TOKEN}/tables/${getPlanTable(env)}/append_attachments`, {
+        method: 'POST',
+        headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' },
+        body: JSON.stringify(appBody),
+      });
+      const apj = await ap.json();
+      if (apj.code !== 0) return jsonBody({ ok: false, error: 'attach ' + (apj.msg || apj.code) }, 502);
+      return jsonBody({ ok: true, file_token, file_name: fname });
+    }
+
+    // v1.33: 寫入後觸發雲端重生（同 /api/refresh）
+    if (url.pathname === '/api/plan-sync' && req.method === 'POST') {
+      if (!env.GITHUB_TOKEN || !env.GITHUB_REPO) return jsonBody({ ok: false, error: 'Worker 未設定 GITHUB_TOKEN／GITHUB_REPO' }, 500);
+      let token;
+      try { token = await getFeishuToken(env); }
+      catch (e) { return jsonBody({ ok: false, error: '飛書認證失敗：' + e.message }, 500); }
+      const tables = {
+        [env.TICKETS_TABLE || 'tbl97F6lmemjat8V']: 'tickets',
+        [env.PASSENGERS_TABLE || 'tbleF9mFy3Kfyo77']: 'passengers',
+        [getPlanTable(env)]: 'plan',
+        [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
+      };
+      const snap = { generatedAt: new Date().toISOString(), baseToken: env.BASE_TOKEN, tables: {} };
+      const counts = {};
+      try {
+        for (const tid of Object.keys(tables)) {
+          snap.tables[tid] = await listRecords(env, token, tid);
+          counts[tables[tid]] = snap.tables[tid].length;
+        }
+      } catch (e) { return jsonBody({ ok: false, error: '讀飛書失敗：' + e.message }, 500); }
+      const put = await ghPutFile(env, 'data/feishu_raw.json', JSON.stringify(snap), 'chore: refresh feishu raw snapshot for regen');
+      if (!put.ok) return jsonBody({ ok: false, error: '寫入 raw 快照失敗（HTTP ' + put.status + '）', put }, 500);
+      const d = await dispatchRegen(env);
+      const failed = d.skipped || !d.dispatched;
+      return jsonBody({ ok: !failed, counts, put, ...d }, failed ? 500 : 200);
+    }
+
+    // v1.33: 刪除行程活動，並從所屬行程總表連結移除
+    if (url.pathname === '/api/plan-delete' && req.method === 'POST') {
+      let body;
+      try { body = await req.json(); } catch (e) { return jsonBody({ ok: false, error: 'bad json' }, 400); }
+      const rid = body.record_id;
+      const tripId = body.tripId;
+      if (!rid) return jsonBody({ ok: false, error: 'missing record_id' }, 400);
+
+      let token;
+      try { token = await getFeishuToken(env); }
+      catch (e) { return jsonBody({ ok: false, error: 'auth failed: ' + e.message }, 500); }
+
+      if (tripId) {
+        try {
+          const cur = await tripLinkIds(env, token, tripId);
+          const next = cur.filter(x => x !== rid);
+          if (next.length !== cur.length) {
+            await feishuRecord(env, token, getTripsTable(env), 'PUT', tripId, { '計劃行程': next });
+          }
+        } catch (e) { /* 連結清理失敗不阻擋刪除 */ }
+      }
+      const j = await feishuRecord(env, token, getPlanTable(env), 'DELETE', rid);
+      if (j.code !== 0) return jsonBody({ ok: false, error: j.msg || j.code }, 500);
+      return jsonBody({ ok: true, record_id: rid });
+    }
+
+    // v1.33: 新增行程活動，並連結到所屬行程總表
+    if (url.pathname === '/api/plan-create' && req.method === 'POST') {
+      let body;
+      try { body = await req.json(); } catch (e) { return jsonBody({ ok: false, error: 'bad json' }, 400); }
+      const { tripId, activity, nature, day, time, plan, note, xhs } = body;
+      if (!activity) return jsonBody({ ok: false, error: '請填活動名' }, 400);
+      if (!/^\u7b2c[1-9]\u5929$/.test(String(day || ''))) return jsonBody({ ok: false, error: 'bad day' }, 400);
+      if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(String(time || ''))) return jsonBody({ ok: false, error: 'bad time' }, 400);
+
+      let token;
+      try { token = await getFeishuToken(env); }
+      catch (e) { return jsonBody({ ok: false, error: 'auth failed: ' + e.message }, 500); }
+
+      const fields = {
+        '活動': String(activity),
+        '活動性質': String(nature || ''),
+        '天數': String(day),
+        '時間': String(time),
+        '行程': String(plan || ''),
+        '備註': String(note || ''),
+        '小紅書參考連結': xhsValue(xhs),
+        '狀態': '等待中',
+      };
+      const j = await feishuRecord(env, token, getPlanTable(env), 'POST', null, fields);
+      if (j.code !== 0) return jsonBody({ ok: false, error: j.msg || j.code }, 500);
+      const rid = j.data.record.record_id;
+
+      if (tripId) {
+        try {
+          const cur = await tripLinkIds(env, token, tripId);
+          if (cur.indexOf(rid) < 0) {
+            await feishuRecord(env, token, getTripsTable(env), 'PUT', tripId, { '計劃行程': cur.concat(rid) });
+          }
+        } catch (e) { /* 連結失敗不回滾記錄 */ }
+      }
+      return jsonBody({ ok: true, record_id: rid, date: '' });
     }
 
     return new Response('not found', { status: 404, headers: CORS });
