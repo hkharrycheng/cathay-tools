@@ -1,11 +1,9 @@
 {
   "client": "browser",
-  "updatedAt": "2026-12-22T23:38:10.352Z",
+  "updatedAt": "2026-12-22T23:39:05.757948+00:00",
   "paid": {},
   "statuses": {},
-  "planStatus": {
-    "reczz28nhNDfTfIG": "InProgress"
-  },
+  "planStatus": {},
   "planFields": {},
   "planEdit": {},
   "planCreates": [],
