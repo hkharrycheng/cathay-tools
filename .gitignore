@@ -2,4 +2,3 @@
 *.manifest.json
 .wrangler/
 versions/
-data/
