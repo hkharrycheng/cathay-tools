@@ -12,6 +12,11 @@ HKT = timezone(timedelta(hours=8))
 
 SLOT_START = {"上午": 9, "中午": 12, "下午": 14, "傍晚": 17, "晚上": 19, "全天": 8}
 SLOT_ORDER = {"上午": 0, "中午": 1, "下午": 2, "傍晚": 3, "晚上": 4, "全天": 5}
+# 狀態中文 → 前端內部代碼（對齊 index.html STATUS_OPTIONS）
+STATUS_CODE = {
+    "等待中": "Pending", "進行中": "InProgress", "已完成": "Completed",
+    "跳過": "Skipped", "備用": "Spare",
+}
 OVERNIGHT_KEY = "及第2天上午"
 AIR_NATURE = {"飛機", "飛機或船"}
 STAY_NATURE = {"住宿"}
@@ -176,7 +181,7 @@ def build_trip_items(plan_rows, trip_start, trip_id):
             "xhs": parse_xhs(f.get("小紅書參考連結")),
             "images": images_of(f.get("圖片詳細")),
             "place": place_of(f.get("景點")),
-            "status": "Completed" if status_raw == "已完成" else "Pending",
+            "status": STATUS_CODE.get(status_raw, "Pending"),
             "statusRaw": status_raw,
         })
     items.sort(key=lambda x: (x["date"], x["minutes"], x["order"], x["idx"]))
@@ -349,7 +354,7 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
         "tripId": default_trip["id"],
         "trip": default_trip["trip"],
         "nextId": next((i["id"] for i in default_trip["items"]
-                        if i["status"] != "Completed" and not i.get("spare")), None),
+                        if i["status"] != "Completed" and i["status"] != "Skipped" and not i.get("spare")), None),
         "itemsCount": default_trip["itemsCount"],
         "completedCount": default_trip["completedCount"],
         "days": default_trip["days"],
