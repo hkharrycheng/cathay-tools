@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-22 08:08",
+  "lastUpdate": "2026-12-22 10:35",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -3835,6 +3835,31 @@
               "statusRaw": "已完成"
             },
             {
+              "id": "reczz28YZLBQnhAJ",
+              "idx": 26,
+              "tripId": "reczz28YZK4WBpof",
+              "day": "第5天",
+              "date": "2012-12-27",
+              "slot": "上午",
+              "start": "2012-12-27 08:30",
+              "overnight": false,
+              "minutes": 510,
+              "spare": false,
+              "timeText": "08:30",
+              "order": 0,
+              "nature": "住宿",
+              "activity": "IBIS Singapore on Bencoolen",
+              "plan": "Breakfast；Check Out / Deposit baggage；Baggage Packing",
+              "note": "170 Bencoolen Street；EW12 Bugis；Breakfast；170 Bencoolen Street；EW12 Bugis；Check Out / Deposit baggage；170 Bencoolen Street；EW12 Bugis；Baggage Packing",
+              "detail": "",
+              "stay": "",
+              "xhs": "",
+              "images": [],
+              "place": null,
+              "status": "Completed",
+              "statusRaw": "已完成"
+            },
+            {
               "id": "reczz28YZLBQniFj",
               "idx": 27,
               "tripId": "reczz28YZK4WBpof",
@@ -3876,31 +3901,6 @@
               "activity": "Little India",
               "plan": "Singapore",
               "note": "NE7 Little India",
-              "detail": "",
-              "stay": "",
-              "xhs": "",
-              "images": [],
-              "place": null,
-              "status": "Completed",
-              "statusRaw": "已完成"
-            },
-            {
-              "id": "reczz28YZLBQnhAJ",
-              "idx": 26,
-              "tripId": "reczz28YZK4WBpof",
-              "day": "第5天",
-              "date": "2012-12-27",
-              "slot": "上午",
-              "start": "2012-12-27 08:30",
-              "overnight": false,
-              "minutes": 510,
-              "spare": false,
-              "timeText": "08:30",
-              "order": 0,
-              "nature": "住宿",
-              "activity": "IBIS Singapore on Bencoolen",
-              "plan": "Breakfast；Check Out / Deposit baggage；Baggage Packing",
-              "note": "170 Bencoolen Street；EW12 Bugis；Breakfast；170 Bencoolen Street；EW12 Bugis；Check Out / Deposit baggage；170 Bencoolen Street；EW12 Bugis；Baggage Packing",
               "detail": "",
               "stay": "",
               "xhs": "",
@@ -4641,6 +4641,31 @@
           "statusRaw": "已完成"
         },
         {
+          "id": "reczz28YZLBQnhAJ",
+          "idx": 26,
+          "tripId": "reczz28YZK4WBpof",
+          "day": "第5天",
+          "date": "2012-12-27",
+          "slot": "上午",
+          "start": "2012-12-27 08:30",
+          "overnight": false,
+          "minutes": 510,
+          "spare": false,
+          "timeText": "08:30",
+          "order": 0,
+          "nature": "住宿",
+          "activity": "IBIS Singapore on Bencoolen",
+          "plan": "Breakfast；Check Out / Deposit baggage；Baggage Packing",
+          "note": "170 Bencoolen Street；EW12 Bugis；Breakfast；170 Bencoolen Street；EW12 Bugis；Check Out / Deposit baggage；170 Bencoolen Street；EW12 Bugis；Baggage Packing",
+          "detail": "",
+          "stay": "",
+          "xhs": "",
+          "images": [],
+          "place": null,
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
+        {
           "id": "reczz28YZLBQniFj",
           "idx": 27,
           "tripId": "reczz28YZK4WBpof",
@@ -4682,31 +4707,6 @@
           "activity": "Little India",
           "plan": "Singapore",
           "note": "NE7 Little India",
-          "detail": "",
-          "stay": "",
-          "xhs": "",
-          "images": [],
-          "place": null,
-          "status": "Completed",
-          "statusRaw": "已完成"
-        },
-        {
-          "id": "reczz28YZLBQnhAJ",
-          "idx": 26,
-          "tripId": "reczz28YZK4WBpof",
-          "day": "第5天",
-          "date": "2012-12-27",
-          "slot": "上午",
-          "start": "2012-12-27 08:30",
-          "overnight": false,
-          "minutes": 510,
-          "spare": false,
-          "timeText": "08:30",
-          "order": 0,
-          "nature": "住宿",
-          "activity": "IBIS Singapore on Bencoolen",
-          "plan": "Breakfast；Check Out / Deposit baggage；Baggage Packing",
-          "note": "170 Bencoolen Street；EW12 Bugis；Breakfast；170 Bencoolen Street；EW12 Bugis；Check Out / Deposit baggage；170 Bencoolen Street；EW12 Bugis；Baggage Packing",
           "detail": "",
           "stay": "",
           "xhs": "",
@@ -19235,6 +19235,37 @@
               "statusRaw": "等待中"
             },
             {
+              "id": "reczz28lSyTWjTUW",
+              "idx": 42,
+              "tripId": "reczz28lT16H803C",
+              "day": "第6天",
+              "date": "2026-12-27",
+              "slot": "中午",
+              "start": "2026-12-27 12:15",
+              "overnight": false,
+              "minutes": 735,
+              "spare": false,
+              "timeText": "12:15",
+              "order": 1,
+              "nature": "飛機或船",
+              "activity": "CX977 廈門 → 香港",
+              "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
+              "note": "",
+              "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
+              "images": [
+                {
+                  "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
+                  "name": "cx977.jpg",
+                  "type": ""
+                }
+              ],
+              "place": null,
+              "status": "Pending",
+              "statusRaw": "等待中"
+            },
+            {
               "id": "reczz28lSyTWjaLV",
               "idx": 43,
               "tripId": "reczz28lT16H803C",
@@ -19289,37 +19320,6 @@
                 {
                   "token": "PPT5bFhUooJcboxOHSgcIaEInNc",
                   "name": "g925_puning.jpg",
-                  "type": ""
-                }
-              ],
-              "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
-            },
-            {
-              "id": "reczz28lSyTWjTUW",
-              "idx": 42,
-              "tripId": "reczz28lT16H803C",
-              "day": "第6天",
-              "date": "2026-12-27",
-              "slot": "中午",
-              "start": "2026-12-27 12:15",
-              "overnight": false,
-              "minutes": 735,
-              "spare": false,
-              "timeText": "12:15",
-              "order": 1,
-              "nature": "飛機或船",
-              "activity": "CX977 廈門 → 香港",
-              "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
-              "note": "",
-              "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
-              "stay": "",
-              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
-              "images": [
-                {
-                  "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
-                  "name": "cx977.jpg",
                   "type": ""
                 }
               ],
@@ -21667,6 +21667,37 @@
           "statusRaw": "等待中"
         },
         {
+          "id": "reczz28lSyTWjTUW",
+          "idx": 42,
+          "tripId": "reczz28lT16H803C",
+          "day": "第6天",
+          "date": "2026-12-27",
+          "slot": "中午",
+          "start": "2026-12-27 12:15",
+          "overnight": false,
+          "minutes": 735,
+          "spare": false,
+          "timeText": "12:15",
+          "order": 1,
+          "nature": "飛機或船",
+          "activity": "CX977 廈門 → 香港",
+          "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
+          "note": "",
+          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
+          "images": [
+            {
+              "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
+              "name": "cx977.jpg",
+              "type": ""
+            }
+          ],
+          "place": null,
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
           "id": "reczz28lSyTWjaLV",
           "idx": 43,
           "tripId": "reczz28lT16H803C",
@@ -21721,37 +21752,6 @@
             {
               "token": "PPT5bFhUooJcboxOHSgcIaEInNc",
               "name": "g925_puning.jpg",
-              "type": ""
-            }
-          ],
-          "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
-        },
-        {
-          "id": "reczz28lSyTWjTUW",
-          "idx": 42,
-          "tripId": "reczz28lT16H803C",
-          "day": "第6天",
-          "date": "2026-12-27",
-          "slot": "中午",
-          "start": "2026-12-27 12:15",
-          "overnight": false,
-          "minutes": 735,
-          "spare": false,
-          "timeText": "12:15",
-          "order": 1,
-          "nature": "飛機或船",
-          "activity": "CX977 廈門 → 香港",
-          "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
-          "note": "",
-          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
-          "stay": "",
-          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
-          "images": [
-            {
-              "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
-              "name": "cx977.jpg",
               "type": ""
             }
           ],
@@ -24227,6 +24227,37 @@
           "statusRaw": "等待中"
         },
         {
+          "id": "reczz28lSyTWjTUW",
+          "idx": 42,
+          "tripId": "reczz28lT16H803C",
+          "day": "第6天",
+          "date": "2026-12-27",
+          "slot": "中午",
+          "start": "2026-12-27 12:15",
+          "overnight": false,
+          "minutes": 735,
+          "spare": false,
+          "timeText": "12:15",
+          "order": 1,
+          "nature": "飛機或船",
+          "activity": "CX977 廈門 → 香港",
+          "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
+          "note": "",
+          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
+          "images": [
+            {
+              "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
+              "name": "cx977.jpg",
+              "type": ""
+            }
+          ],
+          "place": null,
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
           "id": "reczz28lSyTWjaLV",
           "idx": 43,
           "tripId": "reczz28lT16H803C",
@@ -24281,37 +24312,6 @@
             {
               "token": "PPT5bFhUooJcboxOHSgcIaEInNc",
               "name": "g925_puning.jpg",
-              "type": ""
-            }
-          ],
-          "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
-        },
-        {
-          "id": "reczz28lSyTWjTUW",
-          "idx": 42,
-          "tripId": "reczz28lT16H803C",
-          "day": "第6天",
-          "date": "2026-12-27",
-          "slot": "中午",
-          "start": "2026-12-27 12:15",
-          "overnight": false,
-          "minutes": 735,
-          "spare": false,
-          "timeText": "12:15",
-          "order": 1,
-          "nature": "飛機或船",
-          "activity": "CX977 廈門 → 香港",
-          "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
-          "note": "",
-          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
-          "stay": "",
-          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
-          "images": [
-            {
-              "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
-              "name": "cx977.jpg",
               "type": ""
             }
           ],
@@ -26659,6 +26659,37 @@
       "statusRaw": "等待中"
     },
     {
+      "id": "reczz28lSyTWjTUW",
+      "idx": 42,
+      "tripId": "reczz28lT16H803C",
+      "day": "第6天",
+      "date": "2026-12-27",
+      "slot": "中午",
+      "start": "2026-12-27 12:15",
+      "overnight": false,
+      "minutes": 735,
+      "spare": false,
+      "timeText": "12:15",
+      "order": 1,
+      "nature": "飛機或船",
+      "activity": "CX977 廈門 → 香港",
+      "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
+      "note": "",
+      "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
+      "images": [
+        {
+          "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
+          "name": "cx977.jpg",
+          "type": ""
+        }
+      ],
+      "place": null,
+      "status": "Pending",
+      "statusRaw": "等待中"
+    },
+    {
       "id": "reczz28lSyTWjaLV",
       "idx": 43,
       "tripId": "reczz28lT16H803C",
@@ -26713,37 +26744,6 @@
         {
           "token": "PPT5bFhUooJcboxOHSgcIaEInNc",
           "name": "g925_puning.jpg",
-          "type": ""
-        }
-      ],
-      "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
-    },
-    {
-      "id": "reczz28lSyTWjTUW",
-      "idx": 42,
-      "tripId": "reczz28lT16H803C",
-      "day": "第6天",
-      "date": "2026-12-27",
-      "slot": "中午",
-      "start": "2026-12-27 12:15",
-      "overnight": false,
-      "minutes": 735,
-      "spare": false,
-      "timeText": "12:15",
-      "order": 1,
-      "nature": "飛機或船",
-      "activity": "CX977 廈門 → 香港",
-      "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
-      "note": "",
-      "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
-      "stay": "",
-      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
-      "images": [
-        {
-          "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
-          "name": "cx977.jpg",
           "type": ""
         }
       ],
