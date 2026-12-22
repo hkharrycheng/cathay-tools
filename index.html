@@ -456,7 +456,8 @@ body {
 .tl-detail.open-hint>summary{color:#9fe6ec}
 .tl-meta{display:flex;gap:6px;flex-wrap:wrap;font-size:11px;color:var(--sub);margin-top:7px}
 .tl-meta span{background:var(--card2);border-radius:8px;padding:2px 8px}
-.tl-btns{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap}
+.tl-btns{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap;align-items:center}
+.tl-status-sel{height:29px}
 .tl-btn{background:var(--card2);border:1px solid var(--border);color:var(--sub);border-radius:8px;padding:4px 10px;font-size:11px;cursor:pointer}
 .tl-btn:active{transform:scale(.97)}
 .tl-btn.done{color:var(--green);border-color:rgba(61,214,140,.45)}
@@ -508,7 +509,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.30</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.31</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -632,6 +633,7 @@ body {
       <button class="trip-filter-btn" data-trip="pending">⏳ 未完成</button>
       <button class="trip-filter-btn" data-trip="done">✅ 已完成</button>
       <select id="natureSelect" class="combo" style="max-width:180px" onchange="setTripNature(this.value)"><option value="ALL">全部活動性質</option></select>
+      <button class="trip-filter-btn" id="showClosedBtn" onclick="toggleShowClosed()">👁 顯示已完成/跳過</button>
       <button class="mini-btn" onclick="openAddActivity()">➕ 新增活動</button>
     </div>
     <div class="timeline" id="timeline"></div>
@@ -1608,6 +1610,17 @@ let TRIP_META = {};
 let tripId = null;
 let tripFilter = 'all', tripDay = null, tripEditId = null, tripSel = 'ALL';
 let tripNature = 'ALL';
+let showClosed = false; // 預設收起「已完成／跳過」，toggle 後才顯示全部
+
+// 行程狀態：內部代碼 ↔ 中文（對齊 Base「狀態」單選）
+const TRIP_STATUS_OPTIONS = [
+  { code: 'Pending',     label: '⏳ 等待中', cn: '等待中' },
+  { code: 'InProgress',  label: '▶️ 進行中', cn: '進行中' },
+  { code: 'Completed',    label: '✅ 已完成', cn: '已完成' },
+  { code: 'Skipped',      label: '⏭ 跳過',   cn: '跳過' },
+  { code: 'Spare',       label: '🧩 備用',   cn: '備用' },
+];
+const TRIP_CODE_CN = Object.fromEntries(TRIP_STATUS_OPTIONS.map(o => [o.code, o.cn]));
 const NATURES = ['飛機','住宿','歷史古蹟','自然景點','商城','展覽','美食','滴滴'];
 let tripMap = null, tripLayerGroup = null, tripMarkers = {};
 let nextMap = null, nextLayer = null;
@@ -1664,7 +1677,10 @@ function applyTrip(id, keepSaved) {
   tripDay = null;
   tripEditId = null;
   tripNature = 'ALL';
+  showClosed = false;
   document.querySelectorAll('.trip-filter-btn').forEach(b => b.classList.toggle('active', b.dataset.trip === 'all'));
+  const scBtn = document.getElementById('showClosedBtn');
+  if (scBtn) scBtn.classList.remove('active');
   if (!keepSaved) { try { localStorage.setItem(TRIP_SEL_KEY, tripId); } catch (e) { } }
   if (nextMap) { try { nextMap.remove(); } catch (e) { } nextMap = null; nextLayer = null; }
   renderTripAll();
@@ -1773,7 +1789,7 @@ function timeOf(it) {
   if (m) return m[1] + ':' + m[2];
   return SLOT_HOUR[it.slot] || '09:00';
 }
-function nextItem() { return ITEMS.find(i => i.status !== 'Completed' && !i.spare) || null; }
+function nextItem() { return ITEMS.find(i => i.status !== 'Completed' && i.status !== 'Skipped' && !i.spare) || null; }
 function prevPlacedItem(it) {
   const idx = ITEMS.indexOf(it);
   for (let k = idx - 1; k >= 0; k--) { if (ITEMS[k].place) return ITEMS[k]; }
@@ -1904,6 +1920,8 @@ function renderTimeline() {
   IMG_GEN++;
   IMG_Q = [];
   let list = ITEMS.slice();
+  const isClosed = i => i.status === 'Completed' || i.status === 'Skipped';
+  if (!showClosed && tripFilter !== 'done') list = list.filter(i => !isClosed(i));
   if (tripFilter === 'pending') list = list.filter(i => i.status !== 'Completed');
   if (tripFilter === 'done') list = list.filter(i => i.status === 'Completed');
   if (tripDay) list = list.filter(i => i.day === tripDay);
@@ -1961,8 +1979,9 @@ function tlItemHtml(it) {
       (thumbs ? '<div class="tl-thumb">' + thumbs + '</div>' : '') +
       '<div class="tl-btns">' +
         (it.place ? '<button class="tl-btn map" onclick="focusPlace(\'' + esc(it.id) + '\')">🗺 地圖</button>' : '') +
-        '<button class="tl-btn ' + (it.status === 'Completed' ? 'done' : '') + '" onclick="toggleTripItem(\'' + esc(it.id) + '\')">' +
-          (it.status === 'Completed' ? '↩️ 改回未完成' : '✅ 標記完成') + '</button>' +
+        '<select class="status-select tl-status-sel" onchange="setTripStatus(\'' + esc(it.id) + '\', this.value)" title="狀態">' +
+          TRIP_STATUS_OPTIONS.map(o => '<option value="' + o.code + '"' + (it.status === o.code ? ' selected' : '') + '>' + o.label + '</option>').join('') +
+        '</select>' +
         '<button class="tl-btn" onclick="' + (tripEditId === it.id ? 'cancelTripEdit()' : 'openTripEdit(\'' + esc(it.id) + '\')') + '">' +
           (tripEditId === it.id ? '✖ 收起' : '✏️ 修改') + '</button>' +
         '<button class="tl-btn del" onclick="deleteTripItem(\'' + esc(it.id) + '\')">🗑 刪除</button>' +
@@ -2037,18 +2056,25 @@ async function apiPost(path, body) {
   return j;
 }
 
-async function toggleTripItem(id) {
+async function setTripStatus(id, code) {
   const it = ITEMS.find(x => x.id === id);
-  if (!it) return;
-  const next = it.status === 'Completed' ? 'Pending' : 'Completed';
+  if (!it || !TRIP_CODE_CN[code]) return;
   try {
-    await apiPost('/api/plan-status', { records: { [id]: next } });
-    it.status = next;
+    await apiPost('/api/plan-status', { records: { [id]: code } });
+    it.status = code;
+    it.statusRaw = TRIP_CODE_CN[code];
     rebuildDaysLocal();
     renderTripAll();
-    toast(next === 'Completed' ? '✅ 已標記完成並寫回多維表格' : '↩️ 已改回未完成並寫回多維表格');
+    toast('✅ 狀態已更新：' + TRIP_CODE_CN[code]);
     startSyncPoll();
   } catch (e) { toast('❌ ' + e.message, 4000); }
+}
+
+function toggleShowClosed() {
+  showClosed = !showClosed;
+  const b = document.getElementById('showClosedBtn');
+  if (b) b.classList.toggle('active', showClosed);
+  renderTimeline();
 }
 
 async function saveTripEdit(id) {
