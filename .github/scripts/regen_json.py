@@ -19,10 +19,18 @@ DEFAULT_REPO = 'hkharrycheng/cathay-tools'
 
 
 def load_raw_snapshot():
-    """快照來源：① 公開 raw URL（免 token、必定是最新 main）② 本機檔 ③ GitHub API"""
+    """快照來源：① 本機檔（checkout 最新，bridge 步驟剛刷新）② 公開 raw URL ③ GitHub API"""
     repo = os.environ.get('GITHUB_REPOSITORY') or os.environ.get('GITHUB_REPO') or DEFAULT_REPO
 
-    # ① 公開 raw（最穩，避開 checkout 時間差）
+    # ① 本機檔（checkout 內最新快照，避免讀到上一次 commit 的舊 raw）
+    if os.path.exists(RAW_FILE):
+        try:
+            with open(RAW_FILE, encoding='utf-8') as fp:
+                return json.load(fp)
+        except Exception as e:
+            print(f'WARN local raw snapshot unreadable: {e}')
+
+    # ② 公開 raw（免 token、必定是最新 main）
     try:
         r = requests.get(
             f'https://raw.githubusercontent.com/{repo}/main/{RAW_FILE}',
@@ -32,14 +40,6 @@ def load_raw_snapshot():
         print(f'WARN raw URL HTTP {r.status_code}')
     except Exception as e:
         print(f'WARN raw URL failed: {e}')
-
-    # ② 本機檔
-    if os.path.exists(RAW_FILE):
-        try:
-            with open(RAW_FILE, encoding='utf-8') as fp:
-                return json.load(fp)
-        except Exception as e:
-            print(f'WARN local raw snapshot unreadable: {e}')
 
     # ③ GitHub API（如有 token）
     tok = os.environ.get('GITHUB_TOKEN')
