@@ -149,6 +149,31 @@ async function tripLinkIds(env, token, tripId) {
   return [];
 }
 
+// 五張表（含 Trips）抓最新 live 資料，覆寫 repo raw 快照（regen 係依快照重生，唔係直連飛書）
+async function refreshRaw(env, token) {
+  const tables = {
+    [env.TICKETS_TABLE || 'tbl97F6lmemjat8V']: 'tickets',
+    [env.PASSENGERS_TABLE || 'tbleF9mFy3Kfyo77']: 'passengers',
+    [getTripsTable(env)]: 'trips',
+    [getPlanTable(env)]: 'plan',
+    [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
+  };
+  const snap = { generatedAt: new Date().toISOString(), baseToken: env.BASE_TOKEN, tables: {} };
+  for (const tid of Object.keys(tables)) snap.tables[tid] = await listRecords(env, token, tid);
+  return ghPutFile(env, 'data/feishu_raw.json', JSON.stringify(snap), 'chore: refresh raw snapshot after plan write');
+}
+
+// 寫入成功後：刷新 raw 快照 → 觸發 Actions 重生 .json；body.sync===false 時跳過（批次寫完由前端統一 sync）
+async function maybeSync(env, token, body, okCount) {
+  if (!okCount) return { skipped: 'no records pushed' };
+  if (body && body.sync === false) return { skipped: 'sync:false' };
+  if (!env.GITHUB_TOKEN || !env.GITHUB_REPO) return { skipped: 'no github config' };
+  let put = null;
+  try { put = await refreshRaw(env, token); } catch (e) { return { raw: false, error: e.message }; }
+  if (!put.ok) return { raw: false, put };
+  return await dispatchRegen(env);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -192,12 +217,14 @@ export default {
       const tables = {
         [env.TICKETS_TABLE || 'tbl97F6lmemjat8V']: 'tickets',
         [env.PASSENGERS_TABLE || 'tbleF9mFy3Kfyo77']: 'passengers',
-        [env.PLAN_TABLE || 'tblCISrHCFswpWjv']: 'plan',
+        [getTripsTable(env)]: 'trips',
+        [getPlanTable(env)]: 'plan',
         [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
       };
-      const snap = { generatedAt: new Date().toISOString(), baseToken: env.BASE_TOKEN, tables: {} };
       const counts = {};
+      let snap;
       try {
+        snap = { generatedAt: new Date().toISOString(), baseToken: env.BASE_TOKEN, tables: {} };
         for (const tid of Object.keys(tables)) {
           snap.tables[tid] = await listRecords(env, token, tid);
           counts[tables[tid]] = snap.tables[tid].length;
@@ -317,7 +344,8 @@ export default {
           else { fail++; errors.push(rid + ': ' + (j.msg || j.code)); }
         } catch (e) { fail++; errors.push(rid + ': ' + e.message); }
       }
-      return new Response(JSON.stringify({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString() }), {
+      const regen = await maybeSync(env, token, body, ok);
+      return new Response(JSON.stringify({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString(), regen }), {
         headers: { ...CORS, 'Content-Type': 'application/json' },
       });
     }
@@ -361,7 +389,8 @@ export default {
           else { fail++; errors.push(rid + ': ' + (j.msg || j.code)); }
         } catch (e) { fail++; errors.push(rid + ': ' + e.message); }
       }
-      return new Response(JSON.stringify({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString() }), {
+      const regen = await maybeSync(env, token, body, ok);
+      return new Response(JSON.stringify({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString(), regen }), {
         headers: { ...CORS, 'Content-Type': 'application/json' },
       });
     }
@@ -397,7 +426,8 @@ export default {
           else { fail++; errors.push(rid + ': ' + (j.msg || j.code)); }
         } catch (e) { fail++; errors.push(rid + ': ' + e.message); }
       }
-      return jsonBody({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString() });
+      const regen = await maybeSync(env, token, body, ok);
+      return jsonBody({ ok, fail, errors: errors.slice(0, 10), updatedAt: new Date().toISOString(), regen });
     }
 
     // v1.33: 上傳行程圖片附件 → 追加到「圖片詳細」欄
@@ -440,7 +470,8 @@ export default {
       });
       const apj = await ap.json();
       if (apj.code !== 0) return jsonBody({ ok: false, error: 'attach ' + (apj.msg || apj.code) }, 502);
-      return jsonBody({ ok: true, file_token, file_name: fname });
+      const regen = await maybeSync(env, token, null, 1);
+      return jsonBody({ ok: true, file_token, file_name: fname, regen });
     }
 
     // v1.33: 寫入後觸發雲端重生（同 /api/refresh）
@@ -452,6 +483,7 @@ export default {
       const tables = {
         [env.TICKETS_TABLE || 'tbl97F6lmemjat8V']: 'tickets',
         [env.PASSENGERS_TABLE || 'tbleF9mFy3Kfyo77']: 'passengers',
+        [getTripsTable(env)]: 'trips',
         [getPlanTable(env)]: 'plan',
         [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
       };
@@ -493,7 +525,8 @@ export default {
       }
       const j = await feishuRecord(env, token, getPlanTable(env), 'DELETE', rid);
       if (j.code !== 0) return jsonBody({ ok: false, error: j.msg || j.code }, 500);
-      return jsonBody({ ok: true, record_id: rid });
+      const regen = await maybeSync(env, token, body, 1);
+      return jsonBody({ ok: true, record_id: rid, regen });
     }
 
     // v1.33: 新增行程活動，並連結到所屬行程總表
@@ -531,7 +564,8 @@ export default {
           }
         } catch (e) { /* 連結失敗不回滾記錄 */ }
       }
-      return jsonBody({ ok: true, record_id: rid, date: '' });
+      const regen = await maybeSync(env, token, body, 1);
+      return jsonBody({ ok: true, record_id: rid, date: '', regen });
     }
 
     return new Response('not found', { status: 404, headers: CORS });
