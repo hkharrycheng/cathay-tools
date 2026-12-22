@@ -509,7 +509,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.31</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.32</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -621,7 +621,6 @@ body {
       <div class="section-title" style="margin-bottom:0">🧭 設計行程</div>
       <div class="trip-picker">
         <select id="tripSelect" onchange="changeTrip(this.value)"></select>
-        <button class="mini-btn" onclick="syncLatestItinerary()">📡 同步最新</button>
         <button class="mini-btn" onclick="reloadItinerary()">🔄 重載</button>
       </div>
     </div>
@@ -1612,6 +1611,17 @@ let tripFilter = 'all', tripDay = null, tripEditId = null, tripSel = 'ALL';
 let tripNature = 'ALL';
 let showClosed = false; // 預設收起「已完成／跳過」，toggle 後才顯示全部
 
+// 防抖批量推送：網頁端改動先入本地待送佇列，30 秒無新改動才一次性寫回飛書＋重生 JSON
+const ITIN_PENDING_KEY = 'cathayItinStatusPending';
+const ITIN_DEBOUNCE_MS = 30000;
+function lsGetObj(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
+function lsSetObj(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+let pendingStatus = lsGetObj(ITIN_PENDING_KEY); // rid → code（持久化，防刷新流失）
+let pendingFields = {};  // rid → {activity,plan,note,xhs}
+let pendingEdit = {};    // rid → {day,time}
+let itinDirty = false;   // 有刪除/新增/圖片等待重生動作
+let itinFlushTimer = null;
+
 // 行程狀態：內部代碼 ↔ 中文（對齊 Base「狀態」單選）
 const TRIP_STATUS_OPTIONS = [
   { code: 'Pending',     label: '⏳ 等待中', cn: '等待中' },
@@ -1683,6 +1693,11 @@ function applyTrip(id, keepSaved) {
   if (scBtn) scBtn.classList.remove('active');
   if (!keepSaved) { try { localStorage.setItem(TRIP_SEL_KEY, tripId); } catch (e) { } }
   if (nextMap) { try { nextMap.remove(); } catch (e) { } nextMap = null; nextLayer = null; }
+  // 重新套用尚未推送嘅本地待送狀態（防刷新後樂觀狀態流失）
+  Object.keys(pendingStatus).forEach(rid => {
+    const it = ITEMS.find(x => x.id === rid);
+    if (it) { it.status = pendingStatus[rid]; it.statusRaw = TRIP_CODE_CN[pendingStatus[rid]] || it.statusRaw; }
+  });
   renderTripAll();
 }
 
@@ -2056,18 +2071,46 @@ async function apiPost(path, body) {
   return j;
 }
 
-async function setTripStatus(id, code) {
+function pendingCount() {
+  return Object.keys(pendingStatus).length + Object.keys(pendingFields).length + Object.keys(pendingEdit).length + (itinDirty ? 1 : 0);
+}
+
+function scheduleItinFlush() {
+  clearTimeout(itinFlushTimer);
+  itinFlushTimer = setTimeout(flushTripWrites, ITIN_DEBOUNCE_MS);
+}
+
+async function flushTripWrites() {
+  itinFlushTimer = null;
+  const recStatus = { ...pendingStatus }, recFields = { ...pendingFields }, recEdit = { ...pendingEdit };
+  const n = Object.keys(recStatus).length + Object.keys(recFields).length + Object.keys(recEdit).length;
+  if (!n && !itinDirty) return;
+  try {
+    if (Object.keys(recStatus).length) await apiPost('/api/plan-status', { records: recStatus, sync: false });
+    if (Object.keys(recFields).length) await apiPost('/api/plan-fields', { records: recFields, sync: false });
+    if (Object.keys(recEdit).length) await apiPost('/api/plan-edit', { records: recEdit, sync: false });
+    pendingStatus = {}; pendingFields = {}; pendingEdit = {}; itinDirty = false;
+    lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+    await apiPost('/api/plan-sync', {}); // 一次性刷新快照＋重生 .json
+    startSyncPoll();
+    toast('✅ 已推送 ' + n + ' 筆更新到多維表格，雲端重生 .json 中…');
+  } catch (e) {
+    toast('❌ 推送失敗：' + e.message, 4500);
+    scheduleItinFlush(); // 保留待送佇列，稍後重試
+  }
+}
+
+function setTripStatus(id, code) {
   const it = ITEMS.find(x => x.id === id);
   if (!it || !TRIP_CODE_CN[code]) return;
-  try {
-    await apiPost('/api/plan-status', { records: { [id]: code } });
-    it.status = code;
-    it.statusRaw = TRIP_CODE_CN[code];
-    rebuildDaysLocal();
-    renderTripAll();
-    toast('✅ 狀態已更新：' + TRIP_CODE_CN[code]);
-    startSyncPoll();
-  } catch (e) { toast('❌ ' + e.message, 4000); }
+  it.status = code;
+  it.statusRaw = TRIP_CODE_CN[code];
+  pendingStatus[id] = code;
+  lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+  rebuildDaysLocal();
+  renderTripAll();
+  toast('已記錄狀態，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒無新改動後自動推送（' + pendingCount() + ' 筆待送）');
+  scheduleItinFlush();
 }
 
 function toggleShowClosed() {
@@ -2088,14 +2131,14 @@ async function saveTripEdit(id) {
   const btn = document.getElementById('e_save_' + id);
   if (btn) { btn.disabled = true; btn.textContent = '⏳ 上傳中…'; }
   try {
-    await apiPost('/api/plan-fields', { records: { [id]: { activity: act, plan: plan, note: note, xhs: xhs } }, sync: false });
-
+    pendingFields[id] = { activity: act, plan: plan, note: note, xhs: xhs };
     if (day !== it.day || time !== timeOf(it)) {
-      await apiPost('/api/plan-edit', { records: { [id]: { day: day, time: time } }, sync: false });
+      pendingEdit[id] = { day: day, time: time };
     }
     if (file) {
       const fd = new FormData();
       fd.append('record_id', id);
+      fd.append('sync', 'false');
       fd.append('file', file);
       const r = await fetch(J09_WORKER + '/api/plan-image', { method: 'POST', body: fd });
       let j = null;
@@ -2103,6 +2146,7 @@ async function saveTripEdit(id) {
       if (!r.ok || !j || !(j.ok >= 1)) throw new Error((j && (j.errors || [])[0]) || '圖片上傳失敗');
       it.images = [{ token: j.file_token, name: j.file_name || file.name }];
     }
+    itinDirty = true;
 
     it.activity = act; it.plan = plan; it.note = note; it.xhs = xhs;
     if (day) {
@@ -2120,9 +2164,8 @@ async function saveTripEdit(id) {
     rebuildDaysLocal();
     tripEditId = null;
     renderTripAll();
-    if (!file) await apiPost('/api/plan-sync', {});
-    toast('✅ 已寫回多維表格，雲端重生中…');
-    startSyncPoll();
+    scheduleItinFlush();
+    toast('已儲存修改，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒無新改動後自動推送（' + pendingCount() + ' 筆待送）');
   } catch (e) {
     toast('❌ ' + e.message, 4500);
     if (btn) { btn.disabled = false; btn.textContent = '💾 儲存並上傳'; }
@@ -2168,15 +2211,6 @@ function startSyncPoll() {
   }, 8000);
 }
 
-function syncLatestItinerary() {
-  fetch(J09_WORKER + '/api/refresh', { method: 'POST' })
-    .then(() => {
-      toast('📡 已通知雲端由多維表格同步，正在等待新 .json…', 4000);
-      startSyncPoll();
-    })
-    .catch(e => toast('❌ 同步失敗：' + e.message));
-}
-function updateItineraryJson() { syncLatestItinerary(); }
 function reloadItinerary() { loadItinerary().then(() => toast('🔄 已重載 itinerary.json')); }
 
 /* ---------- 行程圖（Leaflet） ---------- */
@@ -2277,13 +2311,16 @@ async function deleteTripItem(id) {
   if (!it) return;
   if (!confirm('確定刪除「' + it.activity + '」？會一併從多維表格刪除。')) return;
   try {
-    await apiPost('/api/plan-delete', { record_id: id, tripId: tripId });
+    delete pendingStatus[id]; delete pendingFields[id]; delete pendingEdit[id];
+    lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+    await apiPost('/api/plan-delete', { record_id: id, tripId: tripId, sync: false });
     ITEMS = ITEMS.filter(x => x.id !== id);
     TRIP.items = ITEMS;
+    itinDirty = true;
     rebuildDaysLocal();
     renderTripAll();
-    toast('🗑 已刪除並通知雲端重生 .json');
-    startSyncPoll();
+    scheduleItinFlush();
+    toast('🗑 已刪除，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送重生 .json');
   } catch (e) { toast('❌ ' + e.message, 4500); }
 }
 
@@ -2313,16 +2350,17 @@ async function submitAddActivity() {
   if (!act) { toast('⚠️ 請填活動名', 3000); return; }
   if (xhs && !/^https?:\/\//i.test(xhs)) { toast('⚠️ 小紅書連結必須以 http:// 或 https:// 開頭', 4000); return; }
   try {
-    const j = await apiPost('/api/plan-create', { tripId: tripId, activity: act, nature: nature, day: day, time: time, plan: plan, note: note, xhs: xhs });
+    const j = await apiPost('/api/plan-create', { tripId: tripId, activity: act, nature: nature, day: day, time: time, plan: plan, note: note, xhs: xhs, sync: false });
     const date = j.date || '';
     const item = { id: j.record_id, activity: act, nature: nature, plan: plan, note: note, xhs: xhs, day: day, date: date,
       start: date + ' ' + time, slot: slotOf(time), status: 'Pending', images: [] };
     ITEMS.push(item);
+    itinDirty = true;
     rebuildDaysLocal();
     closeAddActivity();
     renderTripAll();
-    toast('✅ 已新增並寫入多維表格，雲端重生中…');
-    startSyncPoll();
+    scheduleItinFlush();
+    toast('✅ 已新增，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送重生 .json');
   } catch (e) { toast('❌ ' + e.message, 4500); }
 }
 function slotOf(t) {
@@ -2348,7 +2386,9 @@ document.querySelectorAll('.trip-filter-btn').forEach(btn => {
 })();
 
 initTimePicker();
-loadItinerary();
+loadItinerary().then(() => {
+  if (Object.keys(pendingStatus).length) scheduleItinFlush(); // 刷新後仍有未推送改動，恢復防抖推送
+});
 
 </script>
 
