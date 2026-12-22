@@ -320,11 +320,11 @@ export default {
       try { token = await getFeishuToken(env); }
       catch (e) { return new Response(JSON.stringify({ ok: false, error: 'auth failed: ' + e.message }), { status: 500, headers: { ...CORS, 'Content-Type': 'application/json' } }); }
 
-      const allowed = ['Completed', 'Pending'];
+      const allowed = ['Completed', 'Pending', 'InProgress', 'Skipped', 'Spare'];
       const planTable = env.PLAN_TABLE || 'tblCISrHCFswpWjv';
       const statusField = env.PLAN_STATUS_FIELD || '\u72c0\u614b';
-      // 前端內部用 Completed/Pending，寫回 Base 時對應中文選項，避免自動生出英文選項
-      const statusMap = { Completed: '\u5df2\u5b8c\u6210', Pending: '\u7b49\u5f85\u4e2d' };
+      // 前端內部代碼 → 中文選項，避免自動生出英文選項
+      const statusMap = { Completed: '\u5df2\u5b8c\u6210', Pending: '\u7b49\u5f85\u4e2d', InProgress: '\u9032\u884c\u4e2d', Skipped: '\u8df3\u904e', Spare: '\u5099\u7528' };
 
       let ok = 0, fail = 0;
       const errors = [];
