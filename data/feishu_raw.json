@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:38:50.845264+00:00",
+  "generatedAt": "2026-12-22T23:42:23.527399+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -6903,7 +6903,7 @@
           },
           "活動": "民宿早餐（安下·And Share）",
           "活動性質": "美食",
-          "狀態": "進行中",
+          "狀態": null,
           "航班": [
             {
               "record_ids": null,
