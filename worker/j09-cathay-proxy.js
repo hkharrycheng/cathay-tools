@@ -125,15 +125,14 @@ export default {
       });
     }
 
-    // 附件素材代理：Bitable 附件 file_token → 直接回傳圖片 bytes
+    // 附件素材代理：Bitable 附件 file_token → 直接回傳圖片 bytes（對齊 j07 生產做法）
     if (url.pathname === '/api/media') {
       const fid = url.searchParams.get('token');
       if (!fid) return new Response(JSON.stringify({ ok: false, error: 'missing token' }), { status: 400, headers: { ...CORS, 'Content-Type': 'application/json' } });
       let token;
       try { token = await getFeishuToken(env); }
       catch (e) { return new Response(JSON.stringify({ ok: false, error: 'auth failed: ' + e.message }), { status: 500, headers: { ...CORS, 'Content-Type': 'application/json' } }); }
-      const extra = encodeURIComponent(JSON.stringify({ bitablePerm: { tableId: env.TICKETS_TABLE } }));
-      const r = await fetch(`https://open.feishu.cn/open-apis/drive/v1/medias/${encodeURIComponent(fid)}/download?extra=${extra}`, {
+      const r = await fetch(`https://open.feishu.cn/open-apis/drive/v1/medias/${encodeURIComponent(fid)}/download`, {
         headers: { 'Authorization': 'Bearer ' + token, 'User-Agent': 'j09-cathay-proxy' },
       });
       if (!r.ok) {
@@ -141,10 +140,8 @@ export default {
         try { d = await r.text(); } catch (e) { d = ''; }
         return new Response(JSON.stringify({ ok: false, error: 'media fetch ' + r.status, detail: d.slice(0, 200) }), { status: 502, headers: { ...CORS, 'Content-Type': 'application/json' } });
       }
-      const ct = r.headers.get('Content-Type') || 'image/jpeg';
-      const buf = await r.arrayBuffer();
-      return new Response(buf, {
-        headers: { ...CORS, 'Content-Type': ct, 'Cache-Control': 'public, max-age=86400' },
+      return new Response(r.body, {
+        headers: { ...CORS, 'Content-Type': r.headers.get('Content-Type') || 'image/jpeg', 'Cache-Control': 'public, max-age=86400' },
       });
     }
 
