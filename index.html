@@ -509,7 +509,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.33</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.35</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -522,6 +522,7 @@ body {
         <button class="mini-btn" onclick="manualRefresh()" style="border-color:var(--blue,#1677ff);color:var(--blue,#1677ff)">🔄 Refresh</button>
         <button class="mini-btn" id="resetBtn" onclick="resetEdits()" style="border-color:var(--red);color:var(--red)">🗑 清除未推送</button>
         <button class="mini-btn" id="pushBtn" onclick="pushToLark()" style="border-color:var(--green);color:var(--green)">📤 推送實付</button>
+        <button class="mini-btn" onclick="promptToken()" title="Bridge 寫入用 GitHub Token（只存本機瀏覽器）" style="border-color:#888;color:#888">🔑 Token</button>
       </div>
     </div>
     <div class="filter-bar">
@@ -715,6 +716,20 @@ body {
     <div class="modal-status" id="pushStatus"></div>
     <div class="modal-actions">
       <button class="modal-btn secondary" onclick="closePushModal()">關閉</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="tokenModal" onclick="if(event.target===this)closeTokenModal()">
+  <div class="modal-box">
+    <h3>🔑 GitHub Token（Bridge 寫入用，只存本機瀏覽器）</h3>
+    <div class="modal-status" style="white-space:normal">
+      <textarea id="ghTokenInput" rows="3" style="width:100%;box-sizing:border-box;background:#1a1f2e;color:#eee;border:1px solid #334;border-radius:8px;padding:8px;font-family:monospace" placeholder="ghp_…（repo 權限）"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="modal-btn secondary" onclick="clearGhTokenUi()">清除</button>
+      <button class="modal-btn secondary" onclick="closeTokenModal()">取消</button>
+      <button class="modal-btn primary" onclick="saveGhTokenUi()">儲存</button>
     </div>
   </div>
 </div>
@@ -1507,7 +1522,129 @@ function editPaid(recordId) {
   renderTickets(currentFilter, currentSearch);
 }
 
+// 圖片讀取／附件上傳仍走 Worker（二進位通道，JSON bridge 無法覆蓋）；寫入經 GitHub Actions Bridge
 const J09_WORKER = 'https://j09-cathay-proxy.hkharrycheng.workers.dev';
+
+/* ================= GitHub Actions Bridge（直連 GitHub REST） ================= */
+// 待送改動由前端經 api.github.com commit 成 pending-bridge.json，Actions runner 寫飛書；
+// PAT 只存自己瀏覽器 localStorage（XOR+Base64 加密），唔寫死喺 HTML。
+const GH_REPO = 'hkharrycheng/cathay-tools';
+const GH_API = 'https://api.github.com/repos/' + GH_REPO + '/contents/';
+const GH_PENDING_PATH = 'data/pending-bridge.json';
+const GH_STATUS_URL = 'https://hkharrycheng.github.io/cathay-tools/data/push-status.json';
+const GH_TOKEN_KEY = 'cathayGhTokenEnc';
+const GH_XOR_KEY = 'cathay-2026-his-tools';
+
+function b64Utf8(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+  return btoa(bin);
+}
+function decodeB64(b64) {
+  const bin = atob(b64);
+  return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
+}
+function xorCrypt(str) {
+  const out = [];
+  for (let i = 0; i < str.length; i++) out.push(str.charCodeAt(i) ^ GH_XOR_KEY.charCodeAt(i % GH_XOR_KEY.length));
+  return String.fromCharCode.apply(null, out);
+}
+function getGhToken() {
+  try {
+    const raw = localStorage.getItem(GH_TOKEN_KEY);
+    if (!raw) return '';
+    return xorCrypt(decodeB64(raw));
+  } catch (e) { return ''; }
+}
+function saveGhToken(t) { localStorage.setItem(GH_TOKEN_KEY, b64Utf8(xorCrypt(t))); }
+function clearGhToken() { localStorage.removeItem(GH_TOKEN_KEY); }
+
+async function ghHeaders() {
+  const t = getGhToken();
+  if (!t) throw new Error('未設定 GitHub Token（按 🔑 Token 輸入）');
+  return { Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json', 'User-Agent': 'j09-bridge' };
+}
+async function ghGetText(path) {
+  const h = await ghHeaders();
+  const r = await fetch(GH_API + path + '?ref=main', { headers: h, signal: AbortSignal.timeout(12000) });
+  if (r.status === 404) return { sha: null, text: '' };
+  if (!r.ok) throw new Error('GitHub GET HTTP ' + r.status);
+  const j = await r.json();
+  return { sha: j.sha, text: j.content ? decodeB64(j.content) : '' };
+}
+async function ghPutText(path, text, msg) {
+  const h = await ghHeaders();
+  const g = await ghGetText(path);
+  const body = { message: msg, branch: 'main', content: b64Utf8(text) };
+  if (g.sha) body.sha = g.sha;
+  const doPut = async (b) => fetch(GH_API + path, { method: 'PUT', headers: Object.assign({}, h, { 'Content-Type': 'application/json' }), body: JSON.stringify(b), signal: AbortSignal.timeout(15000) });
+  let r = await doPut(body);
+  if (r.status === 409) {
+    // 併發被人改動：重新攞 sha 再試一次
+    await sleep(800);
+    const g2 = await ghGetText(path);
+    if (g2.sha) body.sha = g2.sha;
+    r = await doPut(body);
+  }
+  if (!r.ok) {
+    let d = ''; try { d = await r.text(); } catch (e) { }
+    throw new Error('GitHub PUT HTTP ' + r.status + ' ' + d.slice(0, 120));
+  }
+  return r.json();
+}
+
+const BRIDGE_QUEUE_KEY = 'cathayBridgeQueue';
+function getBridgeQueue() {
+  const q = lsGetObj(BRIDGE_QUEUE_KEY);
+  return { creates: q.creates || [], deletes: q.deletes || [] };
+}
+function setBridgeQueue(q) { lsSetObj(BRIDGE_QUEUE_KEY, q); }
+
+function countBridgePayload(p) {
+  return Object.keys(p.paid).length + Object.keys(p.statuses).length + Object.keys(p.planStatus).length
+    + Object.keys(p.planFields).length + Object.keys(p.planEdit).length
+    + p.planCreates.length + p.planDeletes.length;
+}
+function buildBridgePayload() {
+  return {
+    client: 'browser',
+    updatedAt: new Date().toISOString(),
+    paid: getPaidEdits(),
+    statuses: getStatusEdits(),
+    planStatus: Object.assign({}, pendingStatus),
+    planFields: Object.assign({}, pendingFields),
+    planEdit: Object.assign({}, pendingEdit),
+    planCreates: getBridgeQueue().creates,
+    planDeletes: getBridgeQueue().deletes
+  };
+}
+function sleep(ms) { return new Promise(res => setTimeout(res, ms)); }
+
+async function bridgeCommit(label, onStatus) {
+  const payload = buildBridgePayload();
+  const total = countBridgePayload(payload);
+  if (!total) return { ok: true, empty: true, okCount: 0, fail: 0, errors: [] };
+  onStatus && onStatus('📝 提交 ' + total + ' 筆到 GitHub Bridge…');
+  await ghPutText(GH_PENDING_PATH, JSON.stringify(payload, null, 2), 'J09 bridge: pending ' + label);
+  onStatus && onStatus('⏳ 等待 Actions 寫入飛書（約 1-2 分鐘）…');
+  const submittedMs = new Date(payload.updatedAt).getTime();
+  const deadline = Date.now() + 240000;
+  while (Date.now() < deadline) {
+    await sleep(5000);
+    let st = null;
+    try {
+      const r = await fetch(GH_STATUS_URL + '?cb=' + Date.now(), { signal: AbortSignal.timeout(10000) });
+      if (r.ok) st = await r.json();
+    } catch (e) { continue; }
+    if (st && st.updatedAt && new Date(st.updatedAt).getTime() >= submittedMs) {
+      if ((st.fail || 0) === 0) return { ok: true, empty: false, okCount: st.ok || 0, fail: 0, errors: [] };
+      return { ok: false, empty: false, okCount: st.ok || 0, fail: st.fail || 0, errors: st.errors || [] };
+    }
+  }
+  throw new Error('等待 Actions 超時（4 分鐘），可稍後 F5 重載');
+}
+
 
 function updateActionBar() {
   const pending = [...new Set([...Object.keys(getPaidEdits()), ...Object.keys(getStatusEdits())])];
@@ -1530,14 +1667,14 @@ function resetEdits() {
 }
 
 async function manualRefresh() {
+  if (!getGhToken()) { promptToken(); return; }
   try {
-    const r = await fetch(J09_WORKER + '/api/refresh', { method: 'POST' });
-    const j = await r.json();
-    if (j.dispatched) {
-      alert('✅ 已觸發 GitHub Actions 重新生成 cathay.json\n約 1-2 分鐘後請按 F5 重新整理頁面。');
-    } else {
-      alert('⚠️ 觸發失敗: ' + (j.error || JSON.stringify(j)));
-    }
+    const refreshPayload = {
+      client: 'browser', updatedAt: new Date().toISOString(), refreshOnly: true,
+      paid: {}, statuses: {}, planStatus: {}, planFields: {}, planEdit: {}, planCreates: [], planDeletes: []
+    };
+    await ghPutText(GH_PENDING_PATH, JSON.stringify(refreshPayload, null, 2), 'J09 bridge: refresh only');
+    alert('✅ 已觸發 Actions 刷新快照＋重生 .json，約 1-2 分鐘後 F5 重新整理。');
   } catch (e) {
     alert('❌ Refresh 失敗: ' + e.message);
   }
@@ -1548,20 +1685,16 @@ async function pushToLark() {
   const statusEdits = getStatusEdits();
   const keys = [...new Set([...Object.keys(edits), ...Object.keys(statusEdits)])];
   if (!keys.length) { alert('⚠️ 冇待推送嘅修改（實付／狀態）。請先喺航班卡輸入實付或修改狀態。'); return; }
+  if (!getGhToken()) { promptToken(); return; }
   document.getElementById('pushModal').classList.add('show');
   const st = document.getElementById('pushStatus');
   st.className = 'modal-status';
-  st.textContent = '提交到 Cloudflare Worker...';
+  st.textContent = '📝 提交到 GitHub Bridge…';
   try {
-    const resp = await fetch(J09_WORKER + '/api/paid', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ records: edits, statuses: statusEdits, updatedAt: new Date().toISOString() }),
-    });
-    const j = await resp.json();
-    if (j.ok > 0 && (!j.fail || j.fail === 0)) {
+    const res = await bridgeCommit('flights', msg => { st.textContent = msg; });
+    if (res.ok && !res.empty) {
       st.className = 'modal-status ok';
-      st.textContent = `✅ 全部成功！已更新 ${j.ok} 條記錄到飛書。`;
+      st.textContent = `✅ 已成功寫入飛書（${res.okCount} 筆），Actions 正在重生 .json`;
       // 即時將新實付值／狀態寫入內存 DATA，UI 即刻反映
       [...(DATA.tickets||[]), ...(DATA.upcoming||[])].forEach(t => {
         if (edits[t.id] != null) t.yHk = Number(edits[t.id]);
@@ -1571,13 +1704,13 @@ async function pushToLark() {
       localStorage.setItem(STATUS_EDIT_KEY, '{}');
       updateActionBar();
       renderTickets(currentFilter, currentSearch);
-      setTimeout(closePushModal, 1500);
-    } else if (j.ok > 0) {
-      st.className = 'modal-status err';
-      st.textContent = `⚠️ 部分完成：成功 ${j.ok} / 失敗 ${j.fail}` + (j.errors && j.errors.length ? '\n' + j.errors.slice(0, 3).join('\n') : '');
+      setTimeout(() => { loadData(); renderTickets(currentFilter, currentSearch); }, 60000);
+      setTimeout(closePushModal, 1800);
+    } else if (res.ok) {
+      closePushModal();
     } else {
       st.className = 'modal-status err';
-      st.textContent = '❌ 失敗：' + (j.errors && j.errors[0] || j.error || resp.status);
+      st.textContent = `⚠️ 部分失敗：成功 ${res.okCount} / 失敗 ${res.fail}` + (res.errors && res.errors.length ? '\n' + res.errors.slice(0, 3).join('\n') : '');
     }
   } catch (e) {
     console.error('提交錯誤:', e);
@@ -1587,6 +1720,27 @@ async function pushToLark() {
 }
 
 function closePushModal() { document.getElementById('pushModal').classList.remove('show'); }
+
+function promptToken() {
+  const inp = document.getElementById('ghTokenInput');
+  if (inp) inp.value = getGhToken();
+  document.getElementById('tokenModal').classList.add('show');
+}
+function closeTokenModal() { document.getElementById('tokenModal').classList.remove('show'); }
+function saveGhTokenUi() {
+  const t = val('ghTokenInput');
+  if (!t) { alert('請輸入 GitHub PAT'); return; }
+  saveGhToken(t); closeTokenModal(); toast('✅ Token 已儲存（本機瀏覽器加密）');
+  if (pendingCount()) scheduleItinFlush();
+  const fp = [...new Set([...Object.keys(getPaidEdits()), ...Object.keys(getStatusEdits())])];
+  if (fp.length) toast('📤 有 ' + fp.length + ' 筆航班待送，按「推送」提交', 3500);
+}
+function clearGhTokenUi() {
+  clearGhToken();
+  const inp = document.getElementById('ghTokenInput');
+  if (inp) inp.value = '';
+  closeTokenModal(); toast('🗑 Token 已清除');
+}
 
 loadData();
 
@@ -1613,15 +1767,17 @@ let showClosed = false; // 預設收起「已完成／跳過」，toggle 後才�
 
 // 防抖批量推送：網頁端改動先入本地待送佇列，30 秒無新改動才一次性寫回飛書＋重生 JSON
 const ITIN_PENDING_KEY = 'cathayItinStatusPending';
+const ITIN_FIELDS_KEY = 'cathayItinFieldsEdit';
+const ITIN_EDIT_KEY = 'cathayItinEditEdit';
 const ITIN_DEBOUNCE_MS = 30000;
 function lsGetObj(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
 function lsSetObj(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
 let pendingStatus = lsGetObj(ITIN_PENDING_KEY); // rid → code（持久化，防刷新流失）
-let pendingFields = {};  // rid → {activity,plan,note,xhs}
-let pendingEdit = {};    // rid → {day,time}
+let pendingFields = lsGetObj(ITIN_FIELDS_KEY);  // rid → {activity,plan,note,xhs}
+let pendingEdit = lsGetObj(ITIN_EDIT_KEY);      // rid → {day,time}
 let itinDirty = false;   // 有刪除/新增/圖片等待重生動作
 let itinFlushTimer = null;
-let itinFlushing = false; // 批次推送進行中，避免重複 POST
+let itinFlushing = false; // 批次推送進行中，避免重複提交
 
 // 行程狀態：內部代碼 ↔ 中文（對齊 Base「狀態」單選）
 const TRIP_STATUS_OPTIONS = [
@@ -1653,6 +1809,14 @@ function toast(msg, ms) {
   el.style.display = 'block';
   clearTimeout(el._t);
   el._t = setTimeout(() => { el.style.display = 'none'; }, ms || 2600);
+}
+// 常駐提示：等待 Actions 期間唔自動隱藏，成功／失敗後先由 toast() 覆寫並計時隱藏
+function toastPersistent(msg) {
+  let el = document.getElementById('toast');
+  if (!el) { toast(msg, 0); return; }
+  el.textContent = msg;
+  el.style.display = 'block';
+  clearTimeout(el._t);
 }
 function val(id) { const e = document.getElementById(id); return e ? String(e.value || '').trim() : ''; }
 function dayNum(s) { const m = String(s || '').match(/\d+/); return m ? parseInt(m[0], 10) : 0; }
@@ -1694,11 +1858,15 @@ function applyTrip(id, keepSaved) {
   if (scBtn) scBtn.classList.remove('active');
   if (!keepSaved) { try { localStorage.setItem(TRIP_SEL_KEY, tripId); } catch (e) { } }
   if (nextMap) { try { nextMap.remove(); } catch (e) { } nextMap = null; nextLayer = null; }
-  // 重新套用尚未推送嘅本地待送狀態（防刷新後樂觀狀態流失）
+  // 重新套用尚未推送嘅本地待送狀態（防刷新後樂觀狀態流失）；已與雲端一致則清除舊殘留
   Object.keys(pendingStatus).forEach(rid => {
     const it = ITEMS.find(x => x.id === rid);
-    if (it) { it.status = pendingStatus[rid]; it.statusRaw = TRIP_CODE_CN[pendingStatus[rid]] || it.statusRaw; }
+    if (!it) return;
+    const want = TRIP_CODE_CN[pendingStatus[rid]];
+    if (it.statusRaw === want) { delete pendingStatus[rid]; return; }
+    it.status = pendingStatus[rid]; it.statusRaw = want || it.statusRaw;
   });
+  lsSetObj(ITIN_PENDING_KEY, pendingStatus);
   renderTripAll();
 }
 
@@ -2063,18 +2231,11 @@ function confirmTimePicker() {
   closeTimePicker();
 }
 
-/* ---------- 寫回多維表格 ---------- */
-async function apiPost(path, body) {
-  const r = await fetch(J09_WORKER + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-  let j = null;
-  try { j = await r.json(); } catch (e) { }
-  if (!r.ok) throw new Error((j && (j.error || (j.errors || [])[0])) || ('HTTP ' + r.status));
-  if (!j || !(j.ok >= 1)) throw new Error((j && (j.errors || [])[0]) || '雲端寫入失敗');
-  return j;
-}
-
+/* ---------- 寫回多維表格（GitHub Actions Bridge） ---------- */
 function pendingCount() {
-  return Object.keys(pendingStatus).length + Object.keys(pendingFields).length + Object.keys(pendingEdit).length + (itinDirty ? 1 : 0);
+  const q = getBridgeQueue();
+  return Object.keys(pendingStatus).length + Object.keys(pendingFields).length + Object.keys(pendingEdit).length
+    + q.creates.length + q.deletes.length;
 }
 function isQueued(id) { return !!(pendingStatus[id] || pendingFields[id] || pendingEdit[id]); }
 
@@ -2086,28 +2247,35 @@ function scheduleItinFlush() {
 async function flushTripWrites() {
   itinFlushTimer = null;
   if (itinFlushing) return;
-  const recStatus = { ...pendingStatus }, recFields = { ...pendingFields }, recEdit = { ...pendingEdit };
-  const n = Object.keys(recStatus).length + Object.keys(recFields).length + Object.keys(recEdit).length;
+  const q = getBridgeQueue();
+  const n = Object.keys(pendingStatus).length + Object.keys(pendingFields).length + Object.keys(pendingEdit).length
+    + q.creates.length + q.deletes.length;
   if (!n && !itinDirty) return;
+  if (!getGhToken()) {
+    toast('🔑 未設定 GitHub Token，' + n + ' 筆待送已保留；輸入 Token 後會自動推送', 4500);
+    promptToken();
+    return;
+  }
   itinFlushing = true;
-  toast('📤 正在推送 ' + pendingCount() + ' 筆到多維表格…', 2000);
+  toastPersistent('📤 正在推送 ' + n + ' 筆到 GitHub Bridge…');
   try {
-    if (Object.keys(recStatus).length) await apiPost('/api/plan-status', { records: recStatus, sync: false });
-    if (Object.keys(recFields).length) await apiPost('/api/plan-fields', { records: recFields, sync: false });
-    if (Object.keys(recEdit).length) await apiPost('/api/plan-edit', { records: recEdit, sync: false });
-    Object.keys(recStatus).forEach(k => delete pendingStatus[k]);
-    Object.keys(recFields).forEach(k => delete pendingFields[k]);
-    Object.keys(recEdit).forEach(k => delete pendingEdit[k]);
-    itinDirty = false;
-    lsSetObj(ITIN_PENDING_KEY, pendingStatus);
-    renderTripAll(); // 待推送徽章消失；已完成/跳過項目推送成功後先收起
-    toast('✅ 已成功寫入多維表格（' + n + ' 筆），已完成/跳過項目已收起', 3500);
-    if (pendingCount()) scheduleItinFlush(); // 推送期間又有新改動，排下一輪
-    try {
-      await apiPost('/api/plan-sync', {}); // 一次性刷新快照＋重生 .json
+    const res = await bridgeCommit('plan', msg => toastPersistent(msg));
+    if (res.ok && !res.empty) {
+      Object.keys(pendingStatus).forEach(k => delete pendingStatus[k]);
+      Object.keys(pendingFields).forEach(k => delete pendingFields[k]);
+      Object.keys(pendingEdit).forEach(k => delete pendingEdit[k]);
+      lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+      lsSetObj(ITIN_FIELDS_KEY, pendingFields);
+      lsSetObj(ITIN_EDIT_KEY, pendingEdit);
+      setBridgeQueue({ creates: [], deletes: [] });
+      itinDirty = false;
+      renderTripAll(); // 待推送徽章消失；已完成/跳過項目推送成功後先收起
+      toast('✅ 已寫入飛書（' + res.okCount + ' 筆），Actions 正在重生 .json', 3500);
+      if (pendingCount()) scheduleItinFlush(); // 推送期間又有新改動，排下一輪
       startSyncPoll();
-    } catch (e2) {
-      toast('⚠️ 表格已更新，但 .json 重生失敗：' + e2.message, 4000);
+    } else if (!res.ok) {
+      toast('⚠️ 部分失敗：成功 ' + res.okCount + '／失敗 ' + res.fail + '（保留待送）', 4500);
+      scheduleItinFlush();
     }
   } catch (e) {
     toast('❌ 推送失敗：' + e.message + '（保留待送，稍後重試）', 4500);
@@ -2151,7 +2319,11 @@ async function saveTripEdit(id) {
     pendingFields[id] = { activity: act, plan: plan, note: note, xhs: xhs };
     if (day !== it.day || time !== timeOf(it)) {
       pendingEdit[id] = { day: day, time: time };
+    } else {
+      delete pendingEdit[id];
     }
+    lsSetObj(ITIN_FIELDS_KEY, pendingFields);
+    lsSetObj(ITIN_EDIT_KEY, pendingEdit);
     if (file) {
       const fd = new FormData();
       fd.append('record_id', id);
@@ -2327,18 +2499,25 @@ async function deleteTripItem(id) {
   const it = ITEMS.find(x => x.id === id);
   if (!it) return;
   if (!confirm('確定刪除「' + it.activity + '」？會一併從多維表格刪除。')) return;
-  try {
-    delete pendingStatus[id]; delete pendingFields[id]; delete pendingEdit[id];
-    lsSetObj(ITIN_PENDING_KEY, pendingStatus);
-    await apiPost('/api/plan-delete', { record_id: id, tripId: tripId, sync: false });
-    ITEMS = ITEMS.filter(x => x.id !== id);
-    TRIP.items = ITEMS;
-    itinDirty = true;
-    rebuildDaysLocal();
-    renderTripAll();
-    scheduleItinFlush();
-    toast('🗑 已刪除，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送重生 .json');
-  } catch (e) { toast('❌ ' + e.message, 4500); }
+  delete pendingStatus[id]; delete pendingFields[id]; delete pendingEdit[id];
+  lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+  lsSetObj(ITIN_FIELDS_KEY, pendingFields);
+  lsSetObj(ITIN_EDIT_KEY, pendingEdit);
+  const q = getBridgeQueue();
+  if (it.temp) {
+    // 尚未推送的臨時項目：直接從新增佇列移除，唔會產生 delete 指令
+    q.creates = q.creates.filter(c => c.tempId !== id);
+  } else {
+    q.deletes.push({ record_id: id, tripId: tripId || '' });
+  }
+  setBridgeQueue(q);
+  ITEMS = ITEMS.filter(x => x.id !== id);
+  TRIP.items = ITEMS;
+  itinDirty = true;
+  rebuildDaysLocal();
+  renderTripAll();
+  scheduleItinFlush();
+  toast('🗑 已標記刪除，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送重生 .json');
 }
 
 function openAddActivity() {
@@ -2366,19 +2545,26 @@ async function submitAddActivity() {
   const plan = val('a_plan'), note = val('a_note'), xhs = val('a_xhs');
   if (!act) { toast('⚠️ 請填活動名', 3000); return; }
   if (xhs && !/^https?:\/\//i.test(xhs)) { toast('⚠️ 小紅書連結必須以 http:// 或 https:// 開頭', 4000); return; }
-  try {
-    const j = await apiPost('/api/plan-create', { tripId: tripId, activity: act, nature: nature, day: day, time: time, plan: plan, note: note, xhs: xhs, sync: false });
-    const date = j.date || '';
-    const item = { id: j.record_id, activity: act, nature: nature, plan: plan, note: note, xhs: xhs, day: day, date: date,
-      start: date + ' ' + time, slot: slotOf(time), status: 'Pending', images: [] };
-    ITEMS.push(item);
-    itinDirty = true;
-    rebuildDaysLocal();
-    closeAddActivity();
-    renderTripAll();
-    scheduleItinFlush();
-    toast('✅ 已新增，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送重生 .json');
-  } catch (e) { toast('❌ ' + e.message, 4500); }
+  const tempId = 'tmp-' + Date.now();
+  const q = getBridgeQueue();
+  q.creates.push({ tempId: tempId, tripId: tripId || '', activity: act, nature: nature, day: day, time: time, plan: plan, note: note, xhs: xhs });
+  setBridgeQueue(q);
+  let date = '';
+  const start = (TRIP_META && TRIP_META.start) || (ITEMS[0] && ITEMS[0].date) || '';
+  if (start) {
+    const d = new Date(start + 'T00:00:00');
+    d.setDate(d.getDate() + Math.max(dayNum(day) - 1, 0));
+    date = d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+  const item = { id: tempId, activity: act, nature: nature, plan: plan, note: note, xhs: xhs, day: day, date: date,
+    start: date + ' ' + time, slot: slotOf(time), status: 'Pending', images: [], temp: true };
+  ITEMS.push(item);
+  itinDirty = true;
+  rebuildDaysLocal();
+  closeAddActivity();
+  renderTripAll();
+  scheduleItinFlush();
+  toast('✅ 已標記新增，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送；重生後自動換成正式記錄');
 }
 function slotOf(t) {
   return (t < '12:00') ? '上午' : (t < '13:00') ? '中午' : (t < '17:00') ? '下午' : (t < '19:00') ? '傍晚' : '晚上';
