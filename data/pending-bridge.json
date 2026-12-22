@@ -1,6 +1,7 @@
 {
-  "client": "",
-  "updatedAt": "",
+  "client": "browser",
+  "updatedAt": "2026-12-22T14:05:49.773Z",
+  "refreshOnly": true,
   "paid": {},
   "statuses": {},
   "planStatus": {},
