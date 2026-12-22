@@ -261,6 +261,8 @@ export default {
       const allowed = ['Completed', 'Pending'];
       const planTable = env.PLAN_TABLE || 'tblCISrHCFswpWjv';
       const statusField = env.PLAN_STATUS_FIELD || '\u72c0\u614b';
+      // 前端內部用 Completed/Pending，寫回 Base 時對應中文選項，避免自動生出英文選項
+      const statusMap = { Completed: '\u5df2\u5b8c\u6210', Pending: '\u7b49\u5f85\u4e2d' };
 
       let ok = 0, fail = 0;
       const errors = [];
@@ -273,7 +275,7 @@ export default {
             {
               method: 'PUT',
               headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' },
-              body: JSON.stringify({ fields: { [statusField]: v } }),
+              body: JSON.stringify({ fields: { [statusField]: statusMap[v] } }),
             });
           const j = await r.json();
           if (j.code === 0) ok++;
