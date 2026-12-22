@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-22 22:10",
+  "lastUpdate": "2026-12-23 06:33",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16446,8 +16446,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfByFugTz",
@@ -16471,8 +16471,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfByFyjUb",
@@ -16496,8 +16496,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfByFuqNL",
@@ -16546,8 +16546,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28neXHoXfyR",
@@ -16582,8 +16582,8 @@
                 }
               ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28nfJTIxdeA",
@@ -16607,8 +16607,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWilPT",
@@ -16663,8 +16663,8 @@
                 }
               ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrsv5REf1",
@@ -16694,11 +16694,11 @@
                 }
               ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Spare",
+              "statusRaw": "備用"
             }
           ],
-          "completed": 6,
+          "completed": 9,
           "total": 13
         },
         {
@@ -18673,8 +18673,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfByFugTz",
@@ -18698,8 +18698,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfByFyjUb",
@@ -18723,8 +18723,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfByFuqNL",
@@ -18773,8 +18773,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28neXHoXfyR",
@@ -18809,8 +18809,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIxdeA",
@@ -18834,8 +18834,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWilPT",
@@ -18890,8 +18890,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5REf1",
@@ -18921,8 +18921,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Spare",
+          "statusRaw": "備用"
         },
         {
           "id": "reczz28nhNDfTfIG",
@@ -20661,7 +20661,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 6,
+      "completedCount": 9,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -20745,9 +20745,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28nfByFrEOs",
+  "nextId": "reczz28nfByFuqNL",
   "itemsCount": 82,
-  "completedCount": 6,
+  "completedCount": 9,
   "days": [
     {
       "label": "第1天",
@@ -20948,8 +20948,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfByFugTz",
@@ -20973,8 +20973,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfByFyjUb",
@@ -20998,8 +20998,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfByFuqNL",
@@ -21048,8 +21048,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28neXHoXfyR",
@@ -21084,8 +21084,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIxdeA",
@@ -21109,8 +21109,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWilPT",
@@ -21165,8 +21165,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5REf1",
@@ -21196,11 +21196,11 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Spare",
+          "statusRaw": "備用"
         }
       ],
-      "completed": 6,
+      "completed": 9,
       "total": 13
     },
     {
@@ -23175,8 +23175,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfByFugTz",
@@ -23200,8 +23200,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfByFyjUb",
@@ -23225,8 +23225,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfByFuqNL",
@@ -23275,8 +23275,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28neXHoXfyR",
@@ -23311,8 +23311,8 @@
         }
       ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28nfJTIxdeA",
@@ -23336,8 +23336,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWilPT",
@@ -23392,8 +23392,8 @@
         }
       ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrsv5REf1",
@@ -23423,8 +23423,8 @@
         }
       ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Spare",
+      "statusRaw": "備用"
     },
     {
       "id": "reczz28nhNDfTfIG",
