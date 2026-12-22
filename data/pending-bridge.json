@@ -1,11 +1,9 @@
 {
   "client": "browser",
-  "updatedAt": "2026-12-22T22:35:54.940Z",
+  "updatedAt": "2026-12-22T22:36:31.959063+00:00",
   "paid": {},
   "statuses": {},
-  "planStatus": {
-    "reczz28nfByFuqNL": "Skipped"
-  },
+  "planStatus": {},
   "planFields": {},
   "planEdit": {},
   "planCreates": [],
