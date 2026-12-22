@@ -78,7 +78,7 @@ def parse_xhs(v):
     if m:
         return m.group(1)
     m = re.search(r"https?://\S+", s)
-    return m.group(0) if m else s
+    return m.group(0) if m else ""
 
 
 def md_text(v):
@@ -140,6 +140,12 @@ def build_trip_items(plan_rows, trip_start, trip_id):
         day = opt(f.get("天數")) or ""
         d0 = date_of(f.get("計劃日期"))
         hh, mm, base_slot, overnight = parse_time(f.get("時間"))
+        raw_time = txt(f.get("時間"))
+        status_raw = txt(opt(f.get("狀態"))) or "等待中"
+        spare = (raw_time.strip() == "備用") or (
+            status_raw == "備用" and not re.search(r"\d{1,2}[:：]\d{2}", raw_time))
+        if spare:
+            hh, mm, base_slot, overnight = 23, 59, "備用", False
         if not d0 and not trip_start and not day:
             continue
         if trip_start and day_no(day) >= 1:
@@ -158,24 +164,29 @@ def build_trip_items(plan_rows, trip_start, trip_id):
             "start": f"{d} {hh:02d}:{mm:02d}",
             "overnight": overnight,
             "minutes": hh * 60 + mm,
+            "spare": spare,
+            "timeText": "備用" if spare else f"{hh:02d}:{mm:02d}",
             "order": SLOT_ORDER.get(base_slot, 99),
             "nature": opt(f.get("活動性質")) or "",
             "activity": txt(f.get("活動")),
             "plan": txt(f.get("行程")),
             "note": txt(f.get("備註")),
+            "detail": txt(f.get("文字詳細")),
             "stay": txt(f.get("建议停留时长")),
             "xhs": parse_xhs(f.get("小紅書參考連結")),
             "images": images_of(f.get("圖片詳細")),
             "place": place_of(f.get("景點")),
-            "status": "Completed" if txt(opt(f.get("狀態"))) == "已完成" else "Pending",
-            "statusRaw": txt(opt(f.get("狀態"))) or "等待中",
+            "status": "Completed" if status_raw == "已完成" else "Pending",
+            "statusRaw": status_raw,
         })
     items.sort(key=lambda x: (x["date"], x["minutes"], x["order"], x["idx"]))
     return items
 
 
 def enforce_edges(items):
-    """Timeline 必定由機場／酒店開始，結束是酒店或機場"""
+    """Timeline 必定由機場／酒店開始，結束是酒店或機場。
+    結尾邊緣項只有在時間真的晚於其他非邊緣項時才放到最後，避免把較早的
+    航班（例如中午航班）壓到較晚的高鐵備用路由之後弄亂時序。"""
     if len(items) < 2:
         return items
     if items[0]["nature"] not in EDGE_NATURE:
@@ -184,9 +195,12 @@ def enforce_edges(items):
                 items.insert(0, items.pop(i))
                 break
     if items[-1]["nature"] not in EDGE_NATURE:
+        non_edge = [x["minutes"] for x in items if x["nature"] not in EDGE_NATURE]
+        latest_non_edge = max(non_edge) if non_edge else -1
         for i in range(len(items) - 1, -1, -1):
             if items[i]["nature"] in EDGE_NATURE:
-                items.append(items.pop(i))
+                if items[i]["minutes"] >= latest_non_edge:
+                    items.append(items.pop(i))
                 break
     return items
 
@@ -202,8 +216,8 @@ def build_days(items):
             "label": label,
             "date": d_items[0]["date"],
             "items": d_items,
-            "completed": sum(1 for i in d_items if i["status"] == "Completed"),
-            "total": len(d_items),
+            "completed": sum(1 for i in d_items if i["status"] == "Completed" and not i.get("spare")),
+            "total": sum(1 for i in d_items if not i.get("spare")),
         })
     return days, labels
 
@@ -334,7 +348,8 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
     result.update({
         "tripId": default_trip["id"],
         "trip": default_trip["trip"],
-        "nextId": next((i["id"] for i in default_trip["items"] if i["status"] != "Completed"), None),
+        "nextId": next((i["id"] for i in default_trip["items"]
+                        if i["status"] != "Completed" and not i.get("spare")), None),
         "itemsCount": default_trip["itemsCount"],
         "completedCount": default_trip["completedCount"],
         "days": default_trip["days"],
