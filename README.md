@@ -78,46 +78,49 @@
   更新 ECharts option
 ```
 
-### 實付推送流程（GitHub Actions Bridge，v1.03 → v1.05 自動 sync + 全航班可改）
+### 寫入推送流程（GitHub Actions Bridge，v1.35 直連 GitHub REST）
 
-前端唔直接呼叫飛書 API（瀏覽器 CORS 唔支援 open.feishu.cn），改為經 GitHub 中轉：
+前端唔直接呼叫飛書 API（瀏覽器 CORS 唔支援 open.feishu.cn），亦唔經 Cloudflare Worker（`*.workers.dev` 內地被 DNS 污染／SNI 重置，瀏覽器會 `failed to fetch`）。改為**瀏覽器直連 GitHub REST** 提交 pending 檔，由 GitHub Actions runner 寫飛書：
 
 ```
-用戶喺航班卡按「✏️ 改實付 / 補實付」（所有航班可改：有值改實付、冇值補實付）
+用戶喺航班卡改實付 / Final Status，或喺設計行程改狀態 / 欄位 / 增刪活動
         │
         ▼
-  edits 存 localStorage（cathayPaidEdits，待推送 tag）
+  修改先入本地 localStorage 待送佇列（實付 / Final Status / 行程狀態 / 欄位 / 增刪）
+  行程類改動：30 秒防抖（ITIN_DEBOUNCE_MS=30000），30 秒內再有改動就重新計時，
+             集合幾次改動一次性提交，減少 Actions runner 負荷
         │
         ▼
-  按「📤 推送實付」
+  提交（航班按「📤 推送」／行程防抖到期自動 flushTripWrites）
         │
-        ├─ 1. 讀取 localStorage 嘅 GitHub Token（XOR+Base64 加密，key='cathay-2026-his-tools'）
-        ├─ 2. 每次提交前動態 GET pending-paid.json 攞最新 sha
-        ├─ 3. PUT data/pending-paid.json（{records:{record_id:金額}, updatedAt}）
-        │      └─ 撞 409（Actions 清空緊檔案）→ 自動重試最多 4 次
+        ├─ 1. 讀取 localStorage 嘅 GitHub PAT（XOR+Base64 加密，key='cathay-2026-his-tools'）；
+        │      PAT 唔寫死 HTML，只存自己瀏覽器；無 token 先彈 🔑 Token 彈窗，唔循環重試
+        ├─ 2. GET data/pending-bridge.json 攞最新 sha（撞 409 重新取 sha 重試一次）
+        ├─ 3. PUT data/pending-bridge.json
+        │      （client / updatedAt / paid / statuses / planStatus / planFields / planEdit
+        │        / planCreates / planDeletes；refreshOnly 為只重生快照）
         ▼
-  GitHub Actions（.github/workflows/push-paid.yml，監控 data/pending-paid.json）
+  GitHub Actions（.github/workflows/push-bridge.yml，監控 data/pending-bridge.json）
         │
         ├─ 1. 讀 repo secrets：FEISHU_APP_ID / FEISHU_APP_SECRET
         ├─ 2. POST /open-apis/auth/v3/tenant_access_token/internal 換 tenant token
-        ├─ 3. GET /open-apis/bitable/v1/apps/{base}/tables/{table}/records/{rid} 診斷
-        ├─ 4. PUT 同一 URL，body={"fields":{"Y HK$": 金額}}
-        ├─ 5. 【v1.04】自動重生 cathay.json：tenant token 讀飛書 2 張表全部 record
-        │        → 重算 stats / rollingProb / staffTrend / upcoming
-        │        → version +0.01 → 上傳（HTML refresh 即時見最新實付，唔使再跑 J00）
-        ├─ 6. 寫 data/push-status.json（updatedAt / ok / fail / errors）
-        └─ 7. 清空 data/pending-paid.json（防循環觸發）
+        ├─ 3. 逐類寫入飛書對應表（實付→Tickets、Final Status→Tickets、行程狀態／欄位／增刪→Plan）
+        ├─ 4. 抓五表寫 data/feishu_raw.json，重生 cathay.json / itinerary.json 並上傳
+        ├─ 5. 寫 data/push-status.json（updatedAt / ok / fail / errors）
+        └─ 6. 清空 data/pending-bridge.json（防循環觸發；commit message 不可含 [skip ci]）
         │
         ▼
-  前端 polling data/push-status.json（每 5 秒，最多 2 分鐘）
+  前端 polling data/push-status.json（每 5 秒，最多 4 分鐘）
         │
-        ├─ updatedAt ≥ 提交時間 → 顯示成功/失敗
-        └─ 成功 → 清空本地 edits + 重新 fetch cathay.json（Actions 已重生新數據）→ render 最新畫面
+        ├─ updatedAt 毫秒 ≥ 提交時間 → 顯示成功/失敗（等待期間常駐狀態提示，成功後先自隱藏）
+        └─ 成功 → 清空本地待送佇列 + 重新 fetch itinerary.json（Actions 已重生新數據）→ render 最新畫面
 ```
 
-**權限要求（飛書）**：App 需開 `base:record:read` + `base:record:write` 並發布版本；App 必須加入目標 Base 做協作者（可編輯）。
+**權限要求（飛書）**：App 需開 `base:record:read` + `base:record:write` 並發布版本；App 必須加入目標 Base 做協作者（可編輯）。GitHub PAT 需 `repo`（+ `workflow`）權限。
 
-**自動 sync 機制（v1.04）**：每次推送實付後，Actions 用 tenant token 直接讀飛書 Cathay Tickets + Passengers 兩張表，重新生成 cathay.json（version 自動 +0.01）並上傳。以後修改多維表格後**唔需要人手重跑 gen_cathay_json.py** —— 任何一次實付推送都會順手 sync 埋最新數據。
+**自動 sync 機制**：每次推送後，Actions 用 tenant token 直接讀飛書五張表，重新生成 cathay.json / itinerary.json 並上傳；以後修改多維表格後**唔需要人手重跑 gen_cathay_json.py**。
+
+**已知限制**：行程圖 multipart 上傳（`/api/plan-image`）同讀圖代理（`/api/media`）仍走 Cloudflare Worker，內地瀏覽器受限；bridge 通道只覆蓋資料寫入。
 
 **v1.05 更新**：
 1. **所有航班可改實付**：唔止 NULL，已填實付嘅航班都有「✏️ 改實付」按鈕（prompt 預填現值，方便修改）
@@ -175,6 +178,13 @@
 3. **Worker 擴充**：`/api/paid` 新增 `statuses` map，校驗 allowed 值後寫入 Tickets 表「Final Status」欄（空值＝清空），成功後照舊觸發 regen
 4. **篩選跟隨未推送狀態**：即將起飛／Accepted／Rejected／No Show 篩選按未推送的有效狀態計算，推送成功後即時寫入內存 DATA
 
+**v1.35 更新（2026-12-23）**：
+1. **寫入通道改 GitHub Actions Bridge（方案 A）**：前端由被內地封鎖的 `*.workers.dev` Worker 轉發，改為瀏覽器直連 `api.github.com` 提交 `data/pending-bridge.json`；Actions runner（`push-bridge.yml` / `push_bridge.py`）逐類寫飛書、重生 JSON、回寫 `push-status.json`
+2. **30 秒防抖批量推送**：行程類改動先入本地佇列，30 秒無新改動先一次性提交；集合幾次改動減少 runner 負荷，不再需要「同步推送」按鈕
+3. **Token 只存瀏覽器**：PAT 經 XOR+Base64 加密存 localStorage（`cathayGhTokenEnc`），唔寫死 HTML；無 token 先彈窗一次提示、不循環重試
+4. **等待期常駐狀態提示**：提交後到 Actions 回寫前，狀態訊息常駐不隱藏，成功／失敗後先覆寫並自動隱藏
+5. **已實測**：planStatus（行程狀態）真實記錄端到端往返通過（Base 空 → 進行中 → 還原空，快照重生還原 Pending）；其餘寫入類型（實付、Final Status、欄位、增刪活動）待首個真實批次監控
+
 
 ---
 
@@ -204,9 +214,7 @@
 
 | 版本 | 日期 | 更新內容 |
 |------|------|----------|
-| v1.33 | 2026-12-22 | 待推送期間卡片唔收起並掛「⏳ 待推送」徽章；推送開始/成功 toast 分層提示；表格寫入成功先彈「已成功寫入多維表格」再收起已完成/跳過；JSON 重生失敗只警示、唔當整批失敗；推送期間新改動排下一輪；`itinFlushing` 防重複並發；首頁版本升 v1.33 |
-| v1.32 | 2026-12-22 | 移除設計行程「📡 同步最新」按鈕，改 30 秒防抖（debounce）批次推送：改動先入本地待送佇列樂觀更新畫面，30 秒無新改動先一次性寫回飛書，再統一 plan-sync 刷新快照＋重生 JSON，降低 Worker/Actions 負荷 |
-| v1.31 | 2026-12-22 | Worker 補 `/api/media` 路由（飛書附件串流下載），修復 token 型截圖全數 404 爛圖；FOC CX994 補回三張初買/隊列截圖；補齊 plan-fields/image/sync/delete/create 五端點；行程狀態放寬五態＋statusMap 中文對應 |
+| v1.35 | 2026-12-23 | 寫入通道改 GitHub Actions Bridge（瀏覽器直連 api.github.com commit pending-bridge.json，Actions 寫飛書＋重生 JSON）；30 秒防抖批量推送、移除同步推送按鈕；PAT 加密存 localStorage；等待期常駐狀態提示；planStatus 端到端實測通過 |
 | v1.30 | 2026-12-22 | 航班卡 Final Status 改下拉選單（即將起飛/Accepted/Rejected/No Show），同實付模式先存 localStorage 待推送、合併同一推送按鈕；Worker /api/paid 加 statuses 寫入 Final Status；篩選跟隨未推送狀態；首頁版本升 v1.30 |
 | v1.29 | 2026-12-20 | 備用行程改排當天最後（23:59）並顯示「備用」而非 09:00；下一個行程與日進度剔除備用；小紅書只渲染真連結；首頁版本升 v1.29 |
 | v1.28 | 2026-12-20 | Timeline 反映全部專欄：新增「文字詳細」可展開區塊、五態狀態徽章（含備用／跳過）、建議停留時長改 chip；builder 加 detail 欄；首頁版本升 v1.28 |
@@ -243,4 +251,3 @@
 ## License
 
 MIT License
-
