@@ -1,0 +1,54 @@
+name: Push Bridge to Feishu
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/pending-bridge.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Install deps
+        run: pip install requests
+      - name: Apply bridge writes + refresh snapshot
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: hkharrycheng/cathay-tools
+          BASE_TOKEN: C2x4byTkEaN3Ths9FXwcagDSn5e
+          TICKETS_TABLE: tbl97F6lmemjat8V
+          PASSENGERS_TABLE: tbleF9mFy3Kfyo77
+          TRIPS_TABLE: tblW8jSdaVe6uF31
+          PLAN_TABLE: tblCISrHCFswpWjv
+          REQ_TABLE: tblsRYPi1RrCfokq
+        run: python .github/scripts/push_bridge.py
+      - name: Regenerate cathay.json + itinerary.json
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: hkharrycheng/cathay-tools
+          BASE_TOKEN: C2x4byTkEaN3Ths9FXwcagDSn5e
+          TICKETS_TABLE: tbl97F6lmemjat8V
+          PASSENGERS_TABLE: tbleF9mFy3Kfyo77
+          TRIPS_TABLE: tblW8jSdaVe6uF31
+          PLAN_TABLE: tblCISrHCFswpWjv
+          REQ_TABLE: tblsRYPi1RrCfokq
+        run: python .github/scripts/regen_json.py
+      - name: Commit updated JSON + snapshot + status
+        run: |
+          git config user.name "cathay-bot"
+          git config user.email "cathay-bot@users.noreply.github.com"
+          git add cathay.json itinerary.json data/feishu_raw.json data/push-status.json data/pending-bridge.json
+          git diff --staged --quiet || git commit -m "auto: bridge writes + regenerate JSON [skip ci]"
+          git push
