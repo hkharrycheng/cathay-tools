@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:32:57.863173+00:00",
+  "generatedAt": "2026-12-23T00:35:00.422600+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -4147,7 +4147,7 @@
           "景點": null,
           "活動": "G925 廈門 → 香港西九龍",
           "活動性質": "高鐵",
-          "狀態": null,
+          "狀態": "等待中",
           "航班": [
             {
               "record_ids": null,
