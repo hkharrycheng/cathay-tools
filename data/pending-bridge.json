@@ -1,9 +1,13 @@
 {
   "client": "browser",
-  "updatedAt": "2026-12-23T04:23:05.648570+00:00",
+  "updatedAt": "2026-12-23T06:16:23.235Z",
   "paid": {},
   "statuses": {},
-  "planStatus": {},
+  "planStatus": {
+    "reczz28nfJTIw6gz": "Completed",
+    "reczz28ngqsWpdqW": "Completed",
+    "reczz28lrsv5TF3w": "Completed"
+  },
   "planFields": {},
   "planEdit": {},
   "planCreates": [],
