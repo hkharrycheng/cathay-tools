@@ -1,33 +1,11 @@
 {
   "client": "browser",
-  "updatedAt": "2026-12-23T01:16:54.144Z",
+  "updatedAt": "2026-12-23T01:17:27.304732+00:00",
   "paid": {},
   "statuses": {},
   "planStatus": {},
-  "planFields": {
-    "reczz28lrsv5REf1": {
-      "activity": "平潭福记弄堂海鲜捞面（候選午餐）",
-      "plan": "",
-      "note": "",
-      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2"
-    },
-    "reczz28lSyTWilPT": {
-      "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
-      "plan": "步行民宿附近海鮮餐廳",
-      "note": "",
-      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C"
-    }
-  },
-  "planEdit": {
-    "reczz28lrsv5REf1": {
-      "day": "第2天",
-      "time": "備用"
-    },
-    "reczz28lSyTWilPT": {
-      "day": "第2天",
-      "time": "備用"
-    }
-  },
+  "planFields": {},
+  "planEdit": {},
   "planCreates": [],
   "planDeletes": []
 }
