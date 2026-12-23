@@ -462,6 +462,8 @@ body {
 .tl-btn:active{transform:scale(.97)}
 .tl-btn.done{color:var(--green);border-color:rgba(61,214,140,.45)}
 .tl-btn.map{color:var(--accent);border-color:rgba(79,140,255,.45)}
+.tl-btn.amap{color:#37c8b8;border-color:rgba(55,200,184,.4)}
+.tl-btn.copy{color:#ffd489;border-color:rgba(255,212,137,.35)}
 .tl-draft{font-size:10px;padding:2px 7px;border-radius:6px;background:rgba(255,197,61,.15);color:var(--yellow);font-weight:600}
 .tl-draft.ok{background:rgba(61,214,140,.15);color:var(--green)}
 .tl-edit{background:var(--card2);border:1px dashed var(--border);border-radius:10px;padding:10px;margin-top:9px;display:flex;flex-direction:column;gap:8px}
@@ -509,7 +511,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.35</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.36</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -2164,6 +2166,8 @@ function tlItemHtml(it) {
       (thumbs ? '<div class="tl-thumb">' + thumbs + '</div>' : '') +
       '<div class="tl-btns">' +
         (it.place ? '<button class="tl-btn map" onclick="focusPlace(\'' + esc(it.id) + '\')">🗺 地圖</button>' : '') +
+        '<button class="tl-btn amap" onclick="openAmap(\'' + esc(it.id) + '\')">🧭 高德</button>' +
+        '<button class="tl-btn copy" onclick="copyTripAddress(\'' + esc(it.id) + '\')">📋 複製地址</button>' +
         '<select class="status-select tl-status-sel" onchange="setTripStatus(\'' + esc(it.id) + '\', this.value)" title="狀態">' +
           TRIP_STATUS_OPTIONS.map(o => '<option value="' + o.code + '"' + (it.status === o.code ? ' selected' : '') + '>' + o.label + '</option>').join('') +
         '</select>' +
@@ -2459,6 +2463,45 @@ function renderTripMap() {
     L.polyline(pts, { color: '#4f8cff', weight: 1.4, dashArray: '5 7', opacity: .6 }).addTo(tripLayerGroup);
   }
   if (allPts.length) { tripMap.invalidateSize(); tripMap.fitBounds(L.latLngBounds(allPts), { padding: [30, 30], maxZoom: 14 }); }
+}
+function amapUrl(it) {
+  const p = it.place || {};
+  const name = p.address || p.name || it.activity || '';
+  const enc = encodeURIComponent;
+  if (p.lat != null && p.lng != null) {
+    return 'https://uri.amap.com/marker?position=' + p.lng + ',' + p.lat +
+      '&name=' + enc(name) + '&coordinate=gaode&src=j09&callnative=1';
+  }
+  return 'https://uri.amap.com/search?keyword=' + enc(name) +
+    '&view=map&src=j09&callnative=1';
+}
+function openAmap(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it) return;
+  window.open(amapUrl(it), '_blank', 'noopener');
+}
+function copyTripAddress(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it) return;
+  const p = it.place || {};
+  const addr = p.address || p.name || '';
+  const time = timeOf(it);
+  const line = (it.day ? it.day + ' ' : '') + (time && time !== '備用' ? time + ' ' : '') + it.activity + (addr ? ' — ' + addr : '');
+  const label = addr || it.activity;
+  const done = () => toast('✅ 已複製：' + label, 3000);
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = line;
+    ta.style.cssText = 'position:fixed;left:-9999px;opacity:0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); }
+    catch (e) { toast('❌ 複製失敗，請手動複製', 3000); }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(line).then(done).catch(fallback);
+  } else fallback();
 }
 function focusPlace(id) {
   const it = ITEMS.find(x => x.id === id);
