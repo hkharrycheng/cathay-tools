@@ -219,16 +219,17 @@ def main():
         d_items = [i for i in items if i["day"] == label]
         if not d_items:
             continue
+        elig = [i for i in d_items if not i.get("spare")]
         days.append({
             "label": label,
             "date": d_items[0]["date"],
             "items": d_items,
-            "completed": sum(1 for i in d_items if i["status"] == "Completed"),
-            "total": len(d_items),
+            "completed": sum(1 for i in elig if i["status"] in ("Completed", "Skipped")),
+            "total": len(elig),
         })
 
-    # 第一個未完成項目 = 「下一個行程」
-    next_id = next((i["id"] for i in items if i["status"] != "Completed"), None)
+    # 第一個未完成項目 = 「下一個行程」（備用排除；跳過視同完成）
+    next_id = next((i["id"] for i in items if not i.get("spare") and i["status"] not in ("Completed", "Skipped")), None)
 
     result = {
         "version": "1.00",
@@ -237,7 +238,7 @@ def main():
         "trip": trip,
         "nextId": next_id,
         "itemsCount": len(items),
-        "completedCount": sum(1 for i in items if i["status"] == "Completed"),
+        "completedCount": sum(1 for i in items if not i.get("spare") and i["status"] in ("Completed", "Skipped")),
         "days": days,
         "items": items,
     }
