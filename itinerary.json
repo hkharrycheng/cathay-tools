@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 08:41",
+  "lastUpdate": "2026-12-23 09:00",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16733,8 +16733,8 @@
                 }
               ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWgGcD",
@@ -16758,8 +16758,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28ngqsWraJI",
@@ -16783,8 +16783,8 @@
               "xhs": "",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfJTIwGJS",
@@ -17373,7 +17373,7 @@
               "statusRaw": "等待中"
             }
           ],
-          "completed": 0,
+          "completed": 1,
           "total": 14
         },
         {
@@ -18958,8 +18958,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgGcD",
@@ -18983,8 +18983,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28ngqsWraJI",
@@ -19008,8 +19008,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIwGJS",
@@ -20673,7 +20673,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 9,
+      "completedCount": 10,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -20757,9 +20757,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28nhNDfTfIG",
+  "nextId": "reczz28nfJTIwGJS",
   "itemsCount": 82,
-  "completedCount": 9,
+  "completedCount": 10,
   "days": [
     {
       "label": "第1天",
@@ -21247,8 +21247,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgGcD",
@@ -21272,8 +21272,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28ngqsWraJI",
@@ -21297,8 +21297,8 @@
           "xhs": "",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIwGJS",
@@ -21887,7 +21887,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "completed": 0,
+      "completed": 1,
       "total": 14
     },
     {
@@ -23472,8 +23472,8 @@
         }
       ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWgGcD",
@@ -23497,8 +23497,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28ngqsWraJI",
@@ -23522,8 +23522,8 @@
       "xhs": "",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfJTIwGJS",
