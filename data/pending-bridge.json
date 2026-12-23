@@ -1,11 +1,18 @@
 {
-  "client": "browser",
-  "updatedAt": "2026-12-23T02:21:32.539498+00:00",
+  "client": "agent",
+  "updatedAt": "2026-12-23T10:25:29.027745+08:00",
   "paid": {},
   "statuses": {},
   "planStatus": {},
   "planFields": {},
-  "planEdit": {},
+  "planEdit": {
+    "reczz28lrsv5REf1": {
+      "day": "第2天"
+    },
+    "reczz28lSyTWilPT": {
+      "day": "第2天"
+    }
+  },
   "planCreates": [],
   "planDeletes": []
 }
