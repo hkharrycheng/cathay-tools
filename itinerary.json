@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 14:18",
+  "lastUpdate": "2026-12-23 20:39",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -17346,8 +17346,8 @@
                 "lng": 119.799061,
                 "address": "海坛街道，福建福州平潭"
               },
-              "status": "Spare",
-              "statusRaw": "備用"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrsv5REf1",
@@ -17382,8 +17382,8 @@
                 "lng": 119.77837,
                 "address": "海坛街道，福建福州平潭"
               },
-              "status": "Spare",
-              "statusRaw": "備用"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nhNDfTfIG",
@@ -17658,8 +17658,8 @@
                 "lng": 119.8096,
                 "address": "海坛街道，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28n2HwMR1Zu",
@@ -17688,8 +17688,8 @@
                 "lng": 119.809106,
                 "address": "海坛街道，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWhGAe",
@@ -17713,8 +17713,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8E%BF%E5%9F%8E%E7%BE%8E%E9%A3%9F",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28nfJTIxJDo",
@@ -17743,8 +17743,8 @@
                 "lng": 119.789979,
                 "address": "西航海坛金座，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrsv5U15w",
@@ -17773,8 +17773,8 @@
                 "lng": 119.789979,
                 "address": "西航海坛金座，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfYDg6DrC",
@@ -17803,8 +17803,8 @@
                 "lng": 119.795582,
                 "address": "中楼乡，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWiVf8",
@@ -17833,8 +17833,8 @@
                 "lng": 119.859344,
                 "address": "猴研岛，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lSyTWj78k",
@@ -17874,8 +17874,8 @@
                 "lng": 119.80957,
                 "address": "海坛街道，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWh9kk",
@@ -17904,8 +17904,8 @@
                 "lng": 119.870136,
                 "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lSyTWjE3o",
@@ -17934,8 +17934,8 @@
                 "lng": 119.828741,
                 "address": "君山镇，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrOKYszXF",
@@ -17964,8 +17964,8 @@
                 "lng": 119.759915,
                 "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrOKYvR4q",
@@ -17994,8 +17994,8 @@
                 "lng": 119.763854,
                 "address": "平潭岛海滩，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrOKYt3Ec",
@@ -18024,8 +18024,8 @@
                 "lng": 119.770869,
                 "address": "平潭国际旅游岛·将军山，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrsv5SO9y",
@@ -18054,8 +18054,8 @@
                 "lng": 119.80366,
                 "address": "古谷快捷酒店，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lrsv5RBwB",
@@ -18084,8 +18084,8 @@
                 "lng": 119.83584,
                 "address": "君山镇，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28n2HwMQzYl",
@@ -18114,8 +18114,8 @@
                 "lng": 119.783509,
                 "address": "岚城乡，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfJTIuyAM",
@@ -18144,8 +18144,8 @@
                 "lng": 119.8701,
                 "address": "平潭国际旅游岛·仙人井，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nfJTIuSya",
@@ -18174,11 +18174,11 @@
                 "lng": 119.8287,
                 "address": "君山镇，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             }
           ],
-          "completed": 6,
+          "completed": 10,
           "total": 14
         },
         {
@@ -19816,8 +19816,8 @@
             "lng": 119.799061,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Spare",
-          "statusRaw": "備用"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5REf1",
@@ -19852,8 +19852,8 @@
             "lng": 119.77837,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Spare",
-          "statusRaw": "備用"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhNDfTfIG",
@@ -20128,8 +20128,8 @@
             "lng": 119.8096,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28n2HwMR1Zu",
@@ -20158,8 +20158,8 @@
             "lng": 119.809106,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhGAe",
@@ -20183,8 +20183,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8E%BF%E5%9F%8E%E7%BE%8E%E9%A3%9F",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIxJDo",
@@ -20213,8 +20213,8 @@
             "lng": 119.789979,
             "address": "西航海坛金座，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5U15w",
@@ -20243,8 +20243,8 @@
             "lng": 119.789979,
             "address": "西航海坛金座，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfYDg6DrC",
@@ -20273,8 +20273,8 @@
             "lng": 119.795582,
             "address": "中楼乡，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWiVf8",
@@ -20303,8 +20303,8 @@
             "lng": 119.859344,
             "address": "猴研岛，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWj78k",
@@ -20344,8 +20344,8 @@
             "lng": 119.80957,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWh9kk",
@@ -20374,8 +20374,8 @@
             "lng": 119.870136,
             "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWjE3o",
@@ -20404,8 +20404,8 @@
             "lng": 119.828741,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrOKYszXF",
@@ -20434,8 +20434,8 @@
             "lng": 119.759915,
             "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrOKYvR4q",
@@ -20464,8 +20464,8 @@
             "lng": 119.763854,
             "address": "平潭岛海滩，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrOKYt3Ec",
@@ -20494,8 +20494,8 @@
             "lng": 119.770869,
             "address": "平潭国际旅游岛·将军山，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5SO9y",
@@ -20524,8 +20524,8 @@
             "lng": 119.80366,
             "address": "古谷快捷酒店，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5RBwB",
@@ -20554,8 +20554,8 @@
             "lng": 119.83584,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28n2HwMQzYl",
@@ -20584,8 +20584,8 @@
             "lng": 119.783509,
             "address": "岚城乡，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIuyAM",
@@ -20614,8 +20614,8 @@
             "lng": 119.8701,
             "address": "平潭国际旅游岛·仙人井，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIuSya",
@@ -20644,8 +20644,8 @@
             "lng": 119.8287,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWiJ1q",
@@ -21773,7 +21773,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 15,
+      "completedCount": 20,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -21857,9 +21857,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28nfJTIwWmP",
+  "nextId": "reczz28lSyTWiJ1q",
   "itemsCount": 82,
-  "completedCount": 15,
+  "completedCount": 20,
   "days": [
     {
       "label": "第1天",
@@ -22350,8 +22350,8 @@
             "lng": 119.799061,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Spare",
-          "statusRaw": "備用"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5REf1",
@@ -22386,8 +22386,8 @@
             "lng": 119.77837,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Spare",
-          "statusRaw": "備用"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhNDfTfIG",
@@ -22662,8 +22662,8 @@
             "lng": 119.8096,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28n2HwMR1Zu",
@@ -22692,8 +22692,8 @@
             "lng": 119.809106,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhGAe",
@@ -22717,8 +22717,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8E%BF%E5%9F%8E%E7%BE%8E%E9%A3%9F",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIxJDo",
@@ -22747,8 +22747,8 @@
             "lng": 119.789979,
             "address": "西航海坛金座，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5U15w",
@@ -22777,8 +22777,8 @@
             "lng": 119.789979,
             "address": "西航海坛金座，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfYDg6DrC",
@@ -22807,8 +22807,8 @@
             "lng": 119.795582,
             "address": "中楼乡，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWiVf8",
@@ -22837,8 +22837,8 @@
             "lng": 119.859344,
             "address": "猴研岛，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWj78k",
@@ -22878,8 +22878,8 @@
             "lng": 119.80957,
             "address": "海坛街道，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWh9kk",
@@ -22908,8 +22908,8 @@
             "lng": 119.870136,
             "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWjE3o",
@@ -22938,8 +22938,8 @@
             "lng": 119.828741,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrOKYszXF",
@@ -22968,8 +22968,8 @@
             "lng": 119.759915,
             "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrOKYvR4q",
@@ -22998,8 +22998,8 @@
             "lng": 119.763854,
             "address": "平潭岛海滩，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrOKYt3Ec",
@@ -23028,8 +23028,8 @@
             "lng": 119.770869,
             "address": "平潭国际旅游岛·将军山，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5SO9y",
@@ -23058,8 +23058,8 @@
             "lng": 119.80366,
             "address": "古谷快捷酒店，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lrsv5RBwB",
@@ -23088,8 +23088,8 @@
             "lng": 119.83584,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28n2HwMQzYl",
@@ -23118,8 +23118,8 @@
             "lng": 119.783509,
             "address": "岚城乡，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIuyAM",
@@ -23148,8 +23148,8 @@
             "lng": 119.8701,
             "address": "平潭国际旅游岛·仙人井，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nfJTIuSya",
@@ -23178,11 +23178,11 @@
             "lng": 119.8287,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         }
       ],
-      "completed": 6,
+      "completed": 10,
       "total": 14
     },
     {
@@ -24820,8 +24820,8 @@
         "lng": 119.799061,
         "address": "海坛街道，福建福州平潭"
       },
-      "status": "Spare",
-      "statusRaw": "備用"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrsv5REf1",
@@ -24856,8 +24856,8 @@
         "lng": 119.77837,
         "address": "海坛街道，福建福州平潭"
       },
-      "status": "Spare",
-      "statusRaw": "備用"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nhNDfTfIG",
@@ -25132,8 +25132,8 @@
         "lng": 119.8096,
         "address": "海坛街道，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28n2HwMR1Zu",
@@ -25162,8 +25162,8 @@
         "lng": 119.809106,
         "address": "海坛街道，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWhGAe",
@@ -25187,8 +25187,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8E%BF%E5%9F%8E%E7%BE%8E%E9%A3%9F",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28nfJTIxJDo",
@@ -25217,8 +25217,8 @@
         "lng": 119.789979,
         "address": "西航海坛金座，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrsv5U15w",
@@ -25247,8 +25247,8 @@
         "lng": 119.789979,
         "address": "西航海坛金座，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfYDg6DrC",
@@ -25277,8 +25277,8 @@
         "lng": 119.795582,
         "address": "中楼乡，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWiVf8",
@@ -25307,8 +25307,8 @@
         "lng": 119.859344,
         "address": "猴研岛，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lSyTWj78k",
@@ -25348,8 +25348,8 @@
         "lng": 119.80957,
         "address": "海坛街道，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWh9kk",
@@ -25378,8 +25378,8 @@
         "lng": 119.870136,
         "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lSyTWjE3o",
@@ -25408,8 +25408,8 @@
         "lng": 119.828741,
         "address": "君山镇，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrOKYszXF",
@@ -25438,8 +25438,8 @@
         "lng": 119.759915,
         "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrOKYvR4q",
@@ -25468,8 +25468,8 @@
         "lng": 119.763854,
         "address": "平潭岛海滩，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrOKYt3Ec",
@@ -25498,8 +25498,8 @@
         "lng": 119.770869,
         "address": "平潭国际旅游岛·将军山，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrsv5SO9y",
@@ -25528,8 +25528,8 @@
         "lng": 119.80366,
         "address": "古谷快捷酒店，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lrsv5RBwB",
@@ -25558,8 +25558,8 @@
         "lng": 119.83584,
         "address": "君山镇，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28n2HwMQzYl",
@@ -25588,8 +25588,8 @@
         "lng": 119.783509,
         "address": "岚城乡，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfJTIuyAM",
@@ -25618,8 +25618,8 @@
         "lng": 119.8701,
         "address": "平潭国际旅游岛·仙人井，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nfJTIuSya",
@@ -25648,8 +25648,8 @@
         "lng": 119.8287,
         "address": "君山镇，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lSyTWiJ1q",
