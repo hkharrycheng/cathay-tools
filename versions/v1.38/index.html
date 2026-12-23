@@ -1,0 +1,2658 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>國泰機票及旅遊助手</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+/* ===== 截圖 lightbox（fullscreen zoom/pan） ===== */
+let lbScale = 1, lbTx = 0, lbTy = 0, lbImg = null, lbWrap = null;
+function openLightbox(src) {
+  lbImg = document.getElementById('lightboxImg');
+  lbWrap = document.getElementById('lightboxWrap');
+  document.getElementById('lightbox').classList.add('open');
+  lbImg.src = src;
+  lbScale = 1; lbTx = 0; lbTy = 0;
+  applyLbTransform();
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox(e, force) {
+  if (!force && e && e.target.tagName === 'IMG') return;
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function applyLbTransform() {
+  if (lbImg) lbImg.style.transform = `translate(${lbTx}px, ${lbTy}px) scale(${lbScale})`;
+}
+document.addEventListener('DOMContentLoaded', () => {
+  lbWrap = document.getElementById('lightboxWrap');
+  lbImg = document.getElementById('lightboxImg');
+  const lb = document.getElementById('lightbox');
+  lb.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    const delta = e.deltaY < 0 ? 1.15 : 0.87;
+    lbScale = Math.min(6, Math.max(0.5, lbScale * delta));
+    applyLbTransform();
+  }, { passive: false });
+  let dragging = false, sx = 0, sy = 0, ox = 0, oy = 0;
+  lb.addEventListener('mousedown', (e) => {
+    if (e.target.tagName === 'BUTTON') return;
+    dragging = true; sx = e.clientX; sy = e.clientY; ox = lbTx; oy = lbTy;
+    lbWrap.classList.add('dragging');
+  });
+  window.addEventListener('mousemove', (e) => {
+    if (!dragging) return;
+    lbTx = ox + (e.clientX - sx); lbTy = oy + (e.clientY - sy);
+    applyLbTransform();
+  });
+  window.addEventListener('mouseup', () => { dragging = false; if (lbWrap) lbWrap.classList.remove('dragging'); });
+  let tStart = null;
+  lb.addEventListener('touchstart', (e) => {
+    if (e.touches.length === 1) { tStart = { x: e.touches[0].clientX, y: e.touches[0].clientY, ox: lbTx, oy: lbTy }; }
+  }, { passive: true });
+  lb.addEventListener('touchmove', (e) => {
+    if (tStart && e.touches.length === 1) {
+      e.preventDefault();
+      lbTx = tStart.ox + (e.touches[0].clientX - tStart.x);
+      lbTy = tStart.oy + (e.touches[0].clientY - tStart.y);
+      applyLbTransform();
+    }
+  }, { passive: false });
+  lb.addEventListener('touchend', () => { tStart = null; });
+  lb.addEventListener('dblclick', (e) => {
+    if (e.target.tagName === 'IMG') {
+      if (lbScale > 1.1) { lbScale = 1; lbTx = 0; lbTy = 0; }
+      else { lbScale = 2.5; }
+      applyLbTransform();
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+});
+</script>
+<style>
+:root {
+  --bg: #0f1420;
+  --card: #1a2233;
+  --card2: #212c42;
+  --border: #2e3a55;
+  --text: #e8ecf4;
+  --sub: #8fa0b8;
+  --accent: #4f8cff;
+  --green: #3dd68c;
+  --red: #ff5d6c;
+  --yellow: #ffc53d;
+  --gold: #ffd700;
+  --tabbar-h: 56px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  padding-bottom: var(--tabbar-h);
+}
+.container { max-width: 1400px; margin: 0 auto; padding: 14px 14px 20px; }
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; padding-top: 8px; }
+.header h1 {
+  font-size: 22px;
+  background: linear-gradient(135deg, #7eb0ff, #4f8cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex; align-items: center; gap: 10px;
+}
+.header .logo { width: 36px; height: 36px; flex-shrink: 0; border-radius: 8px; }
+.header .meta { color: var(--sub); font-size: 12px; text-align: right; }
+.header .meta .version { color: var(--accent); font-weight: bold; }
+.tab-bar {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  height: var(--tabbar-h);
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  display: flex;
+  z-index: 100;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.tab-btn {
+  flex: 1;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  background: transparent; border: none; color: var(--sub); font-size: 11px; cursor: pointer;
+  transition: color 0.2s;
+}
+.tab-btn .tab-icon { font-size: 20px; line-height: 1; }
+.tab-btn.active { color: var(--accent); }
+.tab-btn.active .tab-icon { transform: scale(1.15); }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 14px; }
+.stat-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+  padding: 14px 12px; text-align: center; position: relative; overflow: hidden;
+}
+.stat-card .label { color: var(--sub); font-size: 12px; margin-bottom: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat-card .value { font-size: 24px; font-weight: 700; }
+.stat-card .sub-label { color: var(--sub); font-size: 10px; margin-top: 3px; }
+.stat-card.green .value { color: var(--green); }
+.stat-card.red .value { color: var(--red); }
+.stat-card.blue .value { color: var(--accent); }
+.stat-card.gold .value { color: var(--gold); }
+.stat-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); }
+.stat-card.green::before { background: var(--green); }
+.stat-card.red::before { background: var(--red); }
+.stat-card.gold::before { background: var(--gold); }
+@media (min-width: 800px) {
+  .stats-grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  .charts-grid { grid-template-columns: 1fr 1fr; }
+}
+.charts-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 14px; }
+.chart-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; min-width: 0; overflow: hidden; }
+.chart-card h3 { font-size: 14px; color: var(--sub); margin-bottom: 8px; }
+.chart-box { width: 100%; height: 240px; min-height: 240px; overflow: hidden; }
+.section-title { font-size: 16px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.section-title::before { content: ''; width: 4px; height: 16px; background: var(--accent); border-radius: 2px; }
+.upcoming-section { margin-bottom: 14px; }
+.filter-bar { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; align-items: center; }
+.filter-btn {
+  background: var(--card); color: var(--text); border: 1px solid var(--border);
+  border-radius: 16px; padding: 5px 12px; font-size: 12px; cursor: pointer; transition: all 0.2s;
+}
+.filter-btn:hover { border-color: var(--accent); }
+.filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.search-box {
+  background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+  padding: 7px 14px; color: var(--text); font-size: 13px; outline: none; width: 100%;
+}
+.search-box:focus { border-color: var(--accent); }
+.sort-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.sort-row .fl-label { padding-top: 0; }
+.combo {
+  background: var(--card); color: var(--text); border: 1px solid var(--border);
+  border-radius: 10px; padding: 6px 8px; font-size: 12px; outline: none;
+  flex: 1; min-width: 110px; max-width: 240px;
+}
+.combo:focus { border-color: var(--accent); }
+.combo option { background: var(--card); color: var(--text); }
+.ticket-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+  padding: 10px 12px; margin-bottom: 8px;
+  display: flex; gap: 10px; align-items: stretch;
+}
+.tc-main { flex: 1; min-width: 0; }
+.tc-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; gap: 8px; }
+.tc-flight { font-size: 16px; font-weight: 700; }
+.tc-route { color: var(--accent); font-size: 13px; margin-bottom: 6px; }
+.tc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 3px 10px;
+  font-size: 11px;
+  color: var(--sub);
+}
+.tc-grid b { color: var(--text); font-weight: 600; }
+.tc-pax { margin-top: 5px; padding-top: 5px; border-top: 1px dashed var(--border); color: var(--sub); font-size: 11px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.tc-pax b { color: var(--text); }
+.pax-chip { display: inline-flex; align-items: center; gap: 4px; }
+.pax-avatar { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border); vertical-align: middle; background: #2a3550; }
+.status-badge { display: inline-block; padding: 2px 9px; border-radius: 11px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+.status-Accepted { background: rgba(61,214,140,0.15); color: var(--green); }
+.status-Rejected { background: rgba(255,93,108,0.15); color: var(--red); }
+.status-No-Show { background: rgba(255,197,61,0.15); color: var(--yellow); }
+.status-null { background: rgba(79,140,255,0.15); color: var(--accent); }
+.status-select {
+  background: var(--card2); border: 1px solid var(--border); border-radius: 11px;
+  padding: 2px 6px; font-size: 11px; font-weight: 600; white-space: nowrap; cursor: pointer;
+}
+.status-select option { background: var(--card); color: var(--text); }
+.tc-bars { display: flex; flex-direction: column; align-items: stretch; justify-content: center; flex-shrink: 0; width: 156px; padding-left: 12px; border-left: 1px solid var(--border); }
+.fare-bars { display: flex; flex-direction: column; gap: 7px; width: 100%; }
+.fare-row { display: flex; align-items: center; gap: 6px; font-size: 9px; width: 100%; }
+.fare-name { width: 22px; flex-shrink: 0; color: var(--sub); }
+.fare-track { flex: 1; min-width: 34px; height: 6px; background: #202a3d; border-radius: 3px; overflow: hidden; }
+.fare-track i { display: block; height: 100%; border-radius: 3px; background: linear-gradient(90deg, #4f8cff, #2d5fc0); }
+.fare-row.b-paid .fare-track i { background: linear-gradient(90deg, #3dd68c, #1f9e63); }
+.fare-row.b-am .fare-track i { background: linear-gradient(90deg, #ffc53d, #d99a1f); }
+.fare-val { min-width: 46px; flex-shrink: 0; text-align: right; font-size: 10px; font-weight: 700; color: var(--text); white-space: nowrap; }
+.bar-null { font-size: 9px; color: var(--sub); text-align: center; padding: 8px 0; }
+.bar-discount { font-size: 11px; color: var(--green); margin-top: 8px; font-weight: 700; white-space: nowrap; text-align: center; }
+.bar-discount.none { color: var(--sub); font-weight: 400; }
+.pax-link { color: var(--accent); cursor: pointer; text-decoration: underline; }
+.pax-link:active { color: #7eb0ff; }
+.map-filters { margin-bottom: 12px; }
+.map-mode-row { margin-bottom: 10px; }
+.seg { display: inline-flex; background: var(--card2); border: 1px solid var(--border); border-radius: 12px; padding: 3px; gap: 3px; }
+.seg-btn {
+  background: transparent; border: none; color: var(--sub); font-size: 12px; font-weight: 600;
+  padding: 6px 12px; border-radius: 9px; cursor: pointer; transition: all .18s; white-space: nowrap;
+}
+.seg-btn.active { background: var(--accent); color: #fff; }
+.map-hint { font-size: 11px; color: var(--sub); margin: -2px 0 10px 2px; }
+.map-hint b { color: var(--accent); }
+.cn-hrs { color: var(--green); font-weight: 700; }
+.filter-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+.fl-label { font-size: 12px; color: var(--sub); white-space: nowrap; flex-shrink: 0; font-weight: 600; }
+.month-slider { flex: 1; min-width: 80px; max-width: 150px; accent-color: var(--accent); }
+.month-label { font-size: 12px; color: var(--accent); font-weight: 700; min-width: 56px; text-align: center; white-space: nowrap; }
+.mini-btn {
+  background: var(--card); color: var(--sub); border: 1px solid var(--border);
+  border-radius: 10px; padding: 5px 10px; font-size: 11px; cursor: pointer; transition: all 0.2s;
+  flex-shrink: 0;
+}
+.mini-btn:hover { border-color: var(--accent); color: var(--text); }
+.mini-btn.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.map-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 8px; margin-bottom: 10px; overflow: hidden; }
+#mapChart { width: 100%; height: 360px; }
+.airport-detail-panel {
+  background: var(--card2); border: 1px solid var(--border); border-radius: 14px;
+  padding: 14px; margin-bottom: 10px; display: none;
+}
+.airport-detail-panel.show { display: block; }
+.airport-detail-panel .adp-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.airport-detail-panel .adp-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--sub); padding: 4px 0; border-bottom: 1px dashed var(--border); }
+.airport-detail-panel .adp-row b { color: var(--text); }
+.airport-detail-panel .adp-flights { margin-top: 8px; }
+.airport-detail-panel .adp-flight {
+  font-size: 11px; color: var(--sub); padding: 4px 0; border-bottom: 1px dashed var(--border);
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+}
+.airport-detail-panel .adp-flight b { color: var(--text); }
+.action-bar { display: flex; gap: 8px; margin: 10px 0; flex-wrap: wrap; }
+.action-btn {
+  flex: 1; min-width: 110px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--card2); color: var(--text); font-size: 13px; font-weight: 600; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+}
+.action-btn:active { transform: scale(0.97); }
+.action-btn.has-pending { border-color: #ffc53d; color: #ffc53d; }
+.tc-paid { margin-top: 6px; font-size: 12px; color: var(--sub); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.tc-paid b { color: var(--text); }
+.edit-btn {
+  padding: 3px 10px; border-radius: 8px; border: 1px solid #4f8cff; background: rgba(79,140,255,0.12);
+  color: #7eb0ff; font-size: 11px; font-weight: 600; cursor: pointer;
+}
+.edit-btn:active { transform: scale(0.95); }
+.pending-tag { display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 6px; background: rgba(255,197,61,0.15); color: #ffc53d; font-weight: 600; }
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: none;
+  align-items: center; justify-content: center; z-index: 999; padding: 20px;
+}
+.modal-overlay.show { display: flex; }
+.modal-box {
+  width: 100%; max-width: 360px; background: var(--card2); border: 1px solid var(--border);
+  border-radius: 16px; padding: 18px; box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+.modal-box h3 { font-size: 15px; margin: 0 0 10px; color: var(--text); }
+.modal-box p { font-size: 12px; color: var(--sub); margin: 6px 0 10px; line-height: 1.5; }
+.modal-box input[type=password], .modal-box input[type=number] {
+  width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 14px;
+}
+.modal-box .modal-actions { display: flex; gap: 8px; margin-top: 14px; }
+.modal-btn {
+  flex: 1; padding: 10px; border-radius: 10px; border: none; font-size: 13px; font-weight: 600; cursor: pointer;
+}
+.modal-btn.primary { background: #4f8cff; color: #fff; }
+.modal-btn.secondary { background: var(--border); color: var(--text); }
+.modal-btn.danger { background: rgba(255,93,108,0.15); color: #ff5d6c; border: 1px solid #ff5d6c; }
+.modal-btn:disabled { opacity: 0.5; }
+.modal-status { font-size: 11px; margin-top: 8px; min-height: 16px; color: var(--sub); }
+.modal-status.ok { color: #3dd68c; }
+.modal-status.err { color: #ff5d6c; }
+.footer { text-align: center; color: var(--sub); font-size: 11px; padding: 16px 0 8px; }
+.empty { color: var(--sub); text-align: center; padding: 24px; font-size: 13px; }
+.tc-shot { margin-top: 5px; font-size: 11px; }
+.tc-shot a {
+  display: inline-block; padding: 2px 8px; border-radius: 8px;
+  background: rgba(79,140,255,0.12); color: var(--accent);
+  cursor: pointer; text-decoration: none; margin-right: 6px;
+}
+.tc-shot a:hover { background: rgba(79,140,255,0.25); }
+.lightbox {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.92);
+  z-index: 9999; display: none; overflow: hidden;
+}
+.lightbox.open { display: block; }
+.lightbox-img-wrap {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  cursor: grab; user-select: none;
+}
+.lightbox-img-wrap.dragging { cursor: grabbing; }
+.lightbox-img {
+  max-width: 100%; max-height: 100%;
+  transform-origin: center center;
+  transition: transform 0.05s linear;
+  box-shadow: 0 0 40px rgba(0,0,0,0.8);
+}
+.lightbox-close {
+  position: absolute; top: 16px; right: 20px; z-index: 10;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: rgba(255,255,255,0.15); color: #fff;
+  border: none; font-size: 22px; cursor: pointer;
+}
+.lightbox-close:hover { background: rgba(255,255,255,0.3); }
+.lightbox-hint {
+  position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%);
+  color: rgba(255,255,255,0.6); font-size: 12px; z-index: 10;
+  background: rgba(0,0,0,0.5); padding: 4px 12px; border-radius: 12px;
+}
+
+/* ===== J09 v1.20 設計行程 / 設計行程圖 ===== */
+.trip-filter-btn{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:16px;padding:5px 12px;font-size:12px;cursor:pointer;transition:all .2s}
+.trip-filter-btn:hover{border-color:var(--accent)}
+.trip-filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.trip-head{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:12px}
+.trip-head .th-row1{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.trip-head .th-dates{font-size:18px;font-weight:700}
+.trip-head .th-chip{font-size:11px;padding:3px 9px;border-radius:11px;background:rgba(79,140,255,.15);color:var(--accent);border:1px solid rgba(79,140,255,.35)}
+.trip-head .th-chip.green{background:rgba(61,214,140,.15);color:var(--green);border-color:rgba(61,214,140,.35)}
+.trip-head .th-sub{color:var(--sub);font-size:12px;margin-bottom:7px}
+.trip-head .th-chips{display:flex;gap:6px;flex-wrap:wrap}
+.trip-head .th-shots{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.trip-head .th-shot{width:150px;height:110px;object-fit:cover;border-radius:8px;border:1px solid var(--border);cursor:pointer;background:#1b2433}
+.trip-head .th-onedrive{margin-top:6px;color:var(--sub);font-size:11px}
+.tagpill{font-size:11px;color:var(--sub);border:1px solid var(--border);border-radius:10px;padding:3px 9px;background:var(--card2)}
+.prog-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.prog-inner{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.prog-left{min-width:124px;flex:0 0 auto}
+.prog-num{font-size:27px;font-weight:800;color:var(--green);line-height:1.1}
+.prog-num small{font-size:11px;color:var(--sub);font-weight:600;margin-left:3px}
+.prog-done{font-size:11px;color:var(--sub);margin-top:2px}
+.prog-track{height:6px;background:var(--card2);border-radius:4px;overflow:hidden;margin-top:8px}
+.prog-fill{height:100%;background:linear-gradient(90deg,#3dd68c,#4f8cff);border-radius:4px;transition:width .3s}
+.prog-days{flex:1;display:flex;gap:10px;justify-content:space-between;min-width:0}
+.prog-day{flex:1;display:flex;flex-direction:column;align-items:center;cursor:pointer;user-select:none}
+.prog-day .daybar{width:45px;height:64px;background:rgba(255,255,255,.06);border-radius:6px;position:relative;overflow:hidden;display:flex;align-items:flex-end;border:1px solid var(--border);transition:border-color .2s,box-shadow .2s}
+.prog-day .dfill{width:100%;background:linear-gradient(180deg,#4f8cff,#2a56c9);transition:height .35s}
+.prog-day .dfill.zero{background:transparent;border-top:1px dashed rgba(120,160,255,.55)}
+.prog-day .daybar.full .dfill{background:linear-gradient(180deg,#3dd68c,#1f9e63)}
+.prog-day .daybar.active{border-color:var(--yellow);box-shadow:0 0 0 2px rgba(255,197,61,.25)}
+.prog-day .dayno{font-size:10px;color:var(--sub);margin-top:4px;white-space:nowrap}
+.prog-day .daycnt{font-size:10px;color:var(--text);font-weight:700}
+.prog-day.active .dayno{color:var(--yellow)}
+@media(max-width:760px){
+  .prog-card{padding:12px;overflow:hidden}
+  .prog-inner{display:block}
+  .prog-left{min-width:0;flex:none;margin-bottom:10px}
+  .prog-days{display:grid;grid-template-columns:repeat(auto-fit,minmax(60px,1fr));gap:6px}
+  .prog-day{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:7px 4px 6px;min-width:0}
+  .prog-day .daybar{width:100%;height:38px;border-radius:6px}
+  .prog-day .dayno{font-size:9px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+  .prog-day .daycnt{font-size:9px}
+}
+.prog-hint{flex-basis:100%;font-size:11px;color:var(--sub);margin-top:2px}
+.next-card{background:linear-gradient(135deg,#1d2b4a,#1a2233);border:1px solid #2f4a7a;border-radius:14px;padding:14px;margin-bottom:12px}
+.next-card .nc-label{font-size:11px;color:var(--accent);font-weight:700;margin-bottom:6px}
+.next-card .nc-act{font-size:18px;font-weight:700;margin-bottom:4px}
+.next-card .nc-meta{font-size:12px;color:var(--sub)}
+.next-card .nc-grid{display:flex;gap:14px;align-items:stretch}
+.next-card .nc-left{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.next-card .nc-right{flex:0 0 320px;max-width:100%;display:flex;flex-direction:column;gap:6px}
+.next-card .nc-nature{align-self:flex-start;font-size:11px;font-weight:700;padding:3px 10px;border-radius:12px;background:rgba(79,140,255,.16);border:1px solid rgba(79,140,255,.45);color:#9ec1ff}
+.next-card .nc-plan{font-size:12px;color:#cfe0ff;line-height:1.5}
+.next-card .nc-tip{background:rgba(255,197,61,.10);border-left:3px solid var(--yellow);padding:7px 10px;border-radius:8px;font-size:12px;color:#ffe0a3;line-height:1.5}
+.next-card .nc-dist{font-size:12px;color:var(--green);font-weight:700}
+.next-card .nc-dist span{color:var(--sub);font-weight:400}
+#nextMap{width:100%;height:150px;border-radius:10px;overflow:hidden;border:1px solid #2f4a7a;background:#0f1420}
+#nextMap .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.85)}
+@media(max-width:760px){.next-card .nc-grid{flex-direction:column}.next-card .nc-right{flex:1 1 auto}#nextMap{height:170px}}
+.trip-picker{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.trip-picker select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:7px 10px;font-size:12px;max-width:280px}
+.edge-chip{font-size:10px;padding:2px 8px;border-radius:8px;background:rgba(79,140,255,.16);color:#9ec1ff;border:1px solid rgba(79,140,255,.4);font-weight:700}
+.tl-thumb{display:flex;gap:6px;margin-top:7px;flex-wrap:wrap}
+.tl-thumb img{width:74px;height:56px;object-fit:cover;border-radius:8px;border:1px solid var(--border);cursor:pointer;background:#1b2433}
+.tl-thumb img.pending{background:linear-gradient(110deg,#1b2433 30%,#243044 50%,#1b2433 70%);background-size:200% 100%;animation:tlShimmer 1.2s infinite}
+.tl-thumb img.img-fail{opacity:.45;border-color:#6b3a44}
+@keyframes tlShimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+.tl-edit label{font-size:11px;color:var(--sub);display:flex;flex-direction:column;gap:4px;flex:1 1 140px;min-width:0}
+.tl-edit input[type=text],.tl-edit input[type=url],.tl-edit textarea{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px 8px;font-size:12px;font-family:inherit;width:100%}
+.tl-edit textarea{min-height:54px;resize:vertical}
+.tl-edit .time-btn{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:7px 12px;font-size:12px;cursor:pointer;min-width:96px;text-align:left}
+.tl-edit .time-btn:hover{border-color:var(--accent)}
+.tl-edit .e-img{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tl-edit .e-img img{width:62px;height:48px;object-fit:cover;border-radius:6px;border:1px solid var(--border)}
+.tl-edit .e-hint{font-size:11px;color:var(--sub)}
+.tp-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:3000;padding:16px}
+.tp-modal.show{display:flex}
+.tp-box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;width:100%;max-width:320px;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.tp-box h4{margin:0 0 12px;font-size:14px}
+.tp-row{display:flex;align-items:center;gap:8px;justify-content:center;font-size:18px;font-weight:700}
+.tp-row select{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:10px;padding:8px 12px;font-size:16px;font-weight:700}
+.tp-actions{display:flex;gap:8px;margin-top:14px}
+.tp-actions button{flex:1;padding:9px;border-radius:10px;border:1px solid var(--border);background:var(--card2);color:var(--text);font-size:13px;cursor:pointer}
+.tp-actions button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.timeline{margin-top:4px}
+.tl-day{margin-bottom:6px}
+.tl-day h4{font-size:14px;color:var(--accent);display:flex;align-items:center;gap:8px;margin:14px 0 8px}
+.tl-day h4 .dt{color:var(--sub);font-size:11px;font-weight:400}
+.tl-item{position:relative;padding-left:26px;padding-bottom:10px}
+.tl-item::before{content:'';position:absolute;left:7px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#2e3a55,#1a2233)}
+.tl-item::after{content:'';position:absolute;left:3px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl-item.done::after{background:var(--green)}
+.tl-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 12px}
+.tl-time{font-size:12px;color:var(--accent);font-weight:700;margin-bottom:3px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tl-act{font-size:15px;font-weight:700}
+.tl-plan{font-size:12px;color:var(--sub);margin-top:4px;line-height:1.55}
+.tl-note{font-size:11px;color:#ffd489;margin-top:6px;line-height:1.5}
+.tl-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tl-chip{font-size:10px;padding:2px 7px;border-radius:10px;border:1px solid #3a4a5f;color:#9fb3c8;background:#1b2534}
+.tl-chip.st-wait{color:#8fb3ff;border-color:#2f4a7a}
+.tl-chip.st-doing{color:#ffc46b;border-color:#6a4a1f;background:#2a2010}
+.tl-chip.st-done{color:#7ee0a8;border-color:#256b45;background:#12281d}
+.tl-chip.st-skip{color:#8899aa;border-color:#3a4450;text-decoration:line-through}
+.tl-chip.st-spare{color:#c9a6ff;border-color:#4b3a6b;background:#201830}
+.tl-detail{margin-top:6px;border-top:1px dashed #2c3a4d;padding-top:5px}
+.tl-detail>summary{font-size:11px;color:#7fd1d9;cursor:pointer;list-style:none}
+.tl-detail>summary::-webkit-details-marker{display:none}
+.tl-detail>summary::before{content:'▸ ';color:#5a6b7f}
+.tl-detail[open]>summary::before{content:'▾ '}
+.tl-detail>div{font-size:11px;color:#b7c6d6;line-height:1.65;margin-top:5px;white-space:pre-wrap;word-break:break-word}
+.tl-detail.open-hint>summary{color:#9fe6ec}
+.tl-meta{display:flex;gap:6px;flex-wrap:wrap;font-size:11px;color:var(--sub);margin-top:7px}
+.tl-meta span{background:var(--card2);border-radius:8px;padding:2px 8px}
+.tl-btns{display:flex;gap:6px;margin-top:9px;flex-wrap:wrap;align-items:center}
+.tl-status-sel{height:29px}
+.tl-btn{background:var(--card2);border:1px solid var(--border);color:var(--sub);border-radius:8px;padding:4px 10px;font-size:11px;cursor:pointer}
+.tl-btn:active{transform:scale(.97)}
+.tl-btn.done{color:var(--green);border-color:rgba(61,214,140,.45)}
+.tl-btn.map{color:var(--accent);border-color:rgba(79,140,255,.45)}
+.tl-btn.amap{color:#37c8b8;border-color:rgba(55,200,184,.4)}
+.tl-btn.copy{color:#ffd489;border-color:rgba(255,212,137,.35)}
+.tl-draft{font-size:10px;padding:2px 7px;border-radius:6px;background:rgba(255,197,61,.15);color:var(--yellow);font-weight:600}
+.tl-draft.ok{background:rgba(61,214,140,.15);color:var(--green)}
+.tl-edit{background:var(--card2);border:1px dashed var(--border);border-radius:10px;padding:10px;margin-top:9px;display:flex;flex-direction:column;gap:8px}
+.tl-edit .erow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tl-edit select,.tl-edit input[type=time]{background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px 8px;font-size:12px}
+.tl-edit .e-hint{font-size:11px;color:var(--sub);line-height:1.5}
+.tl-empty{color:var(--sub);text-align:center;padding:24px;font-size:13px}
+#tripMap{width:100%;height:430px}
+#tripMap .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.85)}
+.trip-place-list{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.place-row{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 10px;cursor:pointer}
+.place-row.on{border-color:var(--accent);background:var(--card2)}
+.place-row .dot{width:10px;height:10px;border-radius:50%;margin-top:4px;flex:0 0 auto}
+.place-row .pr-act{font-size:13px;font-weight:600}
+.place-row .pr-sub{font-size:11px;color:var(--sub);margin-top:2px}
+.j09-toast{position:fixed;left:50%;bottom:78px;transform:translateX(-50%) translateY(10px);background:rgba(26,34,51,.96);border:1px solid var(--border);color:var(--text);padding:9px 16px;border-radius:22px;font-size:12px;max-width:88%;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:1200;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.j09-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* J09 v1.22 地圖 popup 暗淡色系 */
+.leaflet-popup-content-wrapper{background:#161c28 !important;color:#d7deea !important;border:1px solid #2c3648;box-shadow:0 10px 26px rgba(0,0,0,.6);border-radius:10px}
+.leaflet-popup-tip{background:#161c28 !important;border:1px solid #2c3648}
+.leaflet-popup-content{margin:10px 12px;font-size:12px;line-height:1.55}
+.leaflet-popup-content b{color:#fff}
+.leaflet-container a.leaflet-popup-close-button{color:#8b96a8 !important}
+.leaflet-container a.leaflet-popup-close-button:hover{color:#fff !important}
+/* J09 v1.27 美食候選點：日數圓點，不畫行程線 */
+.meal-badge{background:transparent;border:none}
+.meal-dot{width:22px;height:22px;border-radius:50%;background:#ff9f43;color:#fff;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;line-height:1}
+/* 新增活動 modal */
+.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.add-grid label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:#9aa6bb}
+.add-grid .wide{grid-column:1/-1}
+.add-grid input,.add-grid select,.add-grid textarea{background:#0e1420;border:1px solid #2b3648;border-radius:8px;color:#dbe3ef;padding:8px;font-size:12px;font-family:inherit}
+.add-grid textarea{min-height:54px;resize:vertical}
+.tl-btn.del{color:#ff9a9a;border-color:#4a2a30}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h1>
+      <img class="logo" src="cathay-logo.png" alt="Cathay">
+      國泰機票及旅遊助手
+    </h1>
+    <div class="meta">
+      <div><span class="version" id="version">v1.38</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="tab-panel active" id="panel-flights">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:8px">
+      <div class="section-title" style="margin-bottom:0">📋 全部航班記錄</div>
+      <div style="display:flex;gap:6px">
+        <button class="mini-btn" onclick="manualRefresh()" style="border-color:var(--blue,#1677ff);color:var(--blue,#1677ff)">🔄 Refresh</button>
+        <button class="mini-btn" id="resetBtn" onclick="resetEdits()" style="border-color:var(--red);color:var(--red)">🗑 清除未推送</button>
+        <button class="mini-btn" id="pushBtn" onclick="pushToLark()" style="border-color:var(--green);color:var(--green)">📤 推送實付</button>
+        <button class="mini-btn" onclick="promptToken()" title="Bridge 寫入用 GitHub Token（只存本機瀏覽器）" style="border-color:#888;color:#888">🔑 Token</button>
+      </div>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="upcoming">✈️ 即將起飛</button>
+      <button class="filter-btn" data-filter="Accepted">Accepted</button>
+      <button class="filter-btn" data-filter="Rejected">Rejected</button>
+      <button class="filter-btn" data-filter="No Show">No Show</button>
+    </div>
+    <div class="sort-row">
+      <span class="fl-label">排序</span>
+      <select id="sortSelect" class="combo">
+        <option value="time_desc" selected>🕐 起飛時間 ↓（最新先）</option>
+        <option value="time_asc">🕐 起飛時間 ↑（最早先）</option>
+        <option value="disc_desc">💰 折扣% ↓（最大先）</option>
+        <option value="disc_asc">💰 折扣% ↑（最小先）</option>
+      </select>
+    </div>
+    <input type="text" class="search-box" id="searchBox" placeholder="🔍 搜尋航班號 / 航線 / 乘客...">
+    <div id="ticketList" style="margin-top:10px"></div>
+    <div class="footer">Cathay Staff Tickets · J09</div>
+  </div>
+</div>
+
+<div class="tab-panel" id="panel-analytics">
+  <div class="container">
+    <div class="stats-grid" id="statsGrid"></div>
+    <div class="chart-card" style="margin-top:14px">
+      <h3>✈️ 國泰員工機票使用統計</h3>
+      <div class="chart-box" id="topFlyersChart" style="height:280px"></div>
+      <div id="topFlyersAvatars" style="display:flex;justify-content:space-around;align-items:flex-start;padding:10px 20px 5px 50px"></div>
+    </div>
+    <div class="charts-grid">
+      <div class="chart-card">
+        <h3>Final Status 分佈</h3>
+        <div class="chart-box" id="pieChart"></div>
+      </div>
+      <div class="chart-card">
+        <h3>Rolling Probability 趨勢</h3>
+        <div class="chart-box" id="lineChart"></div>
+      </div>
+    </div>
+    <div class="section-title" style="margin-top:18px">🌍 世界地圖 · 乘客航線</div>
+    <div class="map-filters">
+      <div class="filter-row map-mode-row">
+        <div class="seg" id="mapModeSeg">
+          <button class="seg-btn active" data-mode="mine" onclick="setMapMode('mine')">🌍 我的航線</button>
+          <button class="seg-btn" data-mode="china" onclick="setMapMode('china')">🇨🇳 中國航線（國泰／快運）</button>
+        </div>
+      </div>
+      <div class="filter-row" id="chinaAirlineRow" style="display:none">
+        <span class="fl-label">✈️ 航空公司</span>
+        <div class="seg" id="chinaAirlineSeg">
+          <button class="seg-btn active" data-al="ALL" onclick="setChinaAirline('ALL')">全部</button>
+          <button class="seg-btn" data-al="CX" onclick="setChinaAirline('CX')">🔶 國泰航空</button>
+          <button class="seg-btn" data-al="UO" onclick="setChinaAirline('UO')">🟣 香港快運</button>
+        </div>
+      </div>
+      <div class="map-hint" id="chinaHint" style="display:none">點擊 <b>內地機場</b> → 畫出與 HKG 的直線，並顯示約需時數</div>
+      <div class="filter-row" id="mineFiltersRow1">
+        <span class="fl-label">👥 乘客</span>
+        <select id="paxSelect" class="combo">
+          <option value="">（無）不顯示航線</option>
+        </select>
+        <span class="fl-label">🗺 機場</span>
+        <select id="airportSelect" class="combo">
+          <option value="ALL">全部</option>
+        </select>
+      </div>
+      <div class="filter-row" id="mineFiltersRow2">
+        <span class="fl-label">🗓 月份</span>
+        <input type="range" id="monthSlider" class="month-slider" min="0" max="0" value="0">
+        <span id="monthLabel" class="month-label">全部</span>
+        <button id="monthAllBtn" class="mini-btn">全部</button>
+        <span class="fl-label">🌏 區域</span>
+        <select id="regionSelect" class="combo">
+          <option value="ALL">全部區域</option>
+          <option value="SEA">🌏 東南亞及澳洲</option>
+          <option value="NEA">🗾 東北亞</option>
+          <option value="EU">🏰 歐洲</option>
+          <option value="MEA">🕌 中東及非洲</option>
+          <option value="AM">🌎 美洲</option>
+        </select>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <div id="mapChart"></div>
+    </div>
+    <div class="airport-detail-panel" id="airportDetail"></div>
+    <div class="footer">Cathay Staff Tickets · J09</div>
+  </div>
+</div>
+
+<div class="tab-panel" id="panel-itinerary">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:8px">
+      <div class="section-title" style="margin-bottom:0">🧭 設計行程</div>
+      <div class="trip-picker">
+        <select id="tripSelect" onchange="changeTrip(this.value)"></select>
+        <button class="mini-btn" onclick="reloadItinerary()">🔄 重載</button>
+      </div>
+    </div>
+    <div class="trip-head" id="tripHeader"></div>
+    <div id="tripProgress"></div>
+    <div class="next-card" id="nextCard"></div>
+    <div class="filter-bar">
+      <button class="trip-filter-btn active" data-trip="all">全部</button>
+      <button class="trip-filter-btn" data-trip="pending">⏳ 未完成</button>
+      <button class="trip-filter-btn" data-trip="done">✅ 已完成</button>
+      <select id="natureSelect" class="combo" style="max-width:180px" onchange="setTripNature(this.value)"><option value="ALL">全部活動性質</option></select>
+      <button class="trip-filter-btn" id="showClosedBtn" onclick="toggleShowClosed()">👁 顯示已完成/跳過</button>
+      <button class="mini-btn" onclick="openAddActivity()">➕ 新增活動</button>
+    </div>
+    <div class="timeline" id="timeline"></div>
+    <div class="footer">Cathay Staff Tickets · J09</div>
+  </div>
+</div>
+
+<div class="tab-panel" id="panel-tripmap">
+  <div class="container">
+    <div class="section-title">🗺 設計行程圖</div>
+    <div class="filter-bar">
+      <select id="tripDaySelect" class="combo" style="max-width:200px"></select>
+      <select id="natureSelectMap" class="combo" style="max-width:190px" onchange="setTripNature(this.value)"><option value="ALL">全部活動性質</option></select>
+      <button class="mini-btn" onclick="fitTrip()">🗺 全覽</button>
+      <button class="mini-btn" onclick="fitTripZoom()">🔍 最近點放大</button>
+    </div>
+    <div class="map-wrap"><div id="tripMap"></div></div>
+    <div class="footer">Cathay Staff Tickets · J09</div>
+  </div>
+</div>
+
+<div class="tp-modal" id="tpModal">
+  <div class="tp-box">
+    <h4>選擇時間</h4>
+    <div class="tp-row">
+      <select id="tpHour"></select>
+      <span>:</span>
+      <select id="tpMinute"></select>
+    </div>
+    <div class="tp-actions">
+      <button onclick="closeTimePicker()">取消</button>
+      <button class="primary" onclick="confirmTimePicker()">確定</button>
+    </div>
+  </div>
+</div>
+
+<div class="tp-modal" id="addModal">
+  <div class="tp-box" style="width:min(580px,92vw);text-align:left">
+    <h4>➕ 新增活動</h4>
+    <div class="add-grid">
+      <label class="wide">活動名<input id="a_act" type="text" placeholder="例：亞龍灣森林公園"></label>
+      <label>活動性質<select id="a_nature"></select></label>
+      <label>天數<select id="a_day"></select></label>
+      <label>時間<select id="a_time"></select></label>
+      <label>小紅書連結<input id="a_xhs" type="url" placeholder="https://..."></label>
+      <label class="wide">行程<textarea id="a_plan"></textarea></label>
+      <label class="wide">建議備註<textarea id="a_note"></textarea></label>
+    </div>
+    <div class="tp-actions">
+      <button onclick="closeAddActivity()">取消</button>
+      <button class="primary" onclick="submitAddActivity()">儲存並上傳</button>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="tab-bar">
+  <button class="tab-btn active" data-tab="flights">
+    <span class="tab-icon">✈️</span>
+    <span>航班</span>
+  </button>
+  <button class="tab-btn" data-tab="analytics">
+    <span class="tab-icon">📊</span>
+    <span>航班統計</span>
+  </button>
+  <button class="tab-btn" data-tab="itinerary">
+    <span class="tab-icon">🧭</span>
+    <span>設計行程</span>
+  </button>
+  <button class="tab-btn" data-tab="tripmap">
+    <span class="tab-icon">🗺</span>
+    <span>行程圖</span>
+  </button>
+</nav>
+
+<div class="modal-overlay" id="pushModal" onclick="if(event.target===this)closePushModal()">
+  <div class="modal-box">
+    <h3>📤 推送實付到飛書</h3>
+    <div class="modal-status" id="pushStatus"></div>
+    <div class="modal-actions">
+      <button class="modal-btn secondary" onclick="closePushModal()">關閉</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="tokenModal" onclick="if(event.target===this)closeTokenModal()">
+  <div class="modal-box">
+    <h3>🔑 GitHub Token（Bridge 寫入用，只存本機瀏覽器）</h3>
+    <div class="modal-status" style="white-space:normal">
+      <textarea id="ghTokenInput" rows="3" style="width:100%;box-sizing:border-box;background:#1a1f2e;color:#eee;border:1px solid #334;border-radius:8px;padding:8px;font-family:monospace" placeholder="ghp_…（repo 權限）"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="modal-btn secondary" onclick="clearGhTokenUi()">清除</button>
+      <button class="modal-btn secondary" onclick="closeTokenModal()">取消</button>
+      <button class="modal-btn primary" onclick="saveGhTokenUi()">儲存</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+const AIRPORTS = {
+  HKG: { name: '香港國際機場', city: '香港', lat: 22.3080, lng: 113.9145, region: 'NEA' },
+  KIX: { name: '關西國際機場', city: '大阪', lat: 34.4347, lng: 135.2300, region: 'NEA' },
+  TAO: { name: '青島膠東國際機場', city: '青島', lat: 37.3918, lng: 120.0864, region: 'NEA' },
+  NRT: { name: '成田國際機場', city: '東京', lat: 35.7647, lng: 140.3864, region: 'NEA' },
+  URC: { name: '烏魯木齊天山國際機場', city: '烏魯木齊', lat: 43.9071, lng: 87.4742, region: 'NEA' },
+  YVR: { name: '溫哥華國際機場', city: '溫哥華', lat: 49.1967, lng: -123.1816, region: 'AM' },
+  ICN: { name: '仁川國際機場', city: '首爾', lat: 37.4602, lng: 126.4407, region: 'NEA' },
+  DPS: { name: '伍拉·賴國際機場', city: '峇里島', lat: -8.7482, lng: 115.1675, region: 'SEA' },
+  SYD: { name: '金斯福德·史密斯機場', city: '雪梨', lat: -33.9461, lng: 151.1772, region: 'SEA' }
+};
+const REGION_LABEL = { SEA: '東南亞及澳洲', NEA: '東北亞', EU: '歐洲', MEA: '中東及非洲', AM: '美洲' };
+
+// 國泰在中國內地的航點：由 Base「旅遊推介要求」→ cathay.json (chinaAirports) 提供
+let CHINA_AIRPORTS = {};
+function syncChinaAirports() {
+  if (typeof DATA !== 'undefined' && DATA && DATA.chinaAirports && Object.keys(DATA.chinaAirports).length) {
+    CHINA_AIRPORTS = DATA.chinaAirports;
+  }
+}
+const PLANE_PATH = 'M21,16v-2l-8,-5V3.5C13,2.67 12.33,2 11.5,2S10,2.67 10,3.5V9l-8,5v2l8,-2.5V19l-2,1.5V22l3.5,-1 3.5,1v-1.5L13,19v-5.5L21,16z';
+let mapChart = null;
+let mapHasGeo = true;
+let selectedPax = null;
+let selectedAirportCode = 'ALL';
+let selectedRegion = 'ALL';
+let selectedMonth = null;
+let mapMode = 'mine';          // 'mine' = 我的航線 / 'china' = 中國航線（國泰+香港快運）
+let selectedChinaCode = null;  // 中國航線模式下被點選的機場
+let chinaAirlineFilter = 'ALL'; // 'ALL' = 全部 / 'CX' = 只國泰 / 'UO' = 只香港快運
+const AIRLINE_META = {
+  CX:   { name: '國泰航空', color: '#ffc53d' },
+  UO:   { name: '香港快運', color: '#b07cff' },
+  BOTH: { name: '國泰＋快運', color: '#4fd1c5' }
+};
+function chinaAirportAirlines(code) {
+  const a = CHINA_AIRPORTS[code];
+  const al = (a && a.al) || ['CX'];
+  return al.length > 1 ? 'BOTH' : al[0];
+}
+function chinaAirlineLabel(code) {
+  const k = chinaAirportAirlines(code);
+  return AIRLINE_META[k] ? AIRLINE_META[k].name : '國泰航空';
+}
+let monthsList = [];
+
+async function loadData() {
+  try {
+    const res = await fetch('cathay.json?v=' + Date.now());
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    DATA = await res.json();
+    renderAll();
+  } catch (e) {
+    console.error('載入失敗:', e);
+    document.getElementById('statsGrid').innerHTML = '<div class="empty">❌ 無法載入 cathay.json（' + e.message + '）</div>';
+  }
+}
+
+function fmtPct(v) { return (v * 100).toFixed(1) + '%'; }
+function fmtMoney(v) { return v != null && !isNaN(v) ? '$' + Number(v).toLocaleString() : null; }
+function fmtDeparture(iso) {
+  if (!iso) return '—';
+  const d = new Date(iso);
+  if (isNaN(d)) return iso;
+  const dd = String(d.getDate()).padStart(2, '0');
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const hh = String(d.getHours()).padStart(2, '0');
+  const mi = String(d.getMinutes()).padStart(2, '0');
+  const suf = (d.getFullYear() !== new Date().getFullYear()) ? '/' + String(d.getFullYear()).slice(2) : '';
+  return dd + '/' + mm + suf + ' ' + hh + ':' + mi;
+}
+
+function renderAll() {
+  setHeaderTime(DATA.lastUpdate);
+  renderStats();
+  renderPie();
+  renderLine();
+  renderTopFlyers();
+  renderTickets('all', '');
+  renderPaxCombo();
+  renderAirportCombo();
+  setupMonthSlider();
+  renderMap();
+  updateActionBar();
+}
+
+function renderStats() {
+  const s = DATA.stats;
+  const cards = [
+    { label: '航班總數', value: s.noOfFlights, sub: '（有狀態）', cls: 'blue' },
+    { label: '% Successful', value: fmtPct(s.successRate), sub: s.successful + ' 班 Accepted', cls: 'green' },
+    { label: 'Avg Booked', value: fmtPct(s.avgBooked), sub: '平均訂位率', cls: 'blue' },
+    { label: 'Avg Staff %', value: fmtPct(s.avgStaffPercent), sub: '平均員工比例', cls: 'gold' },
+    { label: 'Avg Discount', value: fmtPct(s.avgDiscount), sub: '平均折扣', cls: 'green' },
+    { label: 'Avg Standby', value: s.avgStaffCount, sub: '平均候補人數', cls: 'blue' }
+  ];
+  document.getElementById('statsGrid').innerHTML = cards.map(c =>
+    `<div class="stat-card ${c.cls}"><div class="label">${c.label}</div><div class="value">${c.value}</div><div class="sub-label">${c.sub}</div></div>`
+  ).join('');
+}
+
+function renderPie() {
+  const el = document.getElementById('pieChart');
+  if (!el || !el.clientWidth || !DATA.stats || !DATA.stats.statusDist) return;
+  const chart = echarts.getInstanceByDom(el) || echarts.init(el);
+  const dist = DATA.stats.statusDist;
+  const colors = { Accepted: '#3dd68c', Rejected: '#ff5d6c', 'No Show': '#ffc53d' };
+  chart.setOption({
+    backgroundColor: 'transparent',
+    tooltip: { trigger: 'item', formatter: '{b}: {c} 班 ({d}%)' },
+    legend: { bottom: 0, textStyle: { color: '#8fa0b8' } },
+    series: [{
+      type: 'pie', radius: ['45%', '70%'], center: ['50%', '45%'],
+      itemStyle: { borderRadius: 6, borderColor: '#1a2233', borderWidth: 2 },
+      label: { color: '#e8ecf4', formatter: '{b}\n{c} 班' },
+      data: dist.map(d => ({ name: d.status, value: d.count, itemStyle: { color: colors[d.status] || '#4f8cff' } }))
+    }]
+  });
+  window.addEventListener('resize', () => chart.resize());
+}
+
+function renderLine() {
+  const el = document.getElementById('lineChart');
+  if (!el || !el.clientWidth || !DATA.rollingProb) return;
+  const chart = echarts.getInstanceByDom(el) || echarts.init(el);
+  const rolling = DATA.rollingProb;
+  chart.setOption({
+    backgroundColor: 'transparent',
+    tooltip: { trigger: 'axis' },
+    grid: { left: 45, right: 20, top: 20, bottom: 40 },
+    xAxis: { type: 'category', data: rolling.map(r => r.time), axisLabel: { color: '#8fa0b8', rotate: 30, fontSize: 10 }, axisLine: { lineStyle: { color: '#2e3a55' } } },
+    yAxis: { type: 'value', min: 0, max: 1, axisLabel: { color: '#8fa0b8', formatter: v => (v * 100).toFixed(0) + '%' }, splitLine: { lineStyle: { color: '#1a2233' } } },
+    series: [{ type: 'line', data: rolling.map(r => r.prob), smooth: true, symbol: 'circle', symbolSize: 6, lineStyle: { color: '#4f8cff', width: 3 }, itemStyle: { color: '#4f8cff' }, areaStyle: { color: 'rgba(79,140,255,0.15)' } }]
+  });
+  window.addEventListener('resize', () => chart.resize());
+}
+
+function renderTopFlyers() {
+  const el = document.getElementById('topFlyersChart');
+  if (!el || !DATA.topFlyers || !DATA.topFlyers.length) return;
+  const data = DATA.topFlyers.slice();
+  // 圓形頭像 + 名稱 below chart（即使圖表區隱藏也先填好）
+  const avBox = document.getElementById('topFlyersAvatars');
+  if (avBox) {
+    avBox.innerHTML = data.map(d => `
+      <div style="text-align:center;flex:0 0 auto">
+        ${d.avatar
+          ? `<img src="${d.avatar}" style="width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #4f8cff;box-shadow:0 2px 8px rgba(79,140,255,.3)"/>`
+          : `<div style="width:52px;height:52px;border-radius:50%;background:#2a3a55;margin:0 auto;display:flex;align-items:center;justify-content:center;color:#8fa0b8;font-size:18px;font-weight:bold">${d.name[0]}</div>`}
+        <div style="color:#8fa0b8;font-size:11px;margin-top:4px;white-space:nowrap">${d.name}</div>
+      </div>`).join('');
+  }
+  if (!el.clientWidth) return;
+  const chart = echarts.getInstanceByDom(el) || echarts.init(el);
+  const names = data.map(d => d.name);
+  const values = data.map(d => d.flights);
+  const maxV = Math.max(...values);
+  chart.setOption({
+    backgroundColor: 'transparent',
+    tooltip: { trigger: 'axis', formatter: p => p[0].name + ': ' + p[0].value + ' 班' },
+    grid: { left: 50, right: 20, top: 30, bottom: 20 },
+    xAxis: { type: 'category', data: names, axisLabel: { show: false }, axisLine: { lineStyle: { color: '#2e3a55' } } },
+    yAxis: { type: 'value', minInterval: 1, max: maxV + 1.5, axisLabel: { color: '#8fa0b8' }, splitLine: { lineStyle: { color: '#1a2233' } } },
+    series: [
+      { type: 'bar', data: values, barMaxWidth: 50, itemStyle: { borderRadius: [6, 6, 0, 0], color: { type: 'linear', x: 0, y: 0, x2: 0, y2: 1, colorStops: [{ offset: 0, color: '#4f8cff' }, { offset: 1, color: '#2a56c9' }] } }, label: { show: true, position: 'top', color: '#e8ecf4', fontWeight: 'bold' }, z: 2 },
+    ],
+  }, true);
+  window.addEventListener('resize', () => chart.resize());
+}
+
+let currentFilter = 'all';
+let currentSearch = '';
+let currentSort = 'time_desc';
+
+function discOf(t) {
+  const origV = t.yListedHk != null ? Number(t.yListedHk) : null;
+  const paidV = t.yHk != null ? Number(t.yHk) : null;
+  return (origV && paidV && origV > 0) ? (1 - paidV / origV) * 100 : null;
+}
+
+function renderTickets(filter, search) {
+  const list = document.getElementById('ticketList');
+  let rows = [...DATA.tickets];
+  if (filter === 'upcoming') rows = rows.filter(t => !effStatus(t));
+  else if (filter !== 'all') rows = rows.filter(t => (effStatus(t) || 'null') === filter);
+  if (search) {
+    const q = search.toLowerCase();
+    rows = rows.filter(t =>
+      (t.flightNumber || '').toLowerCase().includes(q) ||
+      (t.from || '').toLowerCase().includes(q) ||
+      (t.to || '').toLowerCase().includes(q) ||
+      (t.displayName || '').toLowerCase().includes(q) ||
+      (t.passengers || []).some(p => p.toLowerCase().includes(q))
+    );
+  }
+  rows.sort((a, b) => {
+    if (currentSort.startsWith('time')) {
+      const d = (a.startTime || '').localeCompare(b.startTime || '');
+      return currentSort === 'time_asc' ? d : -d;
+    }
+    const da = discOf(a), db = discOf(b);
+    if (da == null && db == null) return 0;
+    if (da == null) return 1;
+    if (db == null) return -1;
+    const d = da - db;
+    return currentSort === 'disc_asc' ? d : -d;
+  });
+  if (!rows.length) { list.innerHTML = '<div class="empty">無符合記錄</div>'; return; }
+  list.innerHTML = rows.map(t => ticketCard(t)).join('');
+}
+
+document.getElementById('sortSelect').addEventListener('change', e => {
+  currentSort = e.target.value;
+  renderTickets(currentFilter, currentSearch);
+});
+
+function ticketCard(t) {
+  const st = effStatus(t);
+  const stPending = Object.prototype.hasOwnProperty.call(getStatusEdits(), t.id);
+  const badgeCls = 'status-' + (st || 'null').replace(' ', '-');
+  const badgeOpts = STATUS_OPTIONS.map(o =>
+    `<option value="${o}" ${st === o ? 'selected' : ''}>${STATUS_LABEL[o]}</option>`).join('');
+  const badge = `<select class="status-select ${badgeCls}" onchange="editStatus('${t.id.replace(/'/g, "\\'")}', this.value)">${badgeOpts}</select>`
+    + (stPending ? ' <span class="pending-tag">待推送</span>' : '');
+  const pax = t.passengers.length
+    ? t.passengers.map(p => {
+        const paxObj = (DATA.passengers || []).find(x => x.name === p);
+        const av = paxObj && paxObj.avatar ? paxObj.avatar : '';
+        const avHtml = av ? `<img class="pax-avatar" src="${av}" onerror="this.style.display='none'" alt="">` : '';
+        return `<span class="pax-chip">${avHtml}<span class="pax-link" onclick="jumpToPax('${p.replace(/'/g, "\\'")}')">${p}</span></span>`;
+      }).join(' ')
+    : '—';
+  const origV = t.yListedHk != null ? Number(t.yListedHk) : null;
+  const paidV = t.yHk != null ? Number(t.yHk) : null;
+  const discount = (origV && paidV && origV > 0) ? Math.round((1 - paidV / origV) * 100) : null;
+  const orig = fmtMoney(t.yListedHk);
+  const paid = fmtMoney(t.yHk);
+  const am = fmtMoney(t.yMilesHk);
+  let barsHtml;
+  if (!orig && !paid && !am) {
+    barsHtml = '<div class="bar-null">無數據</div>';
+  } else {
+    const vals = [];
+    if (orig != null) vals.push({ label: '原價', v: Number(orig.replace(/,/g,'').replace('$','')), cls: 'b-orig' });
+    if (paid != null) vals.push({ label: '實付', v: Number(paid.replace(/,/g,'').replace('$','')), cls: 'b-paid' });
+    if (am != null) vals.push({ label: 'AM', v: Number(am.replace(/,/g,'').replace('$','')), cls: 'b-am' });
+    const maxV = Math.max(...vals.map(x => x.v), 1);
+    barsHtml = `<div class="fare-bars">` + vals.map(x => {
+      const w = Math.max(Math.round(x.v / maxV * 100), 6);
+      return `<div class="fare-row ${x.cls}"><span class="fare-name">${x.label}</span><span class="fare-track"><i style="width:${w}%"></i></span><span class="fare-val">$${Number(x.v).toLocaleString()}</span></div>`;
+    }).join('') + `</div>`;
+  }
+  const shots = t.screenshots || [];
+  const shotsHtml = shots.length
+    ? shots.map((s, i) => `<a onclick="openLightbox('${s}', ${i})">📷 截圖${shots.length>1 ? ' '+(i+1) : ''}</a>`).join('')
+    : '';
+  const discountHtml = discount != null
+    ? `<div class="bar-discount">折扣 ${discount}%</div>`
+    : `<div class="bar-discount none">折扣 —</div>`;
+  const pendingEdits = getPaidEdits();
+  const pendingAmt = pendingEdits[t.id];
+  const effPaid = pendingAmt != null ? Number(pendingAmt) : paidV;
+  let paidHtml;
+  if (effPaid != null && !isNaN(effPaid)) {
+    const tag = pendingAmt != null ? ' <span class="pending-tag">待推送</span>' : '';
+    paidHtml = `<div class="tc-paid">💰 實付：<b>HK$${Number(effPaid).toLocaleString()}</b>${tag} <button class="edit-btn" onclick="editPaid('${t.id.replace(/'/g, "\\'")}')">✏️ 修改</button></div>`;
+  } else {
+    paidHtml = `<div class="tc-paid">💰 實付：<b style="color:var(--sub)">未填</b> <button class="edit-btn" onclick="editPaid('${t.id.replace(/'/g, "\\'")}')">✏️ 補實付</button></div>`;
+  }
+  return `
+    <div class="ticket-card">
+      <div class="tc-main">
+        <div class="tc-top">
+          <span class="tc-flight">${t.flightNumber || '—'}</span>
+          ${badge}
+        </div>
+        <div class="tc-route">${t.from} → ${t.to}</div>
+        <div class="tc-grid">
+          <div>🕐 起飛：<b>${fmtDeparture(t.startTime)}</b></div>
+          <div>✈️ 機型：<b>${t.planeModel || '—'}</b></div>
+          <div>👥 Capacity：<b>${t.capacity != null ? t.capacity : '—'}</b></div>
+          <div>📊 Booked：<b>${t.booked != null ? t.booked : '—'}</b></div>
+          <div>P25：<b>${t.p25 != null ? t.p25 : '—'}</b></div>
+          <div>P27：<b>${t.p27 != null ? t.p27 : '—'}</b></div>
+        </div>
+        <div class="tc-pax">乘客：<b>${pax}</b></div>
+        <div class="tc-shot">${shotsHtml}</div>
+        ${paidHtml}
+      </div>
+      <div class="tc-bars">
+        ${barsHtml}
+        ${discountHtml}
+      </div>
+    </div>`;
+}
+
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    renderTickets(currentFilter, currentSearch);
+  });
+});
+
+document.getElementById('searchBox').addEventListener('input', e => {
+  currentSearch = e.target.value;
+  renderTickets(currentFilter, currentSearch);
+});
+
+function getPaxRoutes(month) {
+  const nameToId = {};
+  DATA.passengers.forEach(p => { nameToId[p.name] = p.id; });
+  const result = {};
+  DATA.passengers.forEach(p => { result[p.id] = { name: p.name, appName: p.appName, routes: {}, flights: 0 }; });
+  const allTickets = [...(DATA.tickets || []), ...(DATA.upcoming || [])];
+  allTickets.forEach(t => {
+    const m = (t.startTime || '').slice(0, 7);
+    if (month && m !== month) return;
+    (t.passengers || []).forEach(pn => {
+      const id = nameToId[pn];
+      if (id && result[id]) {
+        const key = t.from + '-' + t.to;
+        result[id].routes[key] = (result[id].routes[key] || 0) + 1;
+        result[id].flights++;
+      }
+    });
+  });
+  return result;
+}
+
+function renderPaxCombo() {
+  const paxRoutes = getPaxRoutes(selectedMonth);
+  const sel = document.getElementById('paxSelect');
+  sel.innerHTML = `<option value="">（無）不顯示航線</option>` +
+    `<option value="ALL">👥 全部乘客</option>` +
+    DATA.passengers.map(p => {
+      const pr = paxRoutes[p.id];
+      const n = pr ? pr.flights : 0;
+      return `<option value="${p.id}">${p.name}（${n} 班）</option>`;
+    }).join('');
+  sel.value = selectedPax || '';
+}
+
+document.getElementById('paxSelect').addEventListener('change', e => {
+  const v = e.target.value;
+  selectedPax = (v === '' ? null : v);
+  refreshMapLines();
+});
+
+function renderAirportCombo() {
+  const sel = document.getElementById('airportSelect');
+  sel.innerHTML = `<option value="ALL">全部機場</option>` +
+    Object.keys(AIRPORTS).map(code =>
+      `<option value="${code}">${code} · ${AIRPORTS[code].city}</option>`
+    ).join('');
+  sel.value = selectedAirportCode;
+}
+
+document.getElementById('airportSelect').addEventListener('change', e => {
+  selectedAirportCode = e.target.value || 'ALL';
+  refreshMapAll();
+});
+
+function setupMonthSlider() {
+  const months = new Set();
+  [...(DATA.tickets || []), ...(DATA.upcoming || [])].forEach(t => {
+    const m = (t.startTime || '').slice(0, 7);
+    if (m) months.add(m);
+  });
+  monthsList = [...months].sort();
+  const slider = document.getElementById('monthSlider');
+  const label = document.getElementById('monthLabel');
+  const btn = document.getElementById('monthAllBtn');
+  slider.min = 0;
+  slider.max = Math.max(monthsList.length - 1, 0);
+  slider.value = monthsList.length - 1;
+  selectedMonth = null;
+  label.textContent = '全部';
+  btn.classList.add('on');
+  slider.addEventListener('input', () => {
+    const m = monthsList[Number(slider.value)] || null;
+    selectedMonth = m;
+    label.textContent = m || '—';
+    btn.classList.remove('on');
+    renderPaxCombo();
+    refreshMapAll();
+  });
+  btn.addEventListener('click', () => {
+    selectedMonth = null;
+    label.textContent = '全部';
+    btn.classList.add('on');
+    renderPaxCombo();
+    refreshMapAll();
+  });
+}
+
+document.getElementById('regionSelect').addEventListener('change', e => {
+  selectedRegion = e.target.value || 'ALL';
+  refreshMapAll();
+});
+
+function refreshMapAll() {
+  if (mapChart) buildMapOption(mapHasGeo);
+}
+
+function jumpToPax(name) {
+  const p = DATA.passengers.find(x => x.name === name || (x.appName || '').includes(name));
+  if (!p) return;
+  switchTab('analytics');
+  selectedPax = p.id;
+  const sel = document.getElementById('paxSelect');
+  if (sel) sel.value = p.id;
+  setTimeout(() => { if (mapChart) { mapChart.resize(); refreshMapLines(); } }, 80);
+}
+
+function getAirportStats(month) {
+  const stats = {};
+  Object.keys(AIRPORTS).forEach(code => { stats[code] = { departures: 0, arrivals: 0, flights: 0, flightList: [] }; });
+  const allTickets = [...(DATA.tickets || []), ...(DATA.upcoming || [])];
+  allTickets.forEach(t => {
+    const m = (t.startTime || '').slice(0, 7);
+    if (month && m !== month) return;
+    if (AIRPORTS[t.from]) {
+      stats[t.from].departures++; stats[t.from].flights++;
+      stats[t.from].flightList.push({ fn: t.flightNumber, route: `${t.from}→${t.to}`, time: t.startTime, status: t.finalStatus });
+    }
+    if (AIRPORTS[t.to]) {
+      stats[t.to].arrivals++; stats[t.to].flights++;
+      stats[t.to].flightList.push({ fn: t.flightNumber, route: `${t.from}→${t.to}`, time: t.startTime, status: t.finalStatus });
+    }
+  });
+  return stats;
+}
+
+function getAllRoutes(month) {
+  const routes = {};
+  const allTickets = [...(DATA.tickets || []), ...(DATA.upcoming || [])];
+  allTickets.forEach(t => {
+    const m = (t.startTime || '').slice(0, 7);
+    if (month && m !== month) return;
+    const key = t.from + '-' + t.to;
+    routes[key] = (routes[key] || 0) + 1;
+  });
+  return routes;
+}
+
+function visibleAirportCodes() {
+  return Object.keys(AIRPORTS).filter(code => {
+    if (code === 'HKG') return true;
+    if (selectedRegion !== 'ALL' && AIRPORTS[code].region !== selectedRegion) return false;
+    return true;
+  });
+}
+
+function renderMap() {
+  const el = document.getElementById('mapChart');
+  if (!mapChart) mapChart = echarts.init(el);
+  fetch('https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/json/world.json')
+    .then(r => r.json())
+    .then(worldJson => {
+      echarts.registerMap('world', worldJson);
+      mapHasGeo = true;
+      buildMapOption(true);
+    })
+    .catch(() => { mapHasGeo = false; buildMapOption(false); });
+}
+
+function buildMapOption(hasGeo) {
+  syncChinaAirports();
+  if (mapMode === 'china') { buildChinaMapOption(hasGeo); return; }
+  const airportStats = getAirportStats(selectedMonth);
+  const visCodes = visibleAirportCodes();
+  const visSet = new Set(visCodes);
+  const scatterData = visCodes.map(code => {
+    const a = AIRPORTS[code];
+    const s = airportStats[code];
+    const isSel = code === selectedAirportCode;
+    return { name: code, value: [a.lng, a.lat, s.flights], city: a.city, airport: a.name, departures: s.departures, arrivals: s.arrivals, flights: s.flights, sel: isSel };
+  });
+  let rawRoutes = null;
+  if (selectedPax === 'ALL') rawRoutes = getAllRoutes(selectedMonth);
+  else if (selectedPax) {
+    const paxRoutes = getPaxRoutes(selectedMonth);
+    const pr = paxRoutes[selectedPax];
+    if (pr) rawRoutes = pr.routes;
+  }
+  let lineData = [];
+  if (rawRoutes) {
+    lineData = Object.keys(rawRoutes).map(key => {
+      const [from, to] = key.split('-');
+      return { fromName: from, toName: to, coords: [[AIRPORTS[from].lng, AIRPORTS[from].lat], [AIRPORTS[to].lng, AIRPORTS[to].lat]], count: rawRoutes[key] };
+    }).filter(l => visSet.has(l.fromName) && visSet.has(l.toName));
+  }
+  if (selectedAirportCode !== 'ALL') {
+    lineData = lineData.filter(l => l.fromName === selectedAirportCode || l.toName === selectedAirportCode);
+  }
+  const option = {
+    backgroundColor: 'transparent',
+    tooltip: {
+      trigger: 'item',
+      formatter: p => {
+        if (p.seriesType === 'scatter') {
+          const tag = p.data.sel ? ' ⭐ 已選' : '';
+          return `<b>${p.name}</b>${tag} — ${p.data.city}<br>${p.data.airport}<br>航班總數：${p.data.flights} 班<br>出發：${p.data.departures} · 抵達：${p.data.arrivals}`;
+        }
+        if (p.seriesType === 'lines') {
+          let src;
+          if (selectedPax === 'ALL') src = getAllRoutes(selectedMonth);
+          else { const paxRoutes = getPaxRoutes(selectedMonth); src = paxRoutes[selectedPax] ? paxRoutes[selectedPax].routes : {}; }
+          const count = src[p.data.fromName + '-' + p.data.toName] || p.data.count;
+          return `${p.data.fromName} → ${p.data.toName}<br>${count} 班`;
+        }
+        return p.name;
+      }
+    },
+    geo: hasGeo ? { map: 'world', roam: true, zoom: 1.8, center: [100, 25], itemStyle: { areaColor: '#1a2233', borderColor: '#2e3a55', borderWidth: 0.5 }, emphasis: { itemStyle: { areaColor: '#212c42' }, label: { show: false } }, label: { show: false } } : null,
+    series: [
+      { name: '乘客航線', type: 'lines', coordinateSystem: hasGeo ? 'geo' : undefined, polyline: false, symbol: ['none', 'arrow'], symbolSize: 6, effect: { show: true, period: 4, trailLength: 0.3, symbol: 'arrow', symbolSize: 5, color: '#7eb0ff' }, lineStyle: { color: '#4f8cff', width: 2, opacity: 0.85, curveness: 0.15 }, data: lineData },
+      { name: '機場', type: 'scatter', coordinateSystem: hasGeo ? 'geo' : undefined, symbol: 'path://' + PLANE_PATH, symbolSize: (v, params) => (scatterData[params.dataIndex] && scatterData[params.dataIndex].sel) ? 34 : 22, symbolRotate: 0, itemStyle: { color: params => (scatterData[params.dataIndex] && scatterData[params.dataIndex].sel) ? '#ff8c42' : '#ffc53d', shadowBlur: params => (scatterData[params.dataIndex] && scatterData[params.dataIndex].sel) ? 18 : 10, shadowColor: params => (scatterData[params.dataIndex] && scatterData[params.dataIndex].sel) ? 'rgba(255,140,66,0.8)' : 'rgba(255,197,61,0.6)' }, label: { show: true, formatter: '{b}', position: 'bottom', color: '#e8ecf4', fontSize: 11, fontWeight: 600 }, data: scatterData }
+    ]
+  };
+  if (!hasGeo) {
+    option.xAxis = { type: 'value', min: 60, max: 200, axisLabel: { color: '#8fa0b8' }, splitLine: { lineStyle: { color: '#1a2233' } } };
+    option.yAxis = { type: 'value', min: -60, max: 60, axisLabel: { color: '#8fa0b8' }, splitLine: { lineStyle: { color: '#1a2233' } } };
+  }
+  mapChart.setOption(option, true);
+  mapChart.off('click');
+  mapChart.on('click', p => { if (p.seriesType === 'scatter' && p.data && p.data.name) showAirportDetail(p.data.name); });
+  window.addEventListener('resize', () => mapChart.resize());
+}
+
+function refreshMapLines() { if (!mapChart) return; buildMapOption(mapHasGeo); }
+
+/* ============ 國泰中國航線模式 ============ */
+function setMapMode(mode) {
+  if (mapMode === mode) return;
+  mapMode = mode;
+  selectedChinaCode = null;
+  document.querySelectorAll('#mapModeSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+  const chinaOn = mode === 'china';
+  document.getElementById('chinaHint').style.display = chinaOn ? 'block' : 'none';
+  const alRow = document.getElementById('chinaAirlineRow');
+  if (alRow) alRow.style.display = chinaOn ? 'flex' : 'none';
+  ['mineFiltersRow1', 'mineFiltersRow2'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.style.display = chinaOn ? 'none' : 'flex';
+  });
+  document.getElementById('airportDetail').classList.remove('show');
+  const mc = document.getElementById('mapChart');
+  if (mc) mc.style.height = chinaOn ? '520px' : '360px';
+  buildMapOption(mapHasGeo);
+  if (mapChart) mapChart.resize();
+}
+
+function setChinaAirline(al) {
+  if (chinaAirlineFilter === al) return;
+  chinaAirlineFilter = al;
+  document.querySelectorAll('#chinaAirlineSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.al === al));
+  if (selectedChinaCode) {
+    const list = (CHINA_AIRPORTS[selectedChinaCode] || {}).al || ['CX'];
+    if (al !== 'ALL' && list.indexOf(al) < 0) selectedChinaCode = null;
+  }
+  if (mapMode === 'china') buildMapOption(mapHasGeo);
+}
+
+function chinaPassFilter(code) {
+  if (chinaAirlineFilter === 'ALL') return true;
+  const list = (CHINA_AIRPORTS[code] || {}).al || ['CX'];
+  return list.indexOf(chinaAirlineFilter) >= 0;
+}
+
+function haversineKm(lat1, lng1, lat2, lng2) {
+  const R = 6371, rad = d => d * Math.PI / 180;
+  const dLat = rad(lat2 - lat1), dLng = rad(lng2 - lng1);
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+
+// 若本表有實際飛過 HKG→該機場，用實際 block time；否則用航點表估算
+function chinaBlockHours(code) {
+  const a = CHINA_AIRPORTS[code];
+  const hkg = AIRPORTS.HKG;
+  let actual = null;
+  if (typeof DATA !== 'undefined' && DATA && DATA.tickets) {
+    const arr = DATA.tickets
+      .filter(t => t.from === 'HKG' && t.to === code && t.startTime && t.endTime)
+      .sort((x, y) => String(y.startTime).localeCompare(String(x.startTime)));
+    if (arr.length) {
+      const t = arr[0];
+      const d = (new Date(t.endTime.replace(' ', 'T')) - new Date(t.startTime.replace(' ', 'T'))) / 3600000;
+      if (d > 0.3 && d < 15) actual = { hrs: d, fn: t.flightNumber, date: String(t.startTime).slice(0, 10) };
+    }
+  }
+  const km = haversineKm(hkg.lat, hkg.lng, a.lat, a.lng);
+  const hrs = actual ? actual.hrs : a.hrs;
+  return { hrs: hrs, source: actual ? ('實際 ' + actual.fn + ' ' + actual.date) : '航點估算', km: km };
+}
+
+function buildChinaMapOption(hasGeo) {
+  const hkg = AIRPORTS.HKG;
+  const codes = Object.keys(CHINA_AIRPORTS).filter(chinaPassFilter);
+  if (!codes.length) {
+    mapChart.setOption({ backgroundColor: 'transparent', title: { text: '此航空公司暫無中國航點（請切換「全部」）', left: 'center', top: 'middle', textStyle: { color: '#8fa0b8', fontSize: 13, fontWeight: 400 } } }, true);
+    mapChart.off('click');
+    return;
+  }
+  const pts = codes.map(code => {
+    const a = CHINA_AIRPORTS[code];
+    const b = chinaBlockHours(code);
+    const sel = code === selectedChinaCode;
+    const dim = !!selectedChinaCode && !sel;
+    const ak = chinaAirportAirlines(code);
+    return { name: code, value: [a.lng, a.lat, b.hrs], city: a.city, airport: a.name, hrs: b.hrs, km: b.km, src: b.source, sel: sel, dim: dim, al: chinaAirlineLabel(code), alColor: AIRLINE_META[ak].color, label: { color: dim ? 'rgba(232,236,244,.42)' : (sel ? '#ffb37a' : '#e8ecf4') } };
+  });
+  const hkgPt = { name: 'HKG', value: [hkg.lng, hkg.lat, 0], city: '香港', airport: hkg.name, hrs: 0, sel: false, isHome: true };
+  const allPts = [hkgPt].concat(pts);
+
+  let lineData = [];
+  let midLabel = [];
+  if (selectedChinaCode) {
+    const a = CHINA_AIRPORTS[selectedChinaCode];
+    const b = chinaBlockHours(selectedChinaCode);
+    lineData = [{ fromName: 'HKG', toName: selectedChinaCode, coords: [[hkg.lng, hkg.lat], [a.lng, a.lat]], hrs: b.hrs, name: a.city }];
+    midLabel = [{ name: selectedChinaCode, value: [(hkg.lng + a.lng) / 2, (hkg.lat + a.lat) / 2, b.hrs], hrs: b.hrs }];
+  }
+
+  const option = {
+    backgroundColor: 'transparent',
+    tooltip: {
+      trigger: 'item',
+      formatter: p => {
+        if (p.seriesType === 'scatter') {
+          if (p.data.isHome) return '<b>HKG 香港國際機場</b><br>所有中國航線的起點';
+          const tag = p.data.sel ? ' ⭐ 已選' : '';
+          return `<b>${p.name}</b>${tag} — ${p.data.city}<br><span style="color:${p.data.alColor}">● ${p.data.al}</span><br>${p.data.airport}<br>HKG 直線：約 <b>${p.data.hrs.toFixed(1)} 小時</b>（${Math.round(p.data.km)} km · ${p.data.src}）<br><span style="opacity:.7">點擊即畫線</span>`;
+        }
+        if (p.seriesType === 'lines') return `HKG ↔ ${p.data.fromName === 'HKG' ? p.data.toName : p.data.fromName}<br>約 <b>${p.data.hrs.toFixed(1)} 小時</b>（直線距離）`;
+        return p.name;
+      }
+    },
+    geo: hasGeo ? { map: 'world', roam: true, zoom: 4.8, center: [110.5, 30.0], itemStyle: { areaColor: '#1a2233', borderColor: '#2e3a55', borderWidth: 0.5 }, emphasis: { itemStyle: { areaColor: '#212c42' }, label: { show: false } }, label: { show: false } } : null,
+    series: [
+      { name: '中國航線', type: 'lines', coordinateSystem: hasGeo ? 'geo' : undefined, polyline: false, symbol: ['none', 'arrow'], symbolSize: 7, zlevel: 2, effect: { show: true, period: 3.2, trailLength: 0.35, symbol: 'arrow', symbolSize: 6, color: '#7eb0ff' }, lineStyle: { color: '#4f8cff', width: 3, opacity: 0.95, curveness: 0.18 }, data: lineData },
+      { name: '時數', type: 'scatter', coordinateSystem: hasGeo ? 'geo' : undefined, symbolSize: 1, itemStyle: { color: 'transparent' }, zlevel: 3, label: { show: true, formatter: p => p.data.hrs.toFixed(1) + ' 小時', position: 'top', color: '#7eb0ff', fontSize: 12, fontWeight: 700, backgroundColor: 'rgba(15,20,32,.82)', padding: [4, 7], borderRadius: 6, borderColor: '#2c3648', borderWidth: 1 }, data: midLabel },
+      { name: '中國機場', type: 'scatter', coordinateSystem: hasGeo ? 'geo' : undefined, symbol: 'path://' + PLANE_PATH, symbolSize: (v, params) => (allPts[params.dataIndex] && allPts[params.dataIndex].sel) ? 30 : 18, itemStyle: { color: params => { const d = allPts[params.dataIndex]; if (!d) return '#ffc53d'; if (d.isHome) return '#ff5d5d'; if (d.dim) return 'rgba(160,170,190,.26)'; return d.sel ? '#ff8c42' : (d.alColor || '#ffc53d'); }, shadowBlur: params => { const d = allPts[params.dataIndex]; if (!d || d.dim) return 0; return d.sel ? 18 : 10; }, shadowColor: params => { const d = allPts[params.dataIndex]; if (!d) return 'rgba(255,197,61,.55)'; if (d.sel) return 'rgba(255,140,66,.8)'; return (d.alColor || '#ffc53d') + '99'; } }, label: { show: true, formatter: p => p.data.isHome ? 'HKG' : p.name, position: 'bottom', distance: 6, color: '#e8ecf4', fontSize: 10.5, fontWeight: 600 }, labelLayout: { hideOverlap: true }, emphasis: { label: { show: true, fontSize: 12, color: '#fff' } }, data: allPts }
+    ]
+  };
+  if (!hasGeo) {
+    option.xAxis = { type: 'value', min: 70, max: 140, axisLabel: { color: '#8fa0b8' }, splitLine: { lineStyle: { color: '#1a2233' } } };
+    option.yAxis = { type: 'value', min: 15, max: 50, axisLabel: { color: '#8fa0b8' }, splitLine: { lineStyle: { color: '#1a2233' } } };
+  }
+  mapChart.setOption(option, true);
+  mapChart.off('click');
+  mapChart.on('click', p => {
+    if (p.seriesType !== 'scatter' || !p.data) return;
+    if (p.data.isHome) { selectedChinaCode = null; buildMapOption(mapHasGeo); document.getElementById('airportDetail').classList.remove('show'); return; }
+    selectedChinaCode = p.data.name;
+    buildMapOption(mapHasGeo);
+    showChinaAirport(p.data.name);
+  });
+}
+
+function showChinaAirport(code) {
+  const a = CHINA_AIRPORTS[code];
+  if (!a) return;
+  const b = chinaBlockHours(code);
+  const panel = document.getElementById('airportDetail');
+  let flown = 0;
+  if (typeof DATA !== 'undefined' && DATA && DATA.tickets) flown = DATA.tickets.filter(t => t.from === 'HKG' && t.to === code).length;
+  panel.innerHTML = `
+    <div class="adp-title">🛫 ${code} — ${a.name}</div>
+    <div class="adp-row"><span>城市</span><b>${a.city}</b></div>
+    <div class="adp-row"><span>航空公司</span><b style="color:${(AIRLINE_META[chinaAirportAirlines(code)]||{}).color||'#ffc53d'}">${chinaAirlineLabel(code)}</b></div>
+    <div class="adp-row"><span>HKG 直線</span><b>${Math.round(b.km)} km</b></div>
+    <div class="adp-row"><span>約需時數</span><b class="cn-hrs">${b.hrs.toFixed(1)} 小時</b></div>
+    <div class="adp-row"><span>時數來源</span><b>${b.source}</b></div>
+    <div class="adp-row"><span>本表已飛</span><b>${flown ? flown + ' 班（HKG→' + code + '）' : '未搭過'}</b></div>
+    <div class="adp-flights"><div class="adp-flight" style="border:none;padding:4px 0;color:var(--sub)">點擊其他機場可切換航線；點 HKG 可清除。</div></div>`;
+  panel.classList.add('show');
+}
+
+function showAirportDetail(code) {
+  const airportStats = getAirportStats(selectedMonth);
+  const a = AIRPORTS[code];
+  const s = airportStats[code];
+  const panel = document.getElementById('airportDetail');
+  const flights = s.flightList
+    .sort((x, y) => (x.time || '').localeCompare(y.time || ''))
+    .map(f => {
+      const st = f.status ? f.status : '即將起飛';
+      const badge = `<span class="status-badge status-${String(st).replace(' ', '-')}">${st}</span>`;
+      return `<div class="adp-flight"><span><b>${f.fn}</b> ${f.route} · ${fmtDeparture(f.time)}</span>${badge}</div>`;
+    }).join('') || '<div class="adp-flight">暫無航班</div>';
+  panel.innerHTML = `
+    <div class="adp-title">🛫 ${code} — ${a.name}</div>
+    <div class="adp-row"><span>城市</span><b>${a.city}</b></div>
+    <div class="adp-row"><span>區域</span><b>${REGION_LABEL[a.region]}</b></div>
+    <div class="adp-row"><span>座標</span><b>${a.lat.toFixed(4)}°, ${a.lng.toFixed(4)}°</b></div>
+    <div class="adp-row"><span>航班總數</span><b>${s.flights} 班</b></div>
+    <div class="adp-row"><span>出發</span><b>${s.departures} 班</b></div>
+    <div class="adp-row"><span>抵達</span><b>${s.arrivals} 班</b></div>
+    <div class="adp-flights">${flights}</div>`;
+  panel.classList.add('show');
+  if (mapChart) mapChart.dispatchAction({ type: 'showTip', seriesIndex: 1, name: code });
+}
+
+function switchTab(tab) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  const btn = document.querySelector('.tab-btn[data-tab="' + tab + '"]');
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  const panel = document.getElementById('panel-' + tab);
+  if (panel) panel.classList.add('active');
+  setTimeout(() => {
+    if (tab === 'analytics') {
+      if (mapChart) mapChart.resize();
+      ['pieChart', 'lineChart', 'topFlyersChart'].forEach(function (id) {
+        const dom = document.getElementById(id);
+        if (!dom) return;
+        const c = echarts.getInstanceByDom(dom);
+        if (c) c.resize();
+      });
+      if (!echarts.getInstanceByDom(document.getElementById('pieChart'))) renderPie();
+      if (!echarts.getInstanceByDom(document.getElementById('lineChart'))) renderLine();
+      if (!echarts.getInstanceByDom(document.getElementById('topFlyersChart'))) renderTopFlyers();
+    }
+    if (tab === 'itinerary') {
+      renderTripHeader(); renderTripProgress(); renderTimeline(); renderNextCard();
+      if (nextMap) setTimeout(() => nextMap.invalidateSize(), 80);
+    }
+    if (tab === 'tripmap') {
+      if (!tripMap) initTripMap();
+      setTimeout(() => {
+        if (tripMap) { tripMap.invalidateSize(); renderTripMap(); }
+      }, 90);
+    }
+  }, 60);
+}
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+});
+
+const PAID_EDIT_KEY = 'cathayPaidEdits';
+function getPaidEdits() {
+  try { return JSON.parse(localStorage.getItem(PAID_EDIT_KEY)) || {}; }
+  catch (e) { return {}; }
+}
+const STATUS_EDIT_KEY = 'cathayStatusEdits';
+const STATUS_OPTIONS = ['', 'Accepted', 'Rejected', 'No Show'];
+const STATUS_LABEL = { '': '✈️ 即將起飛', 'Accepted': 'Accepted', 'Rejected': 'Rejected', 'No Show': 'No Show' };
+function getStatusEdits() {
+  try { return JSON.parse(localStorage.getItem(STATUS_EDIT_KEY)) || {}; }
+  catch (e) { return {}; }
+}
+function effStatus(t) {
+  const e = getStatusEdits()[t.id];
+  return e != null ? e : (t.finalStatus || '');
+}
+function editStatus(recordId, val) {
+  const t = DATA.tickets.find(x => x.id === recordId) || (DATA.upcoming || []).find(x => x.id === recordId);
+  if (!t) return;
+  const edits = getStatusEdits();
+  const orig = t.finalStatus || '';
+  if (val === '' && !orig) { delete edits[recordId]; }
+  else { edits[recordId] = val; }
+  localStorage.setItem(STATUS_EDIT_KEY, JSON.stringify(edits));
+  updateActionBar();
+  renderTickets(currentFilter, currentSearch);
+}
+function editPaid(recordId) {
+  const t = DATA.tickets.find(x => x.id === recordId);
+  if (!t) return;
+  const orig = t.yHk != null ? t.yHk : '';
+  const input = prompt(`輸入「${t.flightNumber} ${t.from}→${t.to}」嘅實付價錢（HKD）：`, orig);
+  if (input === null) return;
+  const v = Number(input.replace(/,/g, '').replace('HK$', '').trim());
+  if (isNaN(v) || v < 0) { alert('⚠️ 請輸入有效價錢（數字）'); return; }
+  const edits = getPaidEdits();
+  edits[recordId] = v;
+  localStorage.setItem(PAID_EDIT_KEY, JSON.stringify(edits));
+  updateActionBar();
+  renderTickets(currentFilter, currentSearch);
+}
+
+// 圖片讀取／附件上傳仍走 Worker（二進位通道，JSON bridge 無法覆蓋）；寫入經 GitHub Actions Bridge
+const J09_WORKER = 'https://j09-cathay-proxy.hkharrycheng.workers.dev';
+
+/* ================= GitHub Actions Bridge（直連 GitHub REST） ================= */
+// 待送改動由前端經 api.github.com commit 成 pending-bridge.json，Actions runner 寫飛書；
+// PAT 只存自己瀏覽器 localStorage（XOR+Base64 加密），唔寫死喺 HTML。
+const GH_REPO = 'hkharrycheng/cathay-tools';
+const GH_API = 'https://api.github.com/repos/' + GH_REPO + '/contents/';
+const GH_PENDING_PATH = 'data/pending-bridge.json';
+const GH_STATUS_URL = 'https://hkharrycheng.github.io/cathay-tools/data/push-status.json';
+const GH_TOKEN_KEY = 'cathayGhTokenEnc';
+const GH_XOR_KEY = 'cathay-2026-his-tools';
+
+function b64Utf8(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+  return btoa(bin);
+}
+function decodeB64(b64) {
+  const bin = atob(b64);
+  return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
+}
+function xorCrypt(str) {
+  const out = [];
+  for (let i = 0; i < str.length; i++) out.push(str.charCodeAt(i) ^ GH_XOR_KEY.charCodeAt(i % GH_XOR_KEY.length));
+  return String.fromCharCode.apply(null, out);
+}
+function getGhToken() {
+  try {
+    const raw = localStorage.getItem(GH_TOKEN_KEY);
+    if (!raw) return '';
+    return xorCrypt(decodeB64(raw));
+  } catch (e) { return ''; }
+}
+function saveGhToken(t) { localStorage.setItem(GH_TOKEN_KEY, b64Utf8(xorCrypt(t))); }
+function clearGhToken() { localStorage.removeItem(GH_TOKEN_KEY); }
+
+async function ghHeaders() {
+  const t = getGhToken();
+  if (!t) throw new Error('未設定 GitHub Token（按 🔑 Token 輸入）');
+  return { Authorization: 'Bearer ' + t, Accept: 'application/vnd.github+json', 'User-Agent': 'j09-bridge' };
+}
+async function ghGetText(path) {
+  const h = await ghHeaders();
+  const r = await fetch(GH_API + path + '?ref=main', { headers: h, signal: AbortSignal.timeout(12000) });
+  if (r.status === 404) return { sha: null, text: '' };
+  if (!r.ok) throw new Error('GitHub GET HTTP ' + r.status);
+  const j = await r.json();
+  return { sha: j.sha, text: j.content ? decodeB64(j.content) : '' };
+}
+async function ghPutText(path, text, msg) {
+  const h = await ghHeaders();
+  const g = await ghGetText(path);
+  const body = { message: msg, branch: 'main', content: b64Utf8(text) };
+  if (g.sha) body.sha = g.sha;
+  const doPut = async (b) => fetch(GH_API + path, { method: 'PUT', headers: Object.assign({}, h, { 'Content-Type': 'application/json' }), body: JSON.stringify(b), signal: AbortSignal.timeout(15000) });
+  let r = await doPut(body);
+  if (r.status === 409) {
+    // 併發被人改動：重新攞 sha 再試一次
+    await sleep(800);
+    const g2 = await ghGetText(path);
+    if (g2.sha) body.sha = g2.sha;
+    r = await doPut(body);
+  }
+  if (!r.ok) {
+    let d = ''; try { d = await r.text(); } catch (e) { }
+    throw new Error('GitHub PUT HTTP ' + r.status + ' ' + d.slice(0, 120));
+  }
+  return r.json();
+}
+
+const BRIDGE_QUEUE_KEY = 'cathayBridgeQueue';
+function getBridgeQueue() {
+  const q = lsGetObj(BRIDGE_QUEUE_KEY);
+  return { creates: q.creates || [], deletes: q.deletes || [] };
+}
+function setBridgeQueue(q) { lsSetObj(BRIDGE_QUEUE_KEY, q); }
+
+function countBridgePayload(p) {
+  return Object.keys(p.paid).length + Object.keys(p.statuses).length + Object.keys(p.planStatus).length
+    + Object.keys(p.planFields).length + Object.keys(p.planEdit).length
+    + p.planCreates.length + p.planDeletes.length;
+}
+function buildBridgePayload() {
+  return {
+    client: 'browser',
+    updatedAt: new Date().toISOString(),
+    paid: getPaidEdits(),
+    statuses: getStatusEdits(),
+    planStatus: Object.assign({}, pendingStatus),
+    planFields: Object.assign({}, pendingFields),
+    planEdit: Object.assign({}, pendingEdit),
+    planCreates: getBridgeQueue().creates,
+    planDeletes: getBridgeQueue().deletes
+  };
+}
+function sleep(ms) { return new Promise(res => setTimeout(res, ms)); }
+
+async function bridgeCommit(label, onStatus) {
+  const payload = buildBridgePayload();
+  const total = countBridgePayload(payload);
+  if (!total) return { ok: true, empty: true, okCount: 0, fail: 0, errors: [] };
+  onStatus && onStatus('📝 提交 ' + total + ' 筆到 GitHub Bridge…');
+  await ghPutText(GH_PENDING_PATH, JSON.stringify(payload, null, 2), 'J09 bridge: pending ' + label);
+  onStatus && onStatus('⏳ 等待 Actions 寫入飛書（約 1-2 分鐘）…');
+  const submittedMs = new Date(payload.updatedAt).getTime();
+  const deadline = Date.now() + 240000;
+  while (Date.now() < deadline) {
+    await sleep(5000);
+    let st = null;
+    try {
+      const r = await fetch(GH_STATUS_URL + '?cb=' + Date.now(), { signal: AbortSignal.timeout(10000) });
+      if (r.ok) st = await r.json();
+    } catch (e) { continue; }
+    if (st && st.updatedAt && new Date(st.updatedAt).getTime() >= submittedMs) {
+      if ((st.fail || 0) === 0) return { ok: true, empty: false, okCount: st.ok || 0, fail: 0, errors: [] };
+      return { ok: false, empty: false, okCount: st.ok || 0, fail: st.fail || 0, errors: st.errors || [] };
+    }
+  }
+  throw new Error('等待 Actions 超時（4 分鐘），可稍後 F5 重載');
+}
+
+
+function updateActionBar() {
+  const pending = [...new Set([...Object.keys(getPaidEdits()), ...Object.keys(getStatusEdits())])];
+  const pb = document.getElementById('pushBtn');
+  pb.classList.toggle('has-pending', pending.length > 0);
+  pb.textContent = pending.length
+    ? `📤 推送（${pending.length}）` : '📤 推送實付';
+  const rb = document.getElementById('resetBtn');
+  if (rb) rb.style.display = pending.length ? '' : 'none';
+}
+
+function resetEdits() {
+  const pending = [...new Set([...Object.keys(getPaidEdits()), ...Object.keys(getStatusEdits())])];
+  if (!pending.length) return;
+  if (!confirm(`確定清除 ${pending.length} 條未推送嘅修改（實付／狀態）？已推送嘅數值唔會受影響。`)) return;
+  localStorage.setItem(PAID_EDIT_KEY, '{}');
+  localStorage.setItem(STATUS_EDIT_KEY, '{}');
+  updateActionBar();
+  renderTickets(currentFilter, currentSearch);
+}
+
+async function manualRefresh() {
+  if (!getGhToken()) { promptToken(); return; }
+  try {
+    const refreshPayload = {
+      client: 'browser', updatedAt: new Date().toISOString(), refreshOnly: true,
+      paid: {}, statuses: {}, planStatus: {}, planFields: {}, planEdit: {}, planCreates: [], planDeletes: []
+    };
+    await ghPutText(GH_PENDING_PATH, JSON.stringify(refreshPayload, null, 2), 'J09 bridge: refresh only');
+    alert('✅ 已觸發 Actions 刷新快照＋重生 .json，約 1-2 分鐘後 F5 重新整理。');
+  } catch (e) {
+    alert('❌ Refresh 失敗: ' + e.message);
+  }
+}
+
+async function pushToLark() {
+  const edits = getPaidEdits();
+  const statusEdits = getStatusEdits();
+  const keys = [...new Set([...Object.keys(edits), ...Object.keys(statusEdits)])];
+  if (!keys.length) { alert('⚠️ 冇待推送嘅修改（實付／狀態）。請先喺航班卡輸入實付或修改狀態。'); return; }
+  if (!getGhToken()) { promptToken(); return; }
+  document.getElementById('pushModal').classList.add('show');
+  const st = document.getElementById('pushStatus');
+  st.className = 'modal-status';
+  st.textContent = '📝 提交到 GitHub Bridge…';
+  try {
+    const res = await bridgeCommit('flights', msg => { st.textContent = msg; });
+    if (res.ok && !res.empty) {
+      st.className = 'modal-status ok';
+      st.textContent = `✅ 已成功寫入飛書（${res.okCount} 筆），Actions 正在重生 .json`;
+      // 即時將新實付值／狀態寫入內存 DATA，UI 即刻反映
+      [...(DATA.tickets||[]), ...(DATA.upcoming||[])].forEach(t => {
+        if (edits[t.id] != null) t.yHk = Number(edits[t.id]);
+        if (statusEdits[t.id] != null) t.finalStatus = statusEdits[t.id] || null;
+      });
+      localStorage.setItem(PAID_EDIT_KEY, '{}');
+      localStorage.setItem(STATUS_EDIT_KEY, '{}');
+      updateActionBar();
+      renderTickets(currentFilter, currentSearch);
+      setTimeout(() => { loadData(); renderTickets(currentFilter, currentSearch); }, 60000);
+      setTimeout(closePushModal, 1800);
+    } else if (res.ok) {
+      closePushModal();
+    } else {
+      st.className = 'modal-status err';
+      st.textContent = `⚠️ 部分失敗：成功 ${res.okCount} / 失敗 ${res.fail}` + (res.errors && res.errors.length ? '\n' + res.errors.slice(0, 3).join('\n') : '');
+    }
+  } catch (e) {
+    console.error('提交錯誤:', e);
+    st.className = 'modal-status err';
+    st.textContent = '❌ 錯誤：' + e.message;
+  }
+}
+
+function closePushModal() { document.getElementById('pushModal').classList.remove('show'); }
+
+function promptToken() {
+  const inp = document.getElementById('ghTokenInput');
+  if (inp) inp.value = getGhToken();
+  document.getElementById('tokenModal').classList.add('show');
+}
+function closeTokenModal() { document.getElementById('tokenModal').classList.remove('show'); }
+function saveGhTokenUi() {
+  const t = val('ghTokenInput');
+  if (!t) { alert('請輸入 GitHub PAT'); return; }
+  saveGhToken(t); closeTokenModal(); toast('✅ Token 已儲存（本機瀏覽器加密）');
+  if (pendingCount()) scheduleItinFlush();
+  const fp = [...new Set([...Object.keys(getPaidEdits()), ...Object.keys(getStatusEdits())])];
+  if (fp.length) toast('📤 有 ' + fp.length + ' 筆航班待送，按「推送」提交', 3500);
+}
+function clearGhTokenUi() {
+  clearGhToken();
+  const inp = document.getElementById('ghTokenInput');
+  if (inp) inp.value = '';
+  closeTokenModal(); toast('🗑 Token 已清除');
+}
+
+loadData();
+
+/* ================= J09 v1.21 旅程助手（設計行程 / 行程圖） ================= */
+const TRIP_SEL_KEY = 'j09TripId';
+const SLOT_HOUR = { '上午': '09:00', '中午': '12:00', '下午': '14:00', '傍晚': '17:00', '晚上': '19:00', '全天': '08:00' };
+
+let ITIN = null;
+function setHeaderTime(t) {
+  if (!t || t === '-') return;
+  const el = document.getElementById('lastUpdate');
+  if (!el) return;
+  const cur = el.textContent.trim();
+  if (cur === '-' || String(t) > cur) el.textContent = t;
+}
+let TRIP = null;
+let ITEMS = [];
+let DAYS = [];
+let TRIP_META = {};
+let tripId = null;
+let tripFilter = 'all', tripDay = null, tripEditId = null, tripSel = 'ALL';
+let tripNature = 'ALL';
+let showClosed = false; // 預設收起「已完成／跳過」，toggle 後才顯示全部
+
+// 防抖批量推送：網頁端改動先入本地待送佇列，30 秒無新改動才一次性寫回飛書＋重生 JSON
+const ITIN_PENDING_KEY = 'cathayItinStatusPending';
+const ITIN_FIELDS_KEY = 'cathayItinFieldsEdit';
+const ITIN_EDIT_KEY = 'cathayItinEditEdit';
+const ITIN_DEBOUNCE_MS = 30000;
+function lsGetObj(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
+function lsSetObj(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
+let pendingStatus = lsGetObj(ITIN_PENDING_KEY); // rid → code（持久化，防刷新流失）
+let pendingFields = lsGetObj(ITIN_FIELDS_KEY);  // rid → {activity,plan,note,xhs}
+let pendingEdit = lsGetObj(ITIN_EDIT_KEY);      // rid → {day,time}
+// 清理舊佇列：備用項嘅「備用」係狀態文字、唔係 HH:MM 時間，bridge 唔接受，剝走 time 只留 day
+Object.keys(pendingEdit).forEach(rid => {
+  const e = pendingEdit[rid];
+  if (!e) return;
+  if (e.time && !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(e.time))) {
+    if (e.day) { delete e.time; } else { delete pendingEdit[rid]; }
+  }
+});
+lsSetObj(ITIN_EDIT_KEY, pendingEdit);
+let itinDirty = false;   // 有刪除/新增/圖片等待重生動作
+let itinFlushTimer = null;
+let itinFlushing = false; // 批次推送進行中，避免重複提交
+
+// 行程狀態：內部代碼 ↔ 中文（對齊 Base「狀態」單選）
+const TRIP_STATUS_OPTIONS = [
+  { code: 'Pending',     label: '⏳ 等待中', cn: '等待中' },
+  { code: 'InProgress',  label: '▶️ 進行中', cn: '進行中' },
+  { code: 'Completed',    label: '✅ 已完成', cn: '已完成' },
+  { code: 'Skipped',      label: '⏭ 跳過',   cn: '跳過' },
+  { code: 'Spare',       label: '🧩 備用',   cn: '備用' },
+];
+const TRIP_CODE_CN = Object.fromEntries(TRIP_STATUS_OPTIONS.map(o => [o.code, o.cn]));
+const NATURES = ['飛機','住宿','歷史古蹟','自然景點','商城','展覽','美食','滴滴'];
+let tripMap = null, tripLayerGroup = null, tripMarkers = {};
+let nextMap = null, nextLayer = null;
+let tpEdit = null, tpValue = null;
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function pad2(n) { return (n < 10 ? '0' : '') + n; }
+function toast(msg, ms) {
+  let el = document.getElementById('toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'toast';
+    el.style.cssText = 'position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:#26324a;color:#fff;padding:9px 16px;border-radius:20px;font-size:12px;z-index:4000;box-shadow:0 6px 24px rgba(0,0,0,.4);max-width:86vw;text-align:center';
+    document.body.appendChild(el);
+  }
+  el.textContent = msg;
+  el.style.display = 'block';
+  clearTimeout(el._t);
+  el._t = setTimeout(() => { el.style.display = 'none'; }, ms || 2600);
+}
+// 常駐提示：等待 Actions 期間唔自動隱藏，成功／失敗後先由 toast() 覆寫並計時隱藏
+function toastPersistent(msg) {
+  let el = document.getElementById('toast');
+  if (!el) { toast(msg, 0); return; }
+  el.textContent = msg;
+  el.style.display = 'block';
+  clearTimeout(el._t);
+}
+function val(id) { const e = document.getElementById(id); return e ? String(e.value || '').trim() : ''; }
+function dayNum(s) { const m = String(s || '').match(/\d+/); return m ? parseInt(m[0], 10) : 0; }
+
+/* ---------- 資料載入 ---------- */
+async function loadItinerary() {
+  const wrap = document.getElementById('timeline');
+  try {
+    const r = await fetch('itinerary.json?v=' + Date.now());
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    ITIN = await r.json();
+  setHeaderTime(ITIN.lastUpdate);
+    if (!ITIN.trips || !ITIN.trips.length) throw new Error('itinerary.json 沒有行程資料');
+    let saved = null;
+    try { saved = localStorage.getItem(TRIP_SEL_KEY); } catch (e) { }
+    const def = ITIN.defaultTripId;
+    tripId = (saved && ITIN.trips.some(t => t.id === saved)) ? saved : (def && ITIN.trips.some(t => t.id === def) ? def : ITIN.trips[ITIN.trips.length - 1].id);
+    applyTrip(tripId, true);
+  } catch (e) {
+    if (wrap) wrap.innerHTML = '<div class="tl-empty">讀取 itinerary.json 失敗：' + esc(e.message) + '</div>';
+  }
+}
+
+function applyTrip(id, keepSaved) {
+  const t = (ITIN.trips || []).find(x => x.id === id) || ITIN.trips[ITIN.trips.length - 1];
+  if (!t) return;
+  tripId = t.id;
+  TRIP = t;
+  ITEMS = (t.items || []).slice();
+  DAYS = (t.days || []).slice();
+  TRIP_META = t.trip || {};
+  tripFilter = 'all';
+  tripDay = null;
+  tripEditId = null;
+  tripNature = 'ALL';
+  showClosed = false;
+  document.querySelectorAll('.trip-filter-btn').forEach(b => b.classList.toggle('active', b.dataset.trip === 'all'));
+  const scBtn = document.getElementById('showClosedBtn');
+  if (scBtn) scBtn.classList.remove('active');
+  if (!keepSaved) { try { localStorage.setItem(TRIP_SEL_KEY, tripId); } catch (e) { } }
+  if (nextMap) { try { nextMap.remove(); } catch (e) { } nextMap = null; nextLayer = null; }
+  // 重新套用尚未推送嘅本地待送狀態（防刷新後樂觀狀態流失）；已與雲端一致則清除舊殘留
+  Object.keys(pendingStatus).forEach(rid => {
+    const it = ITEMS.find(x => x.id === rid);
+    if (!it) return;
+    const want = TRIP_CODE_CN[pendingStatus[rid]];
+    if (it.statusRaw === want) { delete pendingStatus[rid]; return; }
+    it.status = pendingStatus[rid]; it.statusRaw = want || it.statusRaw;
+  });
+  lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+  renderTripAll();
+}
+
+function renderTripAll() {
+  buildTripSelect();
+  buildNatureSelect();
+  renderTripHeader();
+  renderTripProgress();
+  renderNextCard();
+  renderTimeline();
+  buildTripDaySelect();
+  renderTripMap();
+}
+
+function changeTrip(id) { applyTrip(id, false); }
+
+function buildNatureSelect() {
+  const used = [...new Set(ITEMS.map(i => i.nature).filter(Boolean))].sort();
+  if (tripNature !== 'ALL' && used.indexOf(tripNature) < 0) tripNature = 'ALL';
+  const html = '<option value="ALL">全部活動性質</option>' +
+    used.map(n => '<option value="' + esc(n) + '"' + (tripNature === n ? ' selected' : '') + '>' + esc(n) + '</option>').join('');
+  ['natureSelect', 'natureSelectMap'].forEach(id => {
+    const sel = document.getElementById(id);
+    if (!sel) return;
+    sel.innerHTML = html;
+    sel.value = tripNature;
+  });
+}
+function setTripNature(v) {
+  tripNature = (v === 'ALL' || !v) ? 'ALL' : v;
+  ['natureSelect', 'natureSelectMap'].forEach(id => { const el = document.getElementById(id); if (el) el.value = tripNature; });
+  renderTimeline(); renderTripMap();
+}
+
+function buildTripSelect() {
+  const sel = document.getElementById('tripSelect');
+  if (!sel || !ITIN) return;
+  const list = (ITIN.trips || []).slice().sort((a, b) => String(b.startDate || '').localeCompare(String(a.startDate || '')));
+  sel.innerHTML = list.map(t => '<option value="' + esc(t.id) + '"' + (t.id === tripId ? ' selected' : '') + '>' +
+    esc(t.label || t.id) + (t.id === (ITIN.defaultTripId || '') ? '（最新）' : '') + '</option>').join('');
+}
+
+/* ---------- 行程摘要 / 進度 ---------- */
+function renderTripHeader() {
+  const el = document.getElementById('tripHeader');
+  if (!el || !TRIP) return;
+  const m = TRIP_META || {};
+  const total = ITEMS.length;
+  const done = ITEMS.filter(i => i.status === 'Completed').length;
+  const natures = [...new Set(ITEMS.map(i => i.nature).filter(Boolean))];
+  const mediaImg = s => '<img class="th-shot" src="' + J09_WORKER + '/api/media?token=' + encodeURIComponent(s.token) + '" onclick="openLightbox(this.src)" alt="' + esc(s.name || '') + '" loading="lazy">';
+  const shots = TRIP.shots || [];
+  const mapShots = TRIP.mapShots || [];
+  const mapFallback = (!mapShots.length && TRIP.mapUrl) ? '<img class="th-shot" src="' + esc(TRIP.mapUrl) + '" onclick="openLightbox(this.src)" alt="地圖截圖" loading="lazy">' : '';
+  const shotsHtml = shots.map(mediaImg).join('') + mapShots.map(mediaImg).join('') + mapFallback;
+  const oneDriveHtml = TRIP.oneDrive
+    ? (TRIP.oneDriveUrl
+        ? '<div class="th-onedrive">📁 <a href="' + esc(TRIP.oneDriveUrl) + '" target="_blank" rel="noopener">' + esc(TRIP.oneDrive) + '</a></div>'
+        : '<div class="th-onedrive">📁 ' + esc(TRIP.oneDrive) + '</div>')
+    : '';
+  el.innerHTML =
+    '<div class="th-row1">' +
+      '<div class="th-dates">' + esc(TRIP.label || '行程') + '</div>' +
+      '<span class="th-chip">' + esc(TRIP.city || '未設定城市') + '</span>' +
+      '<span class="th-chip green">' + (m.days || 0) + ' 天</span>' +
+    '</div>' +
+    '<div class="th-sub">' + esc(m.start || '') + (m.end ? ' → ' + esc(m.end) : '') +
+      ' · ' + total + ' 項 · 已完成 ' + done + ' / ' + total + '</div>' +
+    '<div class="th-chips">' +
+      natures.map(n => '<span class="tagpill">' + esc(n) + '</span>').join('') +
+      (m.food ? '<span class="tagpill">🍽 ' + esc(m.food) + '</span>' : '') +
+      (m.mode ? '<span class="tagpill">🚗 ' + esc(m.mode) + '</span>' : '') +
+    '</div>' +
+    (shotsHtml ? '<div class="th-shots">' + shotsHtml + '</div>' : '') +
+    oneDriveHtml;
+}
+
+function renderTripProgress() {
+  const el = document.getElementById('tripProgress');
+  if (!el || !TRIP) return;
+  const total = ITEMS.length;
+  const done = ITEMS.filter(i => i.status === 'Completed').length;
+  const pct = total ? Math.round(done * 100 / total) : 0;
+  el.innerHTML =
+    '<div class="prog-card"><div class="prog-inner">' +
+      '<div class="prog-left"><div class="prog-num">' + pct + '%<small>完成</small></div>' +
+      '<div class="prog-done">' + done + ' / ' + total + ' 項</div>' +
+      '<div class="prog-track"><div class="prog-fill" style="width:' + pct + '%"></div></div></div>' +
+      '<div class="prog-days">' + (DAYS || []).map(d => {
+        const c = d.items.filter(i => i.status === 'Completed').length;
+        const h = d.items.length ? Math.round(c * 100 / d.items.length) : 0;
+        return '<div class="prog-day' + (tripDay === d.label ? ' active' : '') + '" onclick="setTripDay(\'' + esc(d.label) + '\')">' +
+          '<div class="daybar' + (h === 100 ? ' full' : '') + (tripDay === d.label ? ' active' : '') + '"><div class="dfill' + (h === 0 ? ' zero' : '') + '" style="height:' + (h === 0 ? 0 : h) + '%"></div></div>' +
+          '<div class="dayno">' + esc(d.label) + '</div><div class="daycnt">' + c + '/' + d.items.length + '</div></div>';
+      }).join('') + '</div>' +
+    '</div></div>';
+}
+
+/* ---------- 下一個行程 ---------- */
+function timeOf(it) {
+  if (it.spare) return '備用';
+  const s = String(it.start || '');
+  const m = s.match(/(\d{2}):(\d{2})$/);
+  if (m) return m[1] + ':' + m[2];
+  return SLOT_HOUR[it.slot] || '09:00';
+}
+function nextItem() { return ITEMS.find(i => i.status !== 'Completed' && i.status !== 'Skipped' && !i.spare) || null; }
+function prevPlacedItem(it) {
+  const idx = ITEMS.indexOf(it);
+  for (let k = idx - 1; k >= 0; k--) { if (ITEMS[k].place) return ITEMS[k]; }
+  return null;
+}
+function hav(a, b) {
+  if (!a || !b) return null;
+  const R = 6371, rad = d => d * Math.PI / 180;
+  const dLat = rad(b.lat - a.lat), dLon = rad(b.lng - a.lng);
+  const s = Math.sin(dLat / 2) * Math.sin(dLat / 2) + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+  return 2 * R * Math.asin(Math.sqrt(s));
+}
+
+function renderNextCard() {
+  const box = document.getElementById('nextCard');
+  if (!box) return;
+  const it = nextItem();
+  if (!it) {
+    box.innerHTML = '<div class="nc-label">下一個行程</div><div class="nc-meta">🎉 這個行程全部已完成</div>';
+    return;
+  }
+  const prev = prevPlacedItem(it);
+  const km = (it.place && prev) ? hav(prev.place, it.place) : null;
+  let distHtml;
+  if (it.place) {
+    distHtml = km != null
+      ? '<div class="nc-dist">距上一站 ' + km.toFixed(1) + ' km <span>（直線距離，上一站：' + esc(prev.activity) + '）</span></div>'
+      : '<div class="nc-dist">本行程第一個有座標的地點 <span>（無上一站可比）</span></div>';
+  } else {
+    distHtml = '<div class="nc-dist"><span>本項未設「景點」座標，未能計算距離' + (prev ? '；地圖顯示上一站' : '') + '</span></div>';
+  }
+  const mapBlock = (it.place || prev) ? '<div id="nextMap"></div>'
+    : '<div id="nextMap" style="display:flex;align-items:center;justify-content:center;color:#777;font-size:11px">本行程暫無座標</div>';
+
+  box.innerHTML =
+    '<div class="nc-label">下一個行程</div>' +
+    '<div class="nc-grid">' +
+      '<div class="nc-left">' +
+        '<div class="nc-act">' + esc(it.activity) + '</div>' +
+        '<div><span class="nc-nature">🏷 ' + esc(it.nature || '未分類') + '</span></div>' +
+        '<div class="nc-meta">' + esc(it.day) + ' · ' + esc(it.slot) + ' · ' + esc(timeOf(it)) + (it.overnight ? '（至第2天上午）' : '') + '</div>' +
+        (it.plan ? '<div class="nc-plan">📋 ' + esc(it.plan) + '</div>' : '') +
+        (it.note ? '<div class="nc-tip">💡 ' + esc(it.note) + '</div>' : '<div class="nc-tip">💡 暫無建議備註</div>') +
+      '</div>' +
+      '<div class="nc-right">' + distHtml + mapBlock + '</div>' +
+    '</div>';
+
+  if (it.place || prev) setTimeout(() => renderNextMap(it, prev), 30);
+}
+
+function renderNextMap(it, prev) {
+  const el = document.getElementById('nextMap');
+  if (!el || !window.L) return;
+  if (nextMap && nextMap.getContainer() !== el) { try { nextMap.remove(); } catch (e) { } nextMap = null; nextLayer = null; }
+  const here = it.place, from = prev && prev.place;
+  if (!here && !from) return;
+  const center = here || from;
+  if (!nextMap) {
+    nextMap = L.map(el, { zoomControl: false, attributionControl: false, scrollWheelZoom: false, dragging: true, tap: false })
+      .setView([center.lat, center.lng], 11);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(nextMap);
+    nextLayer = L.layerGroup().addTo(nextMap);
+  }
+  nextLayer.clearLayers();
+  const pts = [];
+  if (here) {
+    L.circleMarker([here.lat, here.lng], { radius: 9, color: '#4f8cff', weight: 3, fillColor: '#4f8cff', fillOpacity: .9 }).addTo(nextLayer).bindTooltip(it.activity, { direction: 'top' });
+    pts.push([here.lat, here.lng]);
+  }
+  if (from) {
+    L.circleMarker([from.lat, from.lng], { radius: 6, color: '#8899aa', weight: 2, fillColor: '#8899aa', fillOpacity: .7 }).addTo(nextLayer).bindTooltip('上一站：' + prev.activity);
+    pts.push([from.lat, from.lng]);
+    if (here) L.polyline([[from.lat, from.lng], [here.lat, here.lng]], { color: '#4f8cff', weight: 1.6, dashArray: '6 6', opacity: .8 }).addTo(nextLayer);
+  }
+  nextMap.invalidateSize();
+  if (pts.length > 1) nextMap.fitBounds(L.latLngBounds(pts), { padding: [24, 24] });
+  else nextMap.setView(pts[0], 13);
+}
+
+/* ---------- Timeline ---------- */
+/* 圖片分批載入：同時最多 3 張，失敗自動重試 2 次，避免 Worker/飛書被瞬時併發打到 403 */
+let IMG_Q = [], IMG_ACTIVE = 0, IMG_MAX = 3, IMG_GEN = 0, imgObserver = null;
+function imgPump() {
+  while (IMG_ACTIVE < IMG_MAX && IMG_Q.length) {
+    const im = IMG_Q.shift();
+    if (!im || !im.isConnected || im.dataset.gen !== String(IMG_GEN)) continue;
+    IMG_ACTIVE++;
+    (function (node) {
+      const attempt = Number(node.dataset.attempt || 0);
+      const base = node.dataset.src;
+      node.onload = function () { IMG_ACTIVE--; node.classList.remove('pending'); node.classList.add('loaded'); imgPump(); };
+      node.onerror = function () {
+        IMG_ACTIVE--;
+        if (attempt < 2) {
+          node.dataset.attempt = attempt + 1;
+          setTimeout(function () { IMG_Q.push(node); imgPump(); }, 1400 * (attempt + 1));
+        } else {
+          node.classList.remove('pending');
+          node.classList.add('img-fail');
+        }
+        imgPump();
+      };
+      node.src = base + (attempt ? ('&retry=' + attempt + '&_=' + Date.now()) : '');
+    })(im);
+  }
+}
+function imgQueue(node) {
+  if (!node || node.dataset.queued) return;
+  node.dataset.queued = '1';
+  IMG_Q.push(node);
+  imgPump();
+}
+function observeTripImgs() {
+  const root = document.getElementById('timeline');
+  if (!root) return;
+  if (!imgObserver) {
+    imgObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { imgObserver.unobserve(e.target); imgQueue(e.target); }
+      });
+    }, { rootMargin: '120px 0px' });
+  }
+  root.querySelectorAll('img[data-src]').forEach(function (im) { imgObserver.observe(im); });
+}
+function renderTimeline() {
+  const el = document.getElementById('timeline');
+  if (!el || !TRIP) return;
+  IMG_GEN++;
+  IMG_Q = [];
+  let list = ITEMS.slice();
+  const isClosed = i => (i.status === 'Completed' || i.status === 'Skipped') && !isQueued(i.id);
+  if (!showClosed && tripFilter !== 'done') list = list.filter(i => !isClosed(i));
+  if (tripFilter === 'pending') list = list.filter(i => i.status !== 'Completed' || isQueued(i.id));
+  if (tripFilter === 'done') list = list.filter(i => i.status === 'Completed');
+  if (tripDay) list = list.filter(i => i.day === tripDay);
+  if (tripNature !== 'ALL') list = list.filter(i => (i.nature || '') === tripNature);
+
+  if (!list.length) { el.innerHTML = '<div class="tl-empty">沒有符合條件的項目</div>'; return; }
+
+  const labels = [...new Set(list.map(i => i.day))].sort((a, b) => dayNum(a) - dayNum(b));
+  el.innerHTML = labels.map(lb => {
+    const arr = list.filter(i => i.day === lb);
+    const date = arr[0].date;
+    return '<div class="tl-day"><h4>📍 ' + esc(lb) + ' <span class="dt">' + esc(date) + '</span></h4>' +
+      arr.map(it => tlItemHtml(it)).join('') + '</div>';
+  }).join('');
+  observeTripImgs();
+}
+
+function tlStatusChip(it) {
+  const s = it.statusRaw || '';
+  const map = { '等待中': ['st-wait', '⏳ 等待中'], '進行中': ['st-doing', '▶️ 進行中'], '已完成': ['st-done', '✅ 已完成'], '跳過': ['st-skip', '⏭ 跳過'], '備用': ['st-spare', '🧩 備用'] };
+  const hit = map[s];
+  if (!hit) return '';
+  let out = '<span class="tl-chip ' + hit[0] + '">' + hit[1] + '</span>';
+  if (s === '備用' && it.day) out += '<span class="tl-chip">候補 · ' + esc(it.day) + '</span>';
+  return out;
+}
+
+function tlItemHtml(it) {
+  const idx = ITEMS.indexOf(it);
+  const q = isQueued(it.id);
+  const isFirst = idx === 0;
+  const isLast = idx === ITEMS.length - 1;
+  let edge = '';
+  if (isFirst) edge = '<span class="edge-chip">' + ((it.nature === '住宿') ? '🏨 起點' : '🛫 起點') + '</span>';
+  if (isLast) edge += '<span class="edge-chip">' + ((it.nature === '飛機') ? '🛬 終點' : '🏨 終點') + '</span>';
+
+  const bits = [];
+  if (it.nature) bits.push('🏷 ' + esc(it.nature));
+  if (it.place && it.place.name) bits.push('📍 ' + esc(it.place.name));
+
+  const thumbs = (it.images || []).map(im =>
+    '<img class="tl-img" src="' + J09_WORKER + '/api/media?token=' + encodeURIComponent(im.token) + '" alt="' + esc(im.name) + '" onerror="this.classList.add(\'img-fail\')" onclick="openLightbox(this.src)" loading="lazy">'
+  ).join('');
+
+  return '<div class="tl-item' + (it.status === 'Completed' ? ' done' : '') + '">' +
+    '<div class="tl-card">' +
+      '<div class="tl-time">' + (it.spare ? '🧩 ' : '🕘 ') + esc(timeOf(it)) + (it.overnight ? ' <span style="color:#8899aa;font-weight:400">（至第2天上午）</span>' : '') +
+        (it.status === 'Completed' ? ' <span class="tl-draft ok">已完成</span>' : '') + edge + '</div>' +
+      '<div class="tl-act">' + esc(it.activity) + '</div>' +
+      '<div class="tl-chips">' + tlStatusChip(it) + (q ? ' <span class="pending-tag">⏳ 待推送</span>' : '') + (it.stay ? '<span class="tl-chip">⏱ ' + esc(it.stay) + '</span>' : '') + '</div>' +
+      (it.plan ? '<div class="tl-plan">📋 ' + esc(it.plan) + '</div>' : '') +
+      (it.note ? '<div class="tl-note">💡 ' + esc(it.note) + '</div>' : '') +
+      (it.detail ? '<details class="tl-detail"><summary>📖 文字詳細（' + it.detail.length + ' 字）</summary><div>' + esc(it.detail) + '</div></details>' : '') +
+      (/^https?:\/\//i.test(it.xhs || '') ? '<div class="tl-plan">📕 <a href="' + esc(it.xhs) + '" target="_blank" rel="noopener" style="color:#ff8fab">小紅書參考連結</a></div>' : '') +
+      (bits.length ? '<div class="tl-meta">' + bits.map(b => '<span>' + b + '</span>').join('') + '</div>' : '') +
+      (thumbs ? '<div class="tl-thumb">' + thumbs + '</div>' : '') +
+      '<div class="tl-btns">' +
+        (it.place ? '<button class="tl-btn map" onclick="focusPlace(\'' + esc(it.id) + '\')">🗺 地圖</button>' : '') +
+        '<button class="tl-btn amap" onclick="openAmap(\'' + esc(it.id) + '\')">🧭 高德</button>' +
+        '<button class="tl-btn copy" onclick="copyTripAddress(\'' + esc(it.id) + '\')">📋 複製地址</button>' +
+        '<select class="status-select tl-status-sel" onchange="setTripStatus(\'' + esc(it.id) + '\', this.value)" title="狀態">' +
+          TRIP_STATUS_OPTIONS.map(o => '<option value="' + o.code + '"' + (it.status === o.code ? ' selected' : '') + '>' + o.label + '</option>').join('') +
+        '</select>' +
+        '<button class="tl-btn" onclick="' + (tripEditId === it.id ? 'cancelTripEdit()' : 'openTripEdit(\'' + esc(it.id) + '\')') + '">' +
+          (tripEditId === it.id ? '✖ 收起' : '✏️ 修改') + '</button>' +
+        '<button class="tl-btn del" onclick="deleteTripItem(\'' + esc(it.id) + '\')">🗑 刪除</button>' +
+      '</div>' +
+      (tripEditId === it.id ? editPanelHtml(it) : '') +
+    '</div></div>';
+}
+
+function openTripEdit(id) { tripEditId = id; renderTimeline(); }
+function cancelTripEdit() { tripEditId = null; tpEdit = null; renderTimeline(); }
+
+function editPanelHtml(it) {
+  const labels = (DAYS.map(d => d.label)).slice();
+  if (it.day && labels.indexOf(it.day) < 0) labels.push(it.day);
+  const time = timeOf(it);
+  const imgs = it.images || [];
+  return '<div class="tl-edit">' +
+    '<div class="erow"><label>活動名<input type="text" id="e_act_' + esc(it.id) + '" value="' + esc(it.activity) + '"></label>' +
+      '<label>活動性質（唯讀）<input type="text" value="' + esc(it.nature || '') + '" disabled></label></div>' +
+    '<div class="erow"><label>行程<textarea id="e_plan_' + esc(it.id) + '">' + esc(it.plan) + '</textarea></label></div>' +
+    '<div class="erow"><label>建議備註<textarea id="e_note_' + esc(it.id) + '">' + esc(it.note) + '</textarea></label></div>' +
+    '<div class="erow"><label>小紅書連結<input type="url" id="e_xhs_' + esc(it.id) + '" value="' + esc(it.xhs) + '" placeholder="https://..."></label></div>' +
+    '<div class="erow">' +
+      '<label>天數<select id="e_day_' + esc(it.id) + '">' + labels.sort((a, b) => dayNum(a) - dayNum(b)).map(l => '<option value="' + esc(l) + '"' + (l === it.day ? ' selected' : '') + '>' + esc(l) + '</option>').join('') + '</select></label>' +
+      '<label>時間<button type="button" class="time-btn" id="e_time_btn_' + esc(it.id) + '" onclick="openTimePicker(\'' + esc(it.id) + '\')">' + time + '</button>' +
+        '<input type="hidden" id="e_time_' + esc(it.id) + '" value="' + time + '"></label>' +
+    '</div>' +
+    '<div class="erow e-img"><span class="e-hint">圖片詳細：' + (imgs.length ? '目前 ' + imgs.length + ' 張' : '未上傳') + '</span>' +
+      imgs.map(im => '<img src="' + J09_WORKER + '/api/media?token=' + encodeURIComponent(im.token) + '" alt="">').join('') +
+      '<input type="file" id="e_img_' + esc(it.id) + '" accept="image/*"></div>' +
+    '<div class="erow"><button class="tl-btn done" id="e_save_' + esc(it.id) + '" onclick="saveTripEdit(\'' + esc(it.id) + '\')">💾 儲存並上傳</button>' +
+      '<button class="tl-btn" onclick="cancelTripEdit()">取消</button></div>' +
+  '</div>';
+}
+
+/* ---------- 時間選擇器 ---------- */
+function initTimePicker() {
+  const hh = document.getElementById('tpHour'), mm = document.getElementById('tpMinute');
+  if (!hh || !mm || hh.options.length) return;
+  for (let h = 0; h < 24; h++) hh.appendChild(new Option(pad2(h), pad2(h)));
+  for (let m = 0; m < 60; m += 5) mm.appendChild(new Option(pad2(m), pad2(m)));
+}
+function openTimePicker(id) {
+  initTimePicker();
+  tpEdit = id;
+  const cur = val('e_time_' + id) || '09:00';
+  const parts = cur.split(':');
+  document.getElementById('tpHour').value = pad2(parseInt(parts[0], 10) || 0);
+  const m = parseInt(parts[1], 10) || 0;
+  document.getElementById('tpMinute').value = pad2(Math.round(m / 5) * 5 === 60 ? 55 : Math.round(m / 5) * 5);
+  document.getElementById('tpModal').classList.add('show');
+}
+function closeTimePicker() { document.getElementById('tpModal').classList.remove('show'); tpEdit = null; }
+function confirmTimePicker() {
+  if (!tpEdit) return;
+  const h = val('tpHour'), m = val('tpMinute');
+  tpValue = h + ':' + m;
+  const hid = document.getElementById('e_time_' + tpEdit);
+  if (hid) hid.value = tpValue;
+  const btn = document.getElementById('e_time_btn_' + tpEdit);
+  if (btn) btn.textContent = tpValue;
+  closeTimePicker();
+}
+
+/* ---------- 寫回多維表格（GitHub Actions Bridge） ---------- */
+function pendingCount() {
+  const q = getBridgeQueue();
+  return Object.keys(pendingStatus).length + Object.keys(pendingFields).length + Object.keys(pendingEdit).length
+    + q.creates.length + q.deletes.length;
+}
+function isQueued(id) { return !!(pendingStatus[id] || pendingFields[id] || pendingEdit[id]); }
+
+function scheduleItinFlush() {
+  clearTimeout(itinFlushTimer);
+  itinFlushTimer = setTimeout(flushTripWrites, ITIN_DEBOUNCE_MS);
+}
+
+async function flushTripWrites() {
+  itinFlushTimer = null;
+  if (itinFlushing) return;
+  const q = getBridgeQueue();
+  const n = Object.keys(pendingStatus).length + Object.keys(pendingFields).length + Object.keys(pendingEdit).length
+    + q.creates.length + q.deletes.length;
+  if (!n && !itinDirty) return;
+  if (!getGhToken()) {
+    toast('🔑 未設定 GitHub Token，' + n + ' 筆待送已保留；輸入 Token 後會自動推送', 4500);
+    promptToken();
+    return;
+  }
+  itinFlushing = true;
+  toastPersistent('📤 正在推送 ' + n + ' 筆到 GitHub Bridge…');
+  try {
+    const res = await bridgeCommit('plan', msg => toastPersistent(msg));
+    if (res.ok && !res.empty) {
+      Object.keys(pendingStatus).forEach(k => delete pendingStatus[k]);
+      Object.keys(pendingFields).forEach(k => delete pendingFields[k]);
+      Object.keys(pendingEdit).forEach(k => delete pendingEdit[k]);
+      lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+      lsSetObj(ITIN_FIELDS_KEY, pendingFields);
+      lsSetObj(ITIN_EDIT_KEY, pendingEdit);
+      setBridgeQueue({ creates: [], deletes: [] });
+      itinDirty = false;
+      renderTripAll(); // 待推送徽章消失；已完成/跳過項目推送成功後先收起
+      toast('✅ 已寫入飛書（' + res.okCount + ' 筆），Actions 正在重生 .json', 3500);
+      if (pendingCount()) scheduleItinFlush(); // 推送期間又有新改動，排下一輪
+      startSyncPoll();
+    } else if (!res.ok) {
+      toast('⚠️ 部分失敗：成功 ' + res.okCount + '／失敗 ' + res.fail + '（保留待送）', 4500);
+      scheduleItinFlush();
+    }
+  } catch (e) {
+    toast('❌ 推送失敗：' + e.message + '（保留待送，稍後重試）', 4500);
+    scheduleItinFlush(); // 保留待送佇列，稍後重試
+  } finally {
+    itinFlushing = false;
+  }
+}
+
+function setTripStatus(id, code) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it || !TRIP_CODE_CN[code]) return;
+  it.status = code;
+  it.statusRaw = TRIP_CODE_CN[code];
+  pendingStatus[id] = code;
+  lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+  rebuildDaysLocal();
+  renderTripAll();
+  toast('已記錄狀態，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒無新改動後自動推送（' + pendingCount() + ' 筆待送）');
+  scheduleItinFlush();
+}
+
+function toggleShowClosed() {
+  showClosed = !showClosed;
+  const b = document.getElementById('showClosedBtn');
+  if (b) b.classList.toggle('active', showClosed);
+  renderTimeline();
+}
+
+async function saveTripEdit(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it) return;
+  const act = val('e_act_' + id), plan = val('e_plan_' + id), note = val('e_note_' + id), xhs = val('e_xhs_' + id);
+  if (xhs && !/^https?:\/\//i.test(xhs)) { toast('⚠️ 小紅書連結必須以 http:// 或 https:// 開頭', 4000); return; }
+  const day = val('e_day_' + id), time = val('e_time_' + id);
+  const fileEl = document.getElementById('e_img_' + id);
+  const file = fileEl && fileEl.files && fileEl.files[0];
+  const btn = document.getElementById('e_save_' + id);
+  if (btn) { btn.disabled = true; btn.textContent = '⏳ 上傳中…'; }
+  try {
+    pendingFields[id] = { activity: act, plan: plan, note: note, xhs: xhs };
+    const spareItem = !!(it.spare) || timeOf(it) === '備用' || it.statusRaw === '備用';
+    const edit = {};
+    if (day !== it.day) edit.day = day;
+    if (!spareItem && time !== timeOf(it)) edit.time = time;
+    if (edit.day || edit.time) pendingEdit[id] = edit; else delete pendingEdit[id];
+    lsSetObj(ITIN_FIELDS_KEY, pendingFields);
+    lsSetObj(ITIN_EDIT_KEY, pendingEdit);
+    if (file) {
+      const fd = new FormData();
+      fd.append('record_id', id);
+      fd.append('sync', 'false');
+      fd.append('file', file);
+      const r = await fetch(J09_WORKER + '/api/plan-image', { method: 'POST', body: fd });
+      let j = null;
+      try { j = await r.json(); } catch (e) { }
+      if (!r.ok || !j || !(j.ok >= 1)) throw new Error((j && (j.errors || [])[0]) || '圖片上傳失敗');
+      it.images = [{ token: j.file_token, name: j.file_name || file.name }];
+    }
+    itinDirty = true;
+
+    it.activity = act; it.plan = plan; it.note = note; it.xhs = xhs;
+    if (day) {
+      it.day = day;
+      const start = (TRIP_META && TRIP_META.start) || (ITEMS[0] && ITEMS[0].date) || '';
+      if (start) {
+        const d = new Date(start + 'T00:00:00');
+        d.setDate(d.getDate() + Math.max(dayNum(day) - 1, 0));
+        it.date = d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+      }
+    }
+    it.start = it.date + ' ' + time;
+    it.slot = (time < '12:00') ? '上午' : (time < '13:00') ? '中午' : (time < '17:00') ? '下午' : (time < '19:00') ? '傍晚' : '晚上';
+
+    rebuildDaysLocal();
+    tripEditId = null;
+    renderTripAll();
+    scheduleItinFlush();
+    toast('已儲存修改，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒無新改動後自動推送（' + pendingCount() + ' 筆待送）');
+  } catch (e) {
+    toast('❌ ' + e.message, 4500);
+    if (btn) { btn.disabled = false; btn.textContent = '💾 儲存並上傳'; }
+  }
+}
+
+function rebuildDaysLocal() {
+  ITEMS.sort((a, b) => (a.date + ' ' + timeOf(a)).localeCompare(b.date + ' ' + timeOf(b)));
+  const labels = [...new Set(ITEMS.map(i => i.day).filter(Boolean))].sort((a, b) => dayNum(a) - dayNum(b));
+  DAYS = labels.map(l => {
+    const arr = ITEMS.filter(i => i.day === l);
+    return { label: l, date: arr[0].date, items: arr, total: arr.length, completed: arr.filter(i => i.status === 'Completed').length };
+  });
+  TRIP.items = ITEMS;
+  TRIP.days = DAYS;
+  TRIP.itemsCount = ITEMS.length;
+  TRIP.completedCount = ITEMS.filter(i => i.status === 'Completed').length;
+}
+
+let syncPollTimer = null, syncPollBase = null, syncPollStart = 0;
+function startSyncPoll() {
+  clearInterval(syncPollTimer);
+  syncPollBase = ITIN ? String(ITIN.lastUpdate || '') : null;
+  syncPollStart = Date.now();
+  syncPollTimer = setInterval(async () => {
+    if (Date.now() - syncPollStart > 180000) {
+      clearInterval(syncPollTimer); syncPollTimer = null;
+      toast('⚠️ 雲端仍在處理，稍後可按「重載」查看', 4500);
+      return;
+    }
+    if (tripEditId) return;
+    try {
+      const r = await fetch('itinerary.json?v=' + Date.now());
+      if (!r.ok) return;
+      const j = await r.json();
+      if (!syncPollBase || String(j.lastUpdate || '') !== syncPollBase) {
+        clearInterval(syncPollTimer); syncPollTimer = null;
+        ITIN = j;
+        applyTrip(tripId, true);
+        toast('✅ 已同步最新 .json');
+      }
+    } catch (e) { }
+  }, 8000);
+}
+
+function reloadItinerary() { loadItinerary().then(() => toast('🔄 已重載 itinerary.json')); }
+
+/* ---------- 行程圖（Leaflet） ---------- */
+function buildTripDaySelect() {
+  const sel = document.getElementById('tripDaySelect');
+  if (!sel) return;
+  const labels = (DAYS || []).map(d => d.label);
+  sel.innerHTML = '<option value="ALL">全部天數</option>' +
+    labels.map(l => '<option value="' + esc(l) + '"' + (tripDay === l ? ' selected' : '') + '>' + esc(l) + '</option>').join('');
+}
+function setTripDay(v) {
+  tripDay = (v === 'ALL' || !v) ? null : v;
+  buildTripDaySelect();
+  renderTimeline(); renderTripProgress(); renderTripMap();
+}
+function initTripMap() {
+  const el = document.getElementById('tripMap');
+  if (!el || !window.L) return;
+  tripMap = L.map(el, { scrollWheelZoom: true, zoomControl: true }).setView([34.0, 110.0], 4);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(tripMap);
+  tripLayerGroup = L.layerGroup().addTo(tripMap);
+}
+function renderTripMap() {
+  if (!tripMap) initTripMap();
+  if (!tripMap) return;
+  if (tripLayerGroup) tripLayerGroup.clearLayers(); else tripLayerGroup = L.layerGroup().addTo(tripMap);
+  tripMarkers = {};
+  const list = (ITEMS || []).filter(it => it.place && it.place.lat != null && (!tripDay || it.day === tripDay) && (tripNature === 'ALL' || (it.nature || '') === tripNature));
+  const pts = [];
+  const allPts = [];
+  list.forEach(it => {
+    const isMeal = it.nature === '美食';
+    const popup = '<b>' + esc(it.activity) + '</b><br>' + esc(it.day) + ' · ' + esc(timeOf(it)) + '<br>' + esc(it.nature || '') +
+      (it.note ? '<br><span style="color:#ffd489">' + esc(it.note) + '</span>' : '');
+    let m;
+    if (isMeal) {
+      const dayNo = (it.day && it.day.match(/\d+/)) ? it.day.match(/\d+/)[0] : '·';
+      const icon = L.divIcon({
+        className: 'meal-badge',
+        html: '<div class="meal-dot">' + dayNo + '</div>',
+        iconSize: [22, 22], iconAnchor: [11, 11]
+      });
+      m = L.marker([it.place.lat, it.place.lng], { icon: icon }).addTo(tripLayerGroup);
+    } else {
+      const col = it.status === 'Completed' ? '#3dd68c' : '#4f8cff';
+      m = L.circleMarker([it.place.lat, it.place.lng], {
+        radius: 7, color: col, weight: 2, fillColor: col, fillOpacity: .85
+      }).addTo(tripLayerGroup);
+      pts.push([it.place.lat, it.place.lng]);
+    }
+    m.bindPopup(popup);
+    m.on('click', () => { tripSel = it.id; });
+    tripMarkers[it.id] = m;
+    allPts.push([it.place.lat, it.place.lng]);
+  });
+  if (pts.length > 1) {
+    L.polyline(pts, { color: '#4f8cff', weight: 1.4, dashArray: '5 7', opacity: .6 }).addTo(tripLayerGroup);
+  }
+  if (allPts.length) { tripMap.invalidateSize(); tripMap.fitBounds(L.latLngBounds(allPts), { padding: [30, 30], maxZoom: 14 }); }
+}
+function amapUrl(it) {
+  const p = it.place || {};
+  const name = p.address || p.name || it.activity || '';
+  const enc = encodeURIComponent;
+  if (p.lat != null && p.lng != null) {
+    return 'https://uri.amap.com/marker?position=' + p.lng + ',' + p.lat +
+      '&name=' + enc(name) + '&coordinate=gaode&src=j09&callnative=1';
+  }
+  return 'https://uri.amap.com/search?keyword=' + enc(name) +
+    '&view=map&src=j09&callnative=1';
+}
+function openAmap(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it) return;
+  window.open(amapUrl(it), '_blank', 'noopener');
+}
+function copyTripAddress(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it) return;
+  const p = it.place || {};
+  const addr = p.address || p.name || '';
+  const time = timeOf(it);
+  const line = (it.day ? it.day + ' ' : '') + (time && time !== '備用' ? time + ' ' : '') + it.activity + (addr ? ' — ' + addr : '');
+  const label = addr || it.activity;
+  const done = () => toast('✅ 已複製：' + label, 3000);
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = line;
+    ta.style.cssText = 'position:fixed;left:-9999px;opacity:0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); done(); }
+    catch (e) { toast('❌ 複製失敗，請手動複製', 3000); }
+    document.body.removeChild(ta);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(line).then(done).catch(fallback);
+  } else fallback();
+}
+function focusPlace(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it || !it.place) return;
+  switchTab('tripmap');
+  setTimeout(() => {
+    if (!tripMap) initTripMap();
+    renderTripMap();
+    highlightPlace(id);
+  }, 120);
+}
+function highlightPlace(id) {
+  const m = tripMarkers[id];
+  if (!m || !tripMap) return;
+  tripSel = id;
+  m.openPopup();
+  tripMap.setView(m.getLatLng(), Math.max(tripMap.getZoom(), 13), { animate: true });
+}
+function fitTrip() {
+  if (!tripMap) { initTripMap(); if (!tripMap) return; }
+  const pts = Object.keys(tripMarkers).map(k => tripMarkers[k].getLatLng());
+  if (!pts.length) { tripMap.setView([34.0, 110.0], 4); return; }
+  tripMap.invalidateSize();
+  tripMap.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 14 });
+}
+function fitTripZoom() {
+  if (!tripMap) return;
+  const pts = Object.keys(tripMarkers).map(k => tripMarkers[k].getLatLng());
+  if (!pts.length) return;
+  const sel = tripSel !== 'ALL' ? tripMarkers[tripSel] : null;
+  if (sel) { tripMap.setView(sel.getLatLng(), 15); return; }
+  fitTrip();
+  setTimeout(() => { if (tripMap) tripMap.setZoom(Math.min(tripMap.getZoom() + 2, 17)); }, 200);
+}
+
+/* ---------- 刪除 / 新增活動 ---------- */
+async function deleteTripItem(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it) return;
+  if (!confirm('確定刪除「' + it.activity + '」？會一併從多維表格刪除。')) return;
+  delete pendingStatus[id]; delete pendingFields[id]; delete pendingEdit[id];
+  lsSetObj(ITIN_PENDING_KEY, pendingStatus);
+  lsSetObj(ITIN_FIELDS_KEY, pendingFields);
+  lsSetObj(ITIN_EDIT_KEY, pendingEdit);
+  const q = getBridgeQueue();
+  if (it.temp) {
+    // 尚未推送的臨時項目：直接從新增佇列移除，唔會產生 delete 指令
+    q.creates = q.creates.filter(c => c.tempId !== id);
+  } else {
+    q.deletes.push({ record_id: id, tripId: tripId || '' });
+  }
+  setBridgeQueue(q);
+  ITEMS = ITEMS.filter(x => x.id !== id);
+  TRIP.items = ITEMS;
+  itinDirty = true;
+  rebuildDaysLocal();
+  renderTripAll();
+  scheduleItinFlush();
+  toast('🗑 已標記刪除，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送重生 .json');
+}
+
+function openAddActivity() {
+  const daySel = document.getElementById('a_day');
+  const natSel = document.getElementById('a_nature');
+  const timeSel = document.getElementById('a_time');
+  if (!daySel || !natSel || !timeSel) return;
+  daySel.innerHTML = (DAYS || []).map(d => '<option value="' + esc(d.label) + '">' + esc(d.label) + '</option>').join('');
+  natSel.innerHTML = NATURES.map(n => '<option value="' + esc(n) + '">' + esc(n) + '</option>').join('');
+  if (!timeSel.options.length) {
+    for (let h = 0; h < 24; h++) for (let m = 0; m < 60; m += 5)
+      timeSel.appendChild(new Option(pad2(h) + ':' + pad2(m), pad2(h) + ':' + pad2(m)));
+    timeSel.value = '09:00';
+  }
+  document.getElementById('a_act').value = '';
+  document.getElementById('a_plan').value = '';
+  document.getElementById('a_note').value = '';
+  document.getElementById('a_xhs').value = '';
+  document.getElementById('addModal').classList.add('show');
+}
+function closeAddActivity() { document.getElementById('addModal').classList.remove('show'); }
+
+async function submitAddActivity() {
+  const act = val('a_act'), nature = val('a_nature'), day = val('a_day'), time = val('a_time');
+  const plan = val('a_plan'), note = val('a_note'), xhs = val('a_xhs');
+  if (!act) { toast('⚠️ 請填活動名', 3000); return; }
+  if (xhs && !/^https?:\/\//i.test(xhs)) { toast('⚠️ 小紅書連結必須以 http:// 或 https:// 開頭', 4000); return; }
+  const tempId = 'tmp-' + Date.now();
+  const q = getBridgeQueue();
+  q.creates.push({ tempId: tempId, tripId: tripId || '', activity: act, nature: nature, day: day, time: time, plan: plan, note: note, xhs: xhs });
+  setBridgeQueue(q);
+  let date = '';
+  const start = (TRIP_META && TRIP_META.start) || (ITEMS[0] && ITEMS[0].date) || '';
+  if (start) {
+    const d = new Date(start + 'T00:00:00');
+    d.setDate(d.getDate() + Math.max(dayNum(day) - 1, 0));
+    date = d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+  const item = { id: tempId, activity: act, nature: nature, plan: plan, note: note, xhs: xhs, day: day, date: date,
+    start: date + ' ' + time, slot: slotOf(time), status: 'Pending', images: [], temp: true };
+  ITEMS.push(item);
+  itinDirty = true;
+  rebuildDaysLocal();
+  closeAddActivity();
+  renderTripAll();
+  scheduleItinFlush();
+  toast('✅ 已標記新增，' + (ITIN_DEBOUNCE_MS / 1000) + ' 秒後統一推送；重生後自動換成正式記錄');
+}
+function slotOf(t) {
+  return (t < '12:00') ? '上午' : (t < '13:00') ? '中午' : (t < '17:00') ? '下午' : (t < '19:00') ? '傍晚' : '晚上';
+}
+
+/* ---------- 事件綁定 ---------- */
+document.querySelectorAll('.trip-filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.trip-filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    tripFilter = btn.dataset.trip;
+    renderTimeline();
+  });
+});
+(function () {
+  const sel = document.getElementById('tripDaySelect');
+  if (sel) sel.addEventListener('change', e => setTripDay(e.target.value));
+  const modal = document.getElementById('tpModal');
+  if (modal) modal.addEventListener('click', e => { if (e.target === modal) closeTimePicker(); });
+  const addModal = document.getElementById('addModal');
+  if (addModal) addModal.addEventListener('click', e => { if (e.target === addModal) closeAddActivity(); });
+})();
+
+initTimePicker();
+loadItinerary().then(() => {
+  if (pendingCount()) scheduleItinFlush(); // 刷新後仍有未推送改動，恢復防抖推送
+});
+
+</script>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox(event, true)">×</button>
+  <div class="lightbox-img-wrap" id="lightboxWrap">
+    <img class="lightbox-img" id="lightboxImg" src="" alt="截圖">
+  </div>
+  <div class="lightbox-hint">滾輪縮放 · 拖動平移 · ESC 關閉</div>
+</div>
+</body>
+</html>
