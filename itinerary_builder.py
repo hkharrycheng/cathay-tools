@@ -22,6 +22,13 @@ AIR_NATURE = {"飛機", "飛機或船"}
 STAY_NATURE = {"住宿"}
 EDGE_NATURE = AIR_NATURE | STAY_NATURE
 
+# 進度口徑：備用（spare）不入分母；已完成＋跳過都計作完成
+def is_eligible(i):
+    return not i.get("spare")
+
+def is_done(i):
+    return not i.get("spare") and i["status"] in ("Completed", "Skipped")
+
 
 def txt(v):
     if v is None:
@@ -226,8 +233,8 @@ def build_days(items):
             "label": label,
             "date": d_items[0]["date"],
             "items": d_items,
-            "completed": sum(1 for i in d_items if i["status"] == "Completed" and not i.get("spare")),
-            "total": sum(1 for i in d_items if not i.get("spare")),
+            "completed": sum(1 for i in d_items if is_done(i)),
+            "total": sum(1 for i in d_items if is_eligible(i)),
         })
     return days, labels
 
@@ -286,7 +293,7 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
             "items": items,
             "days": days,
             "itemsCount": len(items),
-            "completedCount": sum(1 for i in items if i["status"] == "Completed"),
+            "completedCount": sum(1 for i in items if is_done(i)),
             "shots": images_of(f.get("行程截圖")),
             "mapShots": images_of(f.get("地圖截圖")),
             "oneDrive": md_text(f.get("Onedrive行程計劃主Folder")),
@@ -322,7 +329,7 @@ def build_itinerary(plan_rows, trip_rows, req_rows, base_token, version,
             "id": "ALL", "label": "全部行程", "city": "", "startDate": start,
             "planCount": len(all_items), "items": all_items, "days": days,
             "itemsCount": len(all_items),
-            "completedCount": sum(1 for i in all_items if i["status"] == "Completed"),
+            "completedCount": sum(1 for i in all_items if is_done(i)),
             "trip": {
                 "name": (f"{dates[0]} → {dates[-1]}" if dates else ""),
                 "start": start, "end": dates[-1] if dates else None,
