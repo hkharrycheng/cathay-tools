@@ -511,7 +511,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.36</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.37</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -1777,6 +1777,15 @@ function lsSetObj(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } ca
 let pendingStatus = lsGetObj(ITIN_PENDING_KEY); // rid → code（持久化，防刷新流失）
 let pendingFields = lsGetObj(ITIN_FIELDS_KEY);  // rid → {activity,plan,note,xhs}
 let pendingEdit = lsGetObj(ITIN_EDIT_KEY);      // rid → {day,time}
+// 清理舊佇列：備用項嘅「備用」係狀態文字、唔係 HH:MM 時間，bridge 唔接受，剝走 time 只留 day
+Object.keys(pendingEdit).forEach(rid => {
+  const e = pendingEdit[rid];
+  if (!e) return;
+  if (e.time && !/^([01]\d|2[0-3]):[0-5]\d$/.test(String(e.time))) {
+    if (e.day) { delete e.time; } else { delete pendingEdit[rid]; }
+  }
+});
+lsSetObj(ITIN_EDIT_KEY, pendingEdit);
 let itinDirty = false;   // 有刪除/新增/圖片等待重生動作
 let itinFlushTimer = null;
 let itinFlushing = false; // 批次推送進行中，避免重複提交
@@ -2321,11 +2330,11 @@ async function saveTripEdit(id) {
   if (btn) { btn.disabled = true; btn.textContent = '⏳ 上傳中…'; }
   try {
     pendingFields[id] = { activity: act, plan: plan, note: note, xhs: xhs };
-    if (day !== it.day || time !== timeOf(it)) {
-      pendingEdit[id] = { day: day, time: time };
-    } else {
-      delete pendingEdit[id];
-    }
+    const spareItem = !!(it.spare) || timeOf(it) === '備用' || it.statusRaw === '備用';
+    const edit = {};
+    if (day !== it.day) edit.day = day;
+    if (!spareItem && time !== timeOf(it)) edit.time = time;
+    if (edit.day || edit.time) pendingEdit[id] = edit; else delete pendingEdit[id];
     lsSetObj(ITIN_FIELDS_KEY, pendingFields);
     lsSetObj(ITIN_EDIT_KEY, pendingEdit);
     if (file) {
@@ -2633,7 +2642,7 @@ document.querySelectorAll('.trip-filter-btn').forEach(btn => {
 
 initTimePicker();
 loadItinerary().then(() => {
-  if (Object.keys(pendingStatus).length) scheduleItinFlush(); // 刷新後仍有未推送改動，恢復防抖推送
+  if (pendingCount()) scheduleItinFlush(); // 刷新後仍有未推送改動，恢復防抖推送
 });
 
 </script>
