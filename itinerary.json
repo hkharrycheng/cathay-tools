@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 08:05",
+  "lastUpdate": "2026-12-23 08:07",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16632,8 +16632,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
               "images": [],
               "place": null,
-              "status": "Completed",
-              "statusRaw": "已完成"
+              "status": "Spare",
+              "statusRaw": "備用"
             },
             {
               "id": "reczz28lSyTWgXPN",
@@ -18859,8 +18859,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
           "images": [],
           "place": null,
-          "status": "Completed",
-          "statusRaw": "已完成"
+          "status": "Spare",
+          "statusRaw": "備用"
         },
         {
           "id": "reczz28lSyTWgXPN",
@@ -20661,7 +20661,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 10,
+      "completedCount": 9,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -20747,7 +20747,7 @@
   },
   "nextId": "reczz28nhNDfTfIG",
   "itemsCount": 82,
-  "completedCount": 10,
+  "completedCount": 9,
   "days": [
     {
       "label": "第1天",
@@ -21134,8 +21134,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
           "images": [],
           "place": null,
-          "status": "Completed",
-          "statusRaw": "已完成"
+          "status": "Spare",
+          "statusRaw": "備用"
         },
         {
           "id": "reczz28lSyTWgXPN",
@@ -23361,8 +23361,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
       "images": [],
       "place": null,
-      "status": "Completed",
-      "statusRaw": "已完成"
+      "status": "Spare",
+      "statusRaw": "備用"
     },
     {
       "id": "reczz28lSyTWgXPN",
