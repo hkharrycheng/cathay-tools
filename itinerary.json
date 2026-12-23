@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 20:39",
+  "lastUpdate": "2026-12-23 21:54",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16989,38 +16989,8 @@
               "statusRaw": "已完成"
             },
             {
-              "id": "reczz28nfJTIvNAg",
-              "idx": 4,
-              "tripId": "reczz28lT16H803C",
-              "day": "第1天",
-              "date": "2026-12-22",
-              "slot": "下午",
-              "start": "2026-12-22 13:15",
-              "overnight": false,
-              "minutes": 795,
-              "spare": false,
-              "timeText": "13:15",
-              "order": 2,
-              "nature": "滴滴",
-              "activity": "民宿 → 廊道 F1 入口",
-              "plan": "",
-              "note": "",
-              "detail": "民宿→廊道 F1 12.7 公里／22 分鐘（滴滴）。",
-              "stay": "車程 22 分",
-              "xhs": "",
-              "images": [],
-              "place": {
-                "name": "白青乡，福建福州平潭",
-                "lat": 25.656591,
-                "lng": 119.774592,
-                "address": "白青乡，福建福州平潭"
-              },
-              "status": "Completed",
-              "statusRaw": "已完成"
-            },
-            {
               "id": "reczz28nf0vnhlVk",
-              "idx": 5,
+              "idx": 4,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17056,7 +17026,7 @@
             },
             {
               "id": "reczz28nfByFrEOs",
-              "idx": 6,
+              "idx": 5,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17086,7 +17056,7 @@
             },
             {
               "id": "reczz28nfByFugTz",
-              "idx": 7,
+              "idx": 6,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17116,7 +17086,7 @@
             },
             {
               "id": "reczz28nfByFyjUb",
-              "idx": 8,
+              "idx": 7,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17146,7 +17116,7 @@
             },
             {
               "id": "reczz28nfByFuqNL",
-              "idx": 9,
+              "idx": 8,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17176,7 +17146,7 @@
             },
             {
               "id": "reczz28nfJTIvYzf",
-              "idx": 10,
+              "idx": 9,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17206,7 +17176,7 @@
             },
             {
               "id": "reczz28neXHoXfyR",
-              "idx": 11,
+              "idx": 10,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17247,7 +17217,7 @@
             },
             {
               "id": "reczz28nfJTIxdeA",
-              "idx": 12,
+              "idx": 11,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17277,7 +17247,7 @@
             },
             {
               "id": "reczz28lSyTWgXPN",
-              "idx": 13,
+              "idx": 12,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -17312,13 +17282,43 @@
               "statusRaw": "跳過"
             }
           ],
-          "completed": 9,
-          "total": 13
+          "completed": 8,
+          "total": 12
         },
         {
           "label": "第2天",
           "date": "2026-12-22",
           "items": [
+            {
+              "id": "reczz28nfJTIvNAg",
+              "idx": 21,
+              "tripId": "reczz28lT16H803C",
+              "day": "第2天",
+              "date": "2026-12-22",
+              "slot": "下午",
+              "start": "2026-12-22 13:15",
+              "overnight": false,
+              "minutes": 795,
+              "spare": false,
+              "timeText": "13:15",
+              "order": 2,
+              "nature": "滴滴",
+              "activity": "民宿 → 廊道 F1 入口",
+              "plan": "",
+              "note": "",
+              "detail": "民宿→廊道 F1 12.7 公里／22 分鐘（滴滴）。",
+              "stay": "車程 22 分",
+              "xhs": "",
+              "images": [],
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.656591,
+                "lng": 119.774592,
+                "address": "白青乡，福建福州平潭"
+              },
+              "status": "Completed",
+              "statusRaw": "已完成"
+            },
             {
               "id": "reczz28lSyTWilPT",
               "idx": 29,
@@ -17387,7 +17387,7 @@
             },
             {
               "id": "reczz28nhNDfTfIG",
-              "idx": 14,
+              "idx": 13,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17423,7 +17423,7 @@
             },
             {
               "id": "reczz28lSyTWgGcD",
-              "idx": 15,
+              "idx": 14,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17453,7 +17453,7 @@
             },
             {
               "id": "reczz28ngqsWraJI",
-              "idx": 16,
+              "idx": 15,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17483,7 +17483,7 @@
             },
             {
               "id": "reczz28nfJTIwGJS",
-              "idx": 17,
+              "idx": 16,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17513,7 +17513,7 @@
             },
             {
               "id": "reczz28lSyTWhkfw",
-              "idx": 18,
+              "idx": 17,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17543,7 +17543,7 @@
             },
             {
               "id": "reczz28nfJTIw6gz",
-              "idx": 19,
+              "idx": 18,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17573,7 +17573,7 @@
             },
             {
               "id": "reczz28ngqsWpdqW",
-              "idx": 20,
+              "idx": 19,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17603,7 +17603,7 @@
             },
             {
               "id": "reczz28lrsv5TF3w",
-              "idx": 21,
+              "idx": 20,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -18178,8 +18178,8 @@
               "statusRaw": "跳過"
             }
           ],
-          "completed": 10,
-          "total": 14
+          "completed": 11,
+          "total": 15
         },
         {
           "label": "第3天",
@@ -19468,9 +19468,9 @@
         },
         {
           "id": "reczz28nfJTIvNAg",
-          "idx": 4,
+          "idx": 21,
           "tripId": "reczz28lT16H803C",
-          "day": "第1天",
+          "day": "第2天",
           "date": "2026-12-22",
           "slot": "下午",
           "start": "2026-12-22 13:15",
@@ -19498,7 +19498,7 @@
         },
         {
           "id": "reczz28nf0vnhlVk",
-          "idx": 5,
+          "idx": 4,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19534,7 +19534,7 @@
         },
         {
           "id": "reczz28nfByFrEOs",
-          "idx": 6,
+          "idx": 5,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19564,7 +19564,7 @@
         },
         {
           "id": "reczz28nfByFugTz",
-          "idx": 7,
+          "idx": 6,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19594,7 +19594,7 @@
         },
         {
           "id": "reczz28nfByFyjUb",
-          "idx": 8,
+          "idx": 7,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19624,7 +19624,7 @@
         },
         {
           "id": "reczz28nfByFuqNL",
-          "idx": 9,
+          "idx": 8,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19654,7 +19654,7 @@
         },
         {
           "id": "reczz28nfJTIvYzf",
-          "idx": 10,
+          "idx": 9,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19684,7 +19684,7 @@
         },
         {
           "id": "reczz28neXHoXfyR",
-          "idx": 11,
+          "idx": 10,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19725,7 +19725,7 @@
         },
         {
           "id": "reczz28nfJTIxdeA",
-          "idx": 12,
+          "idx": 11,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19755,7 +19755,7 @@
         },
         {
           "id": "reczz28lSyTWgXPN",
-          "idx": 13,
+          "idx": 12,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -19857,7 +19857,7 @@
         },
         {
           "id": "reczz28nhNDfTfIG",
-          "idx": 14,
+          "idx": 13,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19893,7 +19893,7 @@
         },
         {
           "id": "reczz28lSyTWgGcD",
-          "idx": 15,
+          "idx": 14,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19923,7 +19923,7 @@
         },
         {
           "id": "reczz28ngqsWraJI",
-          "idx": 16,
+          "idx": 15,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19953,7 +19953,7 @@
         },
         {
           "id": "reczz28nfJTIwGJS",
-          "idx": 17,
+          "idx": 16,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19983,7 +19983,7 @@
         },
         {
           "id": "reczz28lSyTWhkfw",
-          "idx": 18,
+          "idx": 17,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -20013,7 +20013,7 @@
         },
         {
           "id": "reczz28nfJTIw6gz",
-          "idx": 19,
+          "idx": 18,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -20043,7 +20043,7 @@
         },
         {
           "id": "reczz28ngqsWpdqW",
-          "idx": 20,
+          "idx": 19,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -20073,7 +20073,7 @@
         },
         {
           "id": "reczz28lrsv5TF3w",
-          "idx": 21,
+          "idx": 20,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21993,38 +21993,8 @@
           "statusRaw": "已完成"
         },
         {
-          "id": "reczz28nfJTIvNAg",
-          "idx": 4,
-          "tripId": "reczz28lT16H803C",
-          "day": "第1天",
-          "date": "2026-12-22",
-          "slot": "下午",
-          "start": "2026-12-22 13:15",
-          "overnight": false,
-          "minutes": 795,
-          "spare": false,
-          "timeText": "13:15",
-          "order": 2,
-          "nature": "滴滴",
-          "activity": "民宿 → 廊道 F1 入口",
-          "plan": "",
-          "note": "",
-          "detail": "民宿→廊道 F1 12.7 公里／22 分鐘（滴滴）。",
-          "stay": "車程 22 分",
-          "xhs": "",
-          "images": [],
-          "place": {
-            "name": "白青乡，福建福州平潭",
-            "lat": 25.656591,
-            "lng": 119.774592,
-            "address": "白青乡，福建福州平潭"
-          },
-          "status": "Completed",
-          "statusRaw": "已完成"
-        },
-        {
           "id": "reczz28nf0vnhlVk",
-          "idx": 5,
+          "idx": 4,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22060,7 +22030,7 @@
         },
         {
           "id": "reczz28nfByFrEOs",
-          "idx": 6,
+          "idx": 5,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22090,7 +22060,7 @@
         },
         {
           "id": "reczz28nfByFugTz",
-          "idx": 7,
+          "idx": 6,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22120,7 +22090,7 @@
         },
         {
           "id": "reczz28nfByFyjUb",
-          "idx": 8,
+          "idx": 7,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22150,7 +22120,7 @@
         },
         {
           "id": "reczz28nfByFuqNL",
-          "idx": 9,
+          "idx": 8,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22180,7 +22150,7 @@
         },
         {
           "id": "reczz28nfJTIvYzf",
-          "idx": 10,
+          "idx": 9,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22210,7 +22180,7 @@
         },
         {
           "id": "reczz28neXHoXfyR",
-          "idx": 11,
+          "idx": 10,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22251,7 +22221,7 @@
         },
         {
           "id": "reczz28nfJTIxdeA",
-          "idx": 12,
+          "idx": 11,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22281,7 +22251,7 @@
         },
         {
           "id": "reczz28lSyTWgXPN",
-          "idx": 13,
+          "idx": 12,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -22316,13 +22286,43 @@
           "statusRaw": "跳過"
         }
       ],
-      "completed": 9,
-      "total": 13
+      "completed": 8,
+      "total": 12
     },
     {
       "label": "第2天",
       "date": "2026-12-22",
       "items": [
+        {
+          "id": "reczz28nfJTIvNAg",
+          "idx": 21,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-22",
+          "slot": "下午",
+          "start": "2026-12-22 13:15",
+          "overnight": false,
+          "minutes": 795,
+          "spare": false,
+          "timeText": "13:15",
+          "order": 2,
+          "nature": "滴滴",
+          "activity": "民宿 → 廊道 F1 入口",
+          "plan": "",
+          "note": "",
+          "detail": "民宿→廊道 F1 12.7 公里／22 分鐘（滴滴）。",
+          "stay": "車程 22 分",
+          "xhs": "",
+          "images": [],
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.656591,
+            "lng": 119.774592,
+            "address": "白青乡，福建福州平潭"
+          },
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
         {
           "id": "reczz28lSyTWilPT",
           "idx": 29,
@@ -22391,7 +22391,7 @@
         },
         {
           "id": "reczz28nhNDfTfIG",
-          "idx": 14,
+          "idx": 13,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -22427,7 +22427,7 @@
         },
         {
           "id": "reczz28lSyTWgGcD",
-          "idx": 15,
+          "idx": 14,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -22457,7 +22457,7 @@
         },
         {
           "id": "reczz28ngqsWraJI",
-          "idx": 16,
+          "idx": 15,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -22487,7 +22487,7 @@
         },
         {
           "id": "reczz28nfJTIwGJS",
-          "idx": 17,
+          "idx": 16,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -22517,7 +22517,7 @@
         },
         {
           "id": "reczz28lSyTWhkfw",
-          "idx": 18,
+          "idx": 17,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -22547,7 +22547,7 @@
         },
         {
           "id": "reczz28nfJTIw6gz",
-          "idx": 19,
+          "idx": 18,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -22577,7 +22577,7 @@
         },
         {
           "id": "reczz28ngqsWpdqW",
-          "idx": 20,
+          "idx": 19,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -22607,7 +22607,7 @@
         },
         {
           "id": "reczz28lrsv5TF3w",
-          "idx": 21,
+          "idx": 20,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -23182,8 +23182,8 @@
           "statusRaw": "跳過"
         }
       ],
-      "completed": 10,
-      "total": 14
+      "completed": 11,
+      "total": 15
     },
     {
       "label": "第3天",
@@ -24472,9 +24472,9 @@
     },
     {
       "id": "reczz28nfJTIvNAg",
-      "idx": 4,
+      "idx": 21,
       "tripId": "reczz28lT16H803C",
-      "day": "第1天",
+      "day": "第2天",
       "date": "2026-12-22",
       "slot": "下午",
       "start": "2026-12-22 13:15",
@@ -24502,7 +24502,7 @@
     },
     {
       "id": "reczz28nf0vnhlVk",
-      "idx": 5,
+      "idx": 4,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24538,7 +24538,7 @@
     },
     {
       "id": "reczz28nfByFrEOs",
-      "idx": 6,
+      "idx": 5,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24568,7 +24568,7 @@
     },
     {
       "id": "reczz28nfByFugTz",
-      "idx": 7,
+      "idx": 6,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24598,7 +24598,7 @@
     },
     {
       "id": "reczz28nfByFyjUb",
-      "idx": 8,
+      "idx": 7,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24628,7 +24628,7 @@
     },
     {
       "id": "reczz28nfByFuqNL",
-      "idx": 9,
+      "idx": 8,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24658,7 +24658,7 @@
     },
     {
       "id": "reczz28nfJTIvYzf",
-      "idx": 10,
+      "idx": 9,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24688,7 +24688,7 @@
     },
     {
       "id": "reczz28neXHoXfyR",
-      "idx": 11,
+      "idx": 10,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24729,7 +24729,7 @@
     },
     {
       "id": "reczz28nfJTIxdeA",
-      "idx": 12,
+      "idx": 11,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24759,7 +24759,7 @@
     },
     {
       "id": "reczz28lSyTWgXPN",
-      "idx": 13,
+      "idx": 12,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -24861,7 +24861,7 @@
     },
     {
       "id": "reczz28nhNDfTfIG",
-      "idx": 14,
+      "idx": 13,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -24897,7 +24897,7 @@
     },
     {
       "id": "reczz28lSyTWgGcD",
-      "idx": 15,
+      "idx": 14,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -24927,7 +24927,7 @@
     },
     {
       "id": "reczz28ngqsWraJI",
-      "idx": 16,
+      "idx": 15,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -24957,7 +24957,7 @@
     },
     {
       "id": "reczz28nfJTIwGJS",
-      "idx": 17,
+      "idx": 16,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -24987,7 +24987,7 @@
     },
     {
       "id": "reczz28lSyTWhkfw",
-      "idx": 18,
+      "idx": 17,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -25017,7 +25017,7 @@
     },
     {
       "id": "reczz28nfJTIw6gz",
-      "idx": 19,
+      "idx": 18,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -25047,7 +25047,7 @@
     },
     {
       "id": "reczz28ngqsWpdqW",
-      "idx": 20,
+      "idx": 19,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -25077,7 +25077,7 @@
     },
     {
       "id": "reczz28lrsv5TF3w",
-      "idx": 21,
+      "idx": 20,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
