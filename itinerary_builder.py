@@ -104,6 +104,11 @@ def place_of(v):
     if not isinstance(v, dict):
         return None
     lat, lng = v.get("lat"), v.get("lng")
+    # 飛書 location 欄位 raw 回傳 "location": "lng,lat" 字串（無 lat/lng 鍵）
+    if (lat is None or lng is None) and isinstance(v.get("location"), str):
+        m = re.match(r"^\s*([-0-9.]+)\s*,\s*([-0-9.]+)\s*$", v["location"])
+        if m:
+            lng, lat = float(m.group(1)), float(m.group(2))
     if lat is None or lng is None:
         return None
     addr = v.get("full_address") or v.get("address") or v.get("name") or ""
