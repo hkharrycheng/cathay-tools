@@ -511,7 +511,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.38</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.39</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -1925,8 +1925,9 @@ function renderTripHeader() {
   const el = document.getElementById('tripHeader');
   if (!el || !TRIP) return;
   const m = TRIP_META || {};
-  const total = ITEMS.length;
-  const done = ITEMS.filter(i => i.status === 'Completed').length;
+  const eligible = ITEMS.filter(i => !i.spare);
+  const total = eligible.length;
+  const done = eligible.filter(i => i.status === 'Completed' || i.status === 'Skipped').length;
   const natures = [...new Set(ITEMS.map(i => i.nature).filter(Boolean))];
   const mediaImg = s => '<img class="th-shot" src="' + J09_WORKER + '/api/media?token=' + encodeURIComponent(s.token) + '" onclick="openLightbox(this.src)" alt="' + esc(s.name || '') + '" loading="lazy">';
   const shots = TRIP.shots || [];
@@ -1958,8 +1959,9 @@ function renderTripHeader() {
 function renderTripProgress() {
   const el = document.getElementById('tripProgress');
   if (!el || !TRIP) return;
-  const total = ITEMS.length;
-  const done = ITEMS.filter(i => i.status === 'Completed').length;
+  const eligible = ITEMS.filter(i => !i.spare);
+  const total = eligible.length;
+  const done = eligible.filter(i => i.status === 'Completed' || i.status === 'Skipped').length;
   const pct = total ? Math.round(done * 100 / total) : 0;
   el.innerHTML =
     '<div class="prog-card"><div class="prog-inner">' +
@@ -1967,11 +1969,12 @@ function renderTripProgress() {
       '<div class="prog-done">' + done + ' / ' + total + ' 項</div>' +
       '<div class="prog-track"><div class="prog-fill" style="width:' + pct + '%"></div></div></div>' +
       '<div class="prog-days">' + (DAYS || []).map(d => {
-        const c = d.items.filter(i => i.status === 'Completed').length;
-        const h = d.items.length ? Math.round(c * 100 / d.items.length) : 0;
+        const ed = d.items.filter(i => !i.spare);
+        const c = ed.filter(i => i.status === 'Completed' || i.status === 'Skipped').length;
+        const h = ed.length ? Math.round(c * 100 / ed.length) : 0;
         return '<div class="prog-day' + (tripDay === d.label ? ' active' : '') + '" onclick="setTripDay(\'' + esc(d.label) + '\')">' +
           '<div class="daybar' + (h === 100 ? ' full' : '') + (tripDay === d.label ? ' active' : '') + '"><div class="dfill' + (h === 0 ? ' zero' : '') + '" style="height:' + (h === 0 ? 0 : h) + '%"></div></div>' +
-          '<div class="dayno">' + esc(d.label) + '</div><div class="daycnt">' + c + '/' + d.items.length + '</div></div>';
+          '<div class="dayno">' + esc(d.label) + '</div><div class="daycnt">' + c + '/' + ed.length + '</div></div>';
       }).join('') + '</div>' +
     '</div></div>';
 }
@@ -2379,12 +2382,14 @@ function rebuildDaysLocal() {
   const labels = [...new Set(ITEMS.map(i => i.day).filter(Boolean))].sort((a, b) => dayNum(a) - dayNum(b));
   DAYS = labels.map(l => {
     const arr = ITEMS.filter(i => i.day === l);
-    return { label: l, date: arr[0].date, items: arr, total: arr.length, completed: arr.filter(i => i.status === 'Completed').length };
+    const ed = arr.filter(i => !i.spare);
+    return { label: l, date: arr[0].date, items: arr, total: ed.length, completed: ed.filter(i => i.status === 'Completed' || i.status === 'Skipped').length };
   });
   TRIP.items = ITEMS;
   TRIP.days = DAYS;
   TRIP.itemsCount = ITEMS.length;
-  TRIP.completedCount = ITEMS.filter(i => i.status === 'Completed').length;
+  const elig = ITEMS.filter(i => !i.spare);
+  TRIP.completedCount = elig.filter(i => i.status === 'Completed' || i.status === 'Skipped').length;
 }
 
 let syncPollTimer = null, syncPollBase = null, syncPollStart = 0;
