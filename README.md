@@ -185,6 +185,10 @@
 4. **等待期常駐狀態提示**：提交後到 Actions 回寫前，狀態訊息常駐不隱藏，成功／失敗後先覆寫並自動隱藏
 5. **已實測**：planStatus（行程狀態）真實記錄端到端往返通過（Base 空 → 進行中 → 還原空，快照重生還原 Pending）；其餘寫入類型（實付、Final Status、欄位、增刪活動）待首個真實批次監控
 
+**v1.36 更新（2026-12-23）**：
+1. **行程卡「🧭 高德」按鈕**：直連高德 URI API；有座標走 `marker?position=lon,lat&name=...`（gcj02 高德座標），無座標走 `search?keyword=...&view=map`（多城混合行程不帶 city，避免誤過濾）；手機端 `callnative=1` 可調起高德 App
+2. **行程卡「📋 複製地址」按鈕**：複製 `第N天 時間 活動 — 地址/名稱` 到剪貼簿（Clipboard API，`execCommand('copy')` 兜底），toast 提示已複製內容
+
 
 ---
 
@@ -214,6 +218,7 @@
 
 | 版本 | 日期 | 更新內容 |
 |------|------|----------|
+| v1.36 | 2026-12-23 | 行程卡新增「🧭 高德」直連按鈕（有座標 marker 標點、無座標關鍵字搜尋，gcj02）＋「📋 複製地址」按鈕（剪貼簿＋execCommand 兜底）；首頁版本升 v1.36 |
 | v1.35 | 2026-12-23 | 寫入通道改 GitHub Actions Bridge（瀏覽器直連 api.github.com commit pending-bridge.json，Actions 寫飛書＋重生 JSON）；30 秒防抖批量推送、移除同步推送按鈕；PAT 加密存 localStorage；等待期常駐狀態提示；planStatus 端到端實測通過 |
 | v1.30 | 2026-12-22 | 航班卡 Final Status 改下拉選單（即將起飛/Accepted/Rejected/No Show），同實付模式先存 localStorage 待推送、合併同一推送按鈕；Worker /api/paid 加 statuses 寫入 Final Status；篩選跟隨未推送狀態；首頁版本升 v1.30 |
 | v1.29 | 2026-12-20 | 備用行程改排當天最後（23:59）並顯示「備用」而非 09:00；下一個行程與日進度剔除備用；小紅書只渲染真連結；首頁版本升 v1.29 |
