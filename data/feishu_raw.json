@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:21:15.031411+00:00",
+  "generatedAt": "2026-12-23T02:26:15.141905+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -5917,51 +5917,6 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "美食-縣城「肥婆肥仔海鮮檔（總店）」晚餐",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": null,
-          "天數": "第1天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C"
-          },
-          "建议停留时长": null,
-          "文字詳細": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
-          "時間": "備用",
-          "景點": {
-            "address": "",
-            "adname": "平潭县",
-            "cityname": "福州市",
-            "full_address": "海坛街道，福建福州平潭",
-            "location": "119.799061,25.511406",
-            "name": "海坛街道",
-            "pname": "福建省"
-          },
-          "活動": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
-          "活動性質": "美食",
-          "狀態": "備用",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": "步行民宿附近海鮮餐廳",
-          "計劃日期": 1797868800000
-        },
-        "id": "reczz28lSyTWilPT",
-        "record_id": "reczz28lSyTWilPT"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
               "text": "自然景點-北部生態廊道還車",
               "type": "text"
             }
@@ -6011,60 +5966,6 @@
         },
         "id": "reczz28lSyTWgXPN",
         "record_id": "reczz28lSyTWgXPN"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "美食-平潭福记弄堂海鲜捞面（候選午餐）",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": [
-            {
-              "file_token": "K68xbd3cXo63GixV2YGcr2Wyncf",
-              "name": "image.png",
-              "size": 2968281,
-              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=K68xbd3cXo63GixV2YGcr2Wyncf",
-              "type": "image/png",
-              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/K68xbd3cXo63GixV2YGcr2Wyncf/download"
-            }
-          ],
-          "天數": "第1天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2"
-          },
-          "建议停留时长": null,
-          "文字詳細": "海坛街道福胜路龙磹庄243號；10:00–20:00；¥21；評分 4.2\n\nhttps://www.rednote.com/discovery/item/6aa6f61f000000001001f6fe?xsec_token=ABXxJHPXtTHsyRX8wwQUPSzEnptbGeHXnbjBkYsIIj07w=&xsec_source=pc_search\n🦞 豪华海鲜捞面\n这碗面是真的“豪”。严选平潭本地新鲜海鲜鲍鱼，大虾，鱿鱼，坚持传统烹饪手法，面很有韧劲，海鲜给得毫不手软。比起普通快餐，这一碗就是降维打击，还原了最地道的“平潭味”。\n🥩 牛肉浇头捞面\n浇头给得实在，牛肉软烂入味，酱汁浓郁挂面，碳水快乐直接拉满，性价比感人。\n🍲 炖罐双雄：海带排骨 & 莲子猪肚汤\n特色炖罐是这家店的隐藏王牌。海带排骨清爽鲜甜，莲子猪肚汤浓郁养胃，真材实料慢炖出来，喝完就去吹海风跟看海景了哈哈哈～\n🐟 本地特色鱼饺 & 天长地久\n鱼饺鲜香弹牙，是平潭本地才有的特色；天长地久外酥里糯，甜咸交织，当小吃或收尾都完美。\n十年老店，自带本地流量光环，靠的就是扎实用料和地道风味。味道正，性价比也是拉满了～",
-          "時間": "備用",
-          "景點": {
-            "address": "",
-            "adname": "平潭县",
-            "cityname": "福州市",
-            "full_address": "海坛街道，福建福州平潭",
-            "location": "119.77837,25.504167",
-            "name": "海坛街道",
-            "pname": "福建省"
-          },
-          "活動": "平潭福记弄堂海鲜捞面（候選午餐）",
-          "活動性質": "美食",
-          "狀態": "備用",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1797868800000
-        },
-        "id": "reczz28lrsv5REf1",
-        "record_id": "reczz28lrsv5REf1"
       },
       {
         "fields": {
@@ -8986,6 +8887,51 @@
         "fields": {
           "DisplayName": [
             {
+              "text": "美食-縣城「肥婆肥仔海鮮檔（總店）」晚餐",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": null,
+          "天數": "第2天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C"
+          },
+          "建议停留时长": null,
+          "文字詳細": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
+          "時間": "備用",
+          "景點": {
+            "address": "",
+            "adname": "平潭县",
+            "cityname": "福州市",
+            "full_address": "海坛街道，福建福州平潭",
+            "location": "119.799061,25.511406",
+            "name": "海坛街道",
+            "pname": "福建省"
+          },
+          "活動": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
+          "活動性質": "美食",
+          "狀態": "備用",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "步行民宿附近海鮮餐廳",
+          "計劃日期": 1797868800000
+        },
+        "id": "reczz28lSyTWilPT",
+        "record_id": "reczz28lSyTWilPT"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
               "text": "滴滴-龍王頭沙灘租電動車",
               "type": "text"
             }
@@ -9268,6 +9214,60 @@
         },
         "id": "reczz28lrOKYt3Ec",
         "record_id": "reczz28lrOKYt3Ec"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "美食-平潭福记弄堂海鲜捞面（候選午餐）",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": [
+            {
+              "file_token": "K68xbd3cXo63GixV2YGcr2Wyncf",
+              "name": "image.png",
+              "size": 2968281,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=K68xbd3cXo63GixV2YGcr2Wyncf",
+              "type": "image/png",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/K68xbd3cXo63GixV2YGcr2Wyncf/download"
+            }
+          ],
+          "天數": "第2天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%A6%8F%E8%AE%B0%E5%BC%84%E5%A0%82%E6%B5%B7%E9%B2%9C%E6%8D%9E%E9%9D%A2"
+          },
+          "建议停留时长": null,
+          "文字詳細": "海坛街道福胜路龙磹庄243號；10:00–20:00；¥21；評分 4.2\n\nhttps://www.rednote.com/discovery/item/6aa6f61f000000001001f6fe?xsec_token=ABXxJHPXtTHsyRX8wwQUPSzEnptbGeHXnbjBkYsIIj07w=&xsec_source=pc_search\n🦞 豪华海鲜捞面\n这碗面是真的“豪”。严选平潭本地新鲜海鲜鲍鱼，大虾，鱿鱼，坚持传统烹饪手法，面很有韧劲，海鲜给得毫不手软。比起普通快餐，这一碗就是降维打击，还原了最地道的“平潭味”。\n🥩 牛肉浇头捞面\n浇头给得实在，牛肉软烂入味，酱汁浓郁挂面，碳水快乐直接拉满，性价比感人。\n🍲 炖罐双雄：海带排骨 & 莲子猪肚汤\n特色炖罐是这家店的隐藏王牌。海带排骨清爽鲜甜，莲子猪肚汤浓郁养胃，真材实料慢炖出来，喝完就去吹海风跟看海景了哈哈哈～\n🐟 本地特色鱼饺 & 天长地久\n鱼饺鲜香弹牙，是平潭本地才有的特色；天长地久外酥里糯，甜咸交织，当小吃或收尾都完美。\n十年老店，自带本地流量光环，靠的就是扎实用料和地道风味。味道正，性价比也是拉满了～",
+          "時間": "備用",
+          "景點": {
+            "address": "",
+            "adname": "平潭县",
+            "cityname": "福州市",
+            "full_address": "海坛街道，福建福州平潭",
+            "location": "119.77837,25.504167",
+            "name": "海坛街道",
+            "pname": "福建省"
+          },
+          "活動": "平潭福记弄堂海鲜捞面（候選午餐）",
+          "活動性質": "美食",
+          "狀態": "備用",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": null,
+          "計劃日期": 1797868800000
+        },
+        "id": "reczz28lrsv5REf1",
+        "record_id": "reczz28lrsv5REf1"
       },
       {
         "fields": {
