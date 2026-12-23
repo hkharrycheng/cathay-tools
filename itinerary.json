@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 21:54",
+  "lastUpdate": "2026-12-23 22:24",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -17282,7 +17282,7 @@
               "statusRaw": "跳過"
             }
           ],
-          "completed": 8,
+          "completed": 12,
           "total": 12
         },
         {
@@ -18178,7 +18178,7 @@
               "statusRaw": "跳過"
             }
           ],
-          "completed": 11,
+          "completed": 15,
           "total": 15
         },
         {
@@ -21773,7 +21773,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 20,
+      "completedCount": 27,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -21859,7 +21859,7 @@
   },
   "nextId": "reczz28lSyTWiJ1q",
   "itemsCount": 82,
-  "completedCount": 20,
+  "completedCount": 27,
   "days": [
     {
       "label": "第1天",
@@ -22286,7 +22286,7 @@
           "statusRaw": "跳過"
         }
       ],
-      "completed": 8,
+      "completed": 12,
       "total": 12
     },
     {
@@ -23182,7 +23182,7 @@
           "statusRaw": "跳過"
         }
       ],
-      "completed": 11,
+      "completed": 15,
       "total": 15
     },
     {
