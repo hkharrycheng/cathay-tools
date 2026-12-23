@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 10:21",
+  "lastUpdate": "2026-12-23 10:26",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16611,33 +16611,8 @@
               "statusRaw": "已完成"
             },
             {
-              "id": "reczz28lSyTWilPT",
-              "idx": 13,
-              "tripId": "reczz28lT16H803C",
-              "day": "第1天",
-              "date": "2026-12-22",
-              "slot": "備用",
-              "start": "2026-12-22 23:59",
-              "overnight": false,
-              "minutes": 1439,
-              "spare": true,
-              "timeText": "備用",
-              "order": 99,
-              "nature": "美食",
-              "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
-              "plan": "步行民宿附近海鮮餐廳",
-              "note": "",
-              "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
-              "stay": "",
-              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
-              "images": [],
-              "place": null,
-              "status": "Spare",
-              "statusRaw": "備用"
-            },
-            {
               "id": "reczz28lSyTWgXPN",
-              "idx": 14,
+              "idx": 13,
               "tripId": "reczz28lT16H803C",
               "day": "第1天",
               "date": "2026-12-22",
@@ -16665,12 +16640,45 @@
               "place": null,
               "status": "Skipped",
               "statusRaw": "跳過"
+            }
+          ],
+          "completed": 9,
+          "total": 13
+        },
+        {
+          "label": "第2天",
+          "date": "2026-12-22",
+          "items": [
+            {
+              "id": "reczz28lSyTWilPT",
+              "idx": 29,
+              "tripId": "reczz28lT16H803C",
+              "day": "第2天",
+              "date": "2026-12-22",
+              "slot": "備用",
+              "start": "2026-12-22 23:59",
+              "overnight": false,
+              "minutes": 1439,
+              "spare": true,
+              "timeText": "備用",
+              "order": 99,
+              "nature": "美食",
+              "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
+              "plan": "步行民宿附近海鮮餐廳",
+              "note": "",
+              "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
+              "images": [],
+              "place": null,
+              "status": "Spare",
+              "statusRaw": "備用"
             },
             {
               "id": "reczz28lrsv5REf1",
-              "idx": 15,
+              "idx": 36,
               "tripId": "reczz28lT16H803C",
-              "day": "第1天",
+              "day": "第2天",
               "date": "2026-12-22",
               "slot": "備用",
               "start": "2026-12-22 23:59",
@@ -16696,18 +16704,10 @@
               "place": null,
               "status": "Spare",
               "statusRaw": "備用"
-            }
-          ],
-          "completed": 9,
-          "total": 13
-        },
-        {
-          "label": "第2天",
-          "date": "2026-12-23",
-          "items": [
+            },
             {
               "id": "reczz28nhNDfTfIG",
-              "idx": 16,
+              "idx": 14,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16738,7 +16738,7 @@
             },
             {
               "id": "reczz28lSyTWgGcD",
-              "idx": 17,
+              "idx": 15,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16763,7 +16763,7 @@
             },
             {
               "id": "reczz28ngqsWraJI",
-              "idx": 18,
+              "idx": 16,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16788,7 +16788,7 @@
             },
             {
               "id": "reczz28nfJTIwGJS",
-              "idx": 19,
+              "idx": 17,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16813,7 +16813,7 @@
             },
             {
               "id": "reczz28ngqsWpdqW",
-              "idx": 20,
+              "idx": 18,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16838,7 +16838,7 @@
             },
             {
               "id": "reczz28lrsv5TF3w",
-              "idx": 21,
+              "idx": 19,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16863,7 +16863,7 @@
             },
             {
               "id": "reczz28nfJTIw6gz",
-              "idx": 22,
+              "idx": 20,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16888,7 +16888,7 @@
             },
             {
               "id": "reczz28lSyTWhkfw",
-              "idx": 23,
+              "idx": 21,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16913,7 +16913,7 @@
             },
             {
               "id": "reczz28nfJTIwWmP",
-              "idx": 24,
+              "idx": 22,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16938,7 +16938,7 @@
             },
             {
               "id": "reczz28n2HwMR1Zu",
-              "idx": 25,
+              "idx": 23,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16963,7 +16963,7 @@
             },
             {
               "id": "reczz28lSyTWhGAe",
-              "idx": 26,
+              "idx": 24,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -16988,7 +16988,7 @@
             },
             {
               "id": "reczz28nfJTIxJDo",
-              "idx": 27,
+              "idx": 25,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17013,7 +17013,7 @@
             },
             {
               "id": "reczz28lrsv5U15w",
-              "idx": 28,
+              "idx": 26,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17038,7 +17038,7 @@
             },
             {
               "id": "reczz28nfYDg6DrC",
-              "idx": 29,
+              "idx": 27,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17063,7 +17063,7 @@
             },
             {
               "id": "reczz28lSyTWiVf8",
-              "idx": 30,
+              "idx": 28,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17088,7 +17088,7 @@
             },
             {
               "id": "reczz28lSyTWj78k",
-              "idx": 31,
+              "idx": 30,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17124,7 +17124,7 @@
             },
             {
               "id": "reczz28lSyTWh9kk",
-              "idx": 32,
+              "idx": 31,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17149,7 +17149,7 @@
             },
             {
               "id": "reczz28lSyTWjE3o",
-              "idx": 33,
+              "idx": 32,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17174,7 +17174,7 @@
             },
             {
               "id": "reczz28lrOKYszXF",
-              "idx": 34,
+              "idx": 33,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17199,7 +17199,7 @@
             },
             {
               "id": "reczz28lrOKYvR4q",
-              "idx": 35,
+              "idx": 34,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -17224,7 +17224,7 @@
             },
             {
               "id": "reczz28lrOKYt3Ec",
-              "idx": 36,
+              "idx": 35,
               "tripId": "reczz28lT16H803C",
               "day": "第2天",
               "date": "2026-12-23",
@@ -18844,33 +18844,8 @@
           "statusRaw": "已完成"
         },
         {
-          "id": "reczz28lSyTWilPT",
-          "idx": 13,
-          "tripId": "reczz28lT16H803C",
-          "day": "第1天",
-          "date": "2026-12-22",
-          "slot": "備用",
-          "start": "2026-12-22 23:59",
-          "overnight": false,
-          "minutes": 1439,
-          "spare": true,
-          "timeText": "備用",
-          "order": 99,
-          "nature": "美食",
-          "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
-          "plan": "步行民宿附近海鮮餐廳",
-          "note": "",
-          "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
-          "stay": "",
-          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
-          "images": [],
-          "place": null,
-          "status": "Spare",
-          "statusRaw": "備用"
-        },
-        {
           "id": "reczz28lSyTWgXPN",
-          "idx": 14,
+          "idx": 13,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -18900,10 +18875,35 @@
           "statusRaw": "跳過"
         },
         {
-          "id": "reczz28lrsv5REf1",
-          "idx": 15,
+          "id": "reczz28lSyTWilPT",
+          "idx": 29,
           "tripId": "reczz28lT16H803C",
-          "day": "第1天",
+          "day": "第2天",
+          "date": "2026-12-22",
+          "slot": "備用",
+          "start": "2026-12-22 23:59",
+          "overnight": false,
+          "minutes": 1439,
+          "spare": true,
+          "timeText": "備用",
+          "order": 99,
+          "nature": "美食",
+          "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
+          "plan": "步行民宿附近海鮮餐廳",
+          "note": "",
+          "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
+          "images": [],
+          "place": null,
+          "status": "Spare",
+          "statusRaw": "備用"
+        },
+        {
+          "id": "reczz28lrsv5REf1",
+          "idx": 36,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
           "date": "2026-12-22",
           "slot": "備用",
           "start": "2026-12-22 23:59",
@@ -18932,7 +18932,7 @@
         },
         {
           "id": "reczz28nhNDfTfIG",
-          "idx": 16,
+          "idx": 14,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -18963,7 +18963,7 @@
         },
         {
           "id": "reczz28lSyTWgGcD",
-          "idx": 17,
+          "idx": 15,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -18988,7 +18988,7 @@
         },
         {
           "id": "reczz28ngqsWraJI",
-          "idx": 18,
+          "idx": 16,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19013,7 +19013,7 @@
         },
         {
           "id": "reczz28nfJTIwGJS",
-          "idx": 19,
+          "idx": 17,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19038,7 +19038,7 @@
         },
         {
           "id": "reczz28ngqsWpdqW",
-          "idx": 20,
+          "idx": 18,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19063,7 +19063,7 @@
         },
         {
           "id": "reczz28lrsv5TF3w",
-          "idx": 21,
+          "idx": 19,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19088,7 +19088,7 @@
         },
         {
           "id": "reczz28nfJTIw6gz",
-          "idx": 22,
+          "idx": 20,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19113,7 +19113,7 @@
         },
         {
           "id": "reczz28lSyTWhkfw",
-          "idx": 23,
+          "idx": 21,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19138,7 +19138,7 @@
         },
         {
           "id": "reczz28nfJTIwWmP",
-          "idx": 24,
+          "idx": 22,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19163,7 +19163,7 @@
         },
         {
           "id": "reczz28n2HwMR1Zu",
-          "idx": 25,
+          "idx": 23,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19188,7 +19188,7 @@
         },
         {
           "id": "reczz28lSyTWhGAe",
-          "idx": 26,
+          "idx": 24,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19213,7 +19213,7 @@
         },
         {
           "id": "reczz28nfJTIxJDo",
-          "idx": 27,
+          "idx": 25,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19238,7 +19238,7 @@
         },
         {
           "id": "reczz28lrsv5U15w",
-          "idx": 28,
+          "idx": 26,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19263,7 +19263,7 @@
         },
         {
           "id": "reczz28nfYDg6DrC",
-          "idx": 29,
+          "idx": 27,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19288,7 +19288,7 @@
         },
         {
           "id": "reczz28lSyTWiVf8",
-          "idx": 30,
+          "idx": 28,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19313,7 +19313,7 @@
         },
         {
           "id": "reczz28lSyTWj78k",
-          "idx": 31,
+          "idx": 30,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19349,7 +19349,7 @@
         },
         {
           "id": "reczz28lSyTWh9kk",
-          "idx": 32,
+          "idx": 31,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19374,7 +19374,7 @@
         },
         {
           "id": "reczz28lSyTWjE3o",
-          "idx": 33,
+          "idx": 32,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19399,7 +19399,7 @@
         },
         {
           "id": "reczz28lrOKYszXF",
-          "idx": 34,
+          "idx": 33,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19424,7 +19424,7 @@
         },
         {
           "id": "reczz28lrOKYvR4q",
-          "idx": 35,
+          "idx": 34,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -19449,7 +19449,7 @@
         },
         {
           "id": "reczz28lrOKYt3Ec",
-          "idx": 36,
+          "idx": 35,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21125,33 +21125,8 @@
           "statusRaw": "已完成"
         },
         {
-          "id": "reczz28lSyTWilPT",
-          "idx": 13,
-          "tripId": "reczz28lT16H803C",
-          "day": "第1天",
-          "date": "2026-12-22",
-          "slot": "備用",
-          "start": "2026-12-22 23:59",
-          "overnight": false,
-          "minutes": 1439,
-          "spare": true,
-          "timeText": "備用",
-          "order": 99,
-          "nature": "美食",
-          "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
-          "plan": "步行民宿附近海鮮餐廳",
-          "note": "",
-          "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
-          "stay": "",
-          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
-          "images": [],
-          "place": null,
-          "status": "Spare",
-          "statusRaw": "備用"
-        },
-        {
           "id": "reczz28lSyTWgXPN",
-          "idx": 14,
+          "idx": 13,
           "tripId": "reczz28lT16H803C",
           "day": "第1天",
           "date": "2026-12-22",
@@ -21179,12 +21154,45 @@
           "place": null,
           "status": "Skipped",
           "statusRaw": "跳過"
+        }
+      ],
+      "completed": 9,
+      "total": 13
+    },
+    {
+      "label": "第2天",
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "reczz28lSyTWilPT",
+          "idx": 29,
+          "tripId": "reczz28lT16H803C",
+          "day": "第2天",
+          "date": "2026-12-22",
+          "slot": "備用",
+          "start": "2026-12-22 23:59",
+          "overnight": false,
+          "minutes": 1439,
+          "spare": true,
+          "timeText": "備用",
+          "order": 99,
+          "nature": "美食",
+          "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
+          "plan": "步行民宿附近海鮮餐廳",
+          "note": "",
+          "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
+          "images": [],
+          "place": null,
+          "status": "Spare",
+          "statusRaw": "備用"
         },
         {
           "id": "reczz28lrsv5REf1",
-          "idx": 15,
+          "idx": 36,
           "tripId": "reczz28lT16H803C",
-          "day": "第1天",
+          "day": "第2天",
           "date": "2026-12-22",
           "slot": "備用",
           "start": "2026-12-22 23:59",
@@ -21210,18 +21218,10 @@
           "place": null,
           "status": "Spare",
           "statusRaw": "備用"
-        }
-      ],
-      "completed": 9,
-      "total": 13
-    },
-    {
-      "label": "第2天",
-      "date": "2026-12-23",
-      "items": [
+        },
         {
           "id": "reczz28nhNDfTfIG",
-          "idx": 16,
+          "idx": 14,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21252,7 +21252,7 @@
         },
         {
           "id": "reczz28lSyTWgGcD",
-          "idx": 17,
+          "idx": 15,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21277,7 +21277,7 @@
         },
         {
           "id": "reczz28ngqsWraJI",
-          "idx": 18,
+          "idx": 16,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21302,7 +21302,7 @@
         },
         {
           "id": "reczz28nfJTIwGJS",
-          "idx": 19,
+          "idx": 17,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21327,7 +21327,7 @@
         },
         {
           "id": "reczz28ngqsWpdqW",
-          "idx": 20,
+          "idx": 18,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21352,7 +21352,7 @@
         },
         {
           "id": "reczz28lrsv5TF3w",
-          "idx": 21,
+          "idx": 19,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21377,7 +21377,7 @@
         },
         {
           "id": "reczz28nfJTIw6gz",
-          "idx": 22,
+          "idx": 20,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21402,7 +21402,7 @@
         },
         {
           "id": "reczz28lSyTWhkfw",
-          "idx": 23,
+          "idx": 21,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21427,7 +21427,7 @@
         },
         {
           "id": "reczz28nfJTIwWmP",
-          "idx": 24,
+          "idx": 22,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21452,7 +21452,7 @@
         },
         {
           "id": "reczz28n2HwMR1Zu",
-          "idx": 25,
+          "idx": 23,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21477,7 +21477,7 @@
         },
         {
           "id": "reczz28lSyTWhGAe",
-          "idx": 26,
+          "idx": 24,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21502,7 +21502,7 @@
         },
         {
           "id": "reczz28nfJTIxJDo",
-          "idx": 27,
+          "idx": 25,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21527,7 +21527,7 @@
         },
         {
           "id": "reczz28lrsv5U15w",
-          "idx": 28,
+          "idx": 26,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21552,7 +21552,7 @@
         },
         {
           "id": "reczz28nfYDg6DrC",
-          "idx": 29,
+          "idx": 27,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21577,7 +21577,7 @@
         },
         {
           "id": "reczz28lSyTWiVf8",
-          "idx": 30,
+          "idx": 28,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21602,7 +21602,7 @@
         },
         {
           "id": "reczz28lSyTWj78k",
-          "idx": 31,
+          "idx": 30,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21638,7 +21638,7 @@
         },
         {
           "id": "reczz28lSyTWh9kk",
-          "idx": 32,
+          "idx": 31,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21663,7 +21663,7 @@
         },
         {
           "id": "reczz28lSyTWjE3o",
-          "idx": 33,
+          "idx": 32,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21688,7 +21688,7 @@
         },
         {
           "id": "reczz28lrOKYszXF",
-          "idx": 34,
+          "idx": 33,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21713,7 +21713,7 @@
         },
         {
           "id": "reczz28lrOKYvR4q",
-          "idx": 35,
+          "idx": 34,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -21738,7 +21738,7 @@
         },
         {
           "id": "reczz28lrOKYt3Ec",
-          "idx": 36,
+          "idx": 35,
           "tripId": "reczz28lT16H803C",
           "day": "第2天",
           "date": "2026-12-23",
@@ -23358,33 +23358,8 @@
       "statusRaw": "已完成"
     },
     {
-      "id": "reczz28lSyTWilPT",
-      "idx": 13,
-      "tripId": "reczz28lT16H803C",
-      "day": "第1天",
-      "date": "2026-12-22",
-      "slot": "備用",
-      "start": "2026-12-22 23:59",
-      "overnight": false,
-      "minutes": 1439,
-      "spare": true,
-      "timeText": "備用",
-      "order": 99,
-      "nature": "美食",
-      "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
-      "plan": "步行民宿附近海鮮餐廳",
-      "note": "",
-      "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
-      "stay": "",
-      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
-      "images": [],
-      "place": null,
-      "status": "Spare",
-      "statusRaw": "備用"
-    },
-    {
       "id": "reczz28lSyTWgXPN",
-      "idx": 14,
+      "idx": 13,
       "tripId": "reczz28lT16H803C",
       "day": "第1天",
       "date": "2026-12-22",
@@ -23414,10 +23389,35 @@
       "statusRaw": "跳過"
     },
     {
-      "id": "reczz28lrsv5REf1",
-      "idx": 15,
+      "id": "reczz28lSyTWilPT",
+      "idx": 29,
       "tripId": "reczz28lT16H803C",
-      "day": "第1天",
+      "day": "第2天",
+      "date": "2026-12-22",
+      "slot": "備用",
+      "start": "2026-12-22 23:59",
+      "overnight": false,
+      "minutes": 1439,
+      "spare": true,
+      "timeText": "備用",
+      "order": 99,
+      "nature": "美食",
+      "activity": "縣城「肥婆肥仔海鮮檔（總店）」晚餐",
+      "plan": "步行民宿附近海鮮餐廳",
+      "note": "",
+      "detail": "城关水产市场里；11:30–23:30；從將軍山打車到縣城",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
+      "images": [],
+      "place": null,
+      "status": "Spare",
+      "statusRaw": "備用"
+    },
+    {
+      "id": "reczz28lrsv5REf1",
+      "idx": 36,
+      "tripId": "reczz28lT16H803C",
+      "day": "第2天",
       "date": "2026-12-22",
       "slot": "備用",
       "start": "2026-12-22 23:59",
@@ -23446,7 +23446,7 @@
     },
     {
       "id": "reczz28nhNDfTfIG",
-      "idx": 16,
+      "idx": 14,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23477,7 +23477,7 @@
     },
     {
       "id": "reczz28lSyTWgGcD",
-      "idx": 17,
+      "idx": 15,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23502,7 +23502,7 @@
     },
     {
       "id": "reczz28ngqsWraJI",
-      "idx": 18,
+      "idx": 16,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23527,7 +23527,7 @@
     },
     {
       "id": "reczz28nfJTIwGJS",
-      "idx": 19,
+      "idx": 17,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23552,7 +23552,7 @@
     },
     {
       "id": "reczz28ngqsWpdqW",
-      "idx": 20,
+      "idx": 18,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23577,7 +23577,7 @@
     },
     {
       "id": "reczz28lrsv5TF3w",
-      "idx": 21,
+      "idx": 19,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23602,7 +23602,7 @@
     },
     {
       "id": "reczz28nfJTIw6gz",
-      "idx": 22,
+      "idx": 20,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23627,7 +23627,7 @@
     },
     {
       "id": "reczz28lSyTWhkfw",
-      "idx": 23,
+      "idx": 21,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23652,7 +23652,7 @@
     },
     {
       "id": "reczz28nfJTIwWmP",
-      "idx": 24,
+      "idx": 22,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23677,7 +23677,7 @@
     },
     {
       "id": "reczz28n2HwMR1Zu",
-      "idx": 25,
+      "idx": 23,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23702,7 +23702,7 @@
     },
     {
       "id": "reczz28lSyTWhGAe",
-      "idx": 26,
+      "idx": 24,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23727,7 +23727,7 @@
     },
     {
       "id": "reczz28nfJTIxJDo",
-      "idx": 27,
+      "idx": 25,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23752,7 +23752,7 @@
     },
     {
       "id": "reczz28lrsv5U15w",
-      "idx": 28,
+      "idx": 26,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23777,7 +23777,7 @@
     },
     {
       "id": "reczz28nfYDg6DrC",
-      "idx": 29,
+      "idx": 27,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23802,7 +23802,7 @@
     },
     {
       "id": "reczz28lSyTWiVf8",
-      "idx": 30,
+      "idx": 28,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23827,7 +23827,7 @@
     },
     {
       "id": "reczz28lSyTWj78k",
-      "idx": 31,
+      "idx": 30,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23863,7 +23863,7 @@
     },
     {
       "id": "reczz28lSyTWh9kk",
-      "idx": 32,
+      "idx": 31,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23888,7 +23888,7 @@
     },
     {
       "id": "reczz28lSyTWjE3o",
-      "idx": 33,
+      "idx": 32,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23913,7 +23913,7 @@
     },
     {
       "id": "reczz28lrOKYszXF",
-      "idx": 34,
+      "idx": 33,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23938,7 +23938,7 @@
     },
     {
       "id": "reczz28lrOKYvR4q",
-      "idx": 35,
+      "idx": 34,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
@@ -23963,7 +23963,7 @@
     },
     {
       "id": "reczz28lrOKYt3Ec",
-      "idx": 36,
+      "idx": 35,
       "tripId": "reczz28lT16H803C",
       "day": "第2天",
       "date": "2026-12-23",
