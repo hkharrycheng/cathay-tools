@@ -193,6 +193,10 @@
 1. **修復備用項 planEdit `bad time 備用` 推送失敗**：備用項改天數時佇列只送 `{day}`，不再帶「備用」狀態文字當時間；runner planEdit 天數／時間各自獨立驗證，可只改天數或只改時間，「備用」/空時間跳過時間欄保留 Base 現狀
 2. **開頁清理舊佇列殘留**：非 HH:MM 時間從待送 planEdit 剝走、無 day 嘅整筆移除並落回 localStorage；重載後 pendingEdit／pendingFields 殘留亦恢復防抖推送
 
+**v1.38 更新（2026-12-23）**：
+1. **修復行程快照座標遺失**：飛書 location 欄位 raw 回傳 `location: "lng,lat"` 字串（無 lat/lng 鍵），builder 舊邏輯只認 lat/lng 鍵，導致有座標記錄 `place` 全 null、App 內地圖 marker 與高德 marker 連結失效；`place_of` 加解析 location 字串並保留 lat/lng 鍵向後相容
+2. **J03 Day2 平潭行程重排**：鏡沙（小冰島）→ Sea U 雲頂海景午餐 → 龍王頭 70 海里小火車；三條滴滴 leg 起訖點、車程與座標同步更新（高德駕車距離核對）
+
 
 ---
 
@@ -222,6 +226,7 @@
 
 | 版本 | 日期 | 更新內容 |
 |------|------|----------|
+| v1.38 | 2026-12-23 | 修復 builder 未解析飛書 location `"lng,lat"` 字串導致座標 place 全 null（App 內地圖 marker／高德 marker 連結恢復）；J03 Day2 平潭重排：鏡沙→Sea U 雲頂午餐→龍王頭小火車，三條 leg 起訖點/車程/座標更新；首頁版本升 v1.38 |
 | v1.37 | 2026-12-23 | 修復備用項 planEdit `bad time 備用` 失敗：備用項改天數只送 day、不帶「備用」時間；runner 天數/時間獨立驗證，備用/空時間跳過時間欄；開頁清理舊佇列殘留非 HH:MM 時間；重載後恢復防抖推送；首頁版本升 v1.37 |
 | v1.36 | 2026-12-23 | 行程卡新增「🧭 高德」直連按鈕（有座標 marker 標點、無座標關鍵字搜尋，gcj02）＋「📋 複製地址」按鈕（剪貼簿＋execCommand 兜底）；首頁版本升 v1.36 |
 | v1.35 | 2026-12-23 | 寫入通道改 GitHub Actions Bridge（瀏覽器直連 api.github.com commit pending-bridge.json，Actions 寫飛書＋重生 JSON）；30 秒防抖批量推送、移除同步推送按鈕；PAT 加密存 localStorage；等待期常駐狀態提示；planStatus 端到端實測通過 |
