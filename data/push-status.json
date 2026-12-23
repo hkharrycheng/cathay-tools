@@ -1,11 +1,10 @@
 {
-  "updatedAt": "2026-12-23T01:18:35.493231+00:00",
+  "updatedAt": "2026-12-23T01:20:48.470159+00:00",
   "client": "browser",
   "ok": 2,
-  "fail": 3,
+  "fail": 2,
   "errors": [
-    "reczz28lrsv5REf1 planEdit: bad time ",
-    "reczz28lSyTWilPT planEdit: bad time ",
-    "reczz28nfJTIvNAg planEdit: bad day "
+    "reczz28lrsv5REf1 planEdit: bad time 備用",
+    "reczz28lSyTWilPT planEdit: bad time 備用"
   ]
 }
