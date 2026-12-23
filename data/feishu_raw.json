@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:39:08.876696+00:00",
+  "generatedAt": "2026-12-23T13:54:11.560108+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -4312,48 +4312,6 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "滴滴-民宿 → 廊道 F1 入口",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": null,
-          "天數": "第1天",
-          "小紅書參考連結": null,
-          "建议停留时长": "車程 22 分",
-          "文字詳細": "民宿→廊道 F1 12.7 公里／22 分鐘（滴滴）。",
-          "時間": "13:15–13:40",
-          "景點": {
-            "address": "",
-            "adname": "平潭县",
-            "cityname": "福州市",
-            "full_address": "白青乡，福建福州平潭",
-            "location": "119.774592,25.656591",
-            "name": "白青乡",
-            "pname": "福建省"
-          },
-          "活動": "民宿 → 廊道 F1 入口",
-          "活動性質": "滴滴",
-          "狀態": "已完成",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1797868800000
-        },
-        "id": "reczz28nfJTIvNAg",
-        "record_id": "reczz28nfJTIvNAg"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
               "text": "自然景點-北部生態廊道 F1 觀景台（風車海）",
               "type": "text"
             }
@@ -7420,6 +7378,48 @@
         },
         "id": "reczz28lrsv5TF3w",
         "record_id": "reczz28lrsv5TF3w"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "滴滴-民宿 → 廊道 F1 入口",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": null,
+          "天數": "第2天",
+          "小紅書參考連結": null,
+          "建议停留时长": "車程 22 分",
+          "文字詳細": "民宿→廊道 F1 12.7 公里／22 分鐘（滴滴）。",
+          "時間": "13:15–13:40",
+          "景點": {
+            "address": "",
+            "adname": "平潭县",
+            "cityname": "福州市",
+            "full_address": "白青乡，福建福州平潭",
+            "location": "119.774592,25.656591",
+            "name": "白青乡",
+            "pname": "福建省"
+          },
+          "活動": "民宿 → 廊道 F1 入口",
+          "活動性質": "滴滴",
+          "狀態": "已完成",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": null,
+          "計劃日期": 1797868800000
+        },
+        "id": "reczz28nfJTIvNAg",
+        "record_id": "reczz28nfJTIvNAg"
       },
       {
         "fields": {

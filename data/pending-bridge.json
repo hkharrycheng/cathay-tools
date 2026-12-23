@@ -1,22 +1,11 @@
 {
   "client": "browser",
-  "updatedAt": "2026-12-23T13:53:48.350Z",
+  "updatedAt": "2026-12-23T13:54:30.688549+00:00",
   "paid": {},
   "statuses": {},
   "planStatus": {},
-  "planFields": {
-    "reczz28nfJTIvNAg": {
-      "activity": "民宿 → 廊道 F1 入口",
-      "plan": "",
-      "note": "",
-      "xhs": ""
-    }
-  },
-  "planEdit": {
-    "reczz28nfJTIvNAg": {
-      "day": "第2天"
-    }
-  },
+  "planFields": {},
+  "planEdit": {},
   "planCreates": [],
   "planDeletes": []
 }
