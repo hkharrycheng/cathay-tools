@@ -189,6 +189,10 @@
 1. **行程卡「🧭 高德」按鈕**：直連高德 URI API；有座標走 `marker?position=lon,lat&name=...`（gcj02 高德座標），無座標走 `search?keyword=...&view=map`（多城混合行程不帶 city，避免誤過濾）；手機端 `callnative=1` 可調起高德 App
 2. **行程卡「📋 複製地址」按鈕**：複製 `第N天 時間 活動 — 地址/名稱` 到剪貼簿（Clipboard API，`execCommand('copy')` 兜底），toast 提示已複製內容
 
+**v1.37 更新（2026-12-23）**：
+1. **修復備用項 planEdit `bad time 備用` 推送失敗**：備用項改天數時佇列只送 `{day}`，不再帶「備用」狀態文字當時間；runner planEdit 天數／時間各自獨立驗證，可只改天數或只改時間，「備用」/空時間跳過時間欄保留 Base 現狀
+2. **開頁清理舊佇列殘留**：非 HH:MM 時間從待送 planEdit 剝走、無 day 嘅整筆移除並落回 localStorage；重載後 pendingEdit／pendingFields 殘留亦恢復防抖推送
+
 
 ---
 
@@ -218,6 +222,7 @@
 
 | 版本 | 日期 | 更新內容 |
 |------|------|----------|
+| v1.37 | 2026-12-23 | 修復備用項 planEdit `bad time 備用` 失敗：備用項改天數只送 day、不帶「備用」時間；runner 天數/時間獨立驗證，備用/空時間跳過時間欄；開頁清理舊佇列殘留非 HH:MM 時間；重載後恢復防抖推送；首頁版本升 v1.37 |
 | v1.36 | 2026-12-23 | 行程卡新增「🧭 高德」直連按鈕（有座標 marker 標點、無座標關鍵字搜尋，gcj02）＋「📋 複製地址」按鈕（剪貼簿＋execCommand 兜底）；首頁版本升 v1.36 |
 | v1.35 | 2026-12-23 | 寫入通道改 GitHub Actions Bridge（瀏覽器直連 api.github.com commit pending-bridge.json，Actions 寫飛書＋重生 JSON）；30 秒防抖批量推送、移除同步推送按鈕；PAT 加密存 localStorage；等待期常駐狀態提示；planStatus 端到端實測通過 |
 | v1.30 | 2026-12-22 | 航班卡 Final Status 改下拉選單（即將起飛/Accepted/Rejected/No Show），同實付模式先存 localStorage 待推送、合併同一推送按鈕；Worker /api/paid 加 statuses 寫入 Final Status；篩選跟隨未推送狀態；首頁版本升 v1.30 |
