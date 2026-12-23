@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 10:47",
+  "lastUpdate": "2026-12-23 12:23",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -17508,8 +17508,8 @@
                 "lng": 119.813611,
                 "address": "君山镇，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWhkfw",
@@ -17538,8 +17538,8 @@
                 "lng": 119.813611,
                 "address": "君山镇，福建福州平潭"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28nfJTIw6gz",
@@ -18178,7 +18178,7 @@
               "statusRaw": "等待中"
             }
           ],
-          "completed": 1,
+          "completed": 3,
           "total": 14
         },
         {
@@ -19978,8 +19978,8 @@
             "lng": 119.813611,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhkfw",
@@ -20008,8 +20008,8 @@
             "lng": 119.813611,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIw6gz",
@@ -21773,7 +21773,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 10,
+      "completedCount": 12,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -21857,9 +21857,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28nfJTIwGJS",
+  "nextId": "reczz28nfJTIw6gz",
   "itemsCount": 82,
-  "completedCount": 10,
+  "completedCount": 12,
   "days": [
     {
       "label": "第1天",
@@ -22512,8 +22512,8 @@
             "lng": 119.813611,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhkfw",
@@ -22542,8 +22542,8 @@
             "lng": 119.813611,
             "address": "君山镇，福建福州平潭"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nfJTIw6gz",
@@ -23182,7 +23182,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "completed": 1,
+      "completed": 3,
       "total": 14
     },
     {
@@ -24982,8 +24982,8 @@
         "lng": 119.813611,
         "address": "君山镇，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWhkfw",
@@ -25012,8 +25012,8 @@
         "lng": 119.813611,
         "address": "君山镇，福建福州平潭"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28nfJTIw6gz",
