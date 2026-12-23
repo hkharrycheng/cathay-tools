@@ -197,6 +197,9 @@
 1. **修復行程快照座標遺失**：飛書 location 欄位 raw 回傳 `location: "lng,lat"` 字串（無 lat/lng 鍵），builder 舊邏輯只認 lat/lng 鍵，導致有座標記錄 `place` 全 null、App 內地圖 marker 與高德 marker 連結失效；`place_of` 加解析 location 字串並保留 lat/lng 鍵向後相容
 2. **J03 Day2 平潭行程重排**：鏡沙（小冰島）→ Sea U 雲頂海景午餐 → 龍王頭 70 海里小火車；三條滴滴 leg 起訖點、車程與座標同步更新（高德駕車距離核對）
 
+**v1.39 更新（2026-12-23）**：
+1. **行程進度口徑修正**：跳過（Skipped）計作完成、計入分子；備用（Spare）不入分母亦不入分子。前端摘要標題、總進度卡、每日進度條與 builder 每日／總計 completedCount 統一同一口徑（`is_eligible=!spare`、`is_done=Completed|Skipped`），避免跳過與備用項把第 1、2 天完成率不合理壓低
+
 
 ---
 
@@ -226,6 +229,7 @@
 
 | 版本 | 日期 | 更新內容 |
 |------|------|----------|
+| v1.39 | 2026-12-23 | 行程進度口徑修正：跳過（Skipped）計入完成分子，備用（Spare）移出分母；前端標題/總進度/每日條與 builder 計數統一 `is_eligible`/`is_done`；首頁版本升 v1.39 |
 | v1.38 | 2026-12-23 | 修復 builder 未解析飛書 location `"lng,lat"` 字串導致座標 place 全 null（App 內地圖 marker／高德 marker 連結恢復）；J03 Day2 平潭重排：鏡沙→Sea U 雲頂午餐→龍王頭小火車，三條 leg 起訖點/車程/座標更新；首頁版本升 v1.38 |
 | v1.37 | 2026-12-23 | 修復備用項 planEdit `bad time 備用` 失敗：備用項改天數只送 day、不帶「備用」時間；runner 天數/時間獨立驗證，備用/空時間跳過時間欄；開頁清理舊佇列殘留非 HH:MM 時間；重載後恢復防抖推送；首頁版本升 v1.37 |
 | v1.36 | 2026-12-23 | 行程卡新增「🧭 高德」直連按鈕（有座標 marker 標點、無座標關鍵字搜尋，gcj02）＋「📋 複製地址」按鈕（剪貼簿＋execCommand 兜底）；首頁版本升 v1.36 |
