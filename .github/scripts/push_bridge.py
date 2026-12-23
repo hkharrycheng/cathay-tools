@@ -1,4 +1,4 @@
-# J09 GitHub Actions Bridge: 讀取 data/pending-bridge.json -> 寫飛書 -> 刷新 raw 快照 -> 寫 push-status.json + 清空 pending
+﻿# J09 GitHub Actions Bridge: 讀取 data/pending-bridge.json -> 寫飛書 -> 刷新 raw 快照 -> 寫 push-status.json + 清空 pending
 # 取代 Cloudflare Worker 寫入通道（內地網絡無法直連 *.workers.dev）。
 # 前端把待送改動 commit 成 repo JSON；本 runner 逐類寫入多維表格，重生交由 regen_json.py 喺同一 workflow 後續步驟做。
 import base64
@@ -215,16 +215,24 @@ def main():
             fail += 1
             errors.append("%s planFields: %s" % (rid, e))
 
-    # 5) 行程天數 / 時間
+    # 5) 行程天數 / 時間（可只改天數、只改時間，或兩者齊；各自獨立驗證）
     for rid, rec in plan_edit.items():
         try:
-            day = str(rec.get("day", ""))
-            time = str(rec.get("time", ""))
-            if not DAY_RE.match(day):
-                raise ValueError("bad day " + day)
-            if not TIME_RE.match(time):
-                raise ValueError("bad time " + time)
-            r = lark_call(record_url(rid), {"fields": {PLAN_DAY_FIELD: day, PLAN_TIME_FIELD: time}},
+            day = str(rec.get("day", "") or "")
+            time = str(rec.get("time", "") or "")
+            fields = {}
+            if day:
+                if not DAY_RE.match(day):
+                    raise ValueError("bad day " + day)
+                fields[PLAN_DAY_FIELD] = day
+            # 備用項嘅時間係「備用」狀態文字（或空），唔係 HH:MM；保留 Base 現狀，唔寫時間欄
+            if time and time != "備用":
+                if not TIME_RE.match(time):
+                    raise ValueError("bad time " + time)
+                fields[PLAN_TIME_FIELD] = time
+            if not fields:
+                continue
+            r = lark_call(record_url(rid), {"fields": fields},
                           token=token, method="PUT")
             if r.get("code") == 0:
                 ok += 1
