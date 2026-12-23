@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 10:41",
+  "lastUpdate": "2026-12-23 10:47",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -5932,7 +5932,12 @@
               "stay": "1小时35分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+                "lat": 18.30341,
+                "lng": 109.414038,
+                "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6015,7 +6020,12 @@
               "stay": "2小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -6073,7 +6083,12 @@
               "stay": "2小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6123,7 +6138,12 @@
               "stay": "1小时15分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "三亚首地广场，海南三亚吉阳凤凰路与新风路交汇处(美丽之冠对面)",
+                "lat": 18.254373,
+                "lng": 109.521603,
+                "address": "三亚首地广场，海南三亚吉阳凤凰路与新风路交汇处(美丽之冠对面)"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6148,7 +6168,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "天涯镇，海南三亚天涯",
+                "lat": 18.249883,
+                "lng": 109.504543,
+                "address": "天涯镇，海南三亚天涯"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6206,7 +6231,12 @@
               "stay": "30分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6256,7 +6286,12 @@
               "stay": "8小时30分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "南湾猴岛生态旅游区，海南陵水望海大道1号",
+                "lat": 18.410168,
+                "lng": 109.970813,
+                "address": "南湾猴岛生态旅游区，海南陵水望海大道1号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6306,7 +6341,12 @@
               "stay": "1小时30分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "第一市场水果摊32号(第一农贸市场店)，海南三亚天涯第一市场水果摊32号真空包装店",
+                "lat": 18.238729,
+                "lng": 109.508407,
+                "address": "第一市场水果摊32号(第一农贸市场店)，海南三亚天涯第一市场水果摊32号真空包装店"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6331,7 +6371,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "启航公寓，海南三亚天涯新民街129号",
+                "lat": 18.237561,
+                "lng": 109.508709,
+                "address": "启航公寓，海南三亚天涯新民街129号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6389,7 +6434,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6439,7 +6489,12 @@
               "stay": "8小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "蜈支洲岛，海南三亚海棠林旺镇",
+                "lat": 18.310576,
+                "lng": 109.766551,
+                "address": "蜈支洲岛，海南三亚海棠林旺镇"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6489,7 +6544,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -6522,7 +6582,12 @@
               "stay": "45分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6572,7 +6637,12 @@
               "stay": "3小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "鹿回头风景区，海南三亚天涯大东海鹿岭路鹿回头公园",
+                "lat": 18.225565,
+                "lng": 109.502089,
+                "address": "鹿回头风景区，海南三亚天涯大东海鹿岭路鹿回头公园"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6597,7 +6667,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "天涯镇，海南三亚天涯",
+                "lat": 18.238777,
+                "lng": 109.509445,
+                "address": "天涯镇，海南三亚天涯"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6647,7 +6722,12 @@
               "stay": "1小时30分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "天涯海角游览区，海南三亚天涯天涯镇马岭山麓",
+                "lat": 18.294961,
+                "lng": 109.348173,
+                "address": "天涯海角游览区，海南三亚天涯天涯镇马岭山麓"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6722,7 +6802,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "三亚青春里广场，海南三亚天涯迎宾路9号",
+                "lat": 18.260884,
+                "lng": 109.495288,
+                "address": "三亚青春里广场，海南三亚天涯迎宾路9号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6747,7 +6832,12 @@
               "stay": "2小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "启航公寓，海南三亚天涯新民街129号",
+                "lat": 18.237561,
+                "lng": 109.508709,
+                "address": "启航公寓，海南三亚天涯新民街129号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6805,7 +6895,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6855,7 +6950,12 @@
               "stay": "4小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾热带天堂森林公园，海南三亚吉阳亚龙湾国家旅游度假区內12号",
+                "lat": 18.249193,
+                "lng": 109.624503,
+                "address": "亚龙湾热带天堂森林公园，海南三亚吉阳亚龙湾国家旅游度假区內12号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6905,7 +7005,12 @@
               "stay": "3小时30分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6930,7 +7035,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -6963,7 +7073,12 @@
               "stay": "1小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -6988,7 +7103,12 @@
               "stay": "1小时30分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+                "lat": 18.244658,
+                "lng": 109.627941,
+                "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -7063,7 +7183,12 @@
               "stay": "1小时30分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+                "lat": 18.30341,
+                "lng": 109.414038,
+                "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -7088,7 +7213,12 @@
               "stay": "2小时",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+                "lat": 18.30341,
+                "lng": 109.414038,
+                "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -7113,7 +7243,12 @@
               "stay": "1小时45分钟",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+                "lat": 18.30341,
+                "lng": 109.414038,
+                "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -7144,7 +7279,12 @@
           "stay": "1小时35分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+            "lat": 18.30341,
+            "lng": 109.414038,
+            "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7219,7 +7359,12 @@
           "stay": "2小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7269,7 +7414,12 @@
           "stay": "2小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7319,7 +7469,12 @@
           "stay": "1小时15分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三亚首地广场，海南三亚吉阳凤凰路与新风路交汇处(美丽之冠对面)",
+            "lat": 18.254373,
+            "lng": 109.521603,
+            "address": "三亚首地广场，海南三亚吉阳凤凰路与新风路交汇处(美丽之冠对面)"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7344,7 +7499,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "天涯镇，海南三亚天涯",
+            "lat": 18.249883,
+            "lng": 109.504543,
+            "address": "天涯镇，海南三亚天涯"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7394,7 +7554,12 @@
           "stay": "30分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7444,7 +7609,12 @@
           "stay": "8小时30分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "南湾猴岛生态旅游区，海南陵水望海大道1号",
+            "lat": 18.410168,
+            "lng": 109.970813,
+            "address": "南湾猴岛生态旅游区，海南陵水望海大道1号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7494,7 +7664,12 @@
           "stay": "1小时30分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "第一市场水果摊32号(第一农贸市场店)，海南三亚天涯第一市场水果摊32号真空包装店",
+            "lat": 18.238729,
+            "lng": 109.508407,
+            "address": "第一市场水果摊32号(第一农贸市场店)，海南三亚天涯第一市场水果摊32号真空包装店"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7519,7 +7694,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "启航公寓，海南三亚天涯新民街129号",
+            "lat": 18.237561,
+            "lng": 109.508709,
+            "address": "启航公寓，海南三亚天涯新民街129号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7569,7 +7749,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7619,7 +7804,12 @@
           "stay": "8小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "蜈支洲岛，海南三亚海棠林旺镇",
+            "lat": 18.310576,
+            "lng": 109.766551,
+            "address": "蜈支洲岛，海南三亚海棠林旺镇"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7669,7 +7859,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7694,7 +7889,12 @@
           "stay": "45分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7744,7 +7944,12 @@
           "stay": "3小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "鹿回头风景区，海南三亚天涯大东海鹿岭路鹿回头公园",
+            "lat": 18.225565,
+            "lng": 109.502089,
+            "address": "鹿回头风景区，海南三亚天涯大东海鹿岭路鹿回头公园"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7769,7 +7974,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "天涯镇，海南三亚天涯",
+            "lat": 18.238777,
+            "lng": 109.509445,
+            "address": "天涯镇，海南三亚天涯"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7819,7 +8029,12 @@
           "stay": "1小时30分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "天涯海角游览区，海南三亚天涯天涯镇马岭山麓",
+            "lat": 18.294961,
+            "lng": 109.348173,
+            "address": "天涯海角游览区，海南三亚天涯天涯镇马岭山麓"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7894,7 +8109,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三亚青春里广场，海南三亚天涯迎宾路9号",
+            "lat": 18.260884,
+            "lng": 109.495288,
+            "address": "三亚青春里广场，海南三亚天涯迎宾路9号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7919,7 +8139,12 @@
           "stay": "2小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "启航公寓，海南三亚天涯新民街129号",
+            "lat": 18.237561,
+            "lng": 109.508709,
+            "address": "启航公寓，海南三亚天涯新民街129号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -7969,7 +8194,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8019,7 +8249,12 @@
           "stay": "4小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾热带天堂森林公园，海南三亚吉阳亚龙湾国家旅游度假区內12号",
+            "lat": 18.249193,
+            "lng": 109.624503,
+            "address": "亚龙湾热带天堂森林公园，海南三亚吉阳亚龙湾国家旅游度假区內12号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8069,7 +8304,12 @@
           "stay": "3小时30分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8094,7 +8334,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8119,7 +8364,12 @@
           "stay": "1小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8144,7 +8394,12 @@
           "stay": "1小时30分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号",
+            "lat": 18.244658,
+            "lng": 109.627941,
+            "address": "亚龙湾国家旅游度假区，海南三亚吉阳亚龙湾路100号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8219,7 +8474,12 @@
           "stay": "1小时30分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+            "lat": 18.30341,
+            "lng": 109.414038,
+            "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8244,7 +8504,12 @@
           "stay": "2小时",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+            "lat": 18.30341,
+            "lng": 109.414038,
+            "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -8269,7 +8534,12 @@
           "stay": "1小时45分钟",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三亚凤凰国际机场，海南三亚天涯鹿城大道",
+            "lat": 18.30341,
+            "lng": 109.414038,
+            "address": "三亚凤凰国际机场，海南三亚天涯鹿城大道"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         }
@@ -11231,7 +11501,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号",
+                "lat": 22.307891,
+                "lng": 113.922326,
+                "address": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -11297,7 +11572,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "台东步行街，山东青岛市北威海路城市花园-二期北侧约40米",
+                "lat": 36.082192,
+                "lng": 120.352427,
+                "address": "台东步行街，山东青岛市北威海路城市花园-二期北侧约40米"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -11408,7 +11688,12 @@
                   "type": "image/png"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "长兴路小区，山东青岛市北长兴路2号(台东三路与长兴路交叉口南20米)",
+                "lat": 36.084402,
+                "lng": 120.355672,
+                "address": "长兴路小区，山东青岛市北长兴路2号(台东三路与长兴路交叉口南20米)"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -11482,7 +11767,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "金沙滩，山东青岛黄岛环岛路700号",
+                "lat": 35.95721,
+                "lng": 120.24513,
+                "address": "金沙滩，山东青岛黄岛环岛路700号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -11568,7 +11858,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "银沙滩，山东青岛黄岛薛家岛街道长江中路1号薛家岛旅游度假区",
+                "lat": 35.919806,
+                "lng": 120.203729,
+                "address": "银沙滩，山东青岛黄岛薛家岛街道长江中路1号薛家岛旅游度假区"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -11649,7 +11944,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "中国院子，山东青岛黄岛薛家岛街道漓江西路674号唐岛湾景区内",
+                "lat": 35.92828,
+                "lng": 120.20147,
+                "address": "中国院子，山东青岛黄岛薛家岛街道漓江西路674号唐岛湾景区内"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -11740,7 +12040,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "青岛海信广场，山东青岛市南澳门路117号",
+                "lat": 36.060291,
+                "lng": 120.396111,
+                "address": "青岛海信广场，山东青岛市南澳门路117号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -11809,7 +12114,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "栈桥景区，山东青岛市南中山路街道太平路12号",
+                "lat": 36.061751,
+                "lng": 120.319322,
+                "address": "栈桥景区，山东青岛市南中山路街道太平路12号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -11880,7 +12190,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "中山路街道，山东青岛市南",
+                "lat": 36.067795,
+                "lng": 120.318205,
+                "address": "中山路街道，山东青岛市南"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -11966,7 +12281,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "信号山公园，山东青岛市南龙山路16号甲",
+                "lat": 36.066579,
+                "lng": 120.330696,
+                "address": "信号山公园，山东青岛市南龙山路16号甲"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -12037,7 +12357,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "保时捷大厦，山东青岛市南东海西路31号(五四广场地铁站A1口步行410米)",
+                "lat": 36.062208,
+                "lng": 120.381606,
+                "address": "保时捷大厦，山东青岛市南东海西路31号(五四广场地铁站A1口步行410米)"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -12116,7 +12441,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "唐岛湾步行街，山东青岛黄岛湾步行街滨海广场负一层109室（天晴88酒吧）",
+                "lat": 35.947095,
+                "lng": 120.20132,
+                "address": "唐岛湾步行街，山东青岛黄岛湾步行街滨海广场负一层109室（天晴88酒吧）"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -12192,7 +12522,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "河套街道，山东青岛城阳",
+                "lat": 36.250932,
+                "lng": 120.198144,
+                "address": "河套街道，山东青岛城阳"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -12261,7 +12596,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "青岛胶东国际机场，山东青岛胶州金航路与航安支路交叉口东北280米",
+                "lat": 36.360083,
+                "lng": 120.093925,
+                "address": "青岛胶东国际机场，山东青岛胶州金航路与航安支路交叉口东北280米"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -12292,7 +12632,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号",
+            "lat": 22.307891,
+            "lng": 113.922326,
+            "address": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12358,7 +12703,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "台东步行街，山东青岛市北威海路城市花园-二期北侧约40米",
+            "lat": 36.082192,
+            "lng": 120.352427,
+            "address": "台东步行街，山东青岛市北威海路城市花园-二期北侧约40米"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12469,7 +12819,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "长兴路小区，山东青岛市北长兴路2号(台东三路与长兴路交叉口南20米)",
+            "lat": 36.084402,
+            "lng": 120.355672,
+            "address": "长兴路小区，山东青岛市北长兴路2号(台东三路与长兴路交叉口南20米)"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12535,7 +12890,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "金沙滩，山东青岛黄岛环岛路700号",
+            "lat": 35.95721,
+            "lng": 120.24513,
+            "address": "金沙滩，山东青岛黄岛环岛路700号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12621,7 +12981,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "银沙滩，山东青岛黄岛薛家岛街道长江中路1号薛家岛旅游度假区",
+            "lat": 35.919806,
+            "lng": 120.203729,
+            "address": "银沙滩，山东青岛黄岛薛家岛街道长江中路1号薛家岛旅游度假区"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12702,7 +13067,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "中国院子，山东青岛黄岛薛家岛街道漓江西路674号唐岛湾景区内",
+            "lat": 35.92828,
+            "lng": 120.20147,
+            "address": "中国院子，山东青岛黄岛薛家岛街道漓江西路674号唐岛湾景区内"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12793,7 +13163,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "青岛海信广场，山东青岛市南澳门路117号",
+            "lat": 36.060291,
+            "lng": 120.396111,
+            "address": "青岛海信广场，山东青岛市南澳门路117号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12854,7 +13229,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "栈桥景区，山东青岛市南中山路街道太平路12号",
+            "lat": 36.061751,
+            "lng": 120.319322,
+            "address": "栈桥景区，山东青岛市南中山路街道太平路12号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -12925,7 +13305,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "中山路街道，山东青岛市南",
+            "lat": 36.067795,
+            "lng": 120.318205,
+            "address": "中山路街道，山东青岛市南"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -13011,7 +13396,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "信号山公园，山东青岛市南龙山路16号甲",
+            "lat": 36.066579,
+            "lng": 120.330696,
+            "address": "信号山公园，山东青岛市南龙山路16号甲"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -13082,7 +13472,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "保时捷大厦，山东青岛市南东海西路31号(五四广场地铁站A1口步行410米)",
+            "lat": 36.062208,
+            "lng": 120.381606,
+            "address": "保时捷大厦，山东青岛市南东海西路31号(五四广场地铁站A1口步行410米)"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -13153,7 +13548,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "唐岛湾步行街，山东青岛黄岛湾步行街滨海广场负一层109室（天晴88酒吧）",
+            "lat": 35.947095,
+            "lng": 120.20132,
+            "address": "唐岛湾步行街，山东青岛黄岛湾步行街滨海广场负一层109室（天晴88酒吧）"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -13229,7 +13629,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "河套街道，山东青岛城阳",
+            "lat": 36.250932,
+            "lng": 120.198144,
+            "address": "河套街道，山东青岛城阳"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -13290,7 +13695,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "青岛胶东国际机场，山东青岛胶州金航路与航安支路交叉口东北280米",
+            "lat": 36.360083,
+            "lng": 120.093925,
+            "address": "青岛胶东国际机场，山东青岛胶州金航路与航安支路交叉口东北280米"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         }
@@ -13401,7 +13811,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号",
+                "lat": 22.307891,
+                "lng": 113.922326,
+                "address": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -13477,7 +13892,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号",
+                "lat": 43.808035,
+                "lng": 87.606468,
+                "address": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -13553,7 +13973,12 @@
                   "type": "image/png"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "万宴城，新疆乌鲁木齐天山解放北路222号",
+                "lat": 43.79447,
+                "lng": 87.621174,
+                "address": "万宴城，新疆乌鲁木齐天山解放北路222号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -13642,7 +14067,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "鲤鱼山公园，新疆乌鲁木齐新市高新街街道鲤鱼山南路177号",
+                "lat": 43.851,
+                "lng": 87.580249,
+                "address": "鲤鱼山公园，新疆乌鲁木齐新市高新街街道鲤鱼山南路177号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -13743,7 +14173,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "成基大厦，新疆乌鲁木齐天山建设路234号",
+                "lat": 43.798602,
+                "lng": 87.616045,
+                "address": "成基大厦，新疆乌鲁木齐天山建设路234号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -13937,7 +14372,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "地质公园，新疆昌吉阜康111省道附近",
+                "lat": 44.102914,
+                "lng": 88.067384,
+                "address": "地质公园，新疆昌吉阜康111省道附近"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -13968,7 +14408,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "正泰小区(犁铧街)，新疆乌鲁木齐水磨沟犁铧街54号",
+                "lat": 43.814725,
+                "lng": 87.614749,
+                "address": "正泰小区(犁铧街)，新疆乌鲁木齐水磨沟犁铧街54号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -14047,7 +14492,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "新疆维吾尔自治区博物馆，新疆乌鲁木齐沙依巴克西北路581号",
+                "lat": 43.819586,
+                "lng": 87.584256,
+                "address": "新疆维吾尔自治区博物馆，新疆乌鲁木齐沙依巴克西北路581号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14113,7 +14563,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "新疆乌鲁木齐沙依巴克友好北路620号乐至生活广场",
+                "lat": 43.821947,
+                "lng": 87.590409,
+                "address": "新疆乌鲁木齐沙依巴克友好北路620号乐至生活广场"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14159,7 +14614,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "新疆国际大巴扎，新疆乌鲁木齐天山解放南路510号",
+                "lat": 43.780032,
+                "lng": 87.618029,
+                "address": "新疆国际大巴扎，新疆乌鲁木齐天山解放南路510号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -14338,7 +14798,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "天山大峡谷，新疆乌鲁木齐板房沟乡灯草沟村阑旅基地",
+                "lat": 43.495067,
+                "lng": 87.443962,
+                "address": "天山大峡谷，新疆乌鲁木齐板房沟乡灯草沟村阑旅基地"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14363,7 +14828,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "万宴城，新疆乌鲁木齐天山解放北路222号",
+                "lat": 43.79447,
+                "lng": 87.621174,
+                "address": "万宴城，新疆乌鲁木齐天山解放北路222号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -14427,7 +14897,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "新疆地质矿产博物馆，新疆乌鲁木齐沙依巴克经济技术开发区万盛大街1001号",
+                "lat": 43.830135,
+                "lng": 87.513449,
+                "address": "新疆地质矿产博物馆，新疆乌鲁木齐沙依巴克经济技术开发区万盛大街1001号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14483,7 +14958,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "爱地大新中心，新疆乌鲁木齐沙依巴克经济技术开发区玄武湖路277号",
+                "lat": 43.834402,
+                "lng": 87.515991,
+                "address": "爱地大新中心，新疆乌鲁木齐沙依巴克经济技术开发区玄武湖路277号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14549,7 +15029,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "天山明月城，新疆乌鲁木齐水磨沟八道湾街道腾汇三路186号",
+                "lat": 43.887387,
+                "lng": 87.687582,
+                "address": "天山明月城，新疆乌鲁木齐水磨沟八道湾街道腾汇三路186号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -14603,7 +15088,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "金泉小区，新疆乌鲁木齐天山解放南路金泉商城",
+                "lat": 43.784826,
+                "lng": 87.620649,
+                "address": "金泉小区，新疆乌鲁木齐天山解放南路金泉商城"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14654,7 +15144,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "二道桥街道，新疆乌鲁木齐天山",
+                "lat": 43.781571,
+                "lng": 87.616549,
+                "address": "二道桥街道，新疆乌鲁木齐天山"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14705,7 +15200,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号",
+                "lat": 43.808035,
+                "lng": 87.606468,
+                "address": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -14751,7 +15251,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "新美酒店，新疆乌鲁木齐沙依巴克扬子江路街道西北路1085号(近新疆职业大学友好校区)",
+                "lat": 43.809046,
+                "lng": 87.593371,
+                "address": "新美酒店，新疆乌鲁木齐沙依巴克扬子江路街道西北路1085号(近新疆职业大学友好校区)"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -14795,7 +15300,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号",
+                "lat": 43.917016,
+                "lng": 87.481772,
+                "address": "乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             }
@@ -14826,7 +15336,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号",
+            "lat": 22.307891,
+            "lng": 113.922326,
+            "address": "赤腊角机场，香港新界离岛离岛赤腊角翔天路1号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -14902,7 +15417,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号",
+            "lat": 43.808035,
+            "lng": 87.606468,
+            "address": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -14978,7 +15498,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "万宴城，新疆乌鲁木齐天山解放北路222号",
+            "lat": 43.79447,
+            "lng": 87.621174,
+            "address": "万宴城，新疆乌鲁木齐天山解放北路222号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15059,7 +15584,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "鲤鱼山公园，新疆乌鲁木齐新市高新街街道鲤鱼山南路177号",
+            "lat": 43.851,
+            "lng": 87.580249,
+            "address": "鲤鱼山公园，新疆乌鲁木齐新市高新街街道鲤鱼山南路177号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15160,7 +15690,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "成基大厦，新疆乌鲁木齐天山建设路234号",
+            "lat": 43.798602,
+            "lng": 87.616045,
+            "address": "成基大厦，新疆乌鲁木齐天山建设路234号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15346,7 +15881,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "地质公园，新疆昌吉阜康111省道附近",
+            "lat": 44.102914,
+            "lng": 88.067384,
+            "address": "地质公园，新疆昌吉阜康111省道附近"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15377,7 +15917,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "正泰小区(犁铧街)，新疆乌鲁木齐水磨沟犁铧街54号",
+            "lat": 43.814725,
+            "lng": 87.614749,
+            "address": "正泰小区(犁铧街)，新疆乌鲁木齐水磨沟犁铧街54号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15448,7 +15993,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "新疆维吾尔自治区博物馆，新疆乌鲁木齐沙依巴克西北路581号",
+            "lat": 43.819586,
+            "lng": 87.584256,
+            "address": "新疆维吾尔自治区博物馆，新疆乌鲁木齐沙依巴克西北路581号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15514,7 +16064,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "新疆乌鲁木齐沙依巴克友好北路620号乐至生活广场",
+            "lat": 43.821947,
+            "lng": 87.590409,
+            "address": "新疆乌鲁木齐沙依巴克友好北路620号乐至生活广场"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15560,7 +16115,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "新疆国际大巴扎，新疆乌鲁木齐天山解放南路510号",
+            "lat": 43.780032,
+            "lng": 87.618029,
+            "address": "新疆国际大巴扎，新疆乌鲁木齐天山解放南路510号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15731,7 +16291,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "天山大峡谷，新疆乌鲁木齐板房沟乡灯草沟村阑旅基地",
+            "lat": 43.495067,
+            "lng": 87.443962,
+            "address": "天山大峡谷，新疆乌鲁木齐板房沟乡灯草沟村阑旅基地"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15756,7 +16321,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "万宴城，新疆乌鲁木齐天山解放北路222号",
+            "lat": 43.79447,
+            "lng": 87.621174,
+            "address": "万宴城，新疆乌鲁木齐天山解放北路222号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15812,7 +16382,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "新疆地质矿产博物馆，新疆乌鲁木齐沙依巴克经济技术开发区万盛大街1001号",
+            "lat": 43.830135,
+            "lng": 87.513449,
+            "address": "新疆地质矿产博物馆，新疆乌鲁木齐沙依巴克经济技术开发区万盛大街1001号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15868,7 +16443,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "爱地大新中心，新疆乌鲁木齐沙依巴克经济技术开发区玄武湖路277号",
+            "lat": 43.834402,
+            "lng": 87.515991,
+            "address": "爱地大新中心，新疆乌鲁木齐沙依巴克经济技术开发区玄武湖路277号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15934,7 +16514,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "天山明月城，新疆乌鲁木齐水磨沟八道湾街道腾汇三路186号",
+            "lat": 43.887387,
+            "lng": 87.687582,
+            "address": "天山明月城，新疆乌鲁木齐水磨沟八道湾街道腾汇三路186号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -15980,7 +16565,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "金泉小区，新疆乌鲁木齐天山解放南路金泉商城",
+            "lat": 43.784826,
+            "lng": 87.620649,
+            "address": "金泉小区，新疆乌鲁木齐天山解放南路金泉商城"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -16031,7 +16621,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "二道桥街道，新疆乌鲁木齐天山",
+            "lat": 43.781571,
+            "lng": 87.616549,
+            "address": "二道桥街道，新疆乌鲁木齐天山"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -16082,7 +16677,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号",
+            "lat": 43.808035,
+            "lng": 87.606468,
+            "address": "红山公园，新疆乌鲁木齐水磨沟红山路北一巷40号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -16128,7 +16728,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "新美酒店，新疆乌鲁木齐沙依巴克扬子江路街道西北路1085号(近新疆职业大学友好校区)",
+            "lat": 43.809046,
+            "lng": 87.593371,
+            "address": "新美酒店，新疆乌鲁木齐沙依巴克扬子江路街道西北路1085号(近新疆职业大学友好校区)"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -16164,7 +16769,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号",
+            "lat": 43.917016,
+            "lng": 87.481772,
+            "address": "乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         }
@@ -16339,7 +16949,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "中楼乡，福建福州平潭",
+                "lat": 25.609978,
+                "lng": 119.795582,
+                "address": "中楼乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16364,7 +16979,12 @@
               "stay": "約 1 小時",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "中楼乡，福建福州平潭",
+                "lat": 25.609978,
+                "lng": 119.795582,
+                "address": "中楼乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16389,7 +17009,12 @@
               "stay": "車程 22 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.656591,
+                "lng": 119.774592,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16420,7 +17045,12 @@
                   "type": "image/png"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.656591,
+                "lng": 119.774592,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16445,7 +17075,12 @@
               "stay": "10 分鐘",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.655772,
+                "lng": 119.770865,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Skipped",
               "statusRaw": "跳過"
             },
@@ -16470,7 +17105,12 @@
               "stay": "15 分鐘",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.652585,
+                "lng": 119.768536,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Skipped",
               "statusRaw": "跳過"
             },
@@ -16495,7 +17135,12 @@
               "stay": "15 分鐘",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.646758,
+                "lng": 119.766264,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Skipped",
               "statusRaw": "跳過"
             },
@@ -16520,7 +17165,12 @@
               "stay": "20 分鐘",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.644987,
+                "lng": 119.762271,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Skipped",
               "statusRaw": "跳過"
             },
@@ -16545,7 +17195,12 @@
               "stay": "車程 12 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.657697,
+                "lng": 119.783137,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16581,7 +17236,12 @@
                   "type": "image/png"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.657697,
+                "lng": 119.783137,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16606,7 +17266,12 @@
               "stay": "車程 18 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "中楼乡，福建福州平潭",
+                "lat": 25.609978,
+                "lng": 119.795582,
+                "address": "中楼乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16637,7 +17302,12 @@
                   "type": "image/png"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "白青乡，福建福州平潭",
+                "lat": 25.658,
+                "lng": 119.779,
+                "address": "白青乡，福建福州平潭"
+              },
               "status": "Skipped",
               "statusRaw": "跳過"
             }
@@ -16670,7 +17340,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "海坛街道，福建福州平潭",
+                "lat": 25.511406,
+                "lng": 119.799061,
+                "address": "海坛街道，福建福州平潭"
+              },
               "status": "Spare",
               "statusRaw": "備用"
             },
@@ -16701,7 +17376,12 @@
                   "type": "image/png"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "海坛街道，福建福州平潭",
+                "lat": 25.504167,
+                "lng": 119.77837,
+                "address": "海坛街道，福建福州平潭"
+              },
               "status": "Spare",
               "statusRaw": "備用"
             },
@@ -16732,7 +17412,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "中楼乡，福建福州平潭",
+                "lat": 25.609978,
+                "lng": 119.795582,
+                "address": "中楼乡，福建福州平潭"
+              },
               "status": "Completed",
               "statusRaw": "已完成"
             },
@@ -16757,7 +17442,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "苏平镇，福建福州平潭",
+                "lat": 25.629992,
+                "lng": 119.775351,
+                "address": "苏平镇，福建福州平潭"
+              },
               "status": "Skipped",
               "statusRaw": "跳過"
             },
@@ -16782,7 +17472,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "苏平镇，福建福州平潭",
+                "lat": 25.632355,
+                "lng": 119.773085,
+                "address": "苏平镇，福建福州平潭"
+              },
               "status": "Skipped",
               "statusRaw": "跳過"
             },
@@ -16807,7 +17502,12 @@
               "stay": "車程 30 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.615767,
+                "lng": 119.813611,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -16832,7 +17532,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%8F%A1%E6%B2%99",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.615767,
+                "lng": 119.813611,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -16857,7 +17562,12 @@
               "stay": "車程 9 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.601314,
+                "lng": 119.831947,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -16882,7 +17592,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.6013,
+                "lng": 119.8319,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -16907,7 +17622,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.601314,
+                "lng": 119.831947,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -16932,7 +17652,12 @@
               "stay": "車程 19 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "海坛街道，福建福州平潭",
+                "lat": 25.5062,
+                "lng": 119.8096,
+                "address": "海坛街道，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -16957,7 +17682,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD70%E6%B5%B7%E9%87%8C%E7%81%AB%E8%BD%A6%E6%B5%B7%E5%B2%B8%E5%85%AC%E5%9B%AD",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "海坛街道，福建福州平潭",
+                "lat": 25.507749,
+                "lng": 119.809106,
+                "address": "海坛街道，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17007,7 +17737,12 @@
               "stay": "車程 13 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "西航海坛金座，福建福州平潭",
+                "lat": 25.485122,
+                "lng": 119.789979,
+                "address": "西航海坛金座，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17032,7 +17767,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "西航海坛金座，福建福州平潭",
+                "lat": 25.485122,
+                "lng": 119.789979,
+                "address": "西航海坛金座，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17057,7 +17797,12 @@
               "stay": "車程 28 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "中楼乡，福建福州平潭",
+                "lat": 25.609978,
+                "lng": 119.795582,
+                "address": "中楼乡，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17082,7 +17827,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%8C%B4%E7%A0%94%E5%B2%9B",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "猴研岛，福建福州平潭",
+                "lat": 25.456443,
+                "lng": 119.859344,
+                "address": "猴研岛，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17118,7 +17868,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "海坛街道，福建福州平潭",
+                "lat": 25.506202,
+                "lng": 119.80957,
+                "address": "海坛街道，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17143,7 +17898,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E4%BB%99%E4%BA%BA%E4%BA%95",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米",
+                "lat": 25.549809,
+                "lng": 119.870136,
+                "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17168,7 +17928,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8C%97%E6%B8%AF%E6%9D%91%E7%9F%B3%E5%A4%B4%E5%8E%9D",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.584804,
+                "lng": 119.828741,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17193,7 +17958,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%9D%9B%E5%8D%97%E6%B9%BE",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "平潭国际旅游岛·坛南湾，福建福州平潭",
+                "lat": 25.438532,
+                "lng": 119.759915,
+                "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17218,7 +17988,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%94%B0%E7%BE%8E%E6%BE%B3%E6%B2%99%E6%BB%A9",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "平潭岛海滩，福建福州平潭",
+                "lat": 25.438573,
+                "lng": 119.763854,
+                "address": "平潭岛海滩，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17243,7 +18018,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B0%86%E5%86%9B%E5%B1%B1",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "平潭国际旅游岛·将军山，福建福州平潭",
+                "lat": 25.410022,
+                "lng": 119.770869,
+                "address": "平潭国际旅游岛·将军山，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17268,7 +18048,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "古谷快捷酒店，福建福州平潭",
+                "lat": 25.498624,
+                "lng": 119.80366,
+                "address": "古谷快捷酒店，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17293,7 +18078,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.598453,
+                "lng": 119.83584,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17318,7 +18108,12 @@
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%9E%97%E8%AE%B0%E6%BD%AE%E6%B1%95%E6%B5%B7%E9%B2%9C%E7%A0%82%E9%94%85%E7%B2%A5",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "岚城乡，福建福州平潭",
+                "lat": 25.491584,
+                "lng": 119.783509,
+                "address": "岚城乡，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17343,7 +18138,12 @@
               "stay": "車程 27 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "平潭国际旅游岛·仙人井，福建福州平潭",
+                "lat": 25.5498,
+                "lng": 119.8701,
+                "address": "平潭国际旅游岛·仙人井，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17368,7 +18168,12 @@
               "stay": "車程 12 分",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "君山镇，福建福州平潭",
+                "lat": 25.5848,
+                "lng": 119.8287,
+                "address": "君山镇，福建福州平潭"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             }
@@ -17426,7 +18231,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "五洲大厦，福建福州鼓楼",
+                "lat": 26.087841,
+                "lng": 119.299355,
+                "address": "五洲大厦，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17482,7 +18292,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+                "lat": 26.085355,
+                "lng": 119.29583,
+                "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17507,7 +18322,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+                "lat": 26.08469,
+                "lng": 119.296981,
+                "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17532,7 +18352,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+                "lat": 26.085189,
+                "lng": 119.297237,
+                "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17557,7 +18382,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+                "lat": 26.084375,
+                "lng": 119.298475,
+                "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17638,7 +18468,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "小黄楼，福建福州鼓楼",
+                "lat": 26.083688,
+                "lng": 119.297578,
+                "address": "小黄楼，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17663,7 +18498,12 @@
               "stay": "",
               "xhs": "",
               "images": [],
-              "place": null,
+              "place": {
+                "name": "三坊七巷，福建福州鼓楼",
+                "lat": 26.081818,
+                "lng": 119.298163,
+                "address": "三坊七巷，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -17775,7 +18615,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)",
+                "lat": 26.087841,
+                "lng": 119.299355,
+                "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             }
@@ -17929,7 +18774,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号",
+                "lat": 24.558623,
+                "lng": 117.940436,
+                "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -18173,7 +19023,12 @@
                   "type": "image/jpeg"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002",
+                "lat": 24.452774,
+                "lng": 118.082672,
+                "address": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -18572,7 +19427,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18597,7 +19457,12 @@
           "stay": "約 1 小時",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18622,7 +19487,12 @@
           "stay": "車程 22 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.656591,
+            "lng": 119.774592,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18653,7 +19523,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.656591,
+            "lng": 119.774592,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18678,7 +19553,12 @@
           "stay": "10 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.655772,
+            "lng": 119.770865,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -18703,7 +19583,12 @@
           "stay": "15 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.652585,
+            "lng": 119.768536,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -18728,7 +19613,12 @@
           "stay": "15 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.646758,
+            "lng": 119.766264,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -18753,7 +19643,12 @@
           "stay": "20 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.644987,
+            "lng": 119.762271,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -18778,7 +19673,12 @@
           "stay": "車程 12 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.657697,
+            "lng": 119.783137,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18814,7 +19714,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.657697,
+            "lng": 119.783137,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18839,7 +19744,12 @@
           "stay": "車程 18 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18870,7 +19780,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.658,
+            "lng": 119.779,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -18895,7 +19810,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.511406,
+            "lng": 119.799061,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Spare",
           "statusRaw": "備用"
         },
@@ -18926,7 +19846,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.504167,
+            "lng": 119.77837,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Spare",
           "statusRaw": "備用"
         },
@@ -18957,7 +19882,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -18982,7 +19912,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "苏平镇，福建福州平潭",
+            "lat": 25.629992,
+            "lng": 119.775351,
+            "address": "苏平镇，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -19007,7 +19942,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "苏平镇，福建福州平潭",
+            "lat": 25.632355,
+            "lng": 119.773085,
+            "address": "苏平镇，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -19032,7 +19972,12 @@
           "stay": "車程 30 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.615767,
+            "lng": 119.813611,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19057,7 +20002,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%8F%A1%E6%B2%99",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.615767,
+            "lng": 119.813611,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19082,7 +20032,12 @@
           "stay": "車程 9 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.601314,
+            "lng": 119.831947,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19107,7 +20062,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.6013,
+            "lng": 119.8319,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19132,7 +20092,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.601314,
+            "lng": 119.831947,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19157,7 +20122,12 @@
           "stay": "車程 19 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.5062,
+            "lng": 119.8096,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19182,7 +20152,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD70%E6%B5%B7%E9%87%8C%E7%81%AB%E8%BD%A6%E6%B5%B7%E5%B2%B8%E5%85%AC%E5%9B%AD",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.507749,
+            "lng": 119.809106,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19232,7 +20207,12 @@
           "stay": "車程 13 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "西航海坛金座，福建福州平潭",
+            "lat": 25.485122,
+            "lng": 119.789979,
+            "address": "西航海坛金座，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19257,7 +20237,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "西航海坛金座，福建福州平潭",
+            "lat": 25.485122,
+            "lng": 119.789979,
+            "address": "西航海坛金座，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19282,7 +20267,12 @@
           "stay": "車程 28 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19307,7 +20297,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%8C%B4%E7%A0%94%E5%B2%9B",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "猴研岛，福建福州平潭",
+            "lat": 25.456443,
+            "lng": 119.859344,
+            "address": "猴研岛，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19343,7 +20338,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.506202,
+            "lng": 119.80957,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19368,7 +20368,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E4%BB%99%E4%BA%BA%E4%BA%95",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米",
+            "lat": 25.549809,
+            "lng": 119.870136,
+            "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19393,7 +20398,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8C%97%E6%B8%AF%E6%9D%91%E7%9F%B3%E5%A4%B4%E5%8E%9D",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.584804,
+            "lng": 119.828741,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19418,7 +20428,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%9D%9B%E5%8D%97%E6%B9%BE",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·坛南湾，福建福州平潭",
+            "lat": 25.438532,
+            "lng": 119.759915,
+            "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19443,7 +20458,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%94%B0%E7%BE%8E%E6%BE%B3%E6%B2%99%E6%BB%A9",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭岛海滩，福建福州平潭",
+            "lat": 25.438573,
+            "lng": 119.763854,
+            "address": "平潭岛海滩，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19468,7 +20488,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B0%86%E5%86%9B%E5%B1%B1",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·将军山，福建福州平潭",
+            "lat": 25.410022,
+            "lng": 119.770869,
+            "address": "平潭国际旅游岛·将军山，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19493,7 +20518,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "古谷快捷酒店，福建福州平潭",
+            "lat": 25.498624,
+            "lng": 119.80366,
+            "address": "古谷快捷酒店，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19518,7 +20548,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.598453,
+            "lng": 119.83584,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19543,7 +20578,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%9E%97%E8%AE%B0%E6%BD%AE%E6%B1%95%E6%B5%B7%E9%B2%9C%E7%A0%82%E9%94%85%E7%B2%A5",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "岚城乡，福建福州平潭",
+            "lat": 25.491584,
+            "lng": 119.783509,
+            "address": "岚城乡，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19568,7 +20608,12 @@
           "stay": "車程 27 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·仙人井，福建福州平潭",
+            "lat": 25.5498,
+            "lng": 119.8701,
+            "address": "平潭国际旅游岛·仙人井，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19593,7 +20638,12 @@
           "stay": "車程 12 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.5848,
+            "lng": 119.8287,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19643,7 +20693,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "五洲大厦，福建福州鼓楼",
+            "lat": 26.087841,
+            "lng": 119.299355,
+            "address": "五洲大厦，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19699,7 +20754,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.085355,
+            "lng": 119.29583,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19724,7 +20784,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.08469,
+            "lng": 119.296981,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19749,7 +20814,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.085189,
+            "lng": 119.297237,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19774,7 +20844,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.084375,
+            "lng": 119.298475,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19855,7 +20930,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "小黄楼，福建福州鼓楼",
+            "lat": 26.083688,
+            "lng": 119.297578,
+            "address": "小黄楼，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19880,7 +20960,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三坊七巷，福建福州鼓楼",
+            "lat": 26.081818,
+            "lng": 119.298163,
+            "address": "三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -19992,7 +21077,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)",
+            "lat": 26.087841,
+            "lng": 119.299355,
+            "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -20138,7 +21228,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号",
+            "lat": 24.558623,
+            "lng": 117.940436,
+            "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -20374,7 +21469,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002",
+            "lat": 24.452774,
+            "lng": 118.082672,
+            "address": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -20853,7 +21953,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -20878,7 +21983,12 @@
           "stay": "約 1 小時",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -20903,7 +22013,12 @@
           "stay": "車程 22 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.656591,
+            "lng": 119.774592,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -20934,7 +22049,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.656591,
+            "lng": 119.774592,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -20959,7 +22079,12 @@
           "stay": "10 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.655772,
+            "lng": 119.770865,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -20984,7 +22109,12 @@
           "stay": "15 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.652585,
+            "lng": 119.768536,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -21009,7 +22139,12 @@
           "stay": "15 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.646758,
+            "lng": 119.766264,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -21034,7 +22169,12 @@
           "stay": "20 分鐘",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.644987,
+            "lng": 119.762271,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -21059,7 +22199,12 @@
           "stay": "車程 12 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.657697,
+            "lng": 119.783137,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -21095,7 +22240,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.657697,
+            "lng": 119.783137,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -21120,7 +22270,12 @@
           "stay": "車程 18 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -21151,7 +22306,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "白青乡，福建福州平潭",
+            "lat": 25.658,
+            "lng": 119.779,
+            "address": "白青乡，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         }
@@ -21184,7 +22344,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.511406,
+            "lng": 119.799061,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Spare",
           "statusRaw": "備用"
         },
@@ -21215,7 +22380,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.504167,
+            "lng": 119.77837,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Spare",
           "statusRaw": "備用"
         },
@@ -21246,7 +22416,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Completed",
           "statusRaw": "已完成"
         },
@@ -21271,7 +22446,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "苏平镇，福建福州平潭",
+            "lat": 25.629992,
+            "lng": 119.775351,
+            "address": "苏平镇，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -21296,7 +22476,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "苏平镇，福建福州平潭",
+            "lat": 25.632355,
+            "lng": 119.773085,
+            "address": "苏平镇，福建福州平潭"
+          },
           "status": "Skipped",
           "statusRaw": "跳過"
         },
@@ -21321,7 +22506,12 @@
           "stay": "車程 30 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.615767,
+            "lng": 119.813611,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21346,7 +22536,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%8F%A1%E6%B2%99",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.615767,
+            "lng": 119.813611,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21371,7 +22566,12 @@
           "stay": "車程 9 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.601314,
+            "lng": 119.831947,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21396,7 +22596,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.6013,
+            "lng": 119.8319,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21421,7 +22626,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.601314,
+            "lng": 119.831947,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21446,7 +22656,12 @@
           "stay": "車程 19 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.5062,
+            "lng": 119.8096,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21471,7 +22686,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD70%E6%B5%B7%E9%87%8C%E7%81%AB%E8%BD%A6%E6%B5%B7%E5%B2%B8%E5%85%AC%E5%9B%AD",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.507749,
+            "lng": 119.809106,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21521,7 +22741,12 @@
           "stay": "車程 13 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "西航海坛金座，福建福州平潭",
+            "lat": 25.485122,
+            "lng": 119.789979,
+            "address": "西航海坛金座，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21546,7 +22771,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "西航海坛金座，福建福州平潭",
+            "lat": 25.485122,
+            "lng": 119.789979,
+            "address": "西航海坛金座，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21571,7 +22801,12 @@
           "stay": "車程 28 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "中楼乡，福建福州平潭",
+            "lat": 25.609978,
+            "lng": 119.795582,
+            "address": "中楼乡，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21596,7 +22831,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%8C%B4%E7%A0%94%E5%B2%9B",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "猴研岛，福建福州平潭",
+            "lat": 25.456443,
+            "lng": 119.859344,
+            "address": "猴研岛，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21632,7 +22872,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "海坛街道，福建福州平潭",
+            "lat": 25.506202,
+            "lng": 119.80957,
+            "address": "海坛街道，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21657,7 +22902,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E4%BB%99%E4%BA%BA%E4%BA%95",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米",
+            "lat": 25.549809,
+            "lng": 119.870136,
+            "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21682,7 +22932,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8C%97%E6%B8%AF%E6%9D%91%E7%9F%B3%E5%A4%B4%E5%8E%9D",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.584804,
+            "lng": 119.828741,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21707,7 +22962,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%9D%9B%E5%8D%97%E6%B9%BE",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·坛南湾，福建福州平潭",
+            "lat": 25.438532,
+            "lng": 119.759915,
+            "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21732,7 +22992,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%94%B0%E7%BE%8E%E6%BE%B3%E6%B2%99%E6%BB%A9",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭岛海滩，福建福州平潭",
+            "lat": 25.438573,
+            "lng": 119.763854,
+            "address": "平潭岛海滩，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21757,7 +23022,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B0%86%E5%86%9B%E5%B1%B1",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·将军山，福建福州平潭",
+            "lat": 25.410022,
+            "lng": 119.770869,
+            "address": "平潭国际旅游岛·将军山，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21782,7 +23052,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "古谷快捷酒店，福建福州平潭",
+            "lat": 25.498624,
+            "lng": 119.80366,
+            "address": "古谷快捷酒店，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21807,7 +23082,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.598453,
+            "lng": 119.83584,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21832,7 +23112,12 @@
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%9E%97%E8%AE%B0%E6%BD%AE%E6%B1%95%E6%B5%B7%E9%B2%9C%E7%A0%82%E9%94%85%E7%B2%A5",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "岚城乡，福建福州平潭",
+            "lat": 25.491584,
+            "lng": 119.783509,
+            "address": "岚城乡，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21857,7 +23142,12 @@
           "stay": "車程 27 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "平潭国际旅游岛·仙人井，福建福州平潭",
+            "lat": 25.5498,
+            "lng": 119.8701,
+            "address": "平潭国际旅游岛·仙人井，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21882,7 +23172,12 @@
           "stay": "車程 12 分",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "君山镇，福建福州平潭",
+            "lat": 25.5848,
+            "lng": 119.8287,
+            "address": "君山镇，福建福州平潭"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         }
@@ -21940,7 +23235,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "五洲大厦，福建福州鼓楼",
+            "lat": 26.087841,
+            "lng": 119.299355,
+            "address": "五洲大厦，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -21996,7 +23296,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.085355,
+            "lng": 119.29583,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -22021,7 +23326,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.08469,
+            "lng": 119.296981,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -22046,7 +23356,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.085189,
+            "lng": 119.297237,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -22071,7 +23386,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "lat": 26.084375,
+            "lng": 119.298475,
+            "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -22152,7 +23472,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "小黄楼，福建福州鼓楼",
+            "lat": 26.083688,
+            "lng": 119.297578,
+            "address": "小黄楼，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -22177,7 +23502,12 @@
           "stay": "",
           "xhs": "",
           "images": [],
-          "place": null,
+          "place": {
+            "name": "三坊七巷，福建福州鼓楼",
+            "lat": 26.081818,
+            "lng": 119.298163,
+            "address": "三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -22289,7 +23619,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)",
+            "lat": 26.087841,
+            "lng": 119.299355,
+            "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         }
@@ -22443,7 +23778,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号",
+            "lat": 24.558623,
+            "lng": 117.940436,
+            "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -22687,7 +24027,12 @@
               "type": "image/jpeg"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002",
+            "lat": 24.452774,
+            "lng": 118.082672,
+            "address": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -23086,7 +24431,12 @@
           "type": "image/jpeg"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "中楼乡，福建福州平潭",
+        "lat": 25.609978,
+        "lng": 119.795582,
+        "address": "中楼乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23111,7 +24461,12 @@
       "stay": "約 1 小時",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "中楼乡，福建福州平潭",
+        "lat": 25.609978,
+        "lng": 119.795582,
+        "address": "中楼乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23136,7 +24491,12 @@
       "stay": "車程 22 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.656591,
+        "lng": 119.774592,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23167,7 +24527,12 @@
           "type": "image/png"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.656591,
+        "lng": 119.774592,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23192,7 +24557,12 @@
       "stay": "10 分鐘",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.655772,
+        "lng": 119.770865,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Skipped",
       "statusRaw": "跳過"
     },
@@ -23217,7 +24587,12 @@
       "stay": "15 分鐘",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.652585,
+        "lng": 119.768536,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Skipped",
       "statusRaw": "跳過"
     },
@@ -23242,7 +24617,12 @@
       "stay": "15 分鐘",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.646758,
+        "lng": 119.766264,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Skipped",
       "statusRaw": "跳過"
     },
@@ -23267,7 +24647,12 @@
       "stay": "20 分鐘",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.644987,
+        "lng": 119.762271,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Skipped",
       "statusRaw": "跳過"
     },
@@ -23292,7 +24677,12 @@
       "stay": "車程 12 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.657697,
+        "lng": 119.783137,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23328,7 +24718,12 @@
           "type": "image/png"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.657697,
+        "lng": 119.783137,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23353,7 +24748,12 @@
       "stay": "車程 18 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "中楼乡，福建福州平潭",
+        "lat": 25.609978,
+        "lng": 119.795582,
+        "address": "中楼乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23384,7 +24784,12 @@
           "type": "image/png"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "白青乡，福建福州平潭",
+        "lat": 25.658,
+        "lng": 119.779,
+        "address": "白青乡，福建福州平潭"
+      },
       "status": "Skipped",
       "statusRaw": "跳過"
     },
@@ -23409,7 +24814,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E8%82%A5%E5%A9%86%E8%82%A5%E4%BB%94%E6%B5%B7%E9%B2%9C",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "海坛街道，福建福州平潭",
+        "lat": 25.511406,
+        "lng": 119.799061,
+        "address": "海坛街道，福建福州平潭"
+      },
       "status": "Spare",
       "statusRaw": "備用"
     },
@@ -23440,7 +24850,12 @@
           "type": "image/png"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "海坛街道，福建福州平潭",
+        "lat": 25.504167,
+        "lng": 119.77837,
+        "address": "海坛街道，福建福州平潭"
+      },
       "status": "Spare",
       "statusRaw": "備用"
     },
@@ -23471,7 +24886,12 @@
           "type": "image/jpeg"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "中楼乡，福建福州平潭",
+        "lat": 25.609978,
+        "lng": 119.795582,
+        "address": "中楼乡，福建福州平潭"
+      },
       "status": "Completed",
       "statusRaw": "已完成"
     },
@@ -23496,7 +24916,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%95%B7%E6%B1%9F%E6%BE%B3%E9%A2%A8%E8%BB%8A",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "苏平镇，福建福州平潭",
+        "lat": 25.629992,
+        "lng": 119.775351,
+        "address": "苏平镇，福建福州平潭"
+      },
       "status": "Skipped",
       "statusRaw": "跳過"
     },
@@ -23521,7 +24946,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "苏平镇，福建福州平潭",
+        "lat": 25.632355,
+        "lng": 119.773085,
+        "address": "苏平镇，福建福州平潭"
+      },
       "status": "Skipped",
       "statusRaw": "跳過"
     },
@@ -23546,7 +24976,12 @@
       "stay": "車程 30 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.615767,
+        "lng": 119.813611,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23571,7 +25006,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%8F%A1%E6%B2%99",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.615767,
+        "lng": 119.813611,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23596,7 +25036,12 @@
       "stay": "車程 9 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.601314,
+        "lng": 119.831947,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23621,7 +25066,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.6013,
+        "lng": 119.8319,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23646,7 +25096,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%ADSeaU%E4%BA%91%E9%A1%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.601314,
+        "lng": 119.831947,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23671,7 +25126,12 @@
       "stay": "車程 19 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "海坛街道，福建福州平潭",
+        "lat": 25.5062,
+        "lng": 119.8096,
+        "address": "海坛街道，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23696,7 +25156,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD70%E6%B5%B7%E9%87%8C%E7%81%AB%E8%BD%A6%E6%B5%B7%E5%B2%B8%E5%85%AC%E5%9B%AD",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "海坛街道，福建福州平潭",
+        "lat": 25.507749,
+        "lng": 119.809106,
+        "address": "海坛街道，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23746,7 +25211,12 @@
       "stay": "車程 13 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "西航海坛金座，福建福州平潭",
+        "lat": 25.485122,
+        "lng": 119.789979,
+        "address": "西航海坛金座，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23771,7 +25241,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E9%87%91%E7%A6%8F%E5%8D%8E%E6%B5%B7%E9%B2%9C%E7%81%AB%E9%94%85",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "西航海坛金座，福建福州平潭",
+        "lat": 25.485122,
+        "lng": 119.789979,
+        "address": "西航海坛金座，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23796,7 +25271,12 @@
       "stay": "車程 28 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "中楼乡，福建福州平潭",
+        "lat": 25.609978,
+        "lng": 119.795582,
+        "address": "中楼乡，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23821,7 +25301,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%8C%B4%E7%A0%94%E5%B2%9B",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "猴研岛，福建福州平潭",
+        "lat": 25.456443,
+        "lng": 119.859344,
+        "address": "猴研岛，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23857,7 +25342,12 @@
           "type": "image/jpeg"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "海坛街道，福建福州平潭",
+        "lat": 25.506202,
+        "lng": 119.80957,
+        "address": "海坛街道，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23882,7 +25372,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E4%BB%99%E4%BA%BA%E4%BA%95",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米",
+        "lat": 25.549809,
+        "lng": 119.870136,
+        "address": "平潭国际旅游岛·仙人井，福建福州平潭流水镇东美村东海仙境景区内039乡线与下厝场线交叉东北30米"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23907,7 +25402,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%8C%97%E6%B8%AF%E6%9D%91%E7%9F%B3%E5%A4%B4%E5%8E%9D",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.584804,
+        "lng": 119.828741,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23932,7 +25432,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%9D%9B%E5%8D%97%E6%B9%BE",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "平潭国际旅游岛·坛南湾，福建福州平潭",
+        "lat": 25.438532,
+        "lng": 119.759915,
+        "address": "平潭国际旅游岛·坛南湾，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23957,7 +25462,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E7%94%B0%E7%BE%8E%E6%BE%B3%E6%B2%99%E6%BB%A9",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "平潭岛海滩，福建福州平潭",
+        "lat": 25.438573,
+        "lng": 119.763854,
+        "address": "平潭岛海滩，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -23982,7 +25492,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B0%86%E5%86%9B%E5%B1%B1",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "平潭国际旅游岛·将军山，福建福州平潭",
+        "lat": 25.410022,
+        "lng": 119.770869,
+        "address": "平潭国际旅游岛·将军山，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24007,7 +25522,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%BD%AD%E5%BC%8F%E7%85%8E%E5%8C%85",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "古谷快捷酒店，福建福州平潭",
+        "lat": 25.498624,
+        "lng": 119.80366,
+        "address": "古谷快捷酒店，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24032,7 +25552,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E5%B2%AD%E4%B8%8A%E6%B5%B7%E5%B2%9B%E8%8F%9C%E6%B8%94%E5%AE%B6%E6%B5%B7%E6%99%AF%E9%A4%90%E5%8E%85",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.598453,
+        "lng": 119.83584,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24057,7 +25582,12 @@
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%B3%E6%BD%AD%E6%9E%97%E8%AE%B0%E6%BD%AE%E6%B1%95%E6%B5%B7%E9%B2%9C%E7%A0%82%E9%94%85%E7%B2%A5",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "岚城乡，福建福州平潭",
+        "lat": 25.491584,
+        "lng": 119.783509,
+        "address": "岚城乡，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24082,7 +25612,12 @@
       "stay": "車程 27 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "平潭国际旅游岛·仙人井，福建福州平潭",
+        "lat": 25.5498,
+        "lng": 119.8701,
+        "address": "平潭国际旅游岛·仙人井，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24107,7 +25642,12 @@
       "stay": "車程 12 分",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "君山镇，福建福州平潭",
+        "lat": 25.5848,
+        "lng": 119.8287,
+        "address": "君山镇，福建福州平潭"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24157,7 +25697,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "五洲大厦，福建福州鼓楼",
+        "lat": 26.087841,
+        "lng": 119.299355,
+        "address": "五洲大厦，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24213,7 +25758,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+        "lat": 26.085355,
+        "lng": 119.29583,
+        "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24238,7 +25788,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+        "lat": 26.08469,
+        "lng": 119.296981,
+        "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24263,7 +25818,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+        "lat": 26.085189,
+        "lng": 119.297237,
+        "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24288,7 +25848,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "寻梦闽都三坊七巷，福建福州鼓楼",
+        "lat": 26.084375,
+        "lng": 119.298475,
+        "address": "寻梦闽都三坊七巷，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24369,7 +25934,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "小黄楼，福建福州鼓楼",
+        "lat": 26.083688,
+        "lng": 119.297578,
+        "address": "小黄楼，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24394,7 +25964,12 @@
       "stay": "",
       "xhs": "",
       "images": [],
-      "place": null,
+      "place": {
+        "name": "三坊七巷，福建福州鼓楼",
+        "lat": 26.081818,
+        "lng": 119.298163,
+        "address": "三坊七巷，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24506,7 +26081,12 @@
           "type": "image/jpeg"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)",
+        "lat": 26.087841,
+        "lng": 119.299355,
+        "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24652,7 +26232,12 @@
           "type": "image/jpeg"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号",
+        "lat": 24.558623,
+        "lng": 117.940436,
+        "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
@@ -24888,7 +26473,12 @@
           "type": "image/jpeg"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002",
+        "lat": 24.452774,
+        "lng": 118.082672,
+        "address": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
