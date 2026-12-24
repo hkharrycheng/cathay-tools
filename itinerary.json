@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-24 15:19",
+  "lastUpdate": "2026-12-24 18:38",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -18304,8 +18304,8 @@
                 }
               ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28nhjZb4BV4",
@@ -18334,8 +18334,8 @@
                 "lng": 119.29583,
                 "address": "寻梦闽都三坊七巷，福建福州鼓楼"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nhjZb2wLw",
@@ -18364,8 +18364,8 @@
                 "lng": 119.296981,
                 "address": "寻梦闽都三坊七巷，福建福州鼓楼"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nhjZb4bDP",
@@ -18394,8 +18394,8 @@
                 "lng": 119.297237,
                 "address": "寻梦闽都三坊七巷，福建福州鼓楼"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nhjZb4GXy",
@@ -18424,8 +18424,8 @@
                 "lng": 119.298475,
                 "address": "寻梦闽都三坊七巷，福建福州鼓楼"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28nhjZb343s",
@@ -18454,8 +18454,8 @@
                 "lng": 119.297578,
                 "address": "小黄楼，福建福州鼓楼"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28nhjZb2SWh",
@@ -18484,8 +18484,8 @@
                 "lng": 119.298163,
                 "address": "三坊七巷，福建福州鼓楼"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lSyTWi32v",
@@ -18509,8 +18509,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lSyTWj9yW",
@@ -18630,7 +18630,7 @@
               "statusRaw": "跳過"
             }
           ],
-          "completed": 3,
+          "completed": 11,
           "total": 14
         },
         {
@@ -20771,8 +20771,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nhjZb4BV4",
@@ -20801,8 +20801,8 @@
             "lng": 119.29583,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb2wLw",
@@ -20831,8 +20831,8 @@
             "lng": 119.296981,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb4bDP",
@@ -20861,8 +20861,8 @@
             "lng": 119.297237,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb4GXy",
@@ -20891,8 +20891,8 @@
             "lng": 119.298475,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nhjZb343s",
@@ -20921,8 +20921,8 @@
             "lng": 119.297578,
             "address": "小黄楼，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb2SWh",
@@ -20951,8 +20951,8 @@
             "lng": 119.298163,
             "address": "三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWi32v",
@@ -20976,8 +20976,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWj9yW",
@@ -21783,7 +21783,7 @@
         }
       ],
       "itemsCount": 82,
-      "completedCount": 30,
+      "completedCount": 38,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -21867,9 +21867,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28lSyTWhUIu",
+  "nextId": "reczz28lSyTWj9yW",
   "itemsCount": 82,
-  "completedCount": 30,
+  "completedCount": 38,
   "days": [
     {
       "label": "第1天",
@@ -23318,8 +23318,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nhjZb4BV4",
@@ -23348,8 +23348,8 @@
             "lng": 119.29583,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb2wLw",
@@ -23378,8 +23378,8 @@
             "lng": 119.296981,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb4bDP",
@@ -23408,8 +23408,8 @@
             "lng": 119.297237,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb4GXy",
@@ -23438,8 +23438,8 @@
             "lng": 119.298475,
             "address": "寻梦闽都三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28nhjZb343s",
@@ -23468,8 +23468,8 @@
             "lng": 119.297578,
             "address": "小黄楼，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28nhjZb2SWh",
@@ -23498,8 +23498,8 @@
             "lng": 119.298163,
             "address": "三坊七巷，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWi32v",
@@ -23523,8 +23523,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWj9yW",
@@ -23644,7 +23644,7 @@
           "statusRaw": "跳過"
         }
       ],
-      "completed": 3,
+      "completed": 11,
       "total": 14
     },
     {
@@ -25785,8 +25785,8 @@
         }
       ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28nhjZb4BV4",
@@ -25815,8 +25815,8 @@
         "lng": 119.29583,
         "address": "寻梦闽都三坊七巷，福建福州鼓楼"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nhjZb2wLw",
@@ -25845,8 +25845,8 @@
         "lng": 119.296981,
         "address": "寻梦闽都三坊七巷，福建福州鼓楼"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nhjZb4bDP",
@@ -25875,8 +25875,8 @@
         "lng": 119.297237,
         "address": "寻梦闽都三坊七巷，福建福州鼓楼"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nhjZb4GXy",
@@ -25905,8 +25905,8 @@
         "lng": 119.298475,
         "address": "寻梦闽都三坊七巷，福建福州鼓楼"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28nhjZb343s",
@@ -25935,8 +25935,8 @@
         "lng": 119.297578,
         "address": "小黄楼，福建福州鼓楼"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28nhjZb2SWh",
@@ -25965,8 +25965,8 @@
         "lng": 119.298163,
         "address": "三坊七巷，福建福州鼓楼"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lSyTWi32v",
@@ -25990,8 +25990,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lSyTWj9yW",
