@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:37:37.634833+00:00",
+  "generatedAt": "2026-12-24T10:43:07.274040+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -11134,32 +11134,28 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "歷史古蹟-上下杭夜景",
+              "text": "美食-達明美食街掃街",
               "type": "text"
             }
           ],
           "備註": null,
-          "圖片詳細": [
-            {
-              "file_token": "NcvXbvJkZoEC3MxFL2UcbXXNnCe",
-              "name": "image.png",
-              "size": 1486319,
-              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=NcvXbvJkZoEC3MxFL2UcbXXNnCe",
-              "type": "image/png",
-              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/NcvXbvJkZoEC3MxFL2UcbXXNnCe/download"
-            }
-          ],
+          "圖片詳細": null,
           "天數": "第3天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF"
+          "小紅書參考連結": null,
+          "建议停留时长": "50分钟",
+          "文字詳細": "達明路特色美食街（東街口地鐵站 B 西北口步行約 370 米）；已食：林氏麻糬、壹號煎包；營業 17:00–23:00，高德評分 4.7，人均約 ¥37",
+          "時間": "18:00–18:50",
+          "景點": {
+            "address": "",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "鼓西街道，福建福州鼓楼",
+            "location": "119.295582,26.088868",
+            "name": "鼓西街道",
+            "pname": "福建省"
           },
-          "建议停留时长": null,
-          "文字詳細": null,
-          "時間": "18:30–19:45",
-          "景點": null,
-          "活動": "上下杭夜景",
-          "活動性質": "歷史古蹟",
+          "活動": "達明美食街掃街",
+          "活動性質": "美食",
           "狀態": "等待中",
           "航班": [
             {
@@ -11170,11 +11166,11 @@
               "type": "text"
             }
           ],
-          "行程": "小橋流水、三通橋燈籠亮起",
+          "行程": "坊巷夜間掃街",
           "計劃日期": 1798041600000
         },
-        "id": "reczz28lSyTWj9yW",
-        "record_id": "reczz28lSyTWj9yW"
+        "id": "reczz28pMCP4GISV",
+        "record_id": "reczz28pMCP4GISV"
       },
       {
         "fields": {
@@ -11222,23 +11218,32 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "美食-上下杭／台江晚餐",
+              "text": "歷史古蹟-上下杭夜景",
               "type": "text"
             }
           ],
           "備註": null,
-          "圖片詳細": null,
+          "圖片詳細": [
+            {
+              "file_token": "NcvXbvJkZoEC3MxFL2UcbXXNnCe",
+              "name": "image.png",
+              "size": 1486319,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=NcvXbvJkZoEC3MxFL2UcbXXNnCe",
+              "type": "image/png",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/NcvXbvJkZoEC3MxFL2UcbXXNnCe/download"
+            }
+          ],
           "天數": "第3天",
           "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F"
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF"
           },
           "建议停留时长": null,
           "文字詳細": null,
-          "時間": "19:45–20:45",
+          "時間": "19:00–20:00",
           "景點": null,
-          "活動": "上下杭／台江晚餐",
-          "活動性質": "美食",
+          "活動": "上下杭夜景",
+          "活動性質": "歷史古蹟",
           "狀態": "等待中",
           "航班": [
             {
@@ -11249,11 +11254,11 @@
               "type": "text"
             }
           ],
-          "行程": "上下杭晚餐",
+          "行程": "小橋流水、三通橋燈籠亮起",
           "計劃日期": 1798041600000
         },
-        "id": "reczz28lSyTWh32g",
-        "record_id": "reczz28lSyTWh32g"
+        "id": "reczz28lSyTWj9yW",
+        "record_id": "reczz28lSyTWj9yW"
       },
       {
         "fields": {
@@ -11293,6 +11298,43 @@
         "fields": {
           "DisplayName": [
             {
+              "text": "美食-上下杭／台江晚餐",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F"
+          },
+          "建议停留时长": null,
+          "文字詳細": null,
+          "時間": "20:00–21:00",
+          "景點": null,
+          "活動": "上下杭／台江晚餐",
+          "活動性質": "美食",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "上下杭晚餐",
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28lSyTWh32g",
+        "record_id": "reczz28lSyTWh32g"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
               "text": "住宿-漢庭（福州三坊七巷東街店，宿 24）",
               "type": "text"
             }
@@ -11315,7 +11357,7 @@
           },
           "建议停留时长": null,
           "文字詳細": "在線支付 ¥343.9；24 日 14:00 後入住／25 日 12:00 前退房；已確認；12/24 18:00 前免費取消。行李早上已寄存，15:30 回來正式入房、休息一下。",
-          "時間": "21:00",
+          "時間": "21:30",
           "景點": {
             "address": "八一七北路81号(东街口地铁站A口步行240米)",
             "adname": "鼓楼区",
