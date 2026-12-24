@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:59:52.951937+00:00",
+  "generatedAt": "2026-12-24T07:19:33.226289+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -10531,7 +10531,7 @@
           "景點": null,
           "活動": "平潭民宿 → 福州漢庭",
           "活動性質": "滴滴",
-          "狀態": "等待中",
+          "狀態": "已完成",
           "航班": [
             {
               "record_ids": null,
@@ -10607,7 +10607,7 @@
           },
           "活動": "漢庭（三坊七巷東街店）check-in／寄存行李",
           "活動性質": "住宿",
-          "狀態": "等待中",
+          "狀態": "已完成",
           "航班": [
             {
               "record_ids": null,
@@ -10622,257 +10622,6 @@
         },
         "id": "reczz28nhXE0ODcl",
         "record_id": "reczz28nhXE0ODcl"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "歷史古蹟-三坊七巷 南後街（路線圖）",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": [
-            {
-              "file_token": "S826bS9uFoUGixxKNilcpkppnpg",
-              "name": "sfang_route.png",
-              "size": 3148412,
-              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=S826bS9uFoUGixxKNilcpkppnpg",
-              "type": "image/png",
-              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/S826bS9uFoUGixxKNilcpkppnpg/download"
-            }
-          ],
-          "天數": "第3天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7"
-          },
-          "建议停留时长": null,
-          "文字詳細": "只順著南後街走到底會覺得商業又沒意思；時間夠的話「三坊」「七巷」都要拐進去——這裡裝著半部中國近代史。按 ①→⑦ 走：林覺民·冰心故居 → 郎官巷（二梅書屋、嚴復故居）→ 塔巷（林徽因主題館）→ 黃巷（小黃樓）→ 宮巷（沈葆楨故居）→ 澳門路林則徐紀念館。路線圖見圖片詳細。",
-          "時間": "10:15–10:25",
-          "景點": null,
-          "活動": "三坊七巷 南後街（路線圖）",
-          "活動性質": "歷史古蹟",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": "免費 5A；早上去避人流，別只擠南后街",
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28lSyTWhUIu",
-        "record_id": "reczz28lSyTWhUIu"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "歷史古蹟-① 林覺民·冰心故居",
-              "type": "text"
-            }
-          ],
-          "備註": "林覺民（1887–1911）：福州閩縣人，留日時加入同盟會；1911 年 4 月廣州起義（黃花崗之役）受傷被捕就義，年 24 歲，起義前夜寫下《與妻書》給妻子陳意映。冰心（1900–1999）：原名謝婉瑩，福州長樂人，代表作《繁星》《春水》《寄小讀者》；祖父謝鑾恩購得此宅，冰心 1904 年前後在此住約兩年。",
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": null,
-          "建议停留时长": null,
-          "文字詳細": "楊橋東路 17 號（南後街北口）。免費，08:00–21:00。原是林覺民祖屋，殉難後房子讓售給冰心祖父，冰心童年在此住約兩年。除了生平展陳，最值得細看兩封信：林覺民赴死前的《與妻書》、吳文藻寫給冰心父母求娶冰心的求婚書——同一座老宅，一封訣別、一封盼相守。",
-          "時間": "10:25–11:00",
-          "景點": {
-            "address": "",
-            "adname": "鼓楼区",
-            "cityname": "福州市",
-            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
-            "location": "119.29583,26.085355",
-            "name": "寻梦闽都三坊七巷",
-            "pname": "福建省"
-          },
-          "活動": "① 林覺民·冰心故居",
-          "活動性質": "歷史古蹟",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28nhjZb4BV4",
-        "record_id": "reczz28nhjZb4BV4"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "展覽-② 二梅書屋（福建民俗博物館）",
-              "type": "text"
-            }
-          ],
-          "備註": "二梅書屋因院內舊有兩株梅樹得名，是清代宅第，現為福建民俗博物館館址，也是三坊七巷保存較完整的深宅大院之一。",
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": null,
-          "建议停留时长": null,
-          "文字詳細": "郎官巷 25 號。免費，09:00–22:00，週二閉館。常設展「潤物細無聲——二十四節氣裡的閩式生活」：動線借古厝格局，由大院到廳堂再到兩側廂房，從春分走到大寒，配漆器、木雕、瓷器展品，把福建人的一年走一遍。",
-          "時間": "11:00–11:35",
-          "景點": {
-            "address": "",
-            "adname": "鼓楼区",
-            "cityname": "福州市",
-            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
-            "location": "119.296981,26.08469",
-            "name": "寻梦闽都三坊七巷",
-            "pname": "福建省"
-          },
-          "活動": "② 二梅書屋（福建民俗博物館）",
-          "活動性質": "展覽",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28nhjZb2wLw",
-        "record_id": "reczz28nhjZb2wLw"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "歷史古蹟-③ 嚴復故居",
-              "type": "text"
-            }
-          ],
-          "備註": "嚴復（1854–1921）：福州陽岐人，福州船政學堂首屆畢業，後赴英國格林尼治海軍學院留學；譯《天演論》《原富》《群己權界論》等，以「信、達、雅」為譯事標準，是近代中國最重要的啟蒙譯者之一；晚年居郎官巷，1921 年在此病逝。",
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": null,
-          "建议停留时长": null,
-          "文字詳細": "郎官巷 20 號。門票 15 元；對近代史有興趣才進，否則在巷口看門樓就好。",
-          "時間": "11:35–12:05",
-          "景點": {
-            "address": "",
-            "adname": "鼓楼区",
-            "cityname": "福州市",
-            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
-            "location": "119.297237,26.085189",
-            "name": "寻梦闽都三坊七巷",
-            "pname": "福建省"
-          },
-          "活動": "③ 嚴復故居",
-          "活動性質": "歷史古蹟",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28nhjZb4bDP",
-        "record_id": "reczz28nhjZb4bDP"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "展覽-④ 塔巷：閩台歷史文化研究院＋林徽因主題館",
-              "type": "text"
-            }
-          ],
-          "備註": "林徽因（1904–1955）：福州人，建築學家、詩人；與梁思成共同調查測繪中國古代建築，參與中華人民共和國國徽與人民英雄紀念碑設計，著有《你是人間的四月天》等詩作。",
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": null,
-          "建议停留时长": null,
-          "文字詳細": "塔巷 53 號。主題館免費，09:00–17:00，週一閉館；要經「福建非物質文化遺產」公眾號預約。研究院同巷，可順道看。",
-          "時間": "12:05–12:35",
-          "景點": {
-            "address": "",
-            "adname": "鼓楼区",
-            "cityname": "福州市",
-            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
-            "location": "119.298475,26.084375",
-            "name": "寻梦闽都三坊七巷",
-            "pname": "福建省"
-          },
-          "活動": "④ 塔巷：閩台歷史文化研究院＋林徽因主題館",
-          "活動性質": "展覽",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28nhjZb4GXy",
-        "record_id": "reczz28nhjZb4GXy"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "美食-坊巷小吃．魚丸／肉燕",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E9%AD%9A%E4%B8%B8%E6%97%A9%E9%A4%90",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E9%AD%9A%E4%B8%B8%E6%97%A9%E9%A4%90"
-          },
-          "建议停留时长": null,
-          "文字詳細": "同利肉燕",
-          "時間": "12:35",
-          "景點": null,
-          "活動": "坊巷小吃．魚丸／肉燕",
-          "活動性質": "美食",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": "坊巷內早餐、魚丸、拍照",
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28lSyTWgkYQ",
-        "record_id": "reczz28lSyTWgkYQ"
       },
       {
         "fields": {
@@ -10896,10 +10645,10 @@
           "天數": "第3天",
           "小紅書參考連結": {
             "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%AE%89%E6%B3%B0%E6%A5%BC%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E5%BA%97",
-            "text": "福州安泰楼三坊七巷店"
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%AE%89%E6%B3%B0%E6%A5%BC%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E5%BA%97"
           },
           "建议停留时长": null,
-          "文字詳細": "傳統閩菜老店；午市 08:00–14:00，人均約 ¥86，高德評分 4.5（吉庇路1號，近南門兜地鐵站 S4 口）",
+          "文字詳細": "團購「打卡佛跳牆雙人豪華餐」¥232.8：安泰佛跳牆300g（招牌 TOP1）、蒜醬拌魚唇、傳統炒米粉、非遺香芋泥×2、撈炒時令蔬、茶水費（紙巾/花茶）；今日可用 09:30–14:00／16:30–21:00，2、3 樓通用；1896 年創辦百年閩菜老舖，吉庇路39號（安泰古橋畔），高德評分 4.5",
           "時間": "12:35–13:20",
           "景點": {
             "address": "",
@@ -10912,7 +10661,7 @@
           },
           "活動": "安泰樓酒家（三坊七巷店）",
           "活動性質": "美食",
-          "狀態": "等待中",
+          "狀態": "已完成",
           "航班": [
             {
               "record_ids": null,
@@ -10927,127 +10676,6 @@
         },
         "id": "reczz28lSyTWizrw",
         "record_id": "reczz28lSyTWizrw"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "歷史古蹟-⑤ 黃巷：小黃樓＋郭柏蔭故居",
-              "type": "text"
-            }
-          ],
-          "備註": "小黃樓建於清光緒年間，因樓內樑架雕飾貼金、色澤如「黃樓」而得名，是福州現存規模較大的園林式宅院之一。郭柏蔭（1811–1884）：道光進士，官至福建巡撫，其故居亦在黃巷。",
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": null,
-          "建议停留时长": null,
-          "文字詳細": "黃巷 36 號。小黃樓門票 20 元；園林式宅院，愛拍照或喜歡園林格局才進，否則在黃巷走走看看。",
-          "時間": "13:20–13:55",
-          "景點": {
-            "address": "",
-            "adname": "鼓楼区",
-            "cityname": "福州市",
-            "full_address": "小黄楼，福建福州鼓楼",
-            "location": "119.297578,26.083688",
-            "name": "小黄楼",
-            "pname": "福建省"
-          },
-          "活動": "⑤ 黃巷：小黃樓＋郭柏蔭故居",
-          "活動性質": "歷史古蹟",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28nhjZb343s",
-        "record_id": "reczz28nhjZb343s"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "歷史古蹟-⑥ 宮巷：沈葆楨故居＋林聰彝故居＋嚴復翰墨館",
-              "type": "text"
-            }
-          ],
-          "備註": "沈葆楨（1820–1879）：福州人，林則徐女婿；1867 年任總理船政大臣，主持福州船政局與福建水師；1874 年以欽差大臣赴臺灣辦理海防，開山撫番、增設府縣，官至兩江總督兼南洋通商大臣。林聰彝：林則徐之子。嚴復翰墨館展出嚴復書法墨跡。",
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": null,
-          "建议停留时长": null,
-          "文字詳細": "宮巷 36 號一帶。多為 09:00–22:00，週一閉館；三個點連著走，宮巷本身石階深院很好拍。",
-          "時間": "13:55–14:25",
-          "景點": {
-            "address": "",
-            "adname": "鼓楼区",
-            "cityname": "福州市",
-            "full_address": "三坊七巷，福建福州鼓楼",
-            "location": "119.298163,26.081818",
-            "name": "三坊七巷",
-            "pname": "福建省"
-          },
-          "活動": "⑥ 宮巷：沈葆楨故居＋林聰彝故居＋嚴復翰墨館",
-          "活動性質": "歷史古蹟",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": null,
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28nhjZb2SWh",
-        "record_id": "reczz28nhjZb2SWh"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
-              "text": "歷史古蹟-林則徐紀念館",
-              "type": "text"
-            }
-          ],
-          "備註": "林則徐（1785–1850）：福州侯官人；1839 年以欽差大臣赴廣東查禁鴉片，於虎門銷煙；鴉片戰爭中為主戰派，後被革職遣戍伊犁，途中仍奉命治理水利；晚年任雲貴總督。名句「苟利國家生死以，豈因禍福避趨之」。",
-          "圖片詳細": null,
-          "天數": "第3天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8"
-          },
-          "建议停留时长": null,
-          "文字詳細": "澳門路 16 號。免費、不用預約；週一 08:30–17:00，其他工作日到 18:00，節假日 08:30–17:30。",
-          "時間": "14:30–15:40",
-          "景點": null,
-          "活動": "林則徐紀念館",
-          "活動性質": "歷史古蹟",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": "免費，古典園林",
-          "計劃日期": 1798041600000
-        },
-        "id": "reczz28lSyTWi32v",
-        "record_id": "reczz28lSyTWi32v"
       },
       {
         "fields": {
@@ -11095,6 +10723,262 @@
         "fields": {
           "DisplayName": [
             {
+              "text": "歷史古蹟-三坊七巷 南後街（路線圖）",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": [
+            {
+              "file_token": "S826bS9uFoUGixxKNilcpkppnpg",
+              "name": "sfang_route.png",
+              "size": 3148412,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=S826bS9uFoUGixxKNilcpkppnpg",
+              "type": "image/png",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/S826bS9uFoUGixxKNilcpkppnpg/download"
+            }
+          ],
+          "天數": "第3天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7"
+          },
+          "建议停留时长": null,
+          "文字詳細": "只順著南後街走到底會覺得商業又沒意思；時間夠的話「三坊」「七巷」都要拐進去——這裡裝著半部中國近代史。按 ①→⑦ 走：林覺民·冰心故居 → 郎官巷（二梅書屋、嚴復故居）→ 塔巷（林徽因主題館）→ 黃巷（小黃樓）→ 宮巷（沈葆楨故居）→ 澳門路林則徐紀念館。路線圖見圖片詳細。",
+          "時間": "15:00–15:10",
+          "景點": null,
+          "活動": "三坊七巷 南後街（路線圖）",
+          "活動性質": "歷史古蹟",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "免費 5A；早上去避人流，別只擠南后街",
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28lSyTWhUIu",
+        "record_id": "reczz28lSyTWhUIu"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "歷史古蹟-① 林覺民·冰心故居",
+              "type": "text"
+            }
+          ],
+          "備註": "林覺民（1887–1911）：福州閩縣人，留日時加入同盟會；1911 年 4 月廣州起義（黃花崗之役）受傷被捕就義，年 24 歲，起義前夜寫下《與妻書》給妻子陳意映。冰心（1900–1999）：原名謝婉瑩，福州長樂人，代表作《繁星》《春水》《寄小讀者》；祖父謝鑾恩購得此宅，冰心 1904 年前後在此住約兩年。",
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": null,
+          "建议停留时长": null,
+          "文字詳細": "楊橋東路 17 號（南後街北口）。免費，08:00–21:00。原是林覺民祖屋，殉難後房子讓售給冰心祖父，冰心童年在此住約兩年。除了生平展陳，最值得細看兩封信：林覺民赴死前的《與妻書》、吳文藻寫給冰心父母求娶冰心的求婚書——同一座老宅，一封訣別、一封盼相守。",
+          "時間": "15:10–15:35",
+          "景點": {
+            "address": "",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "location": "119.29583,26.085355",
+            "name": "寻梦闽都三坊七巷",
+            "pname": "福建省"
+          },
+          "活動": "① 林覺民·冰心故居",
+          "活動性質": "歷史古蹟",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": null,
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28nhjZb4BV4",
+        "record_id": "reczz28nhjZb4BV4"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "展覽-② 二梅書屋（福建民俗博物館）",
+              "type": "text"
+            }
+          ],
+          "備註": "二梅書屋因院內舊有兩株梅樹得名，是清代宅第，現為福建民俗博物館館址，也是三坊七巷保存較完整的深宅大院之一。",
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": null,
+          "建议停留时长": null,
+          "文字詳細": "郎官巷 25 號。免費，09:00–22:00，週二閉館。常設展「潤物細無聲——二十四節氣裡的閩式生活」：動線借古厝格局，由大院到廳堂再到兩側廂房，從春分走到大寒，配漆器、木雕、瓷器展品，把福建人的一年走一遍。",
+          "時間": "15:35–15:55",
+          "景點": {
+            "address": "",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "location": "119.296981,26.08469",
+            "name": "寻梦闽都三坊七巷",
+            "pname": "福建省"
+          },
+          "活動": "② 二梅書屋（福建民俗博物館）",
+          "活動性質": "展覽",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": null,
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28nhjZb2wLw",
+        "record_id": "reczz28nhjZb2wLw"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "歷史古蹟-③ 嚴復故居",
+              "type": "text"
+            }
+          ],
+          "備註": "嚴復（1854–1921）：福州陽岐人，福州船政學堂首屆畢業，後赴英國格林尼治海軍學院留學；譯《天演論》《原富》《群己權界論》等，以「信、達、雅」為譯事標準，是近代中國最重要的啟蒙譯者之一；晚年居郎官巷，1921 年在此病逝。",
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": null,
+          "建议停留时长": null,
+          "文字詳細": "郎官巷 20 號。門票 15 元；對近代史有興趣才進，否則在巷口看門樓就好。",
+          "時間": "15:55–16:15",
+          "景點": {
+            "address": "",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "location": "119.297237,26.085189",
+            "name": "寻梦闽都三坊七巷",
+            "pname": "福建省"
+          },
+          "活動": "③ 嚴復故居",
+          "活動性質": "歷史古蹟",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": null,
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28nhjZb4bDP",
+        "record_id": "reczz28nhjZb4bDP"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "展覽-④ 塔巷：閩台歷史文化研究院＋林徽因主題館",
+              "type": "text"
+            }
+          ],
+          "備註": "林徽因（1904–1955）：福州人，建築學家、詩人；與梁思成共同調查測繪中國古代建築，參與中華人民共和國國徽與人民英雄紀念碑設計，著有《你是人間的四月天》等詩作。",
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": null,
+          "建议停留时长": null,
+          "文字詳細": "塔巷 53 號。主題館免費，09:00–17:00，週一閉館；要經「福建非物質文化遺產」公眾號預約。研究院同巷，可順道看。",
+          "時間": "16:15–16:35",
+          "景點": {
+            "address": "",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "寻梦闽都三坊七巷，福建福州鼓楼",
+            "location": "119.298475,26.084375",
+            "name": "寻梦闽都三坊七巷",
+            "pname": "福建省"
+          },
+          "活動": "④ 塔巷：閩台歷史文化研究院＋林徽因主題館",
+          "活動性質": "展覽",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": null,
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28nhjZb4GXy",
+        "record_id": "reczz28nhjZb4GXy"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "歷史古蹟-⑤ 黃巷：小黃樓＋郭柏蔭故居",
+              "type": "text"
+            }
+          ],
+          "備註": "小黃樓建於清光緒年間，因樓內樑架雕飾貼金、色澤如「黃樓」而得名，是福州現存規模較大的園林式宅院之一。郭柏蔭（1811–1884）：道光進士，官至福建巡撫，其故居亦在黃巷。",
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": null,
+          "建议停留时长": null,
+          "文字詳細": "黃巷 36 號。小黃樓門票 20 元；園林式宅院，愛拍照或喜歡園林格局才進，否則在黃巷走走看看。",
+          "時間": "16:35–17:00",
+          "景點": {
+            "address": "",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "小黄楼，福建福州鼓楼",
+            "location": "119.297578,26.083688",
+            "name": "小黄楼",
+            "pname": "福建省"
+          },
+          "活動": "⑤ 黃巷：小黃樓＋郭柏蔭故居",
+          "活動性質": "歷史古蹟",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": null,
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28nhjZb343s",
+        "record_id": "reczz28nhjZb343s"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
               "text": "滴滴-酒店>三亞市",
               "type": "text"
             }
@@ -11129,31 +11013,27 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "歷史古蹟-上下杭夜景",
+              "text": "歷史古蹟-⑥ 宮巷：沈葆楨故居＋林聰彝故居＋嚴復翰墨館",
               "type": "text"
             }
           ],
-          "備註": null,
-          "圖片詳細": [
-            {
-              "file_token": "NcvXbvJkZoEC3MxFL2UcbXXNnCe",
-              "name": "image.png",
-              "size": 1486319,
-              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=NcvXbvJkZoEC3MxFL2UcbXXNnCe",
-              "type": "image/png",
-              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/NcvXbvJkZoEC3MxFL2UcbXXNnCe/download"
-            }
-          ],
+          "備註": "沈葆楨（1820–1879）：福州人，林則徐女婿；1867 年任總理船政大臣，主持福州船政局與福建水師；1874 年以欽差大臣赴臺灣辦理海防，開山撫番、增設府縣，官至兩江總督兼南洋通商大臣。林聰彝：林則徐之子。嚴復翰墨館展出嚴復書法墨跡。",
+          "圖片詳細": null,
           "天數": "第3天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF"
-          },
+          "小紅書參考連結": null,
           "建议停留时长": null,
-          "文字詳細": null,
-          "時間": "17:30-1930",
-          "景點": null,
-          "活動": "上下杭夜景",
+          "文字詳細": "宮巷 36 號一帶。多為 09:00–22:00，週一閉館；三個點連著走，宮巷本身石階深院很好拍。",
+          "時間": "17:00–17:25",
+          "景點": {
+            "address": "",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "三坊七巷，福建福州鼓楼",
+            "location": "119.298163,26.081818",
+            "name": "三坊七巷",
+            "pname": "福建省"
+          },
+          "活動": "⑥ 宮巷：沈葆楨故居＋林聰彝故居＋嚴復翰墨館",
           "活動性質": "歷史古蹟",
           "狀態": "等待中",
           "航班": [
@@ -11165,11 +11045,48 @@
               "type": "text"
             }
           ],
-          "行程": "小橋流水、三通橋燈籠亮起",
+          "行程": null,
           "計劃日期": 1798041600000
         },
-        "id": "reczz28lSyTWj9yW",
-        "record_id": "reczz28lSyTWj9yW"
+        "id": "reczz28nhjZb2SWh",
+        "record_id": "reczz28nhjZb2SWh"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "歷史古蹟-林則徐紀念館",
+              "type": "text"
+            }
+          ],
+          "備註": "林則徐（1785–1850）：福州侯官人；1839 年以欽差大臣赴廣東查禁鴉片，於虎門銷煙；鴉片戰爭中為主戰派，後被革職遣戍伊犁，途中仍奉命治理水利；晚年任雲貴總督。名句「苟利國家生死以，豈因禍福避趨之」。",
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%9E%97%E5%89%87%E5%BE%90%E7%B4%80%E5%BF%B5%E9%A4%A8"
+          },
+          "建议停留时长": null,
+          "文字詳細": "澳門路 16 號。免費、不用預約；週一 08:30–17:00，其他工作日到 18:00，節假日 08:30–17:30。",
+          "時間": "17:25–17:55",
+          "景點": null,
+          "活動": "林則徐紀念館",
+          "活動性質": "歷史古蹟",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "免費，古典園林",
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28lSyTWi32v",
+        "record_id": "reczz28lSyTWi32v"
       },
       {
         "fields": {
@@ -11217,23 +11134,32 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "美食-上下杭／台江晚餐",
+              "text": "歷史古蹟-上下杭夜景",
               "type": "text"
             }
           ],
           "備註": null,
-          "圖片詳細": null,
+          "圖片詳細": [
+            {
+              "file_token": "NcvXbvJkZoEC3MxFL2UcbXXNnCe",
+              "name": "image.png",
+              "size": 1486319,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=NcvXbvJkZoEC3MxFL2UcbXXNnCe",
+              "type": "image/png",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/NcvXbvJkZoEC3MxFL2UcbXXNnCe/download"
+            }
+          ],
           "天數": "第3天",
           "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F"
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD%E5%A4%9C%E6%99%AF"
           },
           "建议停留时长": null,
           "文字詳細": null,
-          "時間": "19:00",
+          "時間": "18:30–19:45",
           "景點": null,
-          "活動": "上下杭／台江晚餐",
-          "活動性質": "美食",
+          "活動": "上下杭夜景",
+          "活動性質": "歷史古蹟",
           "狀態": "等待中",
           "航班": [
             {
@@ -11244,11 +11170,11 @@
               "type": "text"
             }
           ],
-          "行程": "上下杭晚餐",
+          "行程": "小橋流水、三通橋燈籠亮起",
           "計劃日期": 1798041600000
         },
-        "id": "reczz28lSyTWh32g",
-        "record_id": "reczz28lSyTWh32g"
+        "id": "reczz28lSyTWj9yW",
+        "record_id": "reczz28lSyTWj9yW"
       },
       {
         "fields": {
@@ -11296,40 +11222,23 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "住宿-漢庭（福州三坊七巷東街店，宿 24）",
+              "text": "美食-上下杭／台江晚餐",
               "type": "text"
             }
           ],
           "備註": null,
-          "圖片詳細": [
-            {
-              "file_token": "YPvwbpecQoWrzDxlZWwcgirOn5c",
-              "name": "hanting.jpg",
-              "size": 665580,
-              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=YPvwbpecQoWrzDxlZWwcgirOn5c",
-              "type": "image/jpeg",
-              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/YPvwbpecQoWrzDxlZWwcgirOn5c/download"
-            }
-          ],
+          "圖片詳細": null,
           "天數": "第3天",
           "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E9%85%92%E5%BA%97",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E9%85%92%E5%BA%97"
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F"
           },
           "建议停留时长": null,
-          "文字詳細": "在線支付 ¥343.9；24 日 14:00 後入住／25 日 12:00 前退房；已確認；12/24 18:00 前免費取消。行李早上已寄存，15:30 回來正式入房、休息一下。",
-          "時間": "20:00",
-          "景點": {
-            "address": "八一七北路81号(东街口地铁站A口步行240米)",
-            "adname": "鼓楼区",
-            "cityname": "福州市",
-            "full_address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)",
-            "location": "119.299355,26.087841",
-            "name": "五洲大厦",
-            "pname": "福建省"
-          },
-          "活動": "漢庭（福州三坊七巷東街店，宿 24）",
-          "活動性質": "住宿",
+          "文字詳細": null,
+          "時間": "19:45–20:45",
+          "景點": null,
+          "活動": "上下杭／台江晚餐",
+          "活動性質": "美食",
           "狀態": "等待中",
           "航班": [
             {
@@ -11340,11 +11249,11 @@
               "type": "text"
             }
           ],
-          "行程": "雙床房 1 間，雙床·無早餐·3 人入住 20-23m²，窗臨走廊，禁煙",
+          "行程": "上下杭晚餐",
           "計劃日期": 1798041600000
         },
-        "id": "reczz28lSyTWhN3u",
-        "record_id": "reczz28lSyTWhN3u"
+        "id": "reczz28lSyTWh32g",
+        "record_id": "reczz28lSyTWh32g"
       },
       {
         "fields": {
@@ -11379,6 +11288,60 @@
         },
         "id": "reczz28YOv1YgZXL",
         "record_id": "reczz28YOv1YgZXL"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "住宿-漢庭（福州三坊七巷東街店，宿 24）",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": [
+            {
+              "file_token": "YPvwbpecQoWrzDxlZWwcgirOn5c",
+              "name": "hanting.jpg",
+              "size": 665580,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=YPvwbpecQoWrzDxlZWwcgirOn5c",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/YPvwbpecQoWrzDxlZWwcgirOn5c/download"
+            }
+          ],
+          "天數": "第3天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E9%85%92%E5%BA%97",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7%E9%85%92%E5%BA%97"
+          },
+          "建议停留时长": null,
+          "文字詳細": "在線支付 ¥343.9；24 日 14:00 後入住／25 日 12:00 前退房；已確認；12/24 18:00 前免費取消。行李早上已寄存，15:30 回來正式入房、休息一下。",
+          "時間": "21:00",
+          "景點": {
+            "address": "八一七北路81号(东街口地铁站A口步行240米)",
+            "adname": "鼓楼区",
+            "cityname": "福州市",
+            "full_address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)",
+            "location": "119.299355,26.087841",
+            "name": "五洲大厦",
+            "pname": "福建省"
+          },
+          "活動": "漢庭（福州三坊七巷東街店，宿 24）",
+          "活動性質": "住宿",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "雙床房 1 間，雙床·無早餐·3 人入住 20-23m²，窗臨走廊，禁煙",
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28lSyTWhN3u",
+        "record_id": "reczz28lSyTWhN3u"
       },
       {
         "fields": {
@@ -12331,6 +12294,43 @@
         },
         "id": "reczz28YZLDh0A1q",
         "record_id": "reczz28YZLDh0A1q"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "美食-坊巷小吃．魚丸／肉燕",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": null,
+          "天數": "第3天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E9%AD%9A%E4%B8%B8%E6%97%A9%E9%A4%90",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E9%AD%9A%E4%B8%B8%E6%97%A9%E9%A4%90"
+          },
+          "建议停留时长": null,
+          "文字詳細": "同利肉燕",
+          "時間": "備用",
+          "景點": null,
+          "活動": "坊巷小吃．魚丸／肉燕",
+          "活動性質": "美食",
+          "狀態": "跳過",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "坊巷內早餐、魚丸、拍照",
+          "計劃日期": 1798041600000
+        },
+        "id": "reczz28lSyTWgkYQ",
+        "record_id": "reczz28lSyTWgkYQ"
       },
       {
         "fields": {
