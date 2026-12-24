@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-23 22:24",
+  "lastUpdate": "2026-12-24 14:00",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -18430,10 +18430,10 @@
               "timeText": "12:35",
               "order": 1,
               "nature": "美食",
-              "activity": "中午美食",
+              "activity": "安泰樓酒家（三坊七巷店）",
               "plan": "",
               "note": "",
-              "detail": "看美食地圖",
+              "detail": "傳統閩菜老店；午市 08:00–14:00，人均約 ¥86，高德評分 4.5（吉庇路1號，近南門兜地鐵站 S4 口）",
               "stay": "",
               "xhs": "",
               "images": [
@@ -18443,7 +18443,12 @@
                   "type": "image/png"
                 }
               ],
-              "place": null,
+              "place": {
+                "name": "三坊七巷，福建福州鼓楼",
+                "lat": 26.080774,
+                "lng": 119.300361,
+                "address": "三坊七巷，福建福州鼓楼"
+              },
               "status": "Pending",
               "statusRaw": "等待中"
             },
@@ -20892,10 +20897,10 @@
           "timeText": "12:35",
           "order": 1,
           "nature": "美食",
-          "activity": "中午美食",
+          "activity": "安泰樓酒家（三坊七巷店）",
           "plan": "",
           "note": "",
-          "detail": "看美食地圖",
+          "detail": "傳統閩菜老店；午市 08:00–14:00，人均約 ¥86，高德評分 4.5（吉庇路1號，近南門兜地鐵站 S4 口）",
           "stay": "",
           "xhs": "",
           "images": [
@@ -20905,7 +20910,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "三坊七巷，福建福州鼓楼",
+            "lat": 26.080774,
+            "lng": 119.300361,
+            "address": "三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -23434,10 +23444,10 @@
           "timeText": "12:35",
           "order": 1,
           "nature": "美食",
-          "activity": "中午美食",
+          "activity": "安泰樓酒家（三坊七巷店）",
           "plan": "",
           "note": "",
-          "detail": "看美食地圖",
+          "detail": "傳統閩菜老店；午市 08:00–14:00，人均約 ¥86，高德評分 4.5（吉庇路1號，近南門兜地鐵站 S4 口）",
           "stay": "",
           "xhs": "",
           "images": [
@@ -23447,7 +23457,12 @@
               "type": "image/png"
             }
           ],
-          "place": null,
+          "place": {
+            "name": "三坊七巷，福建福州鼓楼",
+            "lat": 26.080774,
+            "lng": 119.300361,
+            "address": "三坊七巷，福建福州鼓楼"
+          },
           "status": "Pending",
           "statusRaw": "等待中"
         },
@@ -25896,10 +25911,10 @@
       "timeText": "12:35",
       "order": 1,
       "nature": "美食",
-      "activity": "中午美食",
+      "activity": "安泰樓酒家（三坊七巷店）",
       "plan": "",
       "note": "",
-      "detail": "看美食地圖",
+      "detail": "傳統閩菜老店；午市 08:00–14:00，人均約 ¥86，高德評分 4.5（吉庇路1號，近南門兜地鐵站 S4 口）",
       "stay": "",
       "xhs": "",
       "images": [
@@ -25909,7 +25924,12 @@
           "type": "image/png"
         }
       ],
-      "place": null,
+      "place": {
+        "name": "三坊七巷，福建福州鼓楼",
+        "lat": 26.080774,
+        "lng": 119.300361,
+        "address": "三坊七巷，福建福州鼓楼"
+      },
       "status": "Pending",
       "statusRaw": "等待中"
     },
