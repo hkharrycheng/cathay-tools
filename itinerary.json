@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-24 18:52",
+  "lastUpdate": "2026-12-24 21:57",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -18539,8 +18539,8 @@
                 "lng": 119.295582,
                 "address": "鼓西街道，福建福州鼓楼"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWj9yW",
@@ -18570,8 +18570,8 @@
                 }
               ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWh32g",
@@ -18595,8 +18595,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lSyTWhN3u",
@@ -18631,8 +18631,8 @@
                 "lng": 119.299355,
                 "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWgkYQ",
@@ -18660,7 +18660,7 @@
               "statusRaw": "跳過"
             }
           ],
-          "completed": 11,
+          "completed": 15,
           "total": 15
         },
         {
@@ -21036,8 +21036,8 @@
             "lng": 119.295582,
             "address": "鼓西街道，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWj9yW",
@@ -21067,8 +21067,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWh32g",
@@ -21092,8 +21092,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWhN3u",
@@ -21128,8 +21128,8 @@
             "lng": 119.299355,
             "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgkYQ",
@@ -21843,7 +21843,7 @@
         }
       ],
       "itemsCount": 83,
-      "completedCount": 38,
+      "completedCount": 42,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -21927,9 +21927,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28pMCP4GISV",
+  "nextId": "reczz28lSyTWhWEF",
   "itemsCount": 83,
-  "completedCount": 38,
+  "completedCount": 42,
   "days": [
     {
       "label": "第1天",
@@ -23613,8 +23613,8 @@
             "lng": 119.295582,
             "address": "鼓西街道，福建福州鼓楼"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWj9yW",
@@ -23644,8 +23644,8 @@
             }
           ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWh32g",
@@ -23669,8 +23669,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWhN3u",
@@ -23705,8 +23705,8 @@
             "lng": 119.299355,
             "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgkYQ",
@@ -23734,7 +23734,7 @@
           "statusRaw": "跳過"
         }
       ],
-      "completed": 11,
+      "completed": 15,
       "total": 15
     },
     {
@@ -26110,8 +26110,8 @@
         "lng": 119.295582,
         "address": "鼓西街道，福建福州鼓楼"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWj9yW",
@@ -26141,8 +26141,8 @@
         }
       ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWh32g",
@@ -26166,8 +26166,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E5%8F%B0%E6%B1%9F%E7%BE%8E%E9%A3%9F",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lSyTWhN3u",
@@ -26202,8 +26202,8 @@
         "lng": 119.299355,
         "address": "五洲大厦，福建福州鼓楼八一七北路81号(东街口地铁站A口步行240米)"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWgkYQ",
