@@ -1,9 +1,18 @@
 {
-  "client": "agent",
-  "updatedAt": "2026-12-24T07:19:57.676250+00:00",
+  "client": "browser",
+  "updatedAt": "2026-12-24T10:36:50.978Z",
   "paid": {},
   "statuses": {},
-  "planStatus": {},
+  "planStatus": {
+    "reczz28lSyTWhUIu": "Completed",
+    "reczz28nhjZb4BV4": "Skipped",
+    "reczz28nhjZb2wLw": "Skipped",
+    "reczz28nhjZb4bDP": "Skipped",
+    "reczz28nhjZb4GXy": "Completed",
+    "reczz28nhjZb343s": "Skipped",
+    "reczz28nhjZb2SWh": "Skipped",
+    "reczz28lSyTWi32v": "Skipped"
+  },
   "planFields": {},
   "planEdit": {},
   "planCreates": [],
