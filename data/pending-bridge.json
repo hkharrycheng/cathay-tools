@@ -1,11 +1,1 @@
-{
-  "client": "browser",
-  "updatedAt": "2026-12-24T10:37:59.908828+00:00",
-  "paid": {},
-  "statuses": {},
-  "planStatus": {},
-  "planFields": {},
-  "planEdit": {},
-  "planCreates": [],
-  "planDeletes": []
-}
+{"client": "agent", "refreshOnly": true, "paid": {}, "statuses": {}, "planStatus": {}, "planFields": {}, "planEdit": {}, "planCreates": [], "planDeletes": []}
