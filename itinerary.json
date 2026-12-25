@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-25 17:56",
+  "lastUpdate": "2026-12-25 18:06",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16791,7 +16791,7 @@
       "label": "福州+廈門 2026 六天遊",
       "city": "廈門",
       "startDate": "2026-12-22",
-      "planCount": 83,
+      "planCount": 85,
       "trip": {
         "name": "2026-12-22 → 2026-12-27",
         "start": "2026-12-22",
@@ -18840,8 +18840,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E6%B3%A1%E6%B9%AF",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWfdlt",
@@ -18875,8 +18875,33 @@
               "statusRaw": "已完成"
             },
             {
-              "id": "reczz28lSyTWhAS5",
+              "id": "reczz28pjwM8qjLD",
               "idx": 65,
+              "tripId": "reczz28lT16H803C",
+              "day": "第4天",
+              "date": "2026-12-25",
+              "slot": "下午",
+              "start": "2026-12-25 13:30",
+              "overnight": false,
+              "minutes": 810,
+              "spare": false,
+              "timeText": "13:30",
+              "order": 2,
+              "nature": "商城",
+              "activity": "SM海滄城市廣場 超市",
+              "plan": "午餐後行商場超市買補給，之後返日月谷",
+              "note": "",
+              "detail": "",
+              "stay": "",
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84SM%E5%9F%8E%E5%B8%82%E5%BB%A3%E5%A0%B4",
+              "images": [],
+              "place": null,
+              "status": "Completed",
+              "statusRaw": "已完成"
+            },
+            {
+              "id": "reczz28lSyTWhAS5",
+              "idx": 66,
               "tripId": "reczz28lT16H803C",
               "day": "第4天",
               "date": "2026-12-25",
@@ -18896,12 +18921,37 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
               "images": [],
               "place": null,
-              "status": "InProgress",
-              "statusRaw": "進行中"
+              "status": "Completed",
+              "statusRaw": "已完成"
+            },
+            {
+              "id": "reczz28pk6YySW9t",
+              "idx": 67,
+              "tripId": "reczz28lT16H803C",
+              "day": "第4天",
+              "date": "2026-12-25",
+              "slot": "傍晚",
+              "start": "2026-12-25 17:30",
+              "overnight": false,
+              "minutes": 1050,
+              "spare": false,
+              "timeText": "17:30",
+              "order": 3,
+              "nature": "滴滴",
+              "activity": "日月谷 → 閩宴樓（海滄）",
+              "plan": "由日月谷渡假村叫滴滴至閩壹·閩宴樓（海滄店）食晚餐",
+              "note": "",
+              "detail": "用戶確認已叫滴滴（車程未提供）",
+              "stay": "",
+              "xhs": "",
+              "images": [],
+              "place": null,
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWizkt",
-              "idx": 66,
+              "idx": 68,
               "tripId": "reczz28lT16H803C",
               "day": "第4天",
               "date": "2026-12-25",
@@ -18913,20 +18963,26 @@
               "timeText": "18:00",
               "order": 3,
               "nature": "美食",
-              "activity": "日月谷晚餐",
-              "plan": "日月谷晚餐",
-              "note": "",
-              "detail": "",
+              "activity": "閩壹·閩宴樓（海滄店）晚餐",
+              "plan": "由日月谷出市區食閩菜，之後返日月谷夜泡",
+              "note": "地址：海滄區新陽街道新垵村西片 451-1-101 號；距地鐵 2 號線新陽大道站 4 口步行 700m",
+              "detail": "福建菜／新垵，口味4.7 環境4.7 服務4.7，4.7 分 427 條，人均 ¥84；營業 10:30–14:00、16:30–22:00；100 元代金券 ¥82（8.2折，限用3張，酒水飲料不可用，隨時退）；有包廂、付費停車、寶寶椅、可帶寵物、可預訂",
               "stay": "",
-              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%9A%E9%A4%90",
-              "images": [],
+              "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84%E9%96%A9%E5%AE%B4%E6%A8%93",
+              "images": [
+                {
+                  "token": "FOgRbxSS4o5K5YxCDtJc7NX6nze",
+                  "name": "dinner.png",
+                  "type": "image/png"
+                }
+              ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "InProgress",
+              "statusRaw": "進行中"
             },
             {
               "id": "reczz28lSyTWgMM2",
-              "idx": 67,
+              "idx": 69,
               "tripId": "reczz28lT16H803C",
               "day": "第4天",
               "date": "2026-12-25",
@@ -18950,8 +19006,8 @@
               "statusRaw": "等待中"
             }
           ],
-          "completed": 6,
-          "total": 10
+          "completed": 10,
+          "total": 12
         },
         {
           "label": "第5天",
@@ -18959,7 +19015,7 @@
           "items": [
             {
               "id": "reczz28lSyTWgivT",
-              "idx": 68,
+              "idx": 70,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -18984,7 +19040,7 @@
             },
             {
               "id": "reczz28lSyTWgGAb",
-              "idx": 69,
+              "idx": 71,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19009,7 +19065,7 @@
             },
             {
               "id": "reczz28lSyTWhOxk",
-              "idx": 70,
+              "idx": 72,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19034,7 +19090,7 @@
             },
             {
               "id": "reczz28lSyTWgPS4",
-              "idx": 71,
+              "idx": 73,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19075,7 +19131,7 @@
             },
             {
               "id": "reczz28lSyTWiVvf",
-              "idx": 72,
+              "idx": 74,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19100,7 +19156,7 @@
             },
             {
               "id": "reczz28lSyTWh95k",
-              "idx": 73,
+              "idx": 75,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19125,7 +19181,7 @@
             },
             {
               "id": "reczz28lSyTWhHtb",
-              "idx": 74,
+              "idx": 76,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19150,7 +19206,7 @@
             },
             {
               "id": "reczz28lSyTWjJSE",
-              "idx": 75,
+              "idx": 77,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19175,7 +19231,7 @@
             },
             {
               "id": "reczz28lSyTWikgD",
-              "idx": 76,
+              "idx": 78,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19200,7 +19256,7 @@
             },
             {
               "id": "reczz28lSyTWh5Kk",
-              "idx": 77,
+              "idx": 79,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19225,7 +19281,7 @@
             },
             {
               "id": "reczz28lSyTWgt4C",
-              "idx": 78,
+              "idx": 80,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19258,7 +19314,7 @@
           "items": [
             {
               "id": "reczz28lSyTWhvBi",
-              "idx": 79,
+              "idx": 81,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19283,7 +19339,7 @@
             },
             {
               "id": "reczz28lSyTWjTUW",
-              "idx": 80,
+              "idx": 82,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19314,7 +19370,7 @@
             },
             {
               "id": "reczz28lSyTWjaLV",
-              "idx": 81,
+              "idx": 83,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19345,7 +19401,7 @@
             },
             {
               "id": "reczz28lSyTWjA2u",
-              "idx": 82,
+              "idx": 84,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -21335,8 +21391,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E6%B3%A1%E6%B9%AF",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWfdlt",
@@ -21370,8 +21426,33 @@
           "statusRaw": "已完成"
         },
         {
-          "id": "reczz28lSyTWhAS5",
+          "id": "reczz28pjwM8qjLD",
           "idx": 65,
+          "tripId": "reczz28lT16H803C",
+          "day": "第4天",
+          "date": "2026-12-25",
+          "slot": "下午",
+          "start": "2026-12-25 13:30",
+          "overnight": false,
+          "minutes": 810,
+          "spare": false,
+          "timeText": "13:30",
+          "order": 2,
+          "nature": "商城",
+          "activity": "SM海滄城市廣場 超市",
+          "plan": "午餐後行商場超市買補給，之後返日月谷",
+          "note": "",
+          "detail": "",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84SM%E5%9F%8E%E5%B8%82%E5%BB%A3%E5%A0%B4",
+          "images": [],
+          "place": null,
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
+        {
+          "id": "reczz28lSyTWhAS5",
+          "idx": 66,
           "tripId": "reczz28lT16H803C",
           "day": "第4天",
           "date": "2026-12-25",
@@ -21391,12 +21472,37 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
           "images": [],
           "place": null,
-          "status": "InProgress",
-          "statusRaw": "進行中"
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
+        {
+          "id": "reczz28pk6YySW9t",
+          "idx": 67,
+          "tripId": "reczz28lT16H803C",
+          "day": "第4天",
+          "date": "2026-12-25",
+          "slot": "傍晚",
+          "start": "2026-12-25 17:30",
+          "overnight": false,
+          "minutes": 1050,
+          "spare": false,
+          "timeText": "17:30",
+          "order": 3,
+          "nature": "滴滴",
+          "activity": "日月谷 → 閩宴樓（海滄）",
+          "plan": "由日月谷渡假村叫滴滴至閩壹·閩宴樓（海滄店）食晚餐",
+          "note": "",
+          "detail": "用戶確認已叫滴滴（車程未提供）",
+          "stay": "",
+          "xhs": "",
+          "images": [],
+          "place": null,
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWizkt",
-          "idx": 66,
+          "idx": 68,
           "tripId": "reczz28lT16H803C",
           "day": "第4天",
           "date": "2026-12-25",
@@ -21408,20 +21514,26 @@
           "timeText": "18:00",
           "order": 3,
           "nature": "美食",
-          "activity": "日月谷晚餐",
-          "plan": "日月谷晚餐",
-          "note": "",
-          "detail": "",
+          "activity": "閩壹·閩宴樓（海滄店）晚餐",
+          "plan": "由日月谷出市區食閩菜，之後返日月谷夜泡",
+          "note": "地址：海滄區新陽街道新垵村西片 451-1-101 號；距地鐵 2 號線新陽大道站 4 口步行 700m",
+          "detail": "福建菜／新垵，口味4.7 環境4.7 服務4.7，4.7 分 427 條，人均 ¥84；營業 10:30–14:00、16:30–22:00；100 元代金券 ¥82（8.2折，限用3張，酒水飲料不可用，隨時退）；有包廂、付費停車、寶寶椅、可帶寵物、可預訂",
           "stay": "",
-          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%9A%E9%A4%90",
-          "images": [],
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84%E9%96%A9%E5%AE%B4%E6%A8%93",
+          "images": [
+            {
+              "token": "FOgRbxSS4o5K5YxCDtJc7NX6nze",
+              "name": "dinner.png",
+              "type": "image/png"
+            }
+          ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWgMM2",
-          "idx": 67,
+          "idx": 69,
           "tripId": "reczz28lT16H803C",
           "day": "第4天",
           "date": "2026-12-25",
@@ -21446,7 +21558,7 @@
         },
         {
           "id": "reczz28lSyTWgivT",
-          "idx": 68,
+          "idx": 70,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21471,7 +21583,7 @@
         },
         {
           "id": "reczz28lSyTWgGAb",
-          "idx": 69,
+          "idx": 71,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21496,7 +21608,7 @@
         },
         {
           "id": "reczz28lSyTWhOxk",
-          "idx": 70,
+          "idx": 72,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21521,7 +21633,7 @@
         },
         {
           "id": "reczz28lSyTWgPS4",
-          "idx": 71,
+          "idx": 73,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21562,7 +21674,7 @@
         },
         {
           "id": "reczz28lSyTWiVvf",
-          "idx": 72,
+          "idx": 74,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21587,7 +21699,7 @@
         },
         {
           "id": "reczz28lSyTWh95k",
-          "idx": 73,
+          "idx": 75,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21612,7 +21724,7 @@
         },
         {
           "id": "reczz28lSyTWhHtb",
-          "idx": 74,
+          "idx": 76,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21637,7 +21749,7 @@
         },
         {
           "id": "reczz28lSyTWjJSE",
-          "idx": 75,
+          "idx": 77,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21662,7 +21774,7 @@
         },
         {
           "id": "reczz28lSyTWikgD",
-          "idx": 76,
+          "idx": 78,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21687,7 +21799,7 @@
         },
         {
           "id": "reczz28lSyTWh5Kk",
-          "idx": 77,
+          "idx": 79,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21712,7 +21824,7 @@
         },
         {
           "id": "reczz28lSyTWgt4C",
-          "idx": 78,
+          "idx": 80,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21737,7 +21849,7 @@
         },
         {
           "id": "reczz28lSyTWhvBi",
-          "idx": 79,
+          "idx": 81,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -21762,7 +21874,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 80,
+          "idx": 82,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -21793,7 +21905,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 81,
+          "idx": 83,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -21824,7 +21936,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 82,
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -21854,8 +21966,8 @@
           "statusRaw": "等待中"
         }
       ],
-      "itemsCount": 83,
-      "completedCount": 48,
+      "itemsCount": 85,
+      "completedCount": 52,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -21939,9 +22051,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28lSyTWj1ge",
-  "itemsCount": 83,
-  "completedCount": 48,
+  "nextId": "reczz28lSyTWizkt",
+  "itemsCount": 85,
+  "completedCount": 52,
   "days": [
     {
       "label": "第1天",
@@ -23926,8 +24038,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E6%B3%A1%E6%B9%AF",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWfdlt",
@@ -23961,8 +24073,33 @@
           "statusRaw": "已完成"
         },
         {
-          "id": "reczz28lSyTWhAS5",
+          "id": "reczz28pjwM8qjLD",
           "idx": 65,
+          "tripId": "reczz28lT16H803C",
+          "day": "第4天",
+          "date": "2026-12-25",
+          "slot": "下午",
+          "start": "2026-12-25 13:30",
+          "overnight": false,
+          "minutes": 810,
+          "spare": false,
+          "timeText": "13:30",
+          "order": 2,
+          "nature": "商城",
+          "activity": "SM海滄城市廣場 超市",
+          "plan": "午餐後行商場超市買補給，之後返日月谷",
+          "note": "",
+          "detail": "",
+          "stay": "",
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84SM%E5%9F%8E%E5%B8%82%E5%BB%A3%E5%A0%B4",
+          "images": [],
+          "place": null,
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
+        {
+          "id": "reczz28lSyTWhAS5",
+          "idx": 66,
           "tripId": "reczz28lT16H803C",
           "day": "第4天",
           "date": "2026-12-25",
@@ -23982,12 +24119,37 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
           "images": [],
           "place": null,
-          "status": "InProgress",
-          "statusRaw": "進行中"
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
+        {
+          "id": "reczz28pk6YySW9t",
+          "idx": 67,
+          "tripId": "reczz28lT16H803C",
+          "day": "第4天",
+          "date": "2026-12-25",
+          "slot": "傍晚",
+          "start": "2026-12-25 17:30",
+          "overnight": false,
+          "minutes": 1050,
+          "spare": false,
+          "timeText": "17:30",
+          "order": 3,
+          "nature": "滴滴",
+          "activity": "日月谷 → 閩宴樓（海滄）",
+          "plan": "由日月谷渡假村叫滴滴至閩壹·閩宴樓（海滄店）食晚餐",
+          "note": "",
+          "detail": "用戶確認已叫滴滴（車程未提供）",
+          "stay": "",
+          "xhs": "",
+          "images": [],
+          "place": null,
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWizkt",
-          "idx": 66,
+          "idx": 68,
           "tripId": "reczz28lT16H803C",
           "day": "第4天",
           "date": "2026-12-25",
@@ -23999,20 +24161,26 @@
           "timeText": "18:00",
           "order": 3,
           "nature": "美食",
-          "activity": "日月谷晚餐",
-          "plan": "日月谷晚餐",
-          "note": "",
-          "detail": "",
+          "activity": "閩壹·閩宴樓（海滄店）晚餐",
+          "plan": "由日月谷出市區食閩菜，之後返日月谷夜泡",
+          "note": "地址：海滄區新陽街道新垵村西片 451-1-101 號；距地鐵 2 號線新陽大道站 4 口步行 700m",
+          "detail": "福建菜／新垵，口味4.7 環境4.7 服務4.7，4.7 分 427 條，人均 ¥84；營業 10:30–14:00、16:30–22:00；100 元代金券 ¥82（8.2折，限用3張，酒水飲料不可用，隨時退）；有包廂、付費停車、寶寶椅、可帶寵物、可預訂",
           "stay": "",
-          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%9A%E9%A4%90",
-          "images": [],
+          "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84%E9%96%A9%E5%AE%B4%E6%A8%93",
+          "images": [
+            {
+              "token": "FOgRbxSS4o5K5YxCDtJc7NX6nze",
+              "name": "dinner.png",
+              "type": "image/png"
+            }
+          ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWgMM2",
-          "idx": 67,
+          "idx": 69,
           "tripId": "reczz28lT16H803C",
           "day": "第4天",
           "date": "2026-12-25",
@@ -24036,8 +24204,8 @@
           "statusRaw": "等待中"
         }
       ],
-      "completed": 6,
-      "total": 10
+      "completed": 10,
+      "total": 12
     },
     {
       "label": "第5天",
@@ -24045,7 +24213,7 @@
       "items": [
         {
           "id": "reczz28lSyTWgivT",
-          "idx": 68,
+          "idx": 70,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24070,7 +24238,7 @@
         },
         {
           "id": "reczz28lSyTWgGAb",
-          "idx": 69,
+          "idx": 71,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24095,7 +24263,7 @@
         },
         {
           "id": "reczz28lSyTWhOxk",
-          "idx": 70,
+          "idx": 72,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24120,7 +24288,7 @@
         },
         {
           "id": "reczz28lSyTWgPS4",
-          "idx": 71,
+          "idx": 73,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24161,7 +24329,7 @@
         },
         {
           "id": "reczz28lSyTWiVvf",
-          "idx": 72,
+          "idx": 74,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24186,7 +24354,7 @@
         },
         {
           "id": "reczz28lSyTWh95k",
-          "idx": 73,
+          "idx": 75,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24211,7 +24379,7 @@
         },
         {
           "id": "reczz28lSyTWhHtb",
-          "idx": 74,
+          "idx": 76,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24236,7 +24404,7 @@
         },
         {
           "id": "reczz28lSyTWjJSE",
-          "idx": 75,
+          "idx": 77,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24261,7 +24429,7 @@
         },
         {
           "id": "reczz28lSyTWikgD",
-          "idx": 76,
+          "idx": 78,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24286,7 +24454,7 @@
         },
         {
           "id": "reczz28lSyTWh5Kk",
-          "idx": 77,
+          "idx": 79,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24311,7 +24479,7 @@
         },
         {
           "id": "reczz28lSyTWgt4C",
-          "idx": 78,
+          "idx": 80,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24344,7 +24512,7 @@
       "items": [
         {
           "id": "reczz28lSyTWhvBi",
-          "idx": 79,
+          "idx": 81,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24369,7 +24537,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 80,
+          "idx": 82,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24400,7 +24568,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 81,
+          "idx": 83,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24431,7 +24599,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 82,
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -26421,8 +26589,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E6%B3%A1%E6%B9%AF",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWfdlt",
@@ -26456,8 +26624,33 @@
       "statusRaw": "已完成"
     },
     {
-      "id": "reczz28lSyTWhAS5",
+      "id": "reczz28pjwM8qjLD",
       "idx": 65,
+      "tripId": "reczz28lT16H803C",
+      "day": "第4天",
+      "date": "2026-12-25",
+      "slot": "下午",
+      "start": "2026-12-25 13:30",
+      "overnight": false,
+      "minutes": 810,
+      "spare": false,
+      "timeText": "13:30",
+      "order": 2,
+      "nature": "商城",
+      "activity": "SM海滄城市廣場 超市",
+      "plan": "午餐後行商場超市買補給，之後返日月谷",
+      "note": "",
+      "detail": "",
+      "stay": "",
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84SM%E5%9F%8E%E5%B8%82%E5%BB%A3%E5%A0%B4",
+      "images": [],
+      "place": null,
+      "status": "Completed",
+      "statusRaw": "已完成"
+    },
+    {
+      "id": "reczz28lSyTWhAS5",
+      "idx": 66,
       "tripId": "reczz28lT16H803C",
       "day": "第4天",
       "date": "2026-12-25",
@@ -26477,12 +26670,37 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
       "images": [],
       "place": null,
-      "status": "InProgress",
-      "statusRaw": "進行中"
+      "status": "Completed",
+      "statusRaw": "已完成"
+    },
+    {
+      "id": "reczz28pk6YySW9t",
+      "idx": 67,
+      "tripId": "reczz28lT16H803C",
+      "day": "第4天",
+      "date": "2026-12-25",
+      "slot": "傍晚",
+      "start": "2026-12-25 17:30",
+      "overnight": false,
+      "minutes": 1050,
+      "spare": false,
+      "timeText": "17:30",
+      "order": 3,
+      "nature": "滴滴",
+      "activity": "日月谷 → 閩宴樓（海滄）",
+      "plan": "由日月谷渡假村叫滴滴至閩壹·閩宴樓（海滄店）食晚餐",
+      "note": "",
+      "detail": "用戶確認已叫滴滴（車程未提供）",
+      "stay": "",
+      "xhs": "",
+      "images": [],
+      "place": null,
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWizkt",
-      "idx": 66,
+      "idx": 68,
       "tripId": "reczz28lT16H803C",
       "day": "第4天",
       "date": "2026-12-25",
@@ -26494,20 +26712,26 @@
       "timeText": "18:00",
       "order": 3,
       "nature": "美食",
-      "activity": "日月谷晚餐",
-      "plan": "日月谷晚餐",
-      "note": "",
-      "detail": "",
+      "activity": "閩壹·閩宴樓（海滄店）晚餐",
+      "plan": "由日月谷出市區食閩菜，之後返日月谷夜泡",
+      "note": "地址：海滄區新陽街道新垵村西片 451-1-101 號；距地鐵 2 號線新陽大道站 4 口步行 700m",
+      "detail": "福建菜／新垵，口味4.7 環境4.7 服務4.7，4.7 分 427 條，人均 ¥84；營業 10:30–14:00、16:30–22:00；100 元代金券 ¥82（8.2折，限用3張，酒水飲料不可用，隨時退）；有包廂、付費停車、寶寶椅、可帶寵物、可預訂",
       "stay": "",
-      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%9A%E9%A4%90",
-      "images": [],
+      "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84%E9%96%A9%E5%AE%B4%E6%A8%93",
+      "images": [
+        {
+          "token": "FOgRbxSS4o5K5YxCDtJc7NX6nze",
+          "name": "dinner.png",
+          "type": "image/png"
+        }
+      ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "InProgress",
+      "statusRaw": "進行中"
     },
     {
       "id": "reczz28lSyTWgMM2",
-      "idx": 67,
+      "idx": 69,
       "tripId": "reczz28lT16H803C",
       "day": "第4天",
       "date": "2026-12-25",
@@ -26532,7 +26756,7 @@
     },
     {
       "id": "reczz28lSyTWgivT",
-      "idx": 68,
+      "idx": 70,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26557,7 +26781,7 @@
     },
     {
       "id": "reczz28lSyTWgGAb",
-      "idx": 69,
+      "idx": 71,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26582,7 +26806,7 @@
     },
     {
       "id": "reczz28lSyTWhOxk",
-      "idx": 70,
+      "idx": 72,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26607,7 +26831,7 @@
     },
     {
       "id": "reczz28lSyTWgPS4",
-      "idx": 71,
+      "idx": 73,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26648,7 +26872,7 @@
     },
     {
       "id": "reczz28lSyTWiVvf",
-      "idx": 72,
+      "idx": 74,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26673,7 +26897,7 @@
     },
     {
       "id": "reczz28lSyTWh95k",
-      "idx": 73,
+      "idx": 75,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26698,7 +26922,7 @@
     },
     {
       "id": "reczz28lSyTWhHtb",
-      "idx": 74,
+      "idx": 76,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26723,7 +26947,7 @@
     },
     {
       "id": "reczz28lSyTWjJSE",
-      "idx": 75,
+      "idx": 77,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26748,7 +26972,7 @@
     },
     {
       "id": "reczz28lSyTWikgD",
-      "idx": 76,
+      "idx": 78,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26773,7 +26997,7 @@
     },
     {
       "id": "reczz28lSyTWh5Kk",
-      "idx": 77,
+      "idx": 79,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26798,7 +27022,7 @@
     },
     {
       "id": "reczz28lSyTWgt4C",
-      "idx": 78,
+      "idx": 80,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -26823,7 +27047,7 @@
     },
     {
       "id": "reczz28lSyTWhvBi",
-      "idx": 79,
+      "idx": 81,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -26848,7 +27072,7 @@
     },
     {
       "id": "reczz28lSyTWjTUW",
-      "idx": 80,
+      "idx": 82,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -26879,7 +27103,7 @@
     },
     {
       "id": "reczz28lSyTWjaLV",
-      "idx": 81,
+      "idx": 83,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -26910,7 +27134,7 @@
     },
     {
       "id": "reczz28lSyTWjA2u",
-      "idx": 82,
+      "idx": 84,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
