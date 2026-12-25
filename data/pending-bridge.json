@@ -1,6 +1,7 @@
 {
   "client": "agent-j03",
-  "updatedAt": "2026-12-25T10:45:06.776951+00:00",
+  "updatedAt": "2026-12-25T11:01:01.970744Z",
+  "refreshOnly": true,
   "paid": {},
   "statuses": {},
   "planStatus": {},
