@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:06:02.485345+00:00",
+  "generatedAt": "2026-12-25T10:40:03.968617+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -13868,6 +13868,14 @@
               "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=FOgRbxSS4o5K5YxCDtJc7NX6nze",
               "type": "image/png",
               "url": "https://open.feishu.cn/open-apis/drive/v1/medias/FOgRbxSS4o5K5YxCDtJc7NX6nze/download"
+            },
+            {
+              "file_token": "VZ4wbinzKorpU0x6o6ucUUTynKc",
+              "name": "J03_閩宴樓收據.png",
+              "size": 3034628,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=VZ4wbinzKorpU0x6o6ucUUTynKc",
+              "type": "image/png",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/VZ4wbinzKorpU0x6o6ucUUTynKc/download"
             }
           ],
           "天數": "第4天",
@@ -13876,7 +13884,7 @@
             "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%B5%B7%E6%BB%84%E9%96%A9%E5%AE%B4%E6%A8%93"
           },
           "建议停留时长": null,
-          "文字詳細": "福建菜／新垵，口味4.7 環境4.7 服務4.7，4.7 分 427 條，人均 ¥84；營業 10:30–14:00、16:30–22:00；100 元代金券 ¥82（8.2折，限用3張，酒水飲料不可用，隨時退）；有包廂、付費停車、寶寶椅、可帶寵物、可預訂",
+          "文字詳細": "福建菜／新垵，口味4.7 環境4.7 服務4.7，4.7 分 427 條，人均 ¥84；營業 10:30–14:00、16:30–22:00；100 元代金券 ¥82（8.2折，限用3張，酒水飲料不可用，隨時退）；有包廂、付費停車、寶寶椅、可帶寵物、可預訂。\n【收據】閩壹·閩宴樓（海滄旗舰店）；單號 180226252612250023；桌號 一樓-18；人數 6；類型 堂食。菜品：燕麥焗金瓜×1、廈門沙茶全家福（大份）×1、東山巴浪魚×2（鹽焗·對半）、泉州手工茶油肚包蛋（中份）×1、乳鴿×2（一開四）、天鵝貝（蘿蔔絲湯·大）×1、餐茶費×6。",
           "時間": "18:00–19:30",
           "景點": null,
           "活動": "閩壹·閩宴樓（海滄店）晚餐",
