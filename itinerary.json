@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-24 21:57",
+  "lastUpdate": "2026-12-25 17:56",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -18689,8 +18689,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%97%A9%E9%A4%90",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWizlU",
@@ -18714,8 +18714,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E7%AB%99%E4%BA%A4%E9%80%9A",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWgSPp",
@@ -18739,8 +18739,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E8%A7%92%E7%BE%8E%E9%AB%98%E9%90%B5",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWiLVn",
@@ -18764,8 +18764,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E4%BA%A4%E9%80%9A",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWhsfv",
@@ -18815,8 +18815,8 @@
                 "lng": 117.940436,
                 "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
               },
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWj1ge",
@@ -18857,16 +18857,22 @@
               "timeText": "12:30",
               "order": 1,
               "nature": "美食",
-              "activity": "自助午餐",
-              "plan": "園內餐廳自助午餐",
-              "note": "",
-              "detail": "",
+              "activity": "白玉·朝鮮族烤串（SM海滄）",
+              "plan": "行去 SM 廈門海滄城市廣場食烤串（原定園內自助午餐改外出）",
+              "note": "地址：東孚街道孚蓮路1818號 SM廈門海滄城市廣場；距日月谷約 32m",
+              "detail": "純肉串雙人組合 15款40串，實付 ¥203；券碼 0333 5634 4260（免預約／隨時退／過期自動退）；營業 11:00–14:00、17:00–22:00",
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%87%AA%E5%8A%A9%E5%8D%88%E9%A4%90",
-              "images": [],
+              "images": [
+                {
+                  "token": "F0trbLYaHoAyvVx3QcDcWCMznjc",
+                  "name": "J03_白玉烤串券.png",
+                  "type": "image/png"
+                }
+              ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWhAS5",
@@ -18875,23 +18881,23 @@
               "day": "第4天",
               "date": "2026-12-25",
               "slot": "下午",
-              "start": "2026-12-25 13:30",
+              "start": "2026-12-25 15:00",
               "overnight": false,
-              "minutes": 810,
+              "minutes": 900,
               "spare": false,
-              "timeText": "13:30",
+              "timeText": "15:00",
               "order": 2,
               "nature": "自然景點",
-              "activity": "續泡溫泉、童趣宮、泳池",
+              "activity": "會所浸溫泉",
               "plan": "續泡溫泉，小朋友童趣宮、泳池；自備泳衣，園區有免費飲水",
               "note": "",
-              "detail": "",
+              "detail": "15:00 由 SM 海滄返日月谷渡假村，會所浸溫泉",
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "InProgress",
+              "statusRaw": "進行中"
             },
             {
               "id": "reczz28lSyTWizkt",
@@ -18944,7 +18950,7 @@
               "statusRaw": "等待中"
             }
           ],
-          "completed": 0,
+          "completed": 6,
           "total": 10
         },
         {
@@ -21178,8 +21184,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%97%A9%E9%A4%90",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWizlU",
@@ -21203,8 +21209,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E7%AB%99%E4%BA%A4%E9%80%9A",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgSPp",
@@ -21228,8 +21234,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E8%A7%92%E7%BE%8E%E9%AB%98%E9%90%B5",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWiLVn",
@@ -21253,8 +21259,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E4%BA%A4%E9%80%9A",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhsfv",
@@ -21304,8 +21310,8 @@
             "lng": 117.940436,
             "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWj1ge",
@@ -21346,16 +21352,22 @@
           "timeText": "12:30",
           "order": 1,
           "nature": "美食",
-          "activity": "自助午餐",
-          "plan": "園內餐廳自助午餐",
-          "note": "",
-          "detail": "",
+          "activity": "白玉·朝鮮族烤串（SM海滄）",
+          "plan": "行去 SM 廈門海滄城市廣場食烤串（原定園內自助午餐改外出）",
+          "note": "地址：東孚街道孚蓮路1818號 SM廈門海滄城市廣場；距日月谷約 32m",
+          "detail": "純肉串雙人組合 15款40串，實付 ¥203；券碼 0333 5634 4260（免預約／隨時退／過期自動退）；營業 11:00–14:00、17:00–22:00",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%87%AA%E5%8A%A9%E5%8D%88%E9%A4%90",
-          "images": [],
+          "images": [
+            {
+              "token": "F0trbLYaHoAyvVx3QcDcWCMznjc",
+              "name": "J03_白玉烤串券.png",
+              "type": "image/png"
+            }
+          ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhAS5",
@@ -21364,23 +21376,23 @@
           "day": "第4天",
           "date": "2026-12-25",
           "slot": "下午",
-          "start": "2026-12-25 13:30",
+          "start": "2026-12-25 15:00",
           "overnight": false,
-          "minutes": 810,
+          "minutes": 900,
           "spare": false,
-          "timeText": "13:30",
+          "timeText": "15:00",
           "order": 2,
           "nature": "自然景點",
-          "activity": "續泡溫泉、童趣宮、泳池",
+          "activity": "會所浸溫泉",
           "plan": "續泡溫泉，小朋友童趣宮、泳池；自備泳衣，園區有免費飲水",
           "note": "",
-          "detail": "",
+          "detail": "15:00 由 SM 海滄返日月谷渡假村，會所浸溫泉",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWizkt",
@@ -21843,7 +21855,7 @@
         }
       ],
       "itemsCount": 83,
-      "completedCount": 42,
+      "completedCount": 48,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -21927,9 +21939,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28lSyTWhWEF",
+  "nextId": "reczz28lSyTWj1ge",
   "itemsCount": 83,
-  "completedCount": 42,
+  "completedCount": 48,
   "days": [
     {
       "label": "第1天",
@@ -23763,8 +23775,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%97%A9%E9%A4%90",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWizlU",
@@ -23788,8 +23800,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E7%AB%99%E4%BA%A4%E9%80%9A",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgSPp",
@@ -23813,8 +23825,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E8%A7%92%E7%BE%8E%E9%AB%98%E9%90%B5",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWiLVn",
@@ -23838,8 +23850,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E4%BA%A4%E9%80%9A",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhsfv",
@@ -23889,8 +23901,8 @@
             "lng": 117.940436,
             "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
           },
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWj1ge",
@@ -23931,16 +23943,22 @@
           "timeText": "12:30",
           "order": 1,
           "nature": "美食",
-          "activity": "自助午餐",
-          "plan": "園內餐廳自助午餐",
-          "note": "",
-          "detail": "",
+          "activity": "白玉·朝鮮族烤串（SM海滄）",
+          "plan": "行去 SM 廈門海滄城市廣場食烤串（原定園內自助午餐改外出）",
+          "note": "地址：東孚街道孚蓮路1818號 SM廈門海滄城市廣場；距日月谷約 32m",
+          "detail": "純肉串雙人組合 15款40串，實付 ¥203；券碼 0333 5634 4260（免預約／隨時退／過期自動退）；營業 11:00–14:00、17:00–22:00",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%87%AA%E5%8A%A9%E5%8D%88%E9%A4%90",
-          "images": [],
+          "images": [
+            {
+              "token": "F0trbLYaHoAyvVx3QcDcWCMznjc",
+              "name": "J03_白玉烤串券.png",
+              "type": "image/png"
+            }
+          ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhAS5",
@@ -23949,23 +23967,23 @@
           "day": "第4天",
           "date": "2026-12-25",
           "slot": "下午",
-          "start": "2026-12-25 13:30",
+          "start": "2026-12-25 15:00",
           "overnight": false,
-          "minutes": 810,
+          "minutes": 900,
           "spare": false,
-          "timeText": "13:30",
+          "timeText": "15:00",
           "order": 2,
           "nature": "自然景點",
-          "activity": "續泡溫泉、童趣宮、泳池",
+          "activity": "會所浸溫泉",
           "plan": "續泡溫泉，小朋友童趣宮、泳池；自備泳衣，園區有免費飲水",
           "note": "",
-          "detail": "",
+          "detail": "15:00 由 SM 海滄返日月谷渡假村，會所浸溫泉",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWizkt",
@@ -24018,7 +24036,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "completed": 0,
+      "completed": 6,
       "total": 10
     },
     {
@@ -26252,8 +26270,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E6%97%A9%E9%A4%90",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWizlU",
@@ -26277,8 +26295,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E7%AB%99%E4%BA%A4%E9%80%9A",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWgSPp",
@@ -26302,8 +26320,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%8F%E5%B7%9E%E8%A7%92%E7%BE%8E%E9%AB%98%E9%90%B5",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWiLVn",
@@ -26327,8 +26345,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%BA%AB%E6%B3%89%E4%BA%A4%E9%80%9A",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWhsfv",
@@ -26378,8 +26396,8 @@
         "lng": 117.940436,
         "address": "厦门日月谷温泉渡假村，福建厦门海沧孚莲路1888-1889号"
       },
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWj1ge",
@@ -26420,16 +26438,22 @@
       "timeText": "12:30",
       "order": 1,
       "nature": "美食",
-      "activity": "自助午餐",
-      "plan": "園內餐廳自助午餐",
-      "note": "",
-      "detail": "",
+      "activity": "白玉·朝鮮族烤串（SM海滄）",
+      "plan": "行去 SM 廈門海滄城市廣場食烤串（原定園內自助午餐改外出）",
+      "note": "地址：東孚街道孚蓮路1818號 SM廈門海滄城市廣場；距日月谷約 32m",
+      "detail": "純肉串雙人組合 15款40串，實付 ¥203；券碼 0333 5634 4260（免預約／隨時退／過期自動退）；營業 11:00–14:00、17:00–22:00",
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%87%AA%E5%8A%A9%E5%8D%88%E9%A4%90",
-      "images": [],
+      "images": [
+        {
+          "token": "F0trbLYaHoAyvVx3QcDcWCMznjc",
+          "name": "J03_白玉烤串券.png",
+          "type": "image/png"
+        }
+      ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWhAS5",
@@ -26438,23 +26462,23 @@
       "day": "第4天",
       "date": "2026-12-25",
       "slot": "下午",
-      "start": "2026-12-25 13:30",
+      "start": "2026-12-25 15:00",
       "overnight": false,
-      "minutes": 810,
+      "minutes": 900,
       "spare": false,
-      "timeText": "13:30",
+      "timeText": "15:00",
       "order": 2,
       "nature": "自然景點",
-      "activity": "續泡溫泉、童趣宮、泳池",
+      "activity": "會所浸溫泉",
       "plan": "續泡溫泉，小朋友童趣宮、泳池；自備泳衣，園區有免費飲水",
       "note": "",
-      "detail": "",
+      "detail": "15:00 由 SM 海滄返日月谷渡假村，會所浸溫泉",
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E8%A6%AA%E5%AD%90%E6%BA%AB%E6%B3%89",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "InProgress",
+      "statusRaw": "進行中"
     },
     {
       "id": "reczz28lSyTWizkt",
