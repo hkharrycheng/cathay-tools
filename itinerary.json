@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-26 11:23",
+  "lastUpdate": "2026-12-26 13:00",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16791,7 +16791,7 @@
       "label": "福州+廈門 2026 六天遊",
       "city": "廈門",
       "startDate": "2026-12-22",
-      "planCount": 85,
+      "planCount": 86,
       "trip": {
         "name": "2026-12-22 → 2026-12-27",
         "start": "2026-12-22",
@@ -19152,7 +19152,7 @@
               "activity": "全季酒店（廈門中山路步行街店，宿 26）",
               "plan": "家庭房 1 間，雙床·無早餐·3 人入住 30-35m²，禁煙",
               "note": "",
-              "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號",
+              "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號；checkin 後於酒店附近中山路步行街散步。",
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97",
               "images": [
@@ -19177,8 +19177,38 @@
               "statusRaw": "等待中"
             },
             {
-              "id": "reczz28lSyTWh95k",
+              "id": "reczz28q3QXCYHf0",
               "idx": 75,
+              "tripId": "reczz28lT16H803C",
+              "day": "第5天",
+              "date": "2026-12-26",
+              "slot": "中午",
+              "start": "2026-12-26 12:00",
+              "overnight": false,
+              "minutes": 720,
+              "spare": false,
+              "timeText": "12:00",
+              "order": 1,
+              "nature": "商城",
+              "activity": "中山路步行街散步",
+              "plan": "checkin 後逛酒店附近步行街",
+              "note": "",
+              "detail": "全季酒店 checkin 後，於中山路步行街一帶散步逛街，午餐沿途解決。",
+              "stay": "",
+              "xhs": "",
+              "images": [],
+              "place": {
+                "name": "中华街道，福建厦门思明",
+                "lat": 24.455453,
+                "lng": 118.079259,
+                "address": "中华街道，福建厦门思明"
+              },
+              "status": "Pending",
+              "statusRaw": "等待中"
+            },
+            {
+              "id": "reczz28lSyTWh95k",
+              "idx": 76,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19203,16 +19233,16 @@
             },
             {
               "id": "reczz28lSyTWhHtb",
-              "idx": 76,
+              "idx": 77,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
               "slot": "下午",
-              "start": "2026-12-26 13:35",
+              "start": "2026-12-26 13:15",
               "overnight": false,
-              "minutes": 815,
+              "minutes": 795,
               "spare": false,
-              "timeText": "13:35",
+              "timeText": "13:15",
               "order": 2,
               "nature": "滴滴",
               "activity": "酒店 → 東渡碼頭",
@@ -19228,7 +19258,7 @@
             },
             {
               "id": "reczz28lSyTWjJSE",
-              "idx": 77,
+              "idx": 78,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19253,7 +19283,7 @@
             },
             {
               "id": "reczz28lSyTWikgD",
-              "idx": 78,
+              "idx": 79,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19278,7 +19308,7 @@
             },
             {
               "id": "reczz28lSyTWh5Kk",
-              "idx": 79,
+              "idx": 80,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19303,7 +19333,7 @@
             },
             {
               "id": "reczz28lSyTWgt4C",
-              "idx": 80,
+              "idx": 81,
               "tripId": "reczz28lT16H803C",
               "day": "第5天",
               "date": "2026-12-26",
@@ -19328,7 +19358,7 @@
             }
           ],
           "completed": 3,
-          "total": 11
+          "total": 12
         },
         {
           "label": "第6天",
@@ -19336,7 +19366,7 @@
           "items": [
             {
               "id": "reczz28lSyTWhvBi",
-              "idx": 81,
+              "idx": 82,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19361,7 +19391,7 @@
             },
             {
               "id": "reczz28lSyTWjTUW",
-              "idx": 82,
+              "idx": 83,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19392,7 +19422,7 @@
             },
             {
               "id": "reczz28lSyTWjaLV",
-              "idx": 83,
+              "idx": 84,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19423,7 +19453,7 @@
             },
             {
               "id": "reczz28lSyTWjA2u",
-              "idx": 84,
+              "idx": 85,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -21717,7 +21747,7 @@
           "activity": "全季酒店（廈門中山路步行街店，宿 26）",
           "plan": "家庭房 1 間，雙床·無早餐·3 人入住 30-35m²，禁煙",
           "note": "",
-          "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號",
+          "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號；checkin 後於酒店附近中山路步行街散步。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97",
           "images": [
@@ -21742,8 +21772,38 @@
           "statusRaw": "等待中"
         },
         {
-          "id": "reczz28lSyTWh95k",
+          "id": "reczz28q3QXCYHf0",
           "idx": 75,
+          "tripId": "reczz28lT16H803C",
+          "day": "第5天",
+          "date": "2026-12-26",
+          "slot": "中午",
+          "start": "2026-12-26 12:00",
+          "overnight": false,
+          "minutes": 720,
+          "spare": false,
+          "timeText": "12:00",
+          "order": 1,
+          "nature": "商城",
+          "activity": "中山路步行街散步",
+          "plan": "checkin 後逛酒店附近步行街",
+          "note": "",
+          "detail": "全季酒店 checkin 後，於中山路步行街一帶散步逛街，午餐沿途解決。",
+          "stay": "",
+          "xhs": "",
+          "images": [],
+          "place": {
+            "name": "中华街道，福建厦门思明",
+            "lat": 24.455453,
+            "lng": 118.079259,
+            "address": "中华街道，福建厦门思明"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lSyTWh95k",
+          "idx": 76,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21768,16 +21828,16 @@
         },
         {
           "id": "reczz28lSyTWhHtb",
-          "idx": 76,
+          "idx": 77,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
           "slot": "下午",
-          "start": "2026-12-26 13:35",
+          "start": "2026-12-26 13:15",
           "overnight": false,
-          "minutes": 815,
+          "minutes": 795,
           "spare": false,
-          "timeText": "13:35",
+          "timeText": "13:15",
           "order": 2,
           "nature": "滴滴",
           "activity": "酒店 → 東渡碼頭",
@@ -21793,7 +21853,7 @@
         },
         {
           "id": "reczz28lSyTWjJSE",
-          "idx": 77,
+          "idx": 78,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21818,7 +21878,7 @@
         },
         {
           "id": "reczz28lSyTWikgD",
-          "idx": 78,
+          "idx": 79,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21843,7 +21903,7 @@
         },
         {
           "id": "reczz28lSyTWh5Kk",
-          "idx": 79,
+          "idx": 80,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21868,7 +21928,7 @@
         },
         {
           "id": "reczz28lSyTWgt4C",
-          "idx": 80,
+          "idx": 81,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -21893,7 +21953,7 @@
         },
         {
           "id": "reczz28lSyTWhvBi",
-          "idx": 81,
+          "idx": 82,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -21918,7 +21978,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 82,
+          "idx": 83,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -21949,7 +22009,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 83,
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -21980,7 +22040,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 84,
+          "idx": 85,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22010,7 +22070,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "itemsCount": 85,
+      "itemsCount": 86,
       "completedCount": 56,
       "shots": [
         {
@@ -22096,7 +22156,7 @@
     "tips": []
   },
   "nextId": "reczz28lSyTWgMM2",
-  "itemsCount": 85,
+  "itemsCount": 86,
   "completedCount": 56,
   "days": [
     {
@@ -24394,7 +24454,7 @@
           "activity": "全季酒店（廈門中山路步行街店，宿 26）",
           "plan": "家庭房 1 間，雙床·無早餐·3 人入住 30-35m²，禁煙",
           "note": "",
-          "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號",
+          "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號；checkin 後於酒店附近中山路步行街散步。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97",
           "images": [
@@ -24419,8 +24479,38 @@
           "statusRaw": "等待中"
         },
         {
-          "id": "reczz28lSyTWh95k",
+          "id": "reczz28q3QXCYHf0",
           "idx": 75,
+          "tripId": "reczz28lT16H803C",
+          "day": "第5天",
+          "date": "2026-12-26",
+          "slot": "中午",
+          "start": "2026-12-26 12:00",
+          "overnight": false,
+          "minutes": 720,
+          "spare": false,
+          "timeText": "12:00",
+          "order": 1,
+          "nature": "商城",
+          "activity": "中山路步行街散步",
+          "plan": "checkin 後逛酒店附近步行街",
+          "note": "",
+          "detail": "全季酒店 checkin 後，於中山路步行街一帶散步逛街，午餐沿途解決。",
+          "stay": "",
+          "xhs": "",
+          "images": [],
+          "place": {
+            "name": "中华街道，福建厦门思明",
+            "lat": 24.455453,
+            "lng": 118.079259,
+            "address": "中华街道，福建厦门思明"
+          },
+          "status": "Pending",
+          "statusRaw": "等待中"
+        },
+        {
+          "id": "reczz28lSyTWh95k",
+          "idx": 76,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24445,16 +24535,16 @@
         },
         {
           "id": "reczz28lSyTWhHtb",
-          "idx": 76,
+          "idx": 77,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
           "slot": "下午",
-          "start": "2026-12-26 13:35",
+          "start": "2026-12-26 13:15",
           "overnight": false,
-          "minutes": 815,
+          "minutes": 795,
           "spare": false,
-          "timeText": "13:35",
+          "timeText": "13:15",
           "order": 2,
           "nature": "滴滴",
           "activity": "酒店 → 東渡碼頭",
@@ -24470,7 +24560,7 @@
         },
         {
           "id": "reczz28lSyTWjJSE",
-          "idx": 77,
+          "idx": 78,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24495,7 +24585,7 @@
         },
         {
           "id": "reczz28lSyTWikgD",
-          "idx": 78,
+          "idx": 79,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24520,7 +24610,7 @@
         },
         {
           "id": "reczz28lSyTWh5Kk",
-          "idx": 79,
+          "idx": 80,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24545,7 +24635,7 @@
         },
         {
           "id": "reczz28lSyTWgt4C",
-          "idx": 80,
+          "idx": 81,
           "tripId": "reczz28lT16H803C",
           "day": "第5天",
           "date": "2026-12-26",
@@ -24570,7 +24660,7 @@
         }
       ],
       "completed": 3,
-      "total": 11
+      "total": 12
     },
     {
       "label": "第6天",
@@ -24578,7 +24668,7 @@
       "items": [
         {
           "id": "reczz28lSyTWhvBi",
-          "idx": 81,
+          "idx": 82,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24603,7 +24693,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 82,
+          "idx": 83,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24634,7 +24724,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 83,
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24665,7 +24755,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 84,
+          "idx": 85,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -26959,7 +27049,7 @@
       "activity": "全季酒店（廈門中山路步行街店，宿 26）",
       "plan": "家庭房 1 間，雙床·無早餐·3 人入住 30-35m²，禁煙",
       "note": "",
-      "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號",
+      "detail": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號；checkin 後於酒店附近中山路步行街散步。",
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97",
       "images": [
@@ -26984,8 +27074,38 @@
       "statusRaw": "等待中"
     },
     {
-      "id": "reczz28lSyTWh95k",
+      "id": "reczz28q3QXCYHf0",
       "idx": 75,
+      "tripId": "reczz28lT16H803C",
+      "day": "第5天",
+      "date": "2026-12-26",
+      "slot": "中午",
+      "start": "2026-12-26 12:00",
+      "overnight": false,
+      "minutes": 720,
+      "spare": false,
+      "timeText": "12:00",
+      "order": 1,
+      "nature": "商城",
+      "activity": "中山路步行街散步",
+      "plan": "checkin 後逛酒店附近步行街",
+      "note": "",
+      "detail": "全季酒店 checkin 後，於中山路步行街一帶散步逛街，午餐沿途解決。",
+      "stay": "",
+      "xhs": "",
+      "images": [],
+      "place": {
+        "name": "中华街道，福建厦门思明",
+        "lat": 24.455453,
+        "lng": 118.079259,
+        "address": "中华街道，福建厦门思明"
+      },
+      "status": "Pending",
+      "statusRaw": "等待中"
+    },
+    {
+      "id": "reczz28lSyTWh95k",
+      "idx": 76,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -27010,16 +27130,16 @@
     },
     {
       "id": "reczz28lSyTWhHtb",
-      "idx": 76,
+      "idx": 77,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
       "slot": "下午",
-      "start": "2026-12-26 13:35",
+      "start": "2026-12-26 13:15",
       "overnight": false,
-      "minutes": 815,
+      "minutes": 795,
       "spare": false,
-      "timeText": "13:35",
+      "timeText": "13:15",
       "order": 2,
       "nature": "滴滴",
       "activity": "酒店 → 東渡碼頭",
@@ -27035,7 +27155,7 @@
     },
     {
       "id": "reczz28lSyTWjJSE",
-      "idx": 77,
+      "idx": 78,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -27060,7 +27180,7 @@
     },
     {
       "id": "reczz28lSyTWikgD",
-      "idx": 78,
+      "idx": 79,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -27085,7 +27205,7 @@
     },
     {
       "id": "reczz28lSyTWh5Kk",
-      "idx": 79,
+      "idx": 80,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -27110,7 +27230,7 @@
     },
     {
       "id": "reczz28lSyTWgt4C",
-      "idx": 80,
+      "idx": 81,
       "tripId": "reczz28lT16H803C",
       "day": "第5天",
       "date": "2026-12-26",
@@ -27135,7 +27255,7 @@
     },
     {
       "id": "reczz28lSyTWhvBi",
-      "idx": 81,
+      "idx": 82,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27160,7 +27280,7 @@
     },
     {
       "id": "reczz28lSyTWjTUW",
-      "idx": 82,
+      "idx": 83,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27191,7 +27311,7 @@
     },
     {
       "id": "reczz28lSyTWjaLV",
-      "idx": 83,
+      "idx": 84,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27222,7 +27342,7 @@
     },
     {
       "id": "reczz28lSyTWjA2u",
-      "idx": 84,
+      "idx": 85,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
