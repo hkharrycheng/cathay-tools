@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:00:32.813696+00:00",
+  "generatedAt": "2026-12-26T05:13:44.167322+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -15197,7 +15197,7 @@
           "景點": null,
           "活動": "日月谷 → 全季中山路",
           "活動性質": "滴滴",
-          "狀態": "進行中",
+          "狀態": "已完成",
           "航班": [
             {
               "record_ids": null,
@@ -15363,19 +15363,28 @@
             }
           ],
           "備註": null,
-          "圖片詳細": null,
+          "圖片詳細": [
+            {
+              "file_token": "MLaCbqrO9oQGR7xavX1cVngvnxe",
+              "name": "taxi_to_terminal.jpg",
+              "size": 342554,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=MLaCbqrO9oQGR7xavX1cVngvnxe",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/MLaCbqrO9oQGR7xavX1cVngvnxe/download"
+            }
+          ],
           "天數": "第5天",
           "小紅書參考連結": {
             "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%B1%E6%B8%A1%E7%A2%BC%E9%A0%AD%E9%BC%93%E6%B5%AA%E5%B6%BC",
             "text": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%B1%E6%B8%A1%E7%A2%BC%E9%A0%AD%E9%BC%93%E6%B5%AA%E5%B6%BC"
           },
           "建议停留时长": null,
-          "文字詳細": "4.2km／15 分",
-          "時間": "13:15",
+          "文字詳細": "特快；司機 陈师傅 闽DD39D8（5.0 分，清新車）；13:12 全季酒店（中山路）→ 東渡客運碼頭出發層；預估 4.5 公里，17 分鐘，預估車費 ¥15.6（車費不含高速路橋費、停車費）。",
+          "時間": "13:12",
           "景點": null,
           "活動": "酒店 → 東渡碼頭",
           "活動性質": "滴滴",
-          "狀態": "等待中",
+          "狀態": "進行中",
           "航班": [
             {
               "record_ids": null,
