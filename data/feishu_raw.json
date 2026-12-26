@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:01:19.499576+00:00",
+  "generatedAt": "2026-12-26T03:18:17.013053+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -15019,43 +15019,6 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "美食-早餐、收拾行李",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": null,
-          "天數": "第5天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%97%A9%E9%A4%90",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%97%A9%E9%A4%90"
-          },
-          "建议停留时长": null,
-          "文字詳細": null,
-          "時間": "08:30",
-          "景點": null,
-          "活動": "早餐、收拾行李",
-          "活動性質": "美食",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": "早餐後收拾行李",
-          "計劃日期": 1798214400000
-        },
-        "id": "reczz28lSyTWgGAb",
-        "record_id": "reczz28lSyTWgGAb"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
               "text": "滴滴-酒店>田獨路口",
               "type": "text"
             }
@@ -15132,7 +15095,7 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "滴滴-日月谷 → 全季中山路",
+              "text": "美食-早餐、收拾行李",
               "type": "text"
             }
           ],
@@ -15140,16 +15103,16 @@
           "圖片詳細": null,
           "天數": "第5天",
           "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%88%B0%E5%BB%88%E9%96%80%E5%B8%82%E5%8D%80",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%88%B0%E5%BB%88%E9%96%80%E5%B8%82%E5%8D%80"
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%97%A9%E9%A4%90",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E6%97%A9%E9%A4%90"
           },
           "建议停留时长": null,
-          "文字詳細": "26km／35 分；過海滄大橋",
-          "時間": "09:15",
+          "文字詳細": "酒店自助早餐，09:30 用完；之後收拾行李退房。",
+          "時間": "09:30",
           "景點": null,
-          "活動": "日月谷 → 全季中山路",
-          "活動性質": "滴滴",
-          "狀態": "等待中",
+          "活動": "早餐、收拾行李",
+          "活動性質": "美食",
+          "狀態": "已完成",
           "航班": [
             {
               "record_ids": null,
@@ -15159,11 +15122,11 @@
               "type": "text"
             }
           ],
-          "行程": "退房，日月谷 → 全季酒店（中山路步行街店，先放行李）",
+          "行程": "早餐後收拾行李",
           "計劃日期": 1798214400000
         },
-        "id": "reczz28lSyTWhOxk",
-        "record_id": "reczz28lSyTWhOxk"
+        "id": "reczz28lSyTWgGAb",
+        "record_id": "reczz28lSyTWgGAb"
       },
       {
         "fields": {
@@ -15263,6 +15226,52 @@
         },
         "id": "reczz28lSyTWiVvf",
         "record_id": "reczz28lSyTWiVvf"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "滴滴-日月谷 → 全季中山路",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": [
+            {
+              "file_token": "HmXUb51bioKvzsxuItdcVFnHnzb",
+              "name": "taxi_to_hotel.jpg",
+              "size": 357398,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=HmXUb51bioKvzsxuItdcVFnHnzb",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/HmXUb51bioKvzsxuItdcVFnHnzb/download"
+            }
+          ],
+          "天數": "第5天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%88%B0%E5%BB%88%E9%96%80%E5%B8%82%E5%8D%80",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%88%B0%E5%BB%88%E9%96%80%E5%B8%82%E5%8D%80"
+          },
+          "建议停留时长": null,
+          "文字詳細": "快車；司機 张师傅 闽DA82067（5.0 分）；11:00 日月谷溫泉酒店 → 全季酒店（廈門中山路步行街店）；預估 24.7 公里，36 分鐘，預估車費 ¥36.60（車費不含高速路橋費、停車費）。",
+          "時間": "11:00",
+          "景點": null,
+          "活動": "日月谷 → 全季中山路",
+          "活動性質": "滴滴",
+          "狀態": "進行中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "退房，日月谷 → 全季酒店（中山路步行街店，先放行李）",
+          "計劃日期": 1798214400000
+        },
+        "id": "reczz28lSyTWhOxk",
+        "record_id": "reczz28lSyTWhOxk"
       },
       {
         "fields": {
