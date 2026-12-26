@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-26 13:00",
+  "lastUpdate": "2026-12-26 13:14",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -19132,8 +19132,8 @@
                 }
               ],
               "place": null,
-              "status": "InProgress",
-              "statusRaw": "進行中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             },
             {
               "id": "reczz28lSyTWgPS4",
@@ -19238,23 +19238,29 @@
               "day": "第5天",
               "date": "2026-12-26",
               "slot": "下午",
-              "start": "2026-12-26 13:15",
+              "start": "2026-12-26 13:12",
               "overnight": false,
-              "minutes": 795,
+              "minutes": 792,
               "spare": false,
-              "timeText": "13:15",
+              "timeText": "13:12",
               "order": 2,
               "nature": "滴滴",
               "activity": "酒店 → 東渡碼頭",
               "plan": "酒店滴滴至東渡碼頭",
               "note": "",
-              "detail": "4.2km／15 分",
+              "detail": "特快；司機 陈师傅 闽DD39D8（5.0 分，清新車）；13:12 全季酒店（中山路）→ 東渡客運碼頭出發層；預估 4.5 公里，17 分鐘，預估車費 ¥15.6（車費不含高速路橋費、停車費）。",
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%B1%E6%B8%A1%E7%A2%BC%E9%A0%AD%E9%BC%93%E6%B5%AA%E5%B6%BC",
-              "images": [],
+              "images": [
+                {
+                  "token": "MLaCbqrO9oQGR7xavX1cVngvnxe",
+                  "name": "taxi_to_terminal.jpg",
+                  "type": "image/jpeg"
+                }
+              ],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "InProgress",
+              "statusRaw": "進行中"
             },
             {
               "id": "reczz28lSyTWjJSE",
@@ -19357,7 +19363,7 @@
               "statusRaw": "等待中"
             }
           ],
-          "completed": 3,
+          "completed": 4,
           "total": 12
         },
         {
@@ -21727,8 +21733,8 @@
             }
           ],
           "place": null,
-          "status": "InProgress",
-          "statusRaw": "進行中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgPS4",
@@ -21833,23 +21839,29 @@
           "day": "第5天",
           "date": "2026-12-26",
           "slot": "下午",
-          "start": "2026-12-26 13:15",
+          "start": "2026-12-26 13:12",
           "overnight": false,
-          "minutes": 795,
+          "minutes": 792,
           "spare": false,
-          "timeText": "13:15",
+          "timeText": "13:12",
           "order": 2,
           "nature": "滴滴",
           "activity": "酒店 → 東渡碼頭",
           "plan": "酒店滴滴至東渡碼頭",
           "note": "",
-          "detail": "4.2km／15 分",
+          "detail": "特快；司機 陈师傅 闽DD39D8（5.0 分，清新車）；13:12 全季酒店（中山路）→ 東渡客運碼頭出發層；預估 4.5 公里，17 分鐘，預估車費 ¥15.6（車費不含高速路橋費、停車費）。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%B1%E6%B8%A1%E7%A2%BC%E9%A0%AD%E9%BC%93%E6%B5%AA%E5%B6%BC",
-          "images": [],
+          "images": [
+            {
+              "token": "MLaCbqrO9oQGR7xavX1cVngvnxe",
+              "name": "taxi_to_terminal.jpg",
+              "type": "image/jpeg"
+            }
+          ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWjJSE",
@@ -22071,7 +22083,7 @@
         }
       ],
       "itemsCount": 86,
-      "completedCount": 56,
+      "completedCount": 57,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -22157,7 +22169,7 @@
   },
   "nextId": "reczz28lSyTWgMM2",
   "itemsCount": 86,
-  "completedCount": 56,
+  "completedCount": 57,
   "days": [
     {
       "label": "第1天",
@@ -24434,8 +24446,8 @@
             }
           ],
           "place": null,
-          "status": "InProgress",
-          "statusRaw": "進行中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgPS4",
@@ -24540,23 +24552,29 @@
           "day": "第5天",
           "date": "2026-12-26",
           "slot": "下午",
-          "start": "2026-12-26 13:15",
+          "start": "2026-12-26 13:12",
           "overnight": false,
-          "minutes": 795,
+          "minutes": 792,
           "spare": false,
-          "timeText": "13:15",
+          "timeText": "13:12",
           "order": 2,
           "nature": "滴滴",
           "activity": "酒店 → 東渡碼頭",
           "plan": "酒店滴滴至東渡碼頭",
           "note": "",
-          "detail": "4.2km／15 分",
+          "detail": "特快；司機 陈师傅 闽DD39D8（5.0 分，清新車）；13:12 全季酒店（中山路）→ 東渡客運碼頭出發層；預估 4.5 公里，17 分鐘，預估車費 ¥15.6（車費不含高速路橋費、停車費）。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%B1%E6%B8%A1%E7%A2%BC%E9%A0%AD%E9%BC%93%E6%B5%AA%E5%B6%BC",
-          "images": [],
+          "images": [
+            {
+              "token": "MLaCbqrO9oQGR7xavX1cVngvnxe",
+              "name": "taxi_to_terminal.jpg",
+              "type": "image/jpeg"
+            }
+          ],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWjJSE",
@@ -24659,7 +24677,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "completed": 3,
+      "completed": 4,
       "total": 12
     },
     {
@@ -27029,8 +27047,8 @@
         }
       ],
       "place": null,
-      "status": "InProgress",
-      "statusRaw": "進行中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWgPS4",
@@ -27135,23 +27153,29 @@
       "day": "第5天",
       "date": "2026-12-26",
       "slot": "下午",
-      "start": "2026-12-26 13:15",
+      "start": "2026-12-26 13:12",
       "overnight": false,
-      "minutes": 795,
+      "minutes": 792,
       "spare": false,
-      "timeText": "13:15",
+      "timeText": "13:12",
       "order": 2,
       "nature": "滴滴",
       "activity": "酒店 → 東渡碼頭",
       "plan": "酒店滴滴至東渡碼頭",
       "note": "",
-      "detail": "4.2km／15 分",
+      "detail": "特快；司機 陈师傅 闽DD39D8（5.0 分，清新車）；13:12 全季酒店（中山路）→ 東渡客運碼頭出發層；預估 4.5 公里，17 分鐘，預估車費 ¥15.6（車費不含高速路橋費、停車費）。",
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%B1%E6%B8%A1%E7%A2%BC%E9%A0%AD%E9%BC%93%E6%B5%AA%E5%B6%BC",
-      "images": [],
+      "images": [
+        {
+          "token": "MLaCbqrO9oQGR7xavX1cVngvnxe",
+          "name": "taxi_to_terminal.jpg",
+          "type": "image/jpeg"
+        }
+      ],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "InProgress",
+      "statusRaw": "進行中"
     },
     {
       "id": "reczz28lSyTWjJSE",
