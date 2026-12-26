@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-26 20:16",
+  "lastUpdate": "2026-12-26 21:25",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16791,7 +16791,7 @@
       "label": "福州+廈門 2026 六天遊",
       "city": "廈門",
       "startDate": "2026-12-22",
-      "planCount": 86,
+      "planCount": 87,
       "trip": {
         "name": "2026-12-22 → 2026-12-27",
         "start": "2026-12-22",
@@ -19364,12 +19364,48 @@
                 "lng": 118.111957,
                 "address": "华润大厦，福建厦门思明"
               },
-              "status": "InProgress",
-              "statusRaw": "進行中"
+              "status": "Completed",
+              "statusRaw": "已完成"
+            },
+            {
+              "id": "reczz28qC12eBVqd",
+              "idx": 82,
+              "tripId": "reczz28lT16H803C",
+              "day": "第5天",
+              "date": "2026-12-26",
+              "slot": "晚上",
+              "start": "2026-12-26 20:55",
+              "overnight": false,
+              "minutes": 1255,
+              "spare": false,
+              "timeText": "20:55",
+              "order": 4,
+              "nature": "巴士",
+              "activity": "地鐵 湖濱東路 → 鎮海路（返酒店）",
+              "plan": "晚餐後地鐵返全季酒店",
+              "note": "",
+              "detail": "地鐵刷碼；20:55 湖濱東路上車 → 21:07 鎮海路下車；車費 ¥3.00；交易單號 1000020820261226008301180231；微信單號 4200003262202612269473537759。",
+              "stay": "",
+              "xhs": "",
+              "images": [
+                {
+                  "token": "ZablbrOACoFZ2RxangYcEgJFnnh",
+                  "name": "metro_receipt.jpg",
+                  "type": "image/jpeg"
+                }
+              ],
+              "place": {
+                "name": "中华街道，福建厦门思明",
+                "lat": 24.450496,
+                "lng": 118.082837,
+                "address": "中华街道，福建厦门思明"
+              },
+              "status": "Completed",
+              "statusRaw": "已完成"
             }
           ],
-          "completed": 11,
-          "total": 12
+          "completed": 13,
+          "total": 13
         },
         {
           "label": "第6天",
@@ -19377,7 +19413,7 @@
           "items": [
             {
               "id": "reczz28lSyTWhvBi",
-              "idx": 82,
+              "idx": 83,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19402,7 +19438,7 @@
             },
             {
               "id": "reczz28lSyTWjTUW",
-              "idx": 83,
+              "idx": 84,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19438,7 +19474,7 @@
             },
             {
               "id": "reczz28lSyTWjaLV",
-              "idx": 84,
+              "idx": 85,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19469,7 +19505,7 @@
             },
             {
               "id": "reczz28lSyTWjA2u",
-              "idx": 85,
+              "idx": 86,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -21975,12 +22011,48 @@
             "lng": 118.111957,
             "address": "华润大厦，福建厦门思明"
           },
-          "status": "InProgress",
-          "statusRaw": "進行中"
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
+        {
+          "id": "reczz28qC12eBVqd",
+          "idx": 82,
+          "tripId": "reczz28lT16H803C",
+          "day": "第5天",
+          "date": "2026-12-26",
+          "slot": "晚上",
+          "start": "2026-12-26 20:55",
+          "overnight": false,
+          "minutes": 1255,
+          "spare": false,
+          "timeText": "20:55",
+          "order": 4,
+          "nature": "巴士",
+          "activity": "地鐵 湖濱東路 → 鎮海路（返酒店）",
+          "plan": "晚餐後地鐵返全季酒店",
+          "note": "",
+          "detail": "地鐵刷碼；20:55 湖濱東路上車 → 21:07 鎮海路下車；車費 ¥3.00；交易單號 1000020820261226008301180231；微信單號 4200003262202612269473537759。",
+          "stay": "",
+          "xhs": "",
+          "images": [
+            {
+              "token": "ZablbrOACoFZ2RxangYcEgJFnnh",
+              "name": "metro_receipt.jpg",
+              "type": "image/jpeg"
+            }
+          ],
+          "place": {
+            "name": "中华街道，福建厦门思明",
+            "lat": 24.450496,
+            "lng": 118.082837,
+            "address": "中华街道，福建厦门思明"
+          },
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWhvBi",
-          "idx": 82,
+          "idx": 83,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22005,7 +22077,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 83,
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22041,7 +22113,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 84,
+          "idx": 85,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22072,7 +22144,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 85,
+          "idx": 86,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22102,8 +22174,8 @@
           "statusRaw": "等待中"
         }
       ],
-      "itemsCount": 86,
-      "completedCount": 64,
+      "itemsCount": 87,
+      "completedCount": 66,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -22188,8 +22260,8 @@
     "tips": []
   },
   "nextId": "reczz28lSyTWgMM2",
-  "itemsCount": 86,
-  "completedCount": 64,
+  "itemsCount": 87,
+  "completedCount": 66,
   "days": [
     {
       "label": "第1天",
@@ -24698,12 +24770,48 @@
             "lng": 118.111957,
             "address": "华润大厦，福建厦门思明"
           },
-          "status": "InProgress",
-          "statusRaw": "進行中"
+          "status": "Completed",
+          "statusRaw": "已完成"
+        },
+        {
+          "id": "reczz28qC12eBVqd",
+          "idx": 82,
+          "tripId": "reczz28lT16H803C",
+          "day": "第5天",
+          "date": "2026-12-26",
+          "slot": "晚上",
+          "start": "2026-12-26 20:55",
+          "overnight": false,
+          "minutes": 1255,
+          "spare": false,
+          "timeText": "20:55",
+          "order": 4,
+          "nature": "巴士",
+          "activity": "地鐵 湖濱東路 → 鎮海路（返酒店）",
+          "plan": "晚餐後地鐵返全季酒店",
+          "note": "",
+          "detail": "地鐵刷碼；20:55 湖濱東路上車 → 21:07 鎮海路下車；車費 ¥3.00；交易單號 1000020820261226008301180231；微信單號 4200003262202612269473537759。",
+          "stay": "",
+          "xhs": "",
+          "images": [
+            {
+              "token": "ZablbrOACoFZ2RxangYcEgJFnnh",
+              "name": "metro_receipt.jpg",
+              "type": "image/jpeg"
+            }
+          ],
+          "place": {
+            "name": "中华街道，福建厦门思明",
+            "lat": 24.450496,
+            "lng": 118.082837,
+            "address": "中华街道，福建厦门思明"
+          },
+          "status": "Completed",
+          "statusRaw": "已完成"
         }
       ],
-      "completed": 11,
-      "total": 12
+      "completed": 13,
+      "total": 13
     },
     {
       "label": "第6天",
@@ -24711,7 +24819,7 @@
       "items": [
         {
           "id": "reczz28lSyTWhvBi",
-          "idx": 82,
+          "idx": 83,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24736,7 +24844,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 83,
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24772,7 +24880,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 84,
+          "idx": 85,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24803,7 +24911,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 85,
+          "idx": 86,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -27309,12 +27417,48 @@
         "lng": 118.111957,
         "address": "华润大厦，福建厦门思明"
       },
-      "status": "InProgress",
-      "statusRaw": "進行中"
+      "status": "Completed",
+      "statusRaw": "已完成"
+    },
+    {
+      "id": "reczz28qC12eBVqd",
+      "idx": 82,
+      "tripId": "reczz28lT16H803C",
+      "day": "第5天",
+      "date": "2026-12-26",
+      "slot": "晚上",
+      "start": "2026-12-26 20:55",
+      "overnight": false,
+      "minutes": 1255,
+      "spare": false,
+      "timeText": "20:55",
+      "order": 4,
+      "nature": "巴士",
+      "activity": "地鐵 湖濱東路 → 鎮海路（返酒店）",
+      "plan": "晚餐後地鐵返全季酒店",
+      "note": "",
+      "detail": "地鐵刷碼；20:55 湖濱東路上車 → 21:07 鎮海路下車；車費 ¥3.00；交易單號 1000020820261226008301180231；微信單號 4200003262202612269473537759。",
+      "stay": "",
+      "xhs": "",
+      "images": [
+        {
+          "token": "ZablbrOACoFZ2RxangYcEgJFnnh",
+          "name": "metro_receipt.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "place": {
+        "name": "中华街道，福建厦门思明",
+        "lat": 24.450496,
+        "lng": 118.082837,
+        "address": "中华街道，福建厦门思明"
+      },
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWhvBi",
-      "idx": 82,
+      "idx": 83,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27339,7 +27483,7 @@
     },
     {
       "id": "reczz28lSyTWjTUW",
-      "idx": 83,
+      "idx": 84,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27375,7 +27519,7 @@
     },
     {
       "id": "reczz28lSyTWjaLV",
-      "idx": 84,
+      "idx": 85,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27406,7 +27550,7 @@
     },
     {
       "id": "reczz28lSyTWjA2u",
-      "idx": 85,
+      "idx": 86,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
