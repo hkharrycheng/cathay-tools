@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:18:17.013053+00:00",
+  "generatedAt": "2026-12-26T03:22:46.806363+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -14940,43 +14940,6 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "自然景點-晨泡溫泉、園區散步",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": null,
-          "天數": "第5天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%A8%E6%B3%A1",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%A8%E6%B3%A1"
-          },
-          "建议停留时长": null,
-          "文字詳細": null,
-          "時間": "07:00–08:00",
-          "景點": null,
-          "活動": "晨泡溫泉、園區散步",
-          "活動性質": "自然景點",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": "晨泡溫泉，園區散步",
-          "計劃日期": 1798214400000
-        },
-        "id": "reczz28lSyTWgivT",
-        "record_id": "reczz28lSyTWgivT"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
               "text": "美食-Holiday Inn",
               "type": "text"
             }
@@ -15014,6 +14977,43 @@
         },
         "id": "reczz28YOv1Yfxyf",
         "record_id": "reczz28YOv1Yfxyf"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
+              "text": "自然景點-晨泡溫泉、園區散步",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": null,
+          "天數": "第5天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%A8%E6%B3%A1",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E6%99%A8%E6%B3%A1"
+          },
+          "建议停留时长": null,
+          "文字詳細": "晨泡溫泉，園區散步，08:00 結束。",
+          "時間": "08:00",
+          "景點": null,
+          "活動": "晨泡溫泉、園區散步",
+          "活動性質": "自然景點",
+          "狀態": "已完成",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "晨泡溫泉，園區散步",
+          "計劃日期": 1798214400000
+        },
+        "id": "reczz28lSyTWgivT",
+        "record_id": "reczz28lSyTWgivT"
       },
       {
         "fields": {
@@ -15132,68 +15132,6 @@
         "fields": {
           "DisplayName": [
             {
-              "text": "住宿-全季酒店（廈門中山路步行街店，宿 26）",
-              "type": "text"
-            }
-          ],
-          "備註": null,
-          "圖片詳細": [
-            {
-              "file_token": "DGEob5YNmo3YGsxwvaycF8USnhf",
-              "name": "quanji_mt.jpg",
-              "size": 948901,
-              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=DGEob5YNmo3YGsxwvaycF8USnhf",
-              "type": "image/jpeg",
-              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/DGEob5YNmo3YGsxwvaycF8USnhf/download"
-            },
-            {
-              "file_token": "Hcx2bRAiooFDh2xgMxUcDbVPnyc",
-              "name": "quanji_agoda.jpg",
-              "size": 218925,
-              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=Hcx2bRAiooFDh2xgMxUcDbVPnyc",
-              "type": "image/jpeg",
-              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/Hcx2bRAiooFDh2xgMxUcDbVPnyc/download"
-            }
-          ],
-          "天數": "第5天",
-          "小紅書參考連結": {
-            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97",
-            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97"
-          },
-          "建议停留时长": null,
-          "文字詳細": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號",
-          "時間": "10:00",
-          "景點": {
-            "address": "思明南路137号中华城一层C1002",
-            "adname": "思明区",
-            "cityname": "厦门市",
-            "full_address": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002",
-            "location": "118.082672,24.452774",
-            "name": "厦门中华城",
-            "pname": "福建省"
-          },
-          "活動": "全季酒店（廈門中山路步行街店，宿 26）",
-          "活動性質": "住宿",
-          "狀態": "等待中",
-          "航班": [
-            {
-              "record_ids": null,
-              "table_id": "tbl97F6lmemjat8V",
-              "text": null,
-              "text_arr": [],
-              "type": "text"
-            }
-          ],
-          "行程": "家庭房 1 間，雙床·無早餐·3 人入住 30-35m²，禁煙",
-          "計劃日期": 1798214400000
-        },
-        "id": "reczz28lSyTWgPS4",
-        "record_id": "reczz28lSyTWgPS4"
-      },
-      {
-        "fields": {
-          "DisplayName": [
-            {
               "text": "自然景點-園林植物園＋鐘鼓索道",
               "type": "text"
             }
@@ -15211,7 +15149,7 @@
           "景點": null,
           "活動": "園林植物園＋鐘鼓索道",
           "活動性質": "自然景點",
-          "狀態": "等待中",
+          "狀態": "跳過",
           "航班": [
             {
               "record_ids": null,
@@ -15277,6 +15215,68 @@
         "fields": {
           "DisplayName": [
             {
+              "text": "住宿-全季酒店（廈門中山路步行街店，宿 26）",
+              "type": "text"
+            }
+          ],
+          "備註": null,
+          "圖片詳細": [
+            {
+              "file_token": "DGEob5YNmo3YGsxwvaycF8USnhf",
+              "name": "quanji_mt.jpg",
+              "size": 948901,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=DGEob5YNmo3YGsxwvaycF8USnhf",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/DGEob5YNmo3YGsxwvaycF8USnhf/download"
+            },
+            {
+              "file_token": "Hcx2bRAiooFDh2xgMxUcDbVPnyc",
+              "name": "quanji_agoda.jpg",
+              "size": 218925,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=Hcx2bRAiooFDh2xgMxUcDbVPnyc",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/Hcx2bRAiooFDh2xgMxUcDbVPnyc/download"
+            }
+          ],
+          "天數": "第5天",
+          "小紅書參考連結": {
+            "link": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97",
+            "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E9%85%92%E5%BA%97"
+          },
+          "建议停留时长": null,
+          "文字詳細": "在線支付 ¥581.26；26 15:00 後入住／27 12:00 前退房；12/26 12:00 前免費取消；地址思明區中山路中華城 A1 棟 244-248 號",
+          "時間": "11:40",
+          "景點": {
+            "address": "思明南路137号中华城一层C1002",
+            "adname": "思明区",
+            "cityname": "厦门市",
+            "full_address": "厦门中华城，福建厦门思明思明南路137号中华城一层C1002",
+            "location": "118.082672,24.452774",
+            "name": "厦门中华城",
+            "pname": "福建省"
+          },
+          "活動": "全季酒店（廈門中山路步行街店，宿 26）",
+          "活動性質": "住宿",
+          "狀態": "等待中",
+          "航班": [
+            {
+              "record_ids": null,
+              "table_id": "tbl97F6lmemjat8V",
+              "text": null,
+              "text_arr": [],
+              "type": "text"
+            }
+          ],
+          "行程": "家庭房 1 間，雙床·無早餐·3 人入住 30-35m²，禁煙",
+          "計劃日期": 1798214400000
+        },
+        "id": "reczz28lSyTWgPS4",
+        "record_id": "reczz28lSyTWgPS4"
+      },
+      {
+        "fields": {
+          "DisplayName": [
+            {
               "text": "美食-午餐",
               "type": "text"
             }
@@ -15289,8 +15289,8 @@
             "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E7%BE%8E%E9%A3%9F"
           },
           "建议停留时长": null,
-          "文字詳細": null,
-          "時間": "12:40–13:10",
+          "文字詳細": "中山路一帶午餐（植物園已跳過）。",
+          "時間": "12:30–13:10",
           "景點": null,
           "活動": "午餐",
           "活動性質": "美食",
@@ -15327,7 +15327,7 @@
           },
           "建议停留时长": null,
           "文字詳細": "4.2km／15 分",
-          "時間": "13:15",
+          "時間": "13:35",
           "景點": null,
           "活動": "酒店 → 東渡碼頭",
           "活動性質": "滴滴",
@@ -15364,7 +15364,7 @@
           },
           "建议停留时长": null,
           "文字詳細": null,
-          "時間": "14:00",
+          "時間": "14:10",
           "景點": null,
           "活動": "東渡 → 三丘田（鼓浪嶼）",
           "活動性質": "船",
@@ -15401,7 +15401,7 @@
           },
           "建议停留时长": null,
           "文字詳細": null,
-          "時間": "14:20–18:00",
+          "時間": "14:30–18:00",
           "景點": null,
           "活動": "鼓浪嶼",
           "活動性質": "自然景點",
