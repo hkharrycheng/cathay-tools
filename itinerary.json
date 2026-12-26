@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-26 19:55",
+  "lastUpdate": "2026-12-26 20:16",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -19417,13 +19417,18 @@
               "activity": "CX977 廈門 → 香港",
               "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
               "note": "",
-              "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+              "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 27 排隊第 2，未 check-in；5 人 standby／2 席 available。",
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
               "images": [
                 {
                   "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
                   "name": "cx977.jpg",
+                  "type": "image/jpeg"
+                },
+                {
+                  "token": "LIe1bHxkcohQQdxIskpc1jgdn8c",
+                  "name": "cx977_standby.jpg",
                   "type": "image/jpeg"
                 }
               ],
@@ -22015,13 +22020,18 @@
           "activity": "CX977 廈門 → 香港",
           "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
           "note": "",
-          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 27 排隊第 2，未 check-in；5 人 standby／2 席 available。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
           "images": [
             {
               "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
               "name": "cx977.jpg",
+              "type": "image/jpeg"
+            },
+            {
+              "token": "LIe1bHxkcohQQdxIskpc1jgdn8c",
+              "name": "cx977_standby.jpg",
               "type": "image/jpeg"
             }
           ],
@@ -24741,13 +24751,18 @@
           "activity": "CX977 廈門 → 香港",
           "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
           "note": "",
-          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 27 排隊第 2，未 check-in；5 人 standby／2 席 available。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
           "images": [
             {
               "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
               "name": "cx977.jpg",
+              "type": "image/jpeg"
+            },
+            {
+              "token": "LIe1bHxkcohQQdxIskpc1jgdn8c",
+              "name": "cx977_standby.jpg",
               "type": "image/jpeg"
             }
           ],
@@ -27339,13 +27354,18 @@
       "activity": "CX977 廈門 → 香港",
       "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
       "note": "",
-      "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；773 直飛·SA；成人 166 HKD；2PC",
+      "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 27 排隊第 2，未 check-in；5 人 standby／2 席 available。",
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
       "images": [
         {
           "token": "HsbLbDGEuo8QQBxpJsGcRLtin9c",
           "name": "cx977.jpg",
+          "type": "image/jpeg"
+        },
+        {
+          "token": "LIe1bHxkcohQQdxIskpc1jgdn8c",
+          "name": "cx977_standby.jpg",
           "type": "image/jpeg"
         }
       ],
