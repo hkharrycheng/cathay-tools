@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T16:47:20.860964+00:00",
+  "generatedAt": "2026-12-26T16:54:07.864393+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
       {
         "fields": {
-          "% Booked": 0.99236641221374,
-          "% Staff": 0.0296296296296296,
+          "% Booked": 0.99618320610687,
+          "% Staff": 0.0187265917602996,
           "Asia Miles Used": "7000",
-          "Booked": "260",
+          "Booked": "261",
           "Capacity": "262",
-          "Checked-In": "85",
+          "Checked-In": "102",
           "Discount %": 0.885041551246537,
           "Display Name": [
             {
@@ -23,7 +23,7 @@
           "Final Status Prob": null,
           "Flight Number": "CX977",
           "From": "XMN",
-          "No. of Staff": 8,
+          "No. of Staff": 5,
           "Original Cap Screen": [
             {
               "file_token": "V04UbC8boohidWxNaz5cHTnOnGb",
@@ -40,6 +40,14 @@
               "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=MUASbsjXYo7BDwxakBNcRVsinhe",
               "type": "image/jpeg",
               "url": "https://open.feishu.cn/open-apis/drive/v1/medias/MUASbsjXYo7BDwxakBNcRVsinhe/download"
+            },
+            {
+              "file_token": "EmpNbzTLyo9kb2xEvf0coXg0nTg",
+              "name": "cx977_late.jpg",
+              "size": 507823,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=EmpNbzTLyo9kb2xEvf0coXg0nTg",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/EmpNbzTLyo9kb2xEvf0coXg0nTg/download"
             }
           ],
           "Outport Location": {
@@ -53,9 +61,9 @@
           },
           "P11": null,
           "P25": "1",
-          "P27": "1",
-          "P29": "2",
-          "P31": "4",
+          "P27": "0",
+          "P29": "1",
+          "P31": "3",
           "P33": null,
           "Passengers": [
             {
@@ -16653,6 +16661,14 @@
               "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=LIe1bHxkcohQQdxIskpc1jgdn8c",
               "type": "image/jpeg",
               "url": "https://open.feishu.cn/open-apis/drive/v1/medias/LIe1bHxkcohQQdxIskpc1jgdn8c/download"
+            },
+            {
+              "file_token": "J3YSbusf0obC01xF2Fnc32EXnff",
+              "name": "cx977_late.jpg",
+              "size": 507823,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=J3YSbusf0obC01xF2Fnc32EXnff",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/J3YSbusf0obC01xF2Fnc32EXnff/download"
             }
           ],
           "天數": "第6天",
@@ -16661,7 +16677,7 @@
             "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF"
           },
           "建议停留时长": null,
-          "文字詳細": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 27 排隊第 2，未 check-in；5 人 standby／2 席 available。",
+          "文字詳細": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 排隊第 1；4 人 standby／1 席 available（更新於 27 Dec 00:14）。",
           "時間": "12:15",
           "景點": null,
           "活動": "CX977 廈門 → 香港",
