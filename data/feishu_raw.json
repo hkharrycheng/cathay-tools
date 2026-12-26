@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:34:33.538426+00:00",
+  "generatedAt": "2026-12-26T11:54:57.813510+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -15338,7 +15338,7 @@
           "景點": null,
           "活動": "午餐",
           "活動性質": "美食",
-          "狀態": "等待中",
+          "狀態": "已完成",
           "航班": [
             {
               "record_ids": null,
