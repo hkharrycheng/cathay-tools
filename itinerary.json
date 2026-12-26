@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-26 16:51",
+  "lastUpdate": "2026-12-26 19:34",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -19351,16 +19351,21 @@
               "timeText": "19:00",
               "order": 4,
               "nature": "美食",
-              "activity": "中山路晚餐",
-              "plan": "中山路晚餐，宿全季酒店",
-              "note": "",
-              "detail": "",
+              "activity": "宴遇（廈門萬象城店）晚餐",
+              "plan": "宴遇萬象城店晚餐，之後返全季酒店",
+              "note": "地址：湖濱東路99號廈門萬象城 L3 層 L327",
+              "detail": "宴遇（廈門萬象城店）；19:00 開始晚餐；營業 11:00–21:00，人均 ¥141，評分 4.5。",
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%99%9A%E9%A4%90",
               "images": [],
-              "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "place": {
+                "name": "华润大厦，福建厦门思明",
+                "lat": 24.471836,
+                "lng": 118.111957,
+                "address": "华润大厦，福建厦门思明"
+              },
+              "status": "InProgress",
+              "statusRaw": "進行中"
             }
           ],
           "completed": 10,
@@ -21952,16 +21957,21 @@
           "timeText": "19:00",
           "order": 4,
           "nature": "美食",
-          "activity": "中山路晚餐",
-          "plan": "中山路晚餐，宿全季酒店",
-          "note": "",
-          "detail": "",
+          "activity": "宴遇（廈門萬象城店）晚餐",
+          "plan": "宴遇萬象城店晚餐，之後返全季酒店",
+          "note": "地址：湖濱東路99號廈門萬象城 L3 層 L327",
+          "detail": "宴遇（廈門萬象城店）；19:00 開始晚餐；營業 11:00–21:00，人均 ¥141，評分 4.5。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%99%9A%E9%A4%90",
           "images": [],
-          "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "place": {
+            "name": "华润大厦，福建厦门思明",
+            "lat": 24.471836,
+            "lng": 118.111957,
+            "address": "华润大厦，福建厦门思明"
+          },
+          "status": "InProgress",
+          "statusRaw": "進行中"
         },
         {
           "id": "reczz28lSyTWhvBi",
@@ -24665,16 +24675,21 @@
           "timeText": "19:00",
           "order": 4,
           "nature": "美食",
-          "activity": "中山路晚餐",
-          "plan": "中山路晚餐，宿全季酒店",
-          "note": "",
-          "detail": "",
+          "activity": "宴遇（廈門萬象城店）晚餐",
+          "plan": "宴遇萬象城店晚餐，之後返全季酒店",
+          "note": "地址：湖濱東路99號廈門萬象城 L3 層 L327",
+          "detail": "宴遇（廈門萬象城店）；19:00 開始晚餐；營業 11:00–21:00，人均 ¥141，評分 4.5。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%99%9A%E9%A4%90",
           "images": [],
-          "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "place": {
+            "name": "华润大厦，福建厦门思明",
+            "lat": 24.471836,
+            "lng": 118.111957,
+            "address": "华润大厦，福建厦门思明"
+          },
+          "status": "InProgress",
+          "statusRaw": "進行中"
         }
       ],
       "completed": 10,
@@ -27266,16 +27281,21 @@
       "timeText": "19:00",
       "order": 4,
       "nature": "美食",
-      "activity": "中山路晚餐",
-      "plan": "中山路晚餐，宿全季酒店",
-      "note": "",
-      "detail": "",
+      "activity": "宴遇（廈門萬象城店）晚餐",
+      "plan": "宴遇萬象城店晚餐，之後返全季酒店",
+      "note": "地址：湖濱東路99號廈門萬象城 L3 層 L327",
+      "detail": "宴遇（廈門萬象城店）；19:00 開始晚餐；營業 11:00–21:00，人均 ¥141，評分 4.5。",
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%99%9A%E9%A4%90",
       "images": [],
-      "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "place": {
+        "name": "华润大厦，福建厦门思明",
+        "lat": 24.471836,
+        "lng": 118.111957,
+        "address": "华润大厦，福建厦门思明"
+      },
+      "status": "InProgress",
+      "statusRaw": "進行中"
     },
     {
       "id": "reczz28lSyTWhvBi",
