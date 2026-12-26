@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-26 21:25",
+  "lastUpdate": "2026-12-26 21:27",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -16791,7 +16791,7 @@
       "label": "福州+廈門 2026 六天遊",
       "city": "廈門",
       "startDate": "2026-12-22",
-      "planCount": 87,
+      "planCount": 88,
       "trip": {
         "name": "2026-12-22 → 2026-12-27",
         "start": "2026-12-22",
@@ -19402,10 +19402,40 @@
               },
               "status": "Completed",
               "statusRaw": "已完成"
+            },
+            {
+              "id": "reczz28qC3kvEFYR",
+              "idx": 83,
+              "tripId": "reczz28lT16H803C",
+              "day": "第5天",
+              "date": "2026-12-26",
+              "slot": "晚上",
+              "start": "2026-12-26 21:07",
+              "overnight": false,
+              "minutes": 1267,
+              "spare": false,
+              "timeText": "21:07",
+              "order": 4,
+              "nature": "商城",
+              "activity": "盒馬鮮生（中華城店）逛",
+              "plan": "晚餐後地鐵返酒店順路逛盒馬鮮生",
+              "note": "",
+              "detail": "地鐵落地鐵後，於中華城盒馬鮮生逛；地址思明南路189號中華城南區B1層；營業 09:00–22:00。",
+              "stay": "",
+              "xhs": "",
+              "images": [],
+              "place": {
+                "name": "厦门中华城，福建厦门思明",
+                "lat": 24.452775,
+                "lng": 118.082625,
+                "address": "厦门中华城，福建厦门思明"
+              },
+              "status": "InProgress",
+              "statusRaw": "進行中"
             }
           ],
           "completed": 13,
-          "total": 13
+          "total": 14
         },
         {
           "label": "第6天",
@@ -19413,7 +19443,7 @@
           "items": [
             {
               "id": "reczz28lSyTWhvBi",
-              "idx": 83,
+              "idx": 84,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19438,7 +19468,7 @@
             },
             {
               "id": "reczz28lSyTWjTUW",
-              "idx": 84,
+              "idx": 85,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19474,7 +19504,7 @@
             },
             {
               "id": "reczz28lSyTWjaLV",
-              "idx": 85,
+              "idx": 86,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -19505,7 +19535,7 @@
             },
             {
               "id": "reczz28lSyTWjA2u",
-              "idx": 86,
+              "idx": 87,
               "tripId": "reczz28lT16H803C",
               "day": "第6天",
               "date": "2026-12-27",
@@ -22051,8 +22081,38 @@
           "statusRaw": "已完成"
         },
         {
-          "id": "reczz28lSyTWhvBi",
+          "id": "reczz28qC3kvEFYR",
           "idx": 83,
+          "tripId": "reczz28lT16H803C",
+          "day": "第5天",
+          "date": "2026-12-26",
+          "slot": "晚上",
+          "start": "2026-12-26 21:07",
+          "overnight": false,
+          "minutes": 1267,
+          "spare": false,
+          "timeText": "21:07",
+          "order": 4,
+          "nature": "商城",
+          "activity": "盒馬鮮生（中華城店）逛",
+          "plan": "晚餐後地鐵返酒店順路逛盒馬鮮生",
+          "note": "",
+          "detail": "地鐵落地鐵後，於中華城盒馬鮮生逛；地址思明南路189號中華城南區B1層；營業 09:00–22:00。",
+          "stay": "",
+          "xhs": "",
+          "images": [],
+          "place": {
+            "name": "厦门中华城，福建厦门思明",
+            "lat": 24.452775,
+            "lng": 118.082625,
+            "address": "厦门中华城，福建厦门思明"
+          },
+          "status": "InProgress",
+          "statusRaw": "進行中"
+        },
+        {
+          "id": "reczz28lSyTWhvBi",
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22077,7 +22137,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 84,
+          "idx": 85,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22113,7 +22173,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 85,
+          "idx": 86,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22144,7 +22204,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 86,
+          "idx": 87,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -22174,7 +22234,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "itemsCount": 87,
+      "itemsCount": 88,
       "completedCount": 66,
       "shots": [
         {
@@ -22260,7 +22320,7 @@
     "tips": []
   },
   "nextId": "reczz28lSyTWgMM2",
-  "itemsCount": 87,
+  "itemsCount": 88,
   "completedCount": 66,
   "days": [
     {
@@ -24808,10 +24868,40 @@
           },
           "status": "Completed",
           "statusRaw": "已完成"
+        },
+        {
+          "id": "reczz28qC3kvEFYR",
+          "idx": 83,
+          "tripId": "reczz28lT16H803C",
+          "day": "第5天",
+          "date": "2026-12-26",
+          "slot": "晚上",
+          "start": "2026-12-26 21:07",
+          "overnight": false,
+          "minutes": 1267,
+          "spare": false,
+          "timeText": "21:07",
+          "order": 4,
+          "nature": "商城",
+          "activity": "盒馬鮮生（中華城店）逛",
+          "plan": "晚餐後地鐵返酒店順路逛盒馬鮮生",
+          "note": "",
+          "detail": "地鐵落地鐵後，於中華城盒馬鮮生逛；地址思明南路189號中華城南區B1層；營業 09:00–22:00。",
+          "stay": "",
+          "xhs": "",
+          "images": [],
+          "place": {
+            "name": "厦门中华城，福建厦门思明",
+            "lat": 24.452775,
+            "lng": 118.082625,
+            "address": "厦门中华城，福建厦门思明"
+          },
+          "status": "InProgress",
+          "statusRaw": "進行中"
         }
       ],
       "completed": 13,
-      "total": 13
+      "total": 14
     },
     {
       "label": "第6天",
@@ -24819,7 +24909,7 @@
       "items": [
         {
           "id": "reczz28lSyTWhvBi",
-          "idx": 83,
+          "idx": 84,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24844,7 +24934,7 @@
         },
         {
           "id": "reczz28lSyTWjTUW",
-          "idx": 84,
+          "idx": 85,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24880,7 +24970,7 @@
         },
         {
           "id": "reczz28lSyTWjaLV",
-          "idx": 85,
+          "idx": 86,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -24911,7 +25001,7 @@
         },
         {
           "id": "reczz28lSyTWjA2u",
-          "idx": 86,
+          "idx": 87,
           "tripId": "reczz28lT16H803C",
           "day": "第6天",
           "date": "2026-12-27",
@@ -27457,8 +27547,38 @@
       "statusRaw": "已完成"
     },
     {
-      "id": "reczz28lSyTWhvBi",
+      "id": "reczz28qC3kvEFYR",
       "idx": 83,
+      "tripId": "reczz28lT16H803C",
+      "day": "第5天",
+      "date": "2026-12-26",
+      "slot": "晚上",
+      "start": "2026-12-26 21:07",
+      "overnight": false,
+      "minutes": 1267,
+      "spare": false,
+      "timeText": "21:07",
+      "order": 4,
+      "nature": "商城",
+      "activity": "盒馬鮮生（中華城店）逛",
+      "plan": "晚餐後地鐵返酒店順路逛盒馬鮮生",
+      "note": "",
+      "detail": "地鐵落地鐵後，於中華城盒馬鮮生逛；地址思明南路189號中華城南區B1層；營業 09:00–22:00。",
+      "stay": "",
+      "xhs": "",
+      "images": [],
+      "place": {
+        "name": "厦门中华城，福建厦门思明",
+        "lat": 24.452775,
+        "lng": 118.082625,
+        "address": "厦门中华城，福建厦门思明"
+      },
+      "status": "InProgress",
+      "statusRaw": "進行中"
+    },
+    {
+      "id": "reczz28lSyTWhvBi",
+      "idx": 84,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27483,7 +27603,7 @@
     },
     {
       "id": "reczz28lSyTWjTUW",
-      "idx": 84,
+      "idx": 85,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27519,7 +27639,7 @@
     },
     {
       "id": "reczz28lSyTWjaLV",
-      "idx": 85,
+      "idx": 86,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
@@ -27550,7 +27670,7 @@
     },
     {
       "id": "reczz28lSyTWjA2u",
-      "idx": 86,
+      "idx": 87,
       "tripId": "reczz28lT16H803C",
       "day": "第6天",
       "date": "2026-12-27",
