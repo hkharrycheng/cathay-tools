@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-27 11:40",
+  "lastUpdate": "2026-12-27 12:10",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -19549,7 +19549,7 @@
               "activity": "CX977 廈門 → 香港",
               "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
               "note": "",
-              "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 11:38）；餘 3 人 standby／0 席 available。",
+              "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 12:08）；Standby 0，滿員。",
               "stay": "",
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
               "images": [
@@ -19581,6 +19581,11 @@
                 {
                   "token": "QsPlbfreno3I3lx6ayac4VS3nyg",
                   "name": "cx977_1138.jpg",
+                  "type": "image/jpeg"
+                },
+                {
+                  "token": "M2AvbTxzoovoVBx4DnAcgnl9nXf",
+                  "name": "cx977_1208.jpg",
                   "type": "image/jpeg"
                 }
               ],
@@ -22304,7 +22309,7 @@
           "activity": "CX977 廈門 → 香港",
           "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
           "note": "",
-          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 11:38）；餘 3 人 standby／0 席 available。",
+          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 12:08）；Standby 0，滿員。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
           "images": [
@@ -22336,6 +22341,11 @@
             {
               "token": "QsPlbfreno3I3lx6ayac4VS3nyg",
               "name": "cx977_1138.jpg",
+              "type": "image/jpeg"
+            },
+            {
+              "token": "M2AvbTxzoovoVBx4DnAcgnl9nXf",
+              "name": "cx977_1208.jpg",
               "type": "image/jpeg"
             }
           ],
@@ -25187,7 +25197,7 @@
           "activity": "CX977 廈門 → 香港",
           "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
           "note": "",
-          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 11:38）；餘 3 人 standby／0 席 available。",
+          "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 12:08）；Standby 0，滿員。",
           "stay": "",
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
           "images": [
@@ -25219,6 +25229,11 @@
             {
               "token": "QsPlbfreno3I3lx6ayac4VS3nyg",
               "name": "cx977_1138.jpg",
+              "type": "image/jpeg"
+            },
+            {
+              "token": "M2AvbTxzoovoVBx4DnAcgnl9nXf",
+              "name": "cx977_1208.jpg",
               "type": "image/jpeg"
             }
           ],
@@ -27942,7 +27957,7 @@
       "activity": "CX977 廈門 → 香港",
       "plan": "CX977 XMN 12:15 → HKG 14:00（已出票）",
       "note": "",
-      "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 11:38）；餘 3 人 standby／0 席 available。",
+      "detail": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 Accepted（27 Dec 12:08）；Standby 0，滿員。",
       "stay": "",
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF",
       "images": [
@@ -27974,6 +27989,11 @@
         {
           "token": "QsPlbfreno3I3lx6ayac4VS3nyg",
           "name": "cx977_1138.jpg",
+          "type": "image/jpeg"
+        },
+        {
+          "token": "M2AvbTxzoovoVBx4DnAcgnl9nXf",
+          "name": "cx977_1208.jpg",
           "type": "image/jpeg"
         }
       ],
