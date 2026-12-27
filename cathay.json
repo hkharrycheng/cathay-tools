@@ -1,6 +1,6 @@
 {
   "version": "1.22",
-  "lastUpdate": "2026-12-27 00:54",
+  "lastUpdate": "2026-12-27 08:22",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "ticketsTable": "tbl97F6lmemjat8V",
@@ -258,7 +258,7 @@
       "planeModel": "Airbus A330-300 (33E)",
       "capacity": 262.0,
       "booked": 261.0,
-      "checkedIn": 102.0,
+      "checkedIn": 109.0,
       "bookedPercent": 0.99618320610687,
       "p25": 1.0,
       "p27": 0.0,
@@ -1232,7 +1232,7 @@
       "planeModel": "Airbus A330-300 (33E)",
       "capacity": 262.0,
       "booked": 261.0,
-      "checkedIn": 102.0,
+      "checkedIn": 109.0,
       "bookedPercent": 0.99618320610687,
       "p25": 1.0,
       "p27": 0.0,
