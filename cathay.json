@@ -1,1 +1,1978 @@
-{"version":"1.23","lastUpdate":"2026-12-27 08:22","source":{"baseToken":"C2x4byTkEaN3Ths9FXwcagDSn5e","ticketsTable":"tbl97F6lmemjat8V","passengersTable":"tbleF9mFy3Kfyo77"},"stats":{"noOfFlights":26,"totalTickets":27,"successful":19,"successRate":0.7308,"avgBooked":0.9147,"avgStaffPercent":0.0392,"avgStaffCount":13.7407,"avgDiscount":0.8844,"statusDist":[{"status":"Accepted","count":19},{"status":"Rejected","count":4},{"status":"No Show","count":3}]},"rollingProb":[{"time":"2026-05-16 08:10","prob":0.0},{"time":"2026-05-16 10:25","prob":0.5},{"time":"2026-06-05 10:15","prob":0.666666666666667},{"time":"2026-06-14 14:45","prob":0.75},{"time":"2026-07-01 10:15","prob":0.7},{"time":"2026-07-02 10:15","prob":0.75},{"time":"2026-07-05 14:45","prob":0.714285714285714},{"time":"2026-07-06 14:45","prob":0.75},{"time":"2026-08-20 08:15","prob":0.777777777777778},{"time":"2026-08-21 01:15","prob":0.8},{"time":"2026-08-28 09:25","prob":0.818181818181818},{"time":"2026-08-29 10:15","prob":0.833333333333333},{"time":"2026-09-02 15:55","prob":0.846153846153846},{"time":"2026-09-08 09:25","prob":0.857142857142857},{"time":"2026-09-13 13:40","prob":0.833333333333333},{"time":"2026-09-21 00:40","prob":0.78125},{"time":"2026-09-21 09:15","prob":0.794117647058823},{"time":"2026-10-13 10:00","prob":0.805555555555556},{"time":"2026-10-27 16:30","prob":0.815789473684211},{"time":"2026-11-06 18:25","prob":0.825},{"time":"2026-11-27 22:45","prob":0.785714285714286},{"time":"2026-11-28 22:45","prob":0.795454545454545},{"time":"2026-11-30 08:55","prob":0.760869565217391},{"time":"2026-11-30 10:30","prob":0.770833333333333},{"time":"2026-12-04 18:10","prob":0.78},{"time":"2026-12-22 08:20","prob":0.788461538461538}],"staffTrend":[{"time":"2026-05-16 08:10","staff":37.0},{"time":"2026-05-16 10:25","staff":34.0},{"time":"2026-06-05 10:15","staff":5.0},{"time":"2026-06-14 14:45","staff":7.0},{"time":"2026-07-01 10:15","staff":0.0},{"time":"2026-07-02 10:15","staff":6.0},{"time":"2026-07-05 14:45","staff":5.0},{"time":"2026-07-06 14:45","staff":5.0},{"time":"2026-08-20 08:15","staff":33.0},{"time":"2026-08-21 01:15","staff":10.0},{"time":"2026-08-28 09:25","staff":33.0},{"time":"2026-08-29 10:15","staff":9.0},{"time":"2026-09-02 15:55","staff":20.0},{"time":"2026-09-08 09:25","staff":28.0},{"time":"2026-09-13 13:40","staff":7.0},{"time":"2026-09-21 00:40","staff":10.0},{"time":"2026-09-21 09:15","staff":8.0},{"time":"2026-10-13 10:00","staff":18.0},{"time":"2026-10-27 16:30","staff":16.0},{"time":"2026-11-06 18:25","staff":10.0},{"time":"2026-11-27 22:45","staff":4.0},{"time":"2026-11-28 22:45","staff":6.0},{"time":"2026-11-30 08:55","staff":18.0},{"time":"2026-11-30 10:30","staff":6.0},{"time":"2026-12-04 18:10","staff":24.0},{"time":"2026-12-22 08:20","staff":7.0},{"time":"2026-12-27 12:15","staff":5.0}],"tickets":[{"id":"reczz28lTRKRgVtD","displayName":"CX977 XMN > HKG","flightNumber":"CX977","from":"XMN","to":"HKG","startTime":"2026-12-27 12:15","endTime":"2026-12-27 14:00","planeModel":"Airbus A330-300 (33E)","capacity":262.0,"booked":261.0,"checkedIn":109.0,"bookedPercent":0.99618320610687,"p25":1.0,"p27":0.0,"p29":1.0,"p31":3.0,"p33":null,"noOfStaff":5.0,"staffPercent":0.0187265917602996,"yHk":166.0,"yListedHk":1444.0,"yMilesHk":262.0,"discount":0.885041551246537,"asiaMilesUsed":7000.0,"finalStatus":null,"finalStatusProb":null,"rollingProb":null,"outport":"{\"address\": \"枋钟路\", \"adname\": \"湖里区\", \"cityname\": \"厦门市\", \"full_address\": \"厦门高崎国际机场，福建厦门湖里枋钟路\", \"location\": \"118.13709,24.539495\", \"name\": \"厦门高崎国际机场\", \"pname\": \"福建省\"}","passengers":["我"],"screenshots":["https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=V04UbC8boohidWxNaz5cHTnOnGb"]},{"id":"reczz28lTRKRdXag","displayName":"CX994 HKG > FOC","flightNumber":"CX994","from":"HKG","to":"FOC","startTime":"2026-12-22 08:20","endTime":"2026-12-22 10:05","planeModel":"Airbus A330-300 (33B)","capacity":307.0,"booked":121.0,"checkedIn":101.0,"bookedPercent":0.39413680781759,"p25":1.0,"p27":3.0,"p29":null,"p31":3.0,"p33":null,"noOfStaff":7.0,"staffPercent":0.0222929936305732,"yHk":415.0,"yListedHk":1919.0,"yMilesHk":318.0,"discount":0.783741532047942,"asiaMilesUsed":7000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.788461538461538,"outport":"{\"address\": \"空港大道\", \"adname\": \"长乐区\", \"cityname\": \"福州市\", \"full_address\": \"福州长乐国际机场，福建福州长乐空港大道\", \"location\": \"119.674067,25.928974\", \"name\": \"福州长乐国际机场\", \"pname\": \"福建省\"}","passengers":["我","老婆","姐姐","妹妹"],"screenshots":["https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=JOJYbc4hUoU0ydxffOFcHNRwnIh","https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=EHq2bRmKPoaDHdx7aWecsLNbnUb","https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=AREsbLEYJowGiQxzzuLcIbLAnmf"]},{"id":"reczz28hUXaFny4K","displayName":"CX505 NRT > HKG","flightNumber":"CX505","from":"NRT","to":"HKG","startTime":"2026-12-04 18:10","endTime":"2026-12-04 22:30","planeModel":"Boeing 777-300 (77P)","capacity":437.0,"booked":429.0,"checkedIn":416.0,"bookedPercent":0.981693363844394,"p25":9.0,"p27":5.0,"p29":5.0,"p31":5.0,"p33":null,"noOfStaff":24.0,"staffPercent":0.052060737527115,"yHk":456.0,"yListedHk":5100.0,"yMilesHk":549.0,"discount":0.910588235294118,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.78,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"成田市\", \"full_address\": \"千叶成田\", \"location\": \"140.3929,35.772\", \"name\": \"成田\", \"pname\": \"千叶县\"}","passengers":["沖舅父"],"screenshots":["screenshots/flight_load.jpg"]},{"id":"reczz28fkZ6e6IPc","displayName":"CX520 HKG > NRT","flightNumber":"CX520","from":"HKG","to":"NRT","startTime":"2026-11-30 10:30","endTime":"2026-11-30 15:30","planeModel":"Boeing 777-300 (77P)","capacity":438.0,"booked":416.0,"checkedIn":403.0,"bookedPercent":0.949771689497717,"p25":3.0,"p27":2.0,"p29":null,"p31":1.0,"p33":null,"noOfStaff":6.0,"staffPercent":0.0135135135135135,"yHk":505.0,"yListedHk":4298.0,"yMilesHk":459.0,"discount":0.882503489995347,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.770833333333333,"outport":null,"passengers":["沖舅父"],"screenshots":["screenshots/CX520_20261130_full.jpg","screenshots/CX520_boarding_pass.jpg"]},{"id":"reczz28fkZ6e5NCB","displayName":"CX548 HKG > HND","flightNumber":"CX548","from":"HKG","to":"HND","startTime":"2026-11-30 08:55","endTime":"2026-11-30 13:45","planeModel":"Boeing 777-300 (77J)","capacity":361.0,"booked":352.0,"checkedIn":352.0,"bookedPercent":0.975069252077562,"p25":11.0,"p27":3.0,"p29":2.0,"p31":null,"p33":2.0,"noOfStaff":18.0,"staffPercent":0.0474934036939314,"yHk":505.0,"yListedHk":4298.0,"yMilesHk":459.0,"discount":0.882503489995347,"asiaMilesUsed":13000.0,"finalStatus":"Rejected","finalStatusProb":0.0,"rollingProb":0.760869565217391,"outport":null,"passengers":["沖舅父"],"screenshots":["screenshots/CX548_20261130_full.jpg"]},{"id":"reczz28f6JPcyFQG","displayName":"CX640 KTM > HKG","flightNumber":"CX640","from":"KTM","to":"HKG","startTime":"2026-11-28 22:45","endTime":"2026-11-29 05:15","planeModel":"Airbus A330-300 (33P)","capacity":317.0,"booked":318.0,"checkedIn":316.0,"bookedPercent":1.00315457413249,"p25":2.0,"p27":2.0,"p29":null,"p31":2.0,"p33":null,"noOfStaff":6.0,"staffPercent":0.0185758513931889,"yHk":396.0,"yListedHk":8900.0,"yMilesHk":null,"discount":0.955505617977528,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.795454545454545,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"Kathmandu\", \"full_address\": \"BagmatiKathmandu\", \"location\": \"85.3591,27.6966\", \"name\": \"Kathmandu\", \"pname\": \"Bagmati\"}","passengers":["鄭家瑩"],"screenshots":["screenshots/image.png"]},{"id":"reczz28el5eXaECZ","displayName":"CX640 KTM > HKG","flightNumber":"CX640","from":"KTM","to":"HKG","startTime":"2026-11-27 22:45","endTime":"2026-11-28 05:15","planeModel":"Airbus A330-300 (33P)","capacity":317.0,"booked":317.0,"checkedIn":317.0,"bookedPercent":1.0,"p25":1.0,"p27":2.0,"p29":null,"p31":1.0,"p33":null,"noOfStaff":4.0,"staffPercent":0.0124610591900312,"yHk":396.0,"yListedHk":8900.0,"yMilesHk":null,"discount":0.955505617977528,"asiaMilesUsed":13000.0,"finalStatus":"Rejected","finalStatusProb":0.0,"rollingProb":0.785714285714286,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"Kathmandu\", \"full_address\": \"BagmatiKathmandu\", \"location\": \"85.3591,27.6966\", \"name\": \"Kathmandu\", \"pname\": \"Bagmati\"}","passengers":["鄭家瑩"],"screenshots":["screenshots/CX640_20261127.png"]},{"id":"reczz28WLjAxoZow","displayName":"CX603 HKG > KTM","flightNumber":"CX603","from":"HKG","to":"KTM","startTime":"2026-11-06 18:25","endTime":"2026-11-06 21:30","planeModel":"Airbus A330-300 (33P)","capacity":317.0,"booked":307.0,"checkedIn":303.0,"bookedPercent":0.968454258675079,"p25":1.0,"p27":3.0,"p29":0.0,"p31":2.0,"p33":4.0,"noOfStaff":10.0,"staffPercent":0.0305810397553517,"yHk":531.0,"yListedHk":5805.0,"yMilesHk":459.0,"discount":0.908527131782946,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.825,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"Kathmandu\", \"full_address\": \"BagmatiKathmandu\", \"location\": \"85.3591,27.6966\", \"name\": \"Kathmandu\", \"pname\": \"Bagmati\"}","passengers":["鄭家瑩"],"screenshots":["screenshots/cx603_accepted.jpg"]},{"id":"reczz28SKYWtDeD1","displayName":"CX784 DPS > HKG","flightNumber":"CX784","from":"DPS","to":"HKG","startTime":"2026-10-27 16:30","endTime":"2026-10-27 21:35","planeModel":"Airbus A330-300 (33B)","capacity":307.0,"booked":305.0,"checkedIn":301.0,"bookedPercent":0.993485342019544,"p25":10.0,"p27":3.0,"p29":null,"p31":2.0,"p33":1.0,"noOfStaff":16.0,"staffPercent":0.0495356037151703,"yHk":255.0,"yListedHk":3251.0,"yMilesHk":419.0,"discount":0.921562596124269,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.815789473684211,"outport":"{\"address\": \"\", \"adname\": \"Kuta\", \"cityname\": \"巴东县\", \"full_address\": \"Tuban，巴厘岛巴东Kuta\", \"location\": \"115.1675,-8.7482\", \"name\": \"Tuban\", \"pname\": \"巴厘岛\"}","passengers":["鄭家瑩","Mother"],"screenshots":["screenshots/cap_1027b.jpg"]},{"id":"reczz28MTLsUcb1v","displayName":"CX785 HKG > DPS","flightNumber":"CX785","from":"HKG","to":"DPS","startTime":"2026-10-13 10:00","endTime":"2026-10-13 15:00","planeModel":"Boeing 777-300 (77P)","capacity":438.0,"booked":393.0,"checkedIn":388.0,"bookedPercent":0.897260273972603,"p25":10.0,"p27":5.0,"p29":2.0,"p31":1.0,"p33":null,"noOfStaff":18.0,"staffPercent":0.0394736842105263,"yHk":505.0,"yListedHk":5427.0,"yMilesHk":459.0,"discount":0.906946747742768,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.805555555555556,"outport":"{\"address\": \"\", \"adname\": \"Kuta\", \"cityname\": \"巴东县\", \"full_address\": \"Tuban，巴厘岛巴东Kuta\", \"location\": \"115.1675,-8.7482\", \"name\": \"Tuban\", \"pname\": \"巴厘岛\"}","passengers":["鄭家瑩","Mother"],"screenshots":["screenshots/CX785_20261013.jpg"]},{"id":"recvvxwlIHWx66","displayName":"CX815 YVR > HKG","flightNumber":"CX815","from":"YVR","to":"HKG","startTime":"2026-09-21 09:15","endTime":"2026-09-22 14:20","planeModel":"Boeing 777-300 (77K)","capacity":368.0,"booked":364.0,"checkedIn":349.0,"bookedPercent":0.989130434782609,"p25":2.0,"p27":3.0,"p29":3.0,"p31":0.0,"p33":0.0,"noOfStaff":8.0,"staffPercent":0.0212765957446809,"yHk":652.0,"yListedHk":4243.0,"yMilesHk":1592.0,"discount":0.846335140230969,"asiaMilesUsed":27000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.794117647058823,"outport":"{\"address\": \"\", \"adname\": \"Richmond\", \"cityname\": \"大温哥华区域局\", \"full_address\": \"不列颠哥伦比亚大温哥华Richmond\", \"location\": \"-123.1816,49.1967\", \"name\": \"Richmond\", \"pname\": \"不列颠哥伦比亚省\"}","passengers":["鄭家瑩"],"screenshots":["screenshots/CX815_20260921.jpg"]},{"id":"recvvRkaiEMT2Y","displayName":"CX865 YVR > HKG","flightNumber":"CX865","from":"YVR","to":"HKG","startTime":"2026-09-21 00:40","endTime":"2026-09-22 05:35","planeModel":"Boeing 777-300 (77J)","capacity":361.0,"booked":352.0,"checkedIn":153.0,"bookedPercent":0.975069252077562,"p25":4.0,"p27":2.0,"p29":2.0,"p31":2.0,"p33":0.0,"noOfStaff":10.0,"staffPercent":0.0269541778975741,"yHk":652.0,"yListedHk":4243.0,"yMilesHk":1592.0,"discount":0.846335140230969,"asiaMilesUsed":27000.0,"finalStatus":"Rejected","finalStatusProb":0.0,"rollingProb":0.78125,"outport":"{\"address\": \"\", \"adname\": \"Richmond\", \"cityname\": \"大温哥华区域局\", \"full_address\": \"不列颠哥伦比亚大温哥华Richmond\", \"location\": \"-123.1816,49.1967\", \"name\": \"Richmond\", \"pname\": \"不列颠哥伦比亚省\"}","passengers":["鄭家瑩"],"screenshots":[]},{"id":"recvvxwlIH8a9w","displayName":"CX439 ICN > HKG","flightNumber":"CX439","from":"ICN","to":"HKG","startTime":"2026-09-13 13:40","endTime":"2026-09-13 16:30","planeModel":"Airbus A321new(32Q)","capacity":202.0,"booked":206.0,"checkedIn":202.0,"bookedPercent":1.01980198019802,"p25":2.0,"p27":null,"p29":null,"p31":3.0,"p33":2.0,"noOfStaff":7.0,"staffPercent":0.0334928229665072,"yHk":250.0,"yListedHk":2684.0,"yMilesHk":434.0,"discount":0.906855439642325,"asiaMilesUsed":13000.0,"finalStatus":"No Show","finalStatusProb":0.5,"rollingProb":0.833333333333333,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"中区\", \"full_address\": \"仁川中区\", \"location\": \"126.4407,37.4602\", \"name\": \"中区\", \"pname\": \"仁川广域市\"}","passengers":["阿軒","Tansy Lee"],"screenshots":[]},{"id":"recvvxwlIHEmcx","displayName":"CX430 HKG > ICN","flightNumber":"CX430","from":"HKG","to":"ICN","startTime":"2026-09-08 09:25","endTime":"2026-09-08 14:05","planeModel":"Beoing 777-300(77P)","capacity":438.0,"booked":418.0,"checkedIn":415.0,"bookedPercent":0.954337899543379,"p25":20.0,"p27":2.0,"p29":null,"p31":6.0,"p33":null,"noOfStaff":28.0,"staffPercent":0.0600858369098712,"yHk":465.0,"yListedHk":2682.0,"yMilesHk":459.0,"discount":0.82662192393736,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.857142857142857,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"中区\", \"full_address\": \"仁川中区\", \"location\": \"126.4407,37.4602\", \"name\": \"中区\", \"pname\": \"仁川广域市\"}","passengers":["阿軒","Tansy Lee"],"screenshots":[]},{"id":"recvvxwlIHFpjQ","displayName":"CX810 HKG > YVR","flightNumber":"CX810","from":"HKG","to":"YVR","startTime":"2026-09-02 15:55","endTime":"2026-09-03 15:55","planeModel":"Boeing 777-300","capacity":361.0,"booked":348.0,"checkedIn":346.0,"bookedPercent":0.96398891966759,"p25":1.0,"p27":8.0,"p29":4.0,"p31":null,"p33":7.0,"noOfStaff":20.0,"staffPercent":0.05249343832021,"yHk":735.0,"yListedHk":10557.0,"yMilesHk":1482.0,"discount":0.930377948280762,"asiaMilesUsed":27000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.846153846153846,"outport":"{\"address\": \"\", \"adname\": \"Richmond\", \"cityname\": \"大温哥华区域局\", \"full_address\": \"不列颠哥伦比亚大温哥华Richmond\", \"location\": \"-123.1816,49.1967\", \"name\": \"Richmond\", \"pname\": \"不列颠哥伦比亚省\"}","passengers":["鄭家瑩"],"screenshots":[]},{"id":"recvvxwlIH2E3A","displayName":"CX997 URC > HKG","flightNumber":"CX997","from":"URC","to":"HKG","startTime":"2026-08-29 10:15","endTime":"2026-08-29 15:05","planeModel":"Airbus A333","capacity":262.0,"booked":256.0,"checkedIn":251.0,"bookedPercent":0.977099236641221,"p25":5.0,"p27":3.0,"p29":null,"p31":1.0,"p33":null,"noOfStaff":9.0,"staffPercent":0.033210332103321,"yHk":255.0,"yListedHk":1337.0,"yMilesHk":262.0,"discount":0.809274495138369,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.833333333333333,"outport":"{\"address\": \"小地窝堡东街151号\", \"adname\": \"新市区\", \"cityname\": \"乌鲁木齐市\", \"full_address\": \"乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号\", \"location\": \"87.479758,43.905817\", \"name\": \"乌鲁木齐天山国际机场\", \"pname\": \"新疆维吾尔自治区\"}","passengers":["我","妹妹","姐姐","老婆"],"screenshots":[]},{"id":"recvvxwlIHZhGn","displayName":"CX509 NRT > HKG","flightNumber":"CX509","from":"NRT","to":"HKG","startTime":"2026-08-28 09:25","endTime":"2026-08-28 13:15","planeModel":"Airbus A350","capacity":280.0,"booked":248.0,"checkedIn":213.0,"bookedPercent":0.885714285714286,"p25":16.0,"p27":15.0,"p29":0.0,"p31":2.0,"p33":null,"noOfStaff":33.0,"staffPercent":0.105431309904153,"yHk":455.0,"yListedHk":4613.0,"yMilesHk":549.0,"discount":0.901365705614568,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.818181818181818,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"成田市\", \"full_address\": \"千叶成田\", \"location\": \"140.3864,35.7647\", \"name\": \"成田\", \"pname\": \"千叶县\"}","passengers":["鄭家瑩","Mother","Father"],"screenshots":[]},{"id":"recvvxwlIHAOWI","displayName":"CX998 HKG > URC","flightNumber":"CX998","from":"HKG","to":"URC","startTime":"2026-08-21 01:15","endTime":"2026-08-21 07:00","planeModel":"Airbus A333","capacity":262.0,"booked":193.0,"checkedIn":171.0,"bookedPercent":0.736641221374046,"p25":3.0,"p27":4.0,"p29":2.0,"p31":1.0,"p33":null,"noOfStaff":10.0,"staffPercent":0.0367647058823529,"yHk":505.0,"yListedHk":4851.0,"yMilesHk":318.0,"discount":0.89589775304061,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.8,"outport":"{\"address\": \"小地窝堡东街151号\", \"adname\": \"新市区\", \"cityname\": \"乌鲁木齐市\", \"full_address\": \"乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号\", \"location\": \"87.479758,43.905817\", \"name\": \"乌鲁木齐天山国际机场\", \"pname\": \"新疆维吾尔自治区\"}","passengers":["我","妹妹","姐姐","老婆"],"screenshots":[]},{"id":"recvvxwlIHO01l","displayName":"CX526 HKG > NRT","flightNumber":"CX526","from":"HKG","to":"NRT","startTime":"2026-08-20 08:15","endTime":"2026-08-20 13:40","planeModel":"Airbus A350","capacity":280.0,"booked":248.0,"checkedIn":213.0,"bookedPercent":0.885714285714286,"p25":16.0,"p27":15.0,"p29":0.0,"p31":2.0,"p33":null,"noOfStaff":33.0,"staffPercent":0.105431309904153,"yHk":505.0,"yListedHk":5613.0,"yMilesHk":459.0,"discount":0.910030286834135,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.777777777777778,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"成田市\", \"full_address\": \"千叶成田\", \"location\": \"140.3864,35.7647\", \"name\": \"成田\", \"pname\": \"千叶县\"}","passengers":["鄭家瑩","Mother","Father"],"screenshots":[]},{"id":"recvvxwlIHqnrn","displayName":"CX951 TAO > HKG","flightNumber":"CX951","from":"TAO","to":"HKG","startTime":"2026-07-06 14:45","endTime":"2026-07-06 18:15","planeModel":"Airbus A330","capacity":307.0,"booked":305.0,"checkedIn":299.0,"bookedPercent":0.993485342019544,"p25":1.0,"p27":3.0,"p29":1.0,"p31":null,"p33":null,"noOfStaff":5.0,"staffPercent":0.016025641025641,"yHk":214.0,"yListedHk":2406.0,"yMilesHk":262.0,"discount":0.911055694098088,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.75,"outport":"{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}","passengers":["我","妹妹","姐姐","老婆"],"screenshots":[]},{"id":"recvvxwlIHGKYr","displayName":"CX951 TAO > HKG","flightNumber":"CX951","from":"TAO","to":"HKG","startTime":"2026-07-05 14:45","endTime":"2026-07-05 18:15","planeModel":"Airbus A330","capacity":306.0,"booked":303.0,"checkedIn":301.0,"bookedPercent":0.990196078431373,"p25":1.0,"p27":3.0,"p29":1.0,"p31":null,"p33":null,"noOfStaff":5.0,"staffPercent":0.0160771704180064,"yHk":214.0,"yListedHk":2406.0,"yMilesHk":262.0,"discount":0.911055694098088,"asiaMilesUsed":13000.0,"finalStatus":"No Show","finalStatusProb":0.5,"rollingProb":0.714285714285714,"outport":"{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}","passengers":[],"screenshots":[]},{"id":"recvvxwlIHskSu","displayName":"CX954 HKG > TAO","flightNumber":"CX954","from":"HKG","to":"TAO","startTime":"2026-07-02 10:15","endTime":"2026-07-02 13:30","planeModel":"Airbus A330","capacity":307.0,"booked":147.0,"checkedIn":134.0,"bookedPercent":0.478827361563518,"p25":2.0,"p27":4.0,"p29":null,"p31":null,"p33":null,"noOfStaff":6.0,"staffPercent":0.0191693290734824,"yHk":465.0,"yListedHk":2890.0,"yMilesHk":318.0,"discount":0.839100346020761,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.75,"outport":"{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}","passengers":["老婆","姐姐","妹妹","我"],"screenshots":[]},{"id":"recvvxwlIHRVKZ","displayName":"CX954 HKG > TAO","flightNumber":"CX954","from":"HKG","to":"TAO","startTime":"2026-07-01 10:15","endTime":"2026-07-01 13:30","planeModel":"Airbus A330","capacity":293.0,"booked":294.0,"checkedIn":291.0,"bookedPercent":1.00341296928328,"p25":0.0,"p27":0.0,"p29":0.0,"p31":0.0,"p33":null,"noOfStaff":0.0,"staffPercent":0.0,"yHk":465.0,"yListedHk":2890.0,"yMilesHk":318.0,"discount":0.839100346020761,"asiaMilesUsed":13000.0,"finalStatus":"No Show","finalStatusProb":0.5,"rollingProb":0.7,"outport":"{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}","passengers":[],"screenshots":[]},{"id":"recvvxwlIHNiK7","displayName":"CX951 TAO > HKG","flightNumber":"CX951","from":"TAO","to":"HKG","startTime":"2026-06-14 14:45","endTime":"2026-06-14 18:15","planeModel":"Airbus A330","capacity":317.0,"booked":316.0,"checkedIn":315.0,"bookedPercent":0.996845425867508,"p25":3.0,"p27":4.0,"p29":0.0,"p31":0.0,"p33":null,"noOfStaff":7.0,"staffPercent":0.0216049382716049,"yHk":215.0,"yListedHk":2406.0,"yMilesHk":262.0,"discount":0.910640066500416,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.75,"outport":"{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}","passengers":["鄭家瑩","Mother","Father"],"screenshots":[]},{"id":"recvvxwlIH4Hxu","displayName":"CX954 HKG > TAO","flightNumber":"CX954","from":"HKG","to":"TAO","startTime":"2026-06-05 10:15","endTime":"2026-06-05 13:30","planeModel":"Airbus A330","capacity":317.0,"booked":201.0,"checkedIn":200.0,"bookedPercent":0.634069400630915,"p25":0.0,"p27":3.0,"p29":2.0,"p31":0.0,"p33":null,"noOfStaff":5.0,"staffPercent":0.015527950310559,"yHk":465.0,"yListedHk":2890.0,"yMilesHk":318.0,"discount":0.839100346020761,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.666666666666667,"outport":"{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}","passengers":["鄭家瑩","Mother","Father"],"screenshots":[]},{"id":"recvvxwlIHVeAg","displayName":"CX506 HKG > KIX","flightNumber":"CX506","from":"HKG","to":"KIX","startTime":"2026-05-16 10:25","endTime":"2026-05-16 15:10","planeModel":"Airbus A330","capacity":438.0,"booked":438.0,"checkedIn":457.0,"bookedPercent":1.0,"p25":17.0,"p27":11.0,"p29":2.0,"p31":4.0,"p33":null,"noOfStaff":34.0,"staffPercent":0.0720338983050847,"yHk":465.0,"yListedHk":3910.0,"yMilesHk":459.0,"discount":0.881074168797954,"asiaMilesUsed":13000.0,"finalStatus":"Accepted","finalStatusProb":1.0,"rollingProb":0.5,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"田尻町\", \"full_address\": \"大阪田尻\", \"location\": \"135.23,34.4347\", \"name\": \"田尻\", \"pname\": \"大阪府\"}","passengers":["鄭家瑩","Mother","Father","沖舅父"],"screenshots":[]},{"id":"recvvxwlIHXpia","displayName":"CX596 HKG > KIX","flightNumber":"CX596","from":"HKG","to":"KIX","startTime":"2026-05-16 08:10","endTime":"2026-05-16 12:55","planeModel":"Airbus A330","capacity":278.0,"booked":293.0,"checkedIn":257.0,"bookedPercent":1.05395683453237,"p25":19.0,"p27":14.0,"p29":null,"p31":4.0,"p33":null,"noOfStaff":37.0,"staffPercent":0.117460317460317,"yHk":465.0,"yListedHk":3910.0,"yMilesHk":459.0,"discount":0.881074168797954,"asiaMilesUsed":13000.0,"finalStatus":"Rejected","finalStatusProb":0.0,"rollingProb":0.0,"outport":"{\"address\": \"\", \"adname\": \"\", \"cityname\": \"田尻町\", \"full_address\": \"大阪田尻\", \"location\": \"135.23,34.4347\", \"name\": \"田尻\", \"pname\": \"大阪府\"}","passengers":["鄭家瑩","Mother","Father","沖舅父"],"screenshots":[]}],"upcoming":[{"id":"reczz28lTRKRgVtD","displayName":"CX977 XMN > HKG","flightNumber":"CX977","from":"XMN","to":"HKG","startTime":"2026-12-27 12:15","endTime":"2026-12-27 14:00","planeModel":"Airbus A330-300 (33E)","capacity":262.0,"booked":261.0,"checkedIn":109.0,"bookedPercent":0.99618320610687,"p25":1.0,"p27":0.0,"p29":1.0,"p31":3.0,"p33":null,"noOfStaff":5.0,"staffPercent":0.0187265917602996,"yHk":166.0,"yListedHk":1444.0,"yMilesHk":262.0,"discount":0.885041551246537,"asiaMilesUsed":7000.0,"finalStatus":null,"finalStatusProb":null,"rollingProb":null,"outport":"{\"address\": \"枋钟路\", \"adname\": \"湖里区\", \"cityname\": \"厦门市\", \"full_address\": \"厦门高崎国际机场，福建厦门湖里枋钟路\", \"location\": \"118.13709,24.539495\", \"name\": \"厦门高崎国际机场\", \"pname\": \"福建省\"}","passengers":["我"],"screenshots":["https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=V04UbC8boohidWxNaz5cHTnOnGb"]}],"passengers":[{"id":"reczz28SNcQOD08L","name":"Father","appName":"CHENG KING HUNG","avatar":"pax-avatars/Father.jpg"},{"id":"reczz28SNcQOFUL3","name":"Mother","appName":"LAM CHEOK MUI","avatar":"pax-avatars/Mother.jpg"},{"id":"reczz28SNcQOFyJI","name":"我","appName":"CHENG TSZ KIN","avatar":"pax-avatars/我.jpg"},{"id":"reczz28SNcQOFNrL","name":"老婆","appName":"CHENG MAN NA","avatar":"pax-avatars/老婆.jpg"},{"id":"reczz28SNcQODk81","name":"姐姐","appName":"CHENG YUE WING","avatar":"pax-avatars/姐姐.jpg"},{"id":"reczz28SNcQOCTPk","name":"妹妹","appName":"CHENG YUE CHING","avatar":"pax-avatars/妹妹.jpg"},{"id":"reczz28SNcQOFrb7","name":"沖舅父","appName":"LAM KUEN CHUNG MCCARTHY","avatar":"pax-avatars/沖舅父.jpg"},{"id":"reczz28SNcQOESQ3","name":"婆婆","appName":"","avatar":"pax-avatars/婆婆.jpg"},{"id":"reczz28SNcQOEOV5","name":"鄭家瑩","appName":"CHENG KA YING ALICE","avatar":"pax-avatars/鄭家瑩.jpg"},{"id":"reczz28SNcQOFeF2","name":"Mabel Lee","appName":"","avatar":"pax-avatars/Mabel Lee.jpg"},{"id":"reczz28SNcQOEOWn","name":"林瑞敏","appName":"","avatar":"pax-avatars/林瑞敏.jpg"},{"id":"reczz28SNcQOFphi","name":"大舅父","appName":"","avatar":"pax-avatars/大舅父.jpg"},{"id":"reczz28SNcQOCFls","name":"徐雪敏","appName":"","avatar":"pax-avatars/徐雪敏.jpg"},{"id":"reczz28SNcQODpxP","name":"James Leung","appName":"","avatar":"pax-avatars/James Leung.jpg"},{"id":"reczz28SNcQOCHXG","name":"Daniel Chan","appName":"","avatar":"pax-avatars/Daniel Chan.jpg"},{"id":"reczz28SNcQOCP9L","name":"Indigo Huang","appName":"","avatar":"pax-avatars/Indigo Huang.jpg"},{"id":"reczz28SNcQOD6lt","name":"Kloe Tang","appName":"","avatar":"pax-avatars/Kloe Tang.jpg"},{"id":"reczz28SNcQOFHGE","name":"Kev To","appName":"","avatar":"pax-avatars/Kev To.jpg"},{"id":"reczz28SNcQOFR0n","name":"鄭堅豪","appName":"","avatar":"pax-avatars/鄭堅豪.jpg"},{"id":"reczz28SNcQOG1ZI","name":"鄭堅華","appName":"","avatar":"pax-avatars/鄭堅華.jpg"},{"id":"reczz28SNcQODNyb","name":"鄭曼童","appName":"","avatar":"pax-avatars/鄭曼童.jpg"},{"id":"reczz28SNcQOC1wE","name":"鄭麗華","appName":"","avatar":"pax-avatars/鄭麗華.jpg"},{"id":"reczz28SNcQOG2Gx","name":"外婆","appName":"","avatar":"pax-avatars/外婆.jpg"},{"id":"reczz28SNcQOEFCN","name":"Tansy Lee","appName":"","avatar":"pax-avatars/Tansy Lee.jpg"},{"id":"reczz28SNcQOFFI3","name":"阿軒","appName":"","avatar":"pax-avatars/阿軒.jpg"},{"id":"reczz28SNcQODDNA","name":"細舅公","appName":"","avatar":"pax-avatars/細舅公.jpg"},{"id":"reczz28SNcQODzm0","name":"林家裕","appName":"","avatar":"pax-avatars/林家裕.jpg"},{"id":"reczz28SNcQOBzYD","name":"Wendy Chan","appName":"","avatar":"pax-avatars/Wendy Chan.jpg"},{"id":"reczz28SNcQOFdUp","name":"朱朱","appName":"","avatar":"pax-avatars/朱朱.jpg"},{"id":"reczz28SNcQOFUqH","name":"二叔","appName":"","avatar":"pax-avatars/二叔.jpg"},{"id":"reczz28SNcQOC2Q2","name":"日軍","appName":"","avatar":"pax-avatars/日軍.jpg"},{"id":"reczz28SNcQODe5o","name":"Tina Ng","appName":"","avatar":"pax-avatars/Tina Ng.jpg"},{"id":"reczz28SNcQODvQ6","name":"姑媽","appName":"","avatar":"pax-avatars/姑媽.jpg"},{"id":"reczz28SNcQOEfQg","name":"利哥","appName":"","avatar":"pax-avatars/利哥.jpg"},{"id":"reczz28SNcQODzh8","name":"Joe","appName":"","avatar":"pax-avatars/Joe.jpg"},{"id":"reczz28SNcQOCcNI","name":"三叔","appName":"","avatar":"pax-avatars/三叔.jpg"},{"id":"reczz28SNcQOCrEJ","name":"羅志傑","appName":"","avatar":"pax-avatars/羅志傑.jpg"},{"id":"reczz28SNcQOC8Z2","name":"Catherine Meow","appName":"","avatar":"pax-avatars/Catherine Meow.jpg"},{"id":"reczz28SNcQODDE9","name":"小白雲","appName":"","avatar":"pax-avatars/小白雲.jpg"},{"id":"reczz28SNcQOErAY","name":"傑拉托尼","appName":"","avatar":"pax-avatars/傑拉托尼.jpg"},{"id":"reczz28SNcQOEYOw","name":"King Sir","appName":"","avatar":"pax-avatars/King Sir.jpg"},{"id":"reczz28SNcQOElai","name":"Jason","appName":"","avatar":"pax-avatars/Jason.jpg"},{"id":"reczz28SNcQOEKYu","name":"Stanley","appName":"","avatar":"pax-avatars/Stanley.jpg"},{"id":"reczz28SNcQODVuh","name":"Ethan","appName":"","avatar":"pax-avatars/Ethan.jpg"},{"id":"reczz28SNcQOFQsD","name":"Mary","appName":"","avatar":"pax-avatars/Mary.jpg"},{"id":"reczz28SNcQODP94","name":"Barry","appName":"","avatar":"pax-avatars/Barry.jpg"},{"id":"reczz28SNcQOFHD0","name":"Man","appName":"","avatar":"pax-avatars/Man.jpg"},{"id":"reczz28SNcQOFxAO","name":"Benson","appName":"","avatar":"pax-avatars/Benson.jpg"},{"id":"reczz28SNcQOG2S8","name":"Noelle","appName":"","avatar":"pax-avatars/Noelle.jpg"},{"id":"reczz28SNcQOFVkL","name":"Tristan","appName":"","avatar":"pax-avatars/Tristan.jpg"},{"id":"reczz28SNcQOF4DF","name":"Peary","appName":"","avatar":"pax-avatars/Peary.jpg"},{"id":"reczz28SNcQOCtdq","name":"Alfred","appName":"","avatar":"pax-avatars/Alfred.jpg"},{"id":"reczz28SNcQOE1Py","name":"Sandy","appName":"","avatar":"pax-avatars/Sandy.jpg"},{"id":"reczz28SNcQODnVn","name":"Alan","appName":"","avatar":"pax-avatars/Alan.jpg"},{"id":"reczz28SNcQOD0Uj","name":"Michael","appName":"","avatar":"pax-avatars/Michael.jpg"},{"id":"reczz28SNcQOEk0f","name":"Gigi","appName":"","avatar":"pax-avatars/Gigi.jpg"},{"id":"reczz28SNcQOEqgt","name":"Jonathan","appName":"","avatar":"pax-avatars/Jonathan.jpg"},{"id":"reczz28SNcQOG5dJ","name":"Corey","appName":"","avatar":"pax-avatars/Corey.jpg"},{"id":"reczz28SNcQOFLJk","name":"細叔","appName":"","avatar":"pax-avatars/細叔.jpg"},{"id":"reczz28SNcQOENqU","name":"Patrick","appName":"","avatar":"pax-avatars/Patrick.jpg"},{"id":"reczz28SNcQOEBLX","name":"陳婉","appName":"","avatar":"pax-avatars/陳婉.jpg"},{"id":"reczz28SNcQOC7co","name":"Pinkie","appName":"","avatar":"pax-avatars/Pinkie.jpg"},{"id":"reczz28SNcQOCuTY","name":"Andy","appName":"","avatar":"pax-avatars/Andy.jpg"},{"id":"reczz28SNcQOFIna","name":"Sola Cat","appName":"","avatar":"pax-avatars/Sola Cat.jpg"},{"id":"reczz28SNcQOEjt5","name":"陳恩碩","appName":"","avatar":"pax-avatars/陳恩碩.jpg"}],"topFlyers":[{"name":"鄭家瑩","flights":14,"avatar":"pax-avatars/鄭家瑩.jpg"},{"name":"Mother","flights":8,"avatar":"pax-avatars/Mother.jpg"},{"name":"我","flights":6,"avatar":"pax-avatars/我.jpg"},{"name":"Father","flights":6,"avatar":"pax-avatars/Father.jpg"},{"name":"老婆","flights":5,"avatar":"pax-avatars/老婆.jpg"},{"name":"姐姐","flights":5,"avatar":"pax-avatars/姐姐.jpg"},{"name":"妹妹","flights":5,"avatar":"pax-avatars/妹妹.jpg"},{"name":"沖舅父","flights":5,"avatar":"pax-avatars/沖舅父.jpg"}],"chinaAirports":{"PEK":{"city":"北京","name":"北京首都國際機場","lat":40.0801,"lng":116.5846,"hrs":3.6,"al":["CX"]},"SHA":{"city":"上海（虹橋）","name":"上海虹橋國際機場","lat":31.1979,"lng":121.3363,"hrs":2.3,"al":["CX"]},"PVG":{"city":"上海（浦東）","name":"上海浦東國際機場","lat":31.1443,"lng":121.8083,"hrs":2.4,"al":["CX"]},"XIY":{"city":"西安","name":"西安咸陽國際機場","lat":34.4471,"lng":108.7516,"hrs":3.0,"al":["CX"]},"HGH":{"city":"杭州","name":"杭州蕭山國際機場","lat":30.2295,"lng":120.4344,"hrs":2.4,"al":["CX"]},"NKG":{"city":"南京","name":"南京祿口國際機場","lat":31.7418,"lng":118.8585,"hrs":2.6,"al":["CX"]},"NGB":{"city":"寧波","name":"寧波櫟社國際機場","lat":29.8267,"lng":121.4619,"hrs":2.5,"al":["CX","UO"]},"CGO":{"city":"鄭州","name":"鄭州新鄭國際機場","lat":34.5197,"lng":113.8408,"hrs":2.8,"al":["CX"]},"TAO":{"city":"青島","name":"青島膠東國際機場","lat":36.3663,"lng":120.0864,"hrs":3.1,"al":["CX"]},"URC":{"city":"烏魯木齊","name":"烏魯木齊天山國際機場","lat":43.9071,"lng":87.4742,"hrs":5.4,"al":["CX"]},"FOC":{"city":"福州","name":"福州長樂國際機場","lat":25.9351,"lng":119.6633,"hrs":1.6,"al":["CX"]},"CAN":{"city":"廣州","name":"廣州白雲國際機場","lat":23.3924,"lng":113.2988,"hrs":1.1,"al":["CX"]},"HAK":{"city":"海口","name":"海口美蘭國際機場","lat":19.9349,"lng":110.459,"hrs":1.7,"al":["CX"]},"WNZ":{"city":"溫州","name":"溫州龍灣國際機場","lat":27.9122,"lng":120.8522,"hrs":2.2,"al":["CX"]},"XMN":{"city":"廈門","name":"廈門高崎國際機場","lat":24.544,"lng":118.1277,"hrs":1.6,"al":["CX"]},"CSX":{"city":"長沙","name":"長沙黃花國際機場","lat":28.1892,"lng":113.2196,"hrs":1.9,"al":["CX"]},"CTU":{"city":"成都（雙流）","name":"成都雙流國際機場","lat":30.5785,"lng":103.9471,"hrs":2.9,"al":["CX"]},"TFU":{"city":"成都（天府）","name":"成都天府國際機場","lat":30.3125,"lng":104.4414,"hrs":2.9,"al":["CX"]},"CKG":{"city":"重慶","name":"重慶江北國際機場","lat":29.7192,"lng":106.6417,"hrs":2.7,"al":["CX"]},"WUH":{"city":"武漢","name":"武漢天河國際機場","lat":30.7838,"lng":114.2081,"hrs":2.5,"al":["CX"]},"HRB":{"city":"哈爾濱","name":"哈爾濱太平國際機場","lat":45.6234,"lng":126.2503,"hrs":4.3,"al":["CX"]},"PKX":{"city":"北京（大興）","name":"北京大興國際機場","lat":39.5098,"lng":116.4105,"hrs":3.5,"al":["UO"]},"YIW":{"city":"義烏","name":"義烏機場","lat":29.3447,"lng":120.0323,"hrs":2.3,"al":["UO"]},"CZX":{"city":"常州","name":"常州奔牛國際機場","lat":31.9197,"lng":119.7785,"hrs":2.5,"al":["UO"]},"WUX":{"city":"無錫","name":"無錫碩放國際機場","lat":31.4944,"lng":120.4292,"hrs":2.5,"al":["UO"]},"SYX":{"city":"三亞","name":"三亞鳳凰國際機場","lat":18.3029,"lng":109.4123,"hrs":1.6,"al":["UO"]},"HFE":{"city":"合肥","name":"合肥新橋國際機場","lat":31.78,"lng":116.9767,"hrs":2.2,"al":["UO"]},"NTG":{"city":"南通","name":"南通興東國際機場","lat":32.0708,"lng":120.9756,"hrs":2.5,"al":["UO"]}}}
+{
+  "version": "1.23",
+  "lastUpdate": "2026-12-27 09:55",
+  "source": {
+    "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
+    "ticketsTable": "tbl97F6lmemjat8V",
+    "passengersTable": "tbleF9mFy3Kfyo77"
+  },
+  "stats": {
+    "noOfFlights": 26,
+    "totalTickets": 27,
+    "successful": 19,
+    "successRate": 0.7308,
+    "avgBooked": 0.9147,
+    "avgStaffPercent": 0.0392,
+    "avgStaffCount": 13.7407,
+    "avgDiscount": 0.8844,
+    "statusDist": [
+      {
+        "status": "Accepted",
+        "count": 19
+      },
+      {
+        "status": "Rejected",
+        "count": 4
+      },
+      {
+        "status": "No Show",
+        "count": 3
+      }
+    ]
+  },
+  "rollingProb": [
+    {
+      "time": "2026-05-16 08:10",
+      "prob": 0.0
+    },
+    {
+      "time": "2026-05-16 10:25",
+      "prob": 0.5
+    },
+    {
+      "time": "2026-06-05 10:15",
+      "prob": 0.666666666666667
+    },
+    {
+      "time": "2026-06-14 14:45",
+      "prob": 0.75
+    },
+    {
+      "time": "2026-07-01 10:15",
+      "prob": 0.7
+    },
+    {
+      "time": "2026-07-02 10:15",
+      "prob": 0.75
+    },
+    {
+      "time": "2026-07-05 14:45",
+      "prob": 0.714285714285714
+    },
+    {
+      "time": "2026-07-06 14:45",
+      "prob": 0.75
+    },
+    {
+      "time": "2026-08-20 08:15",
+      "prob": 0.777777777777778
+    },
+    {
+      "time": "2026-08-21 01:15",
+      "prob": 0.8
+    },
+    {
+      "time": "2026-08-28 09:25",
+      "prob": 0.818181818181818
+    },
+    {
+      "time": "2026-08-29 10:15",
+      "prob": 0.833333333333333
+    },
+    {
+      "time": "2026-09-02 15:55",
+      "prob": 0.846153846153846
+    },
+    {
+      "time": "2026-09-08 09:25",
+      "prob": 0.857142857142857
+    },
+    {
+      "time": "2026-09-13 13:40",
+      "prob": 0.833333333333333
+    },
+    {
+      "time": "2026-09-21 00:40",
+      "prob": 0.78125
+    },
+    {
+      "time": "2026-09-21 09:15",
+      "prob": 0.794117647058823
+    },
+    {
+      "time": "2026-10-13 10:00",
+      "prob": 0.805555555555556
+    },
+    {
+      "time": "2026-10-27 16:30",
+      "prob": 0.815789473684211
+    },
+    {
+      "time": "2026-11-06 18:25",
+      "prob": 0.825
+    },
+    {
+      "time": "2026-11-27 22:45",
+      "prob": 0.785714285714286
+    },
+    {
+      "time": "2026-11-28 22:45",
+      "prob": 0.795454545454545
+    },
+    {
+      "time": "2026-11-30 08:55",
+      "prob": 0.760869565217391
+    },
+    {
+      "time": "2026-11-30 10:30",
+      "prob": 0.770833333333333
+    },
+    {
+      "time": "2026-12-04 18:10",
+      "prob": 0.78
+    },
+    {
+      "time": "2026-12-22 08:20",
+      "prob": 0.788461538461538
+    }
+  ],
+  "staffTrend": [
+    {
+      "time": "2026-05-16 08:10",
+      "staff": 37.0
+    },
+    {
+      "time": "2026-05-16 10:25",
+      "staff": 34.0
+    },
+    {
+      "time": "2026-06-05 10:15",
+      "staff": 5.0
+    },
+    {
+      "time": "2026-06-14 14:45",
+      "staff": 7.0
+    },
+    {
+      "time": "2026-07-01 10:15",
+      "staff": 0.0
+    },
+    {
+      "time": "2026-07-02 10:15",
+      "staff": 6.0
+    },
+    {
+      "time": "2026-07-05 14:45",
+      "staff": 5.0
+    },
+    {
+      "time": "2026-07-06 14:45",
+      "staff": 5.0
+    },
+    {
+      "time": "2026-08-20 08:15",
+      "staff": 33.0
+    },
+    {
+      "time": "2026-08-21 01:15",
+      "staff": 10.0
+    },
+    {
+      "time": "2026-08-28 09:25",
+      "staff": 33.0
+    },
+    {
+      "time": "2026-08-29 10:15",
+      "staff": 9.0
+    },
+    {
+      "time": "2026-09-02 15:55",
+      "staff": 20.0
+    },
+    {
+      "time": "2026-09-08 09:25",
+      "staff": 28.0
+    },
+    {
+      "time": "2026-09-13 13:40",
+      "staff": 7.0
+    },
+    {
+      "time": "2026-09-21 00:40",
+      "staff": 10.0
+    },
+    {
+      "time": "2026-09-21 09:15",
+      "staff": 8.0
+    },
+    {
+      "time": "2026-10-13 10:00",
+      "staff": 18.0
+    },
+    {
+      "time": "2026-10-27 16:30",
+      "staff": 16.0
+    },
+    {
+      "time": "2026-11-06 18:25",
+      "staff": 10.0
+    },
+    {
+      "time": "2026-11-27 22:45",
+      "staff": 4.0
+    },
+    {
+      "time": "2026-11-28 22:45",
+      "staff": 6.0
+    },
+    {
+      "time": "2026-11-30 08:55",
+      "staff": 18.0
+    },
+    {
+      "time": "2026-11-30 10:30",
+      "staff": 6.0
+    },
+    {
+      "time": "2026-12-04 18:10",
+      "staff": 24.0
+    },
+    {
+      "time": "2026-12-22 08:20",
+      "staff": 7.0
+    },
+    {
+      "time": "2026-12-27 12:15",
+      "staff": 5.0
+    }
+  ],
+  "tickets": [
+    {
+      "id": "reczz28lTRKRgVtD",
+      "displayName": "CX977 XMN > HKG",
+      "flightNumber": "CX977",
+      "from": "XMN",
+      "to": "HKG",
+      "startTime": "2026-12-27 12:15",
+      "endTime": "2026-12-27 14:00",
+      "planeModel": "Airbus A330-300 (33E)",
+      "capacity": 262.0,
+      "booked": 261.0,
+      "checkedIn": 109.0,
+      "bookedPercent": 0.99618320610687,
+      "p25": 1.0,
+      "p27": 0.0,
+      "p29": 1.0,
+      "p31": 3.0,
+      "p33": null,
+      "noOfStaff": 5.0,
+      "staffPercent": 0.0187265917602996,
+      "yHk": 166.0,
+      "yListedHk": 1444.0,
+      "yMilesHk": 262.0,
+      "discount": 0.885041551246537,
+      "asiaMilesUsed": 7000.0,
+      "finalStatus": null,
+      "finalStatusProb": null,
+      "rollingProb": null,
+      "outport": "{\"address\": \"枋钟路\", \"adname\": \"湖里区\", \"cityname\": \"厦门市\", \"full_address\": \"厦门高崎国际机场，福建厦门湖里枋钟路\", \"location\": \"118.13709,24.539495\", \"name\": \"厦门高崎国际机场\", \"pname\": \"福建省\"}",
+      "passengers": [
+        "我"
+      ],
+      "screenshots": [
+        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=V04UbC8boohidWxNaz5cHTnOnGb"
+      ]
+    },
+    {
+      "id": "reczz28lTRKRdXag",
+      "displayName": "CX994 HKG > FOC",
+      "flightNumber": "CX994",
+      "from": "HKG",
+      "to": "FOC",
+      "startTime": "2026-12-22 08:20",
+      "endTime": "2026-12-22 10:05",
+      "planeModel": "Airbus A330-300 (33B)",
+      "capacity": 307.0,
+      "booked": 121.0,
+      "checkedIn": 101.0,
+      "bookedPercent": 0.39413680781759,
+      "p25": 1.0,
+      "p27": 3.0,
+      "p29": null,
+      "p31": 3.0,
+      "p33": null,
+      "noOfStaff": 7.0,
+      "staffPercent": 0.0222929936305732,
+      "yHk": 415.0,
+      "yListedHk": 1919.0,
+      "yMilesHk": 318.0,
+      "discount": 0.783741532047942,
+      "asiaMilesUsed": 7000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.788461538461538,
+      "outport": "{\"address\": \"空港大道\", \"adname\": \"长乐区\", \"cityname\": \"福州市\", \"full_address\": \"福州长乐国际机场，福建福州长乐空港大道\", \"location\": \"119.674067,25.928974\", \"name\": \"福州长乐国际机场\", \"pname\": \"福建省\"}",
+      "passengers": [
+        "我",
+        "老婆",
+        "姐姐",
+        "妹妹"
+      ],
+      "screenshots": [
+        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=JOJYbc4hUoU0ydxffOFcHNRwnIh",
+        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=EHq2bRmKPoaDHdx7aWecsLNbnUb",
+        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=AREsbLEYJowGiQxzzuLcIbLAnmf"
+      ]
+    },
+    {
+      "id": "reczz28hUXaFny4K",
+      "displayName": "CX505 NRT > HKG",
+      "flightNumber": "CX505",
+      "from": "NRT",
+      "to": "HKG",
+      "startTime": "2026-12-04 18:10",
+      "endTime": "2026-12-04 22:30",
+      "planeModel": "Boeing 777-300 (77P)",
+      "capacity": 437.0,
+      "booked": 429.0,
+      "checkedIn": 416.0,
+      "bookedPercent": 0.981693363844394,
+      "p25": 9.0,
+      "p27": 5.0,
+      "p29": 5.0,
+      "p31": 5.0,
+      "p33": null,
+      "noOfStaff": 24.0,
+      "staffPercent": 0.052060737527115,
+      "yHk": 456.0,
+      "yListedHk": 5100.0,
+      "yMilesHk": 549.0,
+      "discount": 0.910588235294118,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.78,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"成田市\", \"full_address\": \"千叶成田\", \"location\": \"140.3929,35.772\", \"name\": \"成田\", \"pname\": \"千叶县\"}",
+      "passengers": [
+        "沖舅父"
+      ],
+      "screenshots": [
+        "screenshots/flight_load.jpg"
+      ]
+    },
+    {
+      "id": "reczz28fkZ6e6IPc",
+      "displayName": "CX520 HKG > NRT",
+      "flightNumber": "CX520",
+      "from": "HKG",
+      "to": "NRT",
+      "startTime": "2026-11-30 10:30",
+      "endTime": "2026-11-30 15:30",
+      "planeModel": "Boeing 777-300 (77P)",
+      "capacity": 438.0,
+      "booked": 416.0,
+      "checkedIn": 403.0,
+      "bookedPercent": 0.949771689497717,
+      "p25": 3.0,
+      "p27": 2.0,
+      "p29": null,
+      "p31": 1.0,
+      "p33": null,
+      "noOfStaff": 6.0,
+      "staffPercent": 0.0135135135135135,
+      "yHk": 505.0,
+      "yListedHk": 4298.0,
+      "yMilesHk": 459.0,
+      "discount": 0.882503489995347,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.770833333333333,
+      "outport": null,
+      "passengers": [
+        "沖舅父"
+      ],
+      "screenshots": [
+        "screenshots/CX520_20261130_full.jpg",
+        "screenshots/CX520_boarding_pass.jpg"
+      ]
+    },
+    {
+      "id": "reczz28fkZ6e5NCB",
+      "displayName": "CX548 HKG > HND",
+      "flightNumber": "CX548",
+      "from": "HKG",
+      "to": "HND",
+      "startTime": "2026-11-30 08:55",
+      "endTime": "2026-11-30 13:45",
+      "planeModel": "Boeing 777-300 (77J)",
+      "capacity": 361.0,
+      "booked": 352.0,
+      "checkedIn": 352.0,
+      "bookedPercent": 0.975069252077562,
+      "p25": 11.0,
+      "p27": 3.0,
+      "p29": 2.0,
+      "p31": null,
+      "p33": 2.0,
+      "noOfStaff": 18.0,
+      "staffPercent": 0.0474934036939314,
+      "yHk": 505.0,
+      "yListedHk": 4298.0,
+      "yMilesHk": 459.0,
+      "discount": 0.882503489995347,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Rejected",
+      "finalStatusProb": 0.0,
+      "rollingProb": 0.760869565217391,
+      "outport": null,
+      "passengers": [
+        "沖舅父"
+      ],
+      "screenshots": [
+        "screenshots/CX548_20261130_full.jpg"
+      ]
+    },
+    {
+      "id": "reczz28f6JPcyFQG",
+      "displayName": "CX640 KTM > HKG",
+      "flightNumber": "CX640",
+      "from": "KTM",
+      "to": "HKG",
+      "startTime": "2026-11-28 22:45",
+      "endTime": "2026-11-29 05:15",
+      "planeModel": "Airbus A330-300 (33P)",
+      "capacity": 317.0,
+      "booked": 318.0,
+      "checkedIn": 316.0,
+      "bookedPercent": 1.00315457413249,
+      "p25": 2.0,
+      "p27": 2.0,
+      "p29": null,
+      "p31": 2.0,
+      "p33": null,
+      "noOfStaff": 6.0,
+      "staffPercent": 0.0185758513931889,
+      "yHk": 396.0,
+      "yListedHk": 8900.0,
+      "yMilesHk": null,
+      "discount": 0.955505617977528,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.795454545454545,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"Kathmandu\", \"full_address\": \"BagmatiKathmandu\", \"location\": \"85.3591,27.6966\", \"name\": \"Kathmandu\", \"pname\": \"Bagmati\"}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": [
+        "screenshots/image.png"
+      ]
+    },
+    {
+      "id": "reczz28el5eXaECZ",
+      "displayName": "CX640 KTM > HKG",
+      "flightNumber": "CX640",
+      "from": "KTM",
+      "to": "HKG",
+      "startTime": "2026-11-27 22:45",
+      "endTime": "2026-11-28 05:15",
+      "planeModel": "Airbus A330-300 (33P)",
+      "capacity": 317.0,
+      "booked": 317.0,
+      "checkedIn": 317.0,
+      "bookedPercent": 1.0,
+      "p25": 1.0,
+      "p27": 2.0,
+      "p29": null,
+      "p31": 1.0,
+      "p33": null,
+      "noOfStaff": 4.0,
+      "staffPercent": 0.0124610591900312,
+      "yHk": 396.0,
+      "yListedHk": 8900.0,
+      "yMilesHk": null,
+      "discount": 0.955505617977528,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Rejected",
+      "finalStatusProb": 0.0,
+      "rollingProb": 0.785714285714286,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"Kathmandu\", \"full_address\": \"BagmatiKathmandu\", \"location\": \"85.3591,27.6966\", \"name\": \"Kathmandu\", \"pname\": \"Bagmati\"}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": [
+        "screenshots/CX640_20261127.png"
+      ]
+    },
+    {
+      "id": "reczz28WLjAxoZow",
+      "displayName": "CX603 HKG > KTM",
+      "flightNumber": "CX603",
+      "from": "HKG",
+      "to": "KTM",
+      "startTime": "2026-11-06 18:25",
+      "endTime": "2026-11-06 21:30",
+      "planeModel": "Airbus A330-300 (33P)",
+      "capacity": 317.0,
+      "booked": 307.0,
+      "checkedIn": 303.0,
+      "bookedPercent": 0.968454258675079,
+      "p25": 1.0,
+      "p27": 3.0,
+      "p29": 0.0,
+      "p31": 2.0,
+      "p33": 4.0,
+      "noOfStaff": 10.0,
+      "staffPercent": 0.0305810397553517,
+      "yHk": 531.0,
+      "yListedHk": 5805.0,
+      "yMilesHk": 459.0,
+      "discount": 0.908527131782946,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.825,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"Kathmandu\", \"full_address\": \"BagmatiKathmandu\", \"location\": \"85.3591,27.6966\", \"name\": \"Kathmandu\", \"pname\": \"Bagmati\"}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": [
+        "screenshots/cx603_accepted.jpg"
+      ]
+    },
+    {
+      "id": "reczz28SKYWtDeD1",
+      "displayName": "CX784 DPS > HKG",
+      "flightNumber": "CX784",
+      "from": "DPS",
+      "to": "HKG",
+      "startTime": "2026-10-27 16:30",
+      "endTime": "2026-10-27 21:35",
+      "planeModel": "Airbus A330-300 (33B)",
+      "capacity": 307.0,
+      "booked": 305.0,
+      "checkedIn": 301.0,
+      "bookedPercent": 0.993485342019544,
+      "p25": 10.0,
+      "p27": 3.0,
+      "p29": null,
+      "p31": 2.0,
+      "p33": 1.0,
+      "noOfStaff": 16.0,
+      "staffPercent": 0.0495356037151703,
+      "yHk": 255.0,
+      "yListedHk": 3251.0,
+      "yMilesHk": 419.0,
+      "discount": 0.921562596124269,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.815789473684211,
+      "outport": "{\"address\": \"\", \"adname\": \"Kuta\", \"cityname\": \"巴东县\", \"full_address\": \"Tuban，巴厘岛巴东Kuta\", \"location\": \"115.1675,-8.7482\", \"name\": \"Tuban\", \"pname\": \"巴厘岛\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother"
+      ],
+      "screenshots": [
+        "screenshots/cap_1027b.jpg"
+      ]
+    },
+    {
+      "id": "reczz28MTLsUcb1v",
+      "displayName": "CX785 HKG > DPS",
+      "flightNumber": "CX785",
+      "from": "HKG",
+      "to": "DPS",
+      "startTime": "2026-10-13 10:00",
+      "endTime": "2026-10-13 15:00",
+      "planeModel": "Boeing 777-300 (77P)",
+      "capacity": 438.0,
+      "booked": 393.0,
+      "checkedIn": 388.0,
+      "bookedPercent": 0.897260273972603,
+      "p25": 10.0,
+      "p27": 5.0,
+      "p29": 2.0,
+      "p31": 1.0,
+      "p33": null,
+      "noOfStaff": 18.0,
+      "staffPercent": 0.0394736842105263,
+      "yHk": 505.0,
+      "yListedHk": 5427.0,
+      "yMilesHk": 459.0,
+      "discount": 0.906946747742768,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.805555555555556,
+      "outport": "{\"address\": \"\", \"adname\": \"Kuta\", \"cityname\": \"巴东县\", \"full_address\": \"Tuban，巴厘岛巴东Kuta\", \"location\": \"115.1675,-8.7482\", \"name\": \"Tuban\", \"pname\": \"巴厘岛\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother"
+      ],
+      "screenshots": [
+        "screenshots/CX785_20261013.jpg"
+      ]
+    },
+    {
+      "id": "recvvxwlIHWx66",
+      "displayName": "CX815 YVR > HKG",
+      "flightNumber": "CX815",
+      "from": "YVR",
+      "to": "HKG",
+      "startTime": "2026-09-21 09:15",
+      "endTime": "2026-09-22 14:20",
+      "planeModel": "Boeing 777-300 (77K)",
+      "capacity": 368.0,
+      "booked": 364.0,
+      "checkedIn": 349.0,
+      "bookedPercent": 0.989130434782609,
+      "p25": 2.0,
+      "p27": 3.0,
+      "p29": 3.0,
+      "p31": 0.0,
+      "p33": 0.0,
+      "noOfStaff": 8.0,
+      "staffPercent": 0.0212765957446809,
+      "yHk": 652.0,
+      "yListedHk": 4243.0,
+      "yMilesHk": 1592.0,
+      "discount": 0.846335140230969,
+      "asiaMilesUsed": 27000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.794117647058823,
+      "outport": "{\"address\": \"\", \"adname\": \"Richmond\", \"cityname\": \"大温哥华区域局\", \"full_address\": \"不列颠哥伦比亚大温哥华Richmond\", \"location\": \"-123.1816,49.1967\", \"name\": \"Richmond\", \"pname\": \"不列颠哥伦比亚省\"}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": [
+        "screenshots/CX815_20260921.jpg"
+      ]
+    },
+    {
+      "id": "recvvRkaiEMT2Y",
+      "displayName": "CX865 YVR > HKG",
+      "flightNumber": "CX865",
+      "from": "YVR",
+      "to": "HKG",
+      "startTime": "2026-09-21 00:40",
+      "endTime": "2026-09-22 05:35",
+      "planeModel": "Boeing 777-300 (77J)",
+      "capacity": 361.0,
+      "booked": 352.0,
+      "checkedIn": 153.0,
+      "bookedPercent": 0.975069252077562,
+      "p25": 4.0,
+      "p27": 2.0,
+      "p29": 2.0,
+      "p31": 2.0,
+      "p33": 0.0,
+      "noOfStaff": 10.0,
+      "staffPercent": 0.0269541778975741,
+      "yHk": 652.0,
+      "yListedHk": 4243.0,
+      "yMilesHk": 1592.0,
+      "discount": 0.846335140230969,
+      "asiaMilesUsed": 27000.0,
+      "finalStatus": "Rejected",
+      "finalStatusProb": 0.0,
+      "rollingProb": 0.78125,
+      "outport": "{\"address\": \"\", \"adname\": \"Richmond\", \"cityname\": \"大温哥华区域局\", \"full_address\": \"不列颠哥伦比亚大温哥华Richmond\", \"location\": \"-123.1816,49.1967\", \"name\": \"Richmond\", \"pname\": \"不列颠哥伦比亚省\"}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIH8a9w",
+      "displayName": "CX439 ICN > HKG",
+      "flightNumber": "CX439",
+      "from": "ICN",
+      "to": "HKG",
+      "startTime": "2026-09-13 13:40",
+      "endTime": "2026-09-13 16:30",
+      "planeModel": "Airbus A321new(32Q)",
+      "capacity": 202.0,
+      "booked": 206.0,
+      "checkedIn": 202.0,
+      "bookedPercent": 1.01980198019802,
+      "p25": 2.0,
+      "p27": null,
+      "p29": null,
+      "p31": 3.0,
+      "p33": 2.0,
+      "noOfStaff": 7.0,
+      "staffPercent": 0.0334928229665072,
+      "yHk": 250.0,
+      "yListedHk": 2684.0,
+      "yMilesHk": 434.0,
+      "discount": 0.906855439642325,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "No Show",
+      "finalStatusProb": 0.5,
+      "rollingProb": 0.833333333333333,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"中区\", \"full_address\": \"仁川中区\", \"location\": \"126.4407,37.4602\", \"name\": \"中区\", \"pname\": \"仁川广域市\"}",
+      "passengers": [
+        "阿軒",
+        "Tansy Lee"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHEmcx",
+      "displayName": "CX430 HKG > ICN",
+      "flightNumber": "CX430",
+      "from": "HKG",
+      "to": "ICN",
+      "startTime": "2026-09-08 09:25",
+      "endTime": "2026-09-08 14:05",
+      "planeModel": "Beoing 777-300(77P)",
+      "capacity": 438.0,
+      "booked": 418.0,
+      "checkedIn": 415.0,
+      "bookedPercent": 0.954337899543379,
+      "p25": 20.0,
+      "p27": 2.0,
+      "p29": null,
+      "p31": 6.0,
+      "p33": null,
+      "noOfStaff": 28.0,
+      "staffPercent": 0.0600858369098712,
+      "yHk": 465.0,
+      "yListedHk": 2682.0,
+      "yMilesHk": 459.0,
+      "discount": 0.82662192393736,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.857142857142857,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"中区\", \"full_address\": \"仁川中区\", \"location\": \"126.4407,37.4602\", \"name\": \"中区\", \"pname\": \"仁川广域市\"}",
+      "passengers": [
+        "阿軒",
+        "Tansy Lee"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHFpjQ",
+      "displayName": "CX810 HKG > YVR",
+      "flightNumber": "CX810",
+      "from": "HKG",
+      "to": "YVR",
+      "startTime": "2026-09-02 15:55",
+      "endTime": "2026-09-03 15:55",
+      "planeModel": "Boeing 777-300",
+      "capacity": 361.0,
+      "booked": 348.0,
+      "checkedIn": 346.0,
+      "bookedPercent": 0.96398891966759,
+      "p25": 1.0,
+      "p27": 8.0,
+      "p29": 4.0,
+      "p31": null,
+      "p33": 7.0,
+      "noOfStaff": 20.0,
+      "staffPercent": 0.05249343832021,
+      "yHk": 735.0,
+      "yListedHk": 10557.0,
+      "yMilesHk": 1482.0,
+      "discount": 0.930377948280762,
+      "asiaMilesUsed": 27000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.846153846153846,
+      "outport": "{\"address\": \"\", \"adname\": \"Richmond\", \"cityname\": \"大温哥华区域局\", \"full_address\": \"不列颠哥伦比亚大温哥华Richmond\", \"location\": \"-123.1816,49.1967\", \"name\": \"Richmond\", \"pname\": \"不列颠哥伦比亚省\"}",
+      "passengers": [
+        "鄭家瑩"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIH2E3A",
+      "displayName": "CX997 URC > HKG",
+      "flightNumber": "CX997",
+      "from": "URC",
+      "to": "HKG",
+      "startTime": "2026-08-29 10:15",
+      "endTime": "2026-08-29 15:05",
+      "planeModel": "Airbus A333",
+      "capacity": 262.0,
+      "booked": 256.0,
+      "checkedIn": 251.0,
+      "bookedPercent": 0.977099236641221,
+      "p25": 5.0,
+      "p27": 3.0,
+      "p29": null,
+      "p31": 1.0,
+      "p33": null,
+      "noOfStaff": 9.0,
+      "staffPercent": 0.033210332103321,
+      "yHk": 255.0,
+      "yListedHk": 1337.0,
+      "yMilesHk": 262.0,
+      "discount": 0.809274495138369,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.833333333333333,
+      "outport": "{\"address\": \"小地窝堡东街151号\", \"adname\": \"新市区\", \"cityname\": \"乌鲁木齐市\", \"full_address\": \"乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号\", \"location\": \"87.479758,43.905817\", \"name\": \"乌鲁木齐天山国际机场\", \"pname\": \"新疆维吾尔自治区\"}",
+      "passengers": [
+        "我",
+        "妹妹",
+        "姐姐",
+        "老婆"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHZhGn",
+      "displayName": "CX509 NRT > HKG",
+      "flightNumber": "CX509",
+      "from": "NRT",
+      "to": "HKG",
+      "startTime": "2026-08-28 09:25",
+      "endTime": "2026-08-28 13:15",
+      "planeModel": "Airbus A350",
+      "capacity": 280.0,
+      "booked": 248.0,
+      "checkedIn": 213.0,
+      "bookedPercent": 0.885714285714286,
+      "p25": 16.0,
+      "p27": 15.0,
+      "p29": 0.0,
+      "p31": 2.0,
+      "p33": null,
+      "noOfStaff": 33.0,
+      "staffPercent": 0.105431309904153,
+      "yHk": 455.0,
+      "yListedHk": 4613.0,
+      "yMilesHk": 549.0,
+      "discount": 0.901365705614568,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.818181818181818,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"成田市\", \"full_address\": \"千叶成田\", \"location\": \"140.3864,35.7647\", \"name\": \"成田\", \"pname\": \"千叶县\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother",
+        "Father"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHAOWI",
+      "displayName": "CX998 HKG > URC",
+      "flightNumber": "CX998",
+      "from": "HKG",
+      "to": "URC",
+      "startTime": "2026-08-21 01:15",
+      "endTime": "2026-08-21 07:00",
+      "planeModel": "Airbus A333",
+      "capacity": 262.0,
+      "booked": 193.0,
+      "checkedIn": 171.0,
+      "bookedPercent": 0.736641221374046,
+      "p25": 3.0,
+      "p27": 4.0,
+      "p29": 2.0,
+      "p31": 1.0,
+      "p33": null,
+      "noOfStaff": 10.0,
+      "staffPercent": 0.0367647058823529,
+      "yHk": 505.0,
+      "yListedHk": 4851.0,
+      "yMilesHk": 318.0,
+      "discount": 0.89589775304061,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.8,
+      "outport": "{\"address\": \"小地窝堡东街151号\", \"adname\": \"新市区\", \"cityname\": \"乌鲁木齐市\", \"full_address\": \"乌鲁木齐天山国际机场，新疆乌鲁木齐新市小地窝堡东街151号\", \"location\": \"87.479758,43.905817\", \"name\": \"乌鲁木齐天山国际机场\", \"pname\": \"新疆维吾尔自治区\"}",
+      "passengers": [
+        "我",
+        "妹妹",
+        "姐姐",
+        "老婆"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHO01l",
+      "displayName": "CX526 HKG > NRT",
+      "flightNumber": "CX526",
+      "from": "HKG",
+      "to": "NRT",
+      "startTime": "2026-08-20 08:15",
+      "endTime": "2026-08-20 13:40",
+      "planeModel": "Airbus A350",
+      "capacity": 280.0,
+      "booked": 248.0,
+      "checkedIn": 213.0,
+      "bookedPercent": 0.885714285714286,
+      "p25": 16.0,
+      "p27": 15.0,
+      "p29": 0.0,
+      "p31": 2.0,
+      "p33": null,
+      "noOfStaff": 33.0,
+      "staffPercent": 0.105431309904153,
+      "yHk": 505.0,
+      "yListedHk": 5613.0,
+      "yMilesHk": 459.0,
+      "discount": 0.910030286834135,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.777777777777778,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"成田市\", \"full_address\": \"千叶成田\", \"location\": \"140.3864,35.7647\", \"name\": \"成田\", \"pname\": \"千叶县\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother",
+        "Father"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHqnrn",
+      "displayName": "CX951 TAO > HKG",
+      "flightNumber": "CX951",
+      "from": "TAO",
+      "to": "HKG",
+      "startTime": "2026-07-06 14:45",
+      "endTime": "2026-07-06 18:15",
+      "planeModel": "Airbus A330",
+      "capacity": 307.0,
+      "booked": 305.0,
+      "checkedIn": 299.0,
+      "bookedPercent": 0.993485342019544,
+      "p25": 1.0,
+      "p27": 3.0,
+      "p29": 1.0,
+      "p31": null,
+      "p33": null,
+      "noOfStaff": 5.0,
+      "staffPercent": 0.016025641025641,
+      "yHk": 214.0,
+      "yListedHk": 2406.0,
+      "yMilesHk": 262.0,
+      "discount": 0.911055694098088,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.75,
+      "outport": "{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}",
+      "passengers": [
+        "我",
+        "妹妹",
+        "姐姐",
+        "老婆"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHGKYr",
+      "displayName": "CX951 TAO > HKG",
+      "flightNumber": "CX951",
+      "from": "TAO",
+      "to": "HKG",
+      "startTime": "2026-07-05 14:45",
+      "endTime": "2026-07-05 18:15",
+      "planeModel": "Airbus A330",
+      "capacity": 306.0,
+      "booked": 303.0,
+      "checkedIn": 301.0,
+      "bookedPercent": 0.990196078431373,
+      "p25": 1.0,
+      "p27": 3.0,
+      "p29": 1.0,
+      "p31": null,
+      "p33": null,
+      "noOfStaff": 5.0,
+      "staffPercent": 0.0160771704180064,
+      "yHk": 214.0,
+      "yListedHk": 2406.0,
+      "yMilesHk": 262.0,
+      "discount": 0.911055694098088,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "No Show",
+      "finalStatusProb": 0.5,
+      "rollingProb": 0.714285714285714,
+      "outport": "{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}",
+      "passengers": [],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHskSu",
+      "displayName": "CX954 HKG > TAO",
+      "flightNumber": "CX954",
+      "from": "HKG",
+      "to": "TAO",
+      "startTime": "2026-07-02 10:15",
+      "endTime": "2026-07-02 13:30",
+      "planeModel": "Airbus A330",
+      "capacity": 307.0,
+      "booked": 147.0,
+      "checkedIn": 134.0,
+      "bookedPercent": 0.478827361563518,
+      "p25": 2.0,
+      "p27": 4.0,
+      "p29": null,
+      "p31": null,
+      "p33": null,
+      "noOfStaff": 6.0,
+      "staffPercent": 0.0191693290734824,
+      "yHk": 465.0,
+      "yListedHk": 2890.0,
+      "yMilesHk": 318.0,
+      "discount": 0.839100346020761,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.75,
+      "outport": "{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}",
+      "passengers": [
+        "老婆",
+        "姐姐",
+        "妹妹",
+        "我"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHRVKZ",
+      "displayName": "CX954 HKG > TAO",
+      "flightNumber": "CX954",
+      "from": "HKG",
+      "to": "TAO",
+      "startTime": "2026-07-01 10:15",
+      "endTime": "2026-07-01 13:30",
+      "planeModel": "Airbus A330",
+      "capacity": 293.0,
+      "booked": 294.0,
+      "checkedIn": 291.0,
+      "bookedPercent": 1.00341296928328,
+      "p25": 0.0,
+      "p27": 0.0,
+      "p29": 0.0,
+      "p31": 0.0,
+      "p33": null,
+      "noOfStaff": 0.0,
+      "staffPercent": 0.0,
+      "yHk": 465.0,
+      "yListedHk": 2890.0,
+      "yMilesHk": 318.0,
+      "discount": 0.839100346020761,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "No Show",
+      "finalStatusProb": 0.5,
+      "rollingProb": 0.7,
+      "outport": "{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}",
+      "passengers": [],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHNiK7",
+      "displayName": "CX951 TAO > HKG",
+      "flightNumber": "CX951",
+      "from": "TAO",
+      "to": "HKG",
+      "startTime": "2026-06-14 14:45",
+      "endTime": "2026-06-14 18:15",
+      "planeModel": "Airbus A330",
+      "capacity": 317.0,
+      "booked": 316.0,
+      "checkedIn": 315.0,
+      "bookedPercent": 0.996845425867508,
+      "p25": 3.0,
+      "p27": 4.0,
+      "p29": 0.0,
+      "p31": 0.0,
+      "p33": null,
+      "noOfStaff": 7.0,
+      "staffPercent": 0.0216049382716049,
+      "yHk": 215.0,
+      "yListedHk": 2406.0,
+      "yMilesHk": 262.0,
+      "discount": 0.910640066500416,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.75,
+      "outport": "{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother",
+        "Father"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIH4Hxu",
+      "displayName": "CX954 HKG > TAO",
+      "flightNumber": "CX954",
+      "from": "HKG",
+      "to": "TAO",
+      "startTime": "2026-06-05 10:15",
+      "endTime": "2026-06-05 13:30",
+      "planeModel": "Airbus A330",
+      "capacity": 317.0,
+      "booked": 201.0,
+      "checkedIn": 200.0,
+      "bookedPercent": 0.634069400630915,
+      "p25": 0.0,
+      "p27": 3.0,
+      "p29": 2.0,
+      "p31": 0.0,
+      "p33": null,
+      "noOfStaff": 5.0,
+      "staffPercent": 0.015527950310559,
+      "yHk": 465.0,
+      "yListedHk": 2890.0,
+      "yMilesHk": 318.0,
+      "discount": 0.839100346020761,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.666666666666667,
+      "outport": "{\"address\": \"\", \"adname\": \"莱州市\", \"cityname\": \"烟台市\", \"full_address\": \"金城镇，山东烟台莱州\", \"location\": \"120.0864,37.3918\", \"name\": \"金城镇\", \"pname\": \"山东省\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother",
+        "Father"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHVeAg",
+      "displayName": "CX506 HKG > KIX",
+      "flightNumber": "CX506",
+      "from": "HKG",
+      "to": "KIX",
+      "startTime": "2026-05-16 10:25",
+      "endTime": "2026-05-16 15:10",
+      "planeModel": "Airbus A330",
+      "capacity": 438.0,
+      "booked": 438.0,
+      "checkedIn": 457.0,
+      "bookedPercent": 1.0,
+      "p25": 17.0,
+      "p27": 11.0,
+      "p29": 2.0,
+      "p31": 4.0,
+      "p33": null,
+      "noOfStaff": 34.0,
+      "staffPercent": 0.0720338983050847,
+      "yHk": 465.0,
+      "yListedHk": 3910.0,
+      "yMilesHk": 459.0,
+      "discount": 0.881074168797954,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Accepted",
+      "finalStatusProb": 1.0,
+      "rollingProb": 0.5,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"田尻町\", \"full_address\": \"大阪田尻\", \"location\": \"135.23,34.4347\", \"name\": \"田尻\", \"pname\": \"大阪府\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother",
+        "Father",
+        "沖舅父"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "recvvxwlIHXpia",
+      "displayName": "CX596 HKG > KIX",
+      "flightNumber": "CX596",
+      "from": "HKG",
+      "to": "KIX",
+      "startTime": "2026-05-16 08:10",
+      "endTime": "2026-05-16 12:55",
+      "planeModel": "Airbus A330",
+      "capacity": 278.0,
+      "booked": 293.0,
+      "checkedIn": 257.0,
+      "bookedPercent": 1.05395683453237,
+      "p25": 19.0,
+      "p27": 14.0,
+      "p29": null,
+      "p31": 4.0,
+      "p33": null,
+      "noOfStaff": 37.0,
+      "staffPercent": 0.117460317460317,
+      "yHk": 465.0,
+      "yListedHk": 3910.0,
+      "yMilesHk": 459.0,
+      "discount": 0.881074168797954,
+      "asiaMilesUsed": 13000.0,
+      "finalStatus": "Rejected",
+      "finalStatusProb": 0.0,
+      "rollingProb": 0.0,
+      "outport": "{\"address\": \"\", \"adname\": \"\", \"cityname\": \"田尻町\", \"full_address\": \"大阪田尻\", \"location\": \"135.23,34.4347\", \"name\": \"田尻\", \"pname\": \"大阪府\"}",
+      "passengers": [
+        "鄭家瑩",
+        "Mother",
+        "Father",
+        "沖舅父"
+      ],
+      "screenshots": []
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "reczz28lTRKRgVtD",
+      "displayName": "CX977 XMN > HKG",
+      "flightNumber": "CX977",
+      "from": "XMN",
+      "to": "HKG",
+      "startTime": "2026-12-27 12:15",
+      "endTime": "2026-12-27 14:00",
+      "planeModel": "Airbus A330-300 (33E)",
+      "capacity": 262.0,
+      "booked": 261.0,
+      "checkedIn": 109.0,
+      "bookedPercent": 0.99618320610687,
+      "p25": 1.0,
+      "p27": 0.0,
+      "p29": 1.0,
+      "p31": 3.0,
+      "p33": null,
+      "noOfStaff": 5.0,
+      "staffPercent": 0.0187265917602996,
+      "yHk": 166.0,
+      "yListedHk": 1444.0,
+      "yMilesHk": 262.0,
+      "discount": 0.885041551246537,
+      "asiaMilesUsed": 7000.0,
+      "finalStatus": null,
+      "finalStatusProb": null,
+      "rollingProb": null,
+      "outport": "{\"address\": \"枋钟路\", \"adname\": \"湖里区\", \"cityname\": \"厦门市\", \"full_address\": \"厦门高崎国际机场，福建厦门湖里枋钟路\", \"location\": \"118.13709,24.539495\", \"name\": \"厦门高崎国际机场\", \"pname\": \"福建省\"}",
+      "passengers": [
+        "我"
+      ],
+      "screenshots": [
+        "https://j09-cathay-proxy.hkharrycheng.workers.dev/api/media?token=V04UbC8boohidWxNaz5cHTnOnGb"
+      ]
+    }
+  ],
+  "passengers": [
+    {
+      "id": "reczz28SNcQOD08L",
+      "name": "Father",
+      "appName": "CHENG KING HUNG",
+      "avatar": "pax-avatars/Father.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFUL3",
+      "name": "Mother",
+      "appName": "LAM CHEOK MUI",
+      "avatar": "pax-avatars/Mother.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFyJI",
+      "name": "我",
+      "appName": "CHENG TSZ KIN",
+      "avatar": "pax-avatars/我.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFNrL",
+      "name": "老婆",
+      "appName": "CHENG MAN NA",
+      "avatar": "pax-avatars/老婆.jpg"
+    },
+    {
+      "id": "reczz28SNcQODk81",
+      "name": "姐姐",
+      "appName": "CHENG YUE WING",
+      "avatar": "pax-avatars/姐姐.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCTPk",
+      "name": "妹妹",
+      "appName": "CHENG YUE CHING",
+      "avatar": "pax-avatars/妹妹.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFrb7",
+      "name": "沖舅父",
+      "appName": "LAM KUEN CHUNG MCCARTHY",
+      "avatar": "pax-avatars/沖舅父.jpg"
+    },
+    {
+      "id": "reczz28SNcQOESQ3",
+      "name": "婆婆",
+      "appName": "",
+      "avatar": "pax-avatars/婆婆.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEOV5",
+      "name": "鄭家瑩",
+      "appName": "CHENG KA YING ALICE",
+      "avatar": "pax-avatars/鄭家瑩.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFeF2",
+      "name": "Mabel Lee",
+      "appName": "",
+      "avatar": "pax-avatars/Mabel Lee.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEOWn",
+      "name": "林瑞敏",
+      "appName": "",
+      "avatar": "pax-avatars/林瑞敏.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFphi",
+      "name": "大舅父",
+      "appName": "",
+      "avatar": "pax-avatars/大舅父.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCFls",
+      "name": "徐雪敏",
+      "appName": "",
+      "avatar": "pax-avatars/徐雪敏.jpg"
+    },
+    {
+      "id": "reczz28SNcQODpxP",
+      "name": "James Leung",
+      "appName": "",
+      "avatar": "pax-avatars/James Leung.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCHXG",
+      "name": "Daniel Chan",
+      "appName": "",
+      "avatar": "pax-avatars/Daniel Chan.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCP9L",
+      "name": "Indigo Huang",
+      "appName": "",
+      "avatar": "pax-avatars/Indigo Huang.jpg"
+    },
+    {
+      "id": "reczz28SNcQOD6lt",
+      "name": "Kloe Tang",
+      "appName": "",
+      "avatar": "pax-avatars/Kloe Tang.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFHGE",
+      "name": "Kev To",
+      "appName": "",
+      "avatar": "pax-avatars/Kev To.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFR0n",
+      "name": "鄭堅豪",
+      "appName": "",
+      "avatar": "pax-avatars/鄭堅豪.jpg"
+    },
+    {
+      "id": "reczz28SNcQOG1ZI",
+      "name": "鄭堅華",
+      "appName": "",
+      "avatar": "pax-avatars/鄭堅華.jpg"
+    },
+    {
+      "id": "reczz28SNcQODNyb",
+      "name": "鄭曼童",
+      "appName": "",
+      "avatar": "pax-avatars/鄭曼童.jpg"
+    },
+    {
+      "id": "reczz28SNcQOC1wE",
+      "name": "鄭麗華",
+      "appName": "",
+      "avatar": "pax-avatars/鄭麗華.jpg"
+    },
+    {
+      "id": "reczz28SNcQOG2Gx",
+      "name": "外婆",
+      "appName": "",
+      "avatar": "pax-avatars/外婆.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEFCN",
+      "name": "Tansy Lee",
+      "appName": "",
+      "avatar": "pax-avatars/Tansy Lee.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFFI3",
+      "name": "阿軒",
+      "appName": "",
+      "avatar": "pax-avatars/阿軒.jpg"
+    },
+    {
+      "id": "reczz28SNcQODDNA",
+      "name": "細舅公",
+      "appName": "",
+      "avatar": "pax-avatars/細舅公.jpg"
+    },
+    {
+      "id": "reczz28SNcQODzm0",
+      "name": "林家裕",
+      "appName": "",
+      "avatar": "pax-avatars/林家裕.jpg"
+    },
+    {
+      "id": "reczz28SNcQOBzYD",
+      "name": "Wendy Chan",
+      "appName": "",
+      "avatar": "pax-avatars/Wendy Chan.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFdUp",
+      "name": "朱朱",
+      "appName": "",
+      "avatar": "pax-avatars/朱朱.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFUqH",
+      "name": "二叔",
+      "appName": "",
+      "avatar": "pax-avatars/二叔.jpg"
+    },
+    {
+      "id": "reczz28SNcQOC2Q2",
+      "name": "日軍",
+      "appName": "",
+      "avatar": "pax-avatars/日軍.jpg"
+    },
+    {
+      "id": "reczz28SNcQODe5o",
+      "name": "Tina Ng",
+      "appName": "",
+      "avatar": "pax-avatars/Tina Ng.jpg"
+    },
+    {
+      "id": "reczz28SNcQODvQ6",
+      "name": "姑媽",
+      "appName": "",
+      "avatar": "pax-avatars/姑媽.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEfQg",
+      "name": "利哥",
+      "appName": "",
+      "avatar": "pax-avatars/利哥.jpg"
+    },
+    {
+      "id": "reczz28SNcQODzh8",
+      "name": "Joe",
+      "appName": "",
+      "avatar": "pax-avatars/Joe.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCcNI",
+      "name": "三叔",
+      "appName": "",
+      "avatar": "pax-avatars/三叔.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCrEJ",
+      "name": "羅志傑",
+      "appName": "",
+      "avatar": "pax-avatars/羅志傑.jpg"
+    },
+    {
+      "id": "reczz28SNcQOC8Z2",
+      "name": "Catherine Meow",
+      "appName": "",
+      "avatar": "pax-avatars/Catherine Meow.jpg"
+    },
+    {
+      "id": "reczz28SNcQODDE9",
+      "name": "小白雲",
+      "appName": "",
+      "avatar": "pax-avatars/小白雲.jpg"
+    },
+    {
+      "id": "reczz28SNcQOErAY",
+      "name": "傑拉托尼",
+      "appName": "",
+      "avatar": "pax-avatars/傑拉托尼.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEYOw",
+      "name": "King Sir",
+      "appName": "",
+      "avatar": "pax-avatars/King Sir.jpg"
+    },
+    {
+      "id": "reczz28SNcQOElai",
+      "name": "Jason",
+      "appName": "",
+      "avatar": "pax-avatars/Jason.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEKYu",
+      "name": "Stanley",
+      "appName": "",
+      "avatar": "pax-avatars/Stanley.jpg"
+    },
+    {
+      "id": "reczz28SNcQODVuh",
+      "name": "Ethan",
+      "appName": "",
+      "avatar": "pax-avatars/Ethan.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFQsD",
+      "name": "Mary",
+      "appName": "",
+      "avatar": "pax-avatars/Mary.jpg"
+    },
+    {
+      "id": "reczz28SNcQODP94",
+      "name": "Barry",
+      "appName": "",
+      "avatar": "pax-avatars/Barry.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFHD0",
+      "name": "Man",
+      "appName": "",
+      "avatar": "pax-avatars/Man.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFxAO",
+      "name": "Benson",
+      "appName": "",
+      "avatar": "pax-avatars/Benson.jpg"
+    },
+    {
+      "id": "reczz28SNcQOG2S8",
+      "name": "Noelle",
+      "appName": "",
+      "avatar": "pax-avatars/Noelle.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFVkL",
+      "name": "Tristan",
+      "appName": "",
+      "avatar": "pax-avatars/Tristan.jpg"
+    },
+    {
+      "id": "reczz28SNcQOF4DF",
+      "name": "Peary",
+      "appName": "",
+      "avatar": "pax-avatars/Peary.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCtdq",
+      "name": "Alfred",
+      "appName": "",
+      "avatar": "pax-avatars/Alfred.jpg"
+    },
+    {
+      "id": "reczz28SNcQOE1Py",
+      "name": "Sandy",
+      "appName": "",
+      "avatar": "pax-avatars/Sandy.jpg"
+    },
+    {
+      "id": "reczz28SNcQODnVn",
+      "name": "Alan",
+      "appName": "",
+      "avatar": "pax-avatars/Alan.jpg"
+    },
+    {
+      "id": "reczz28SNcQOD0Uj",
+      "name": "Michael",
+      "appName": "",
+      "avatar": "pax-avatars/Michael.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEk0f",
+      "name": "Gigi",
+      "appName": "",
+      "avatar": "pax-avatars/Gigi.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEqgt",
+      "name": "Jonathan",
+      "appName": "",
+      "avatar": "pax-avatars/Jonathan.jpg"
+    },
+    {
+      "id": "reczz28SNcQOG5dJ",
+      "name": "Corey",
+      "appName": "",
+      "avatar": "pax-avatars/Corey.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFLJk",
+      "name": "細叔",
+      "appName": "",
+      "avatar": "pax-avatars/細叔.jpg"
+    },
+    {
+      "id": "reczz28SNcQOENqU",
+      "name": "Patrick",
+      "appName": "",
+      "avatar": "pax-avatars/Patrick.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEBLX",
+      "name": "陳婉",
+      "appName": "",
+      "avatar": "pax-avatars/陳婉.jpg"
+    },
+    {
+      "id": "reczz28SNcQOC7co",
+      "name": "Pinkie",
+      "appName": "",
+      "avatar": "pax-avatars/Pinkie.jpg"
+    },
+    {
+      "id": "reczz28SNcQOCuTY",
+      "name": "Andy",
+      "appName": "",
+      "avatar": "pax-avatars/Andy.jpg"
+    },
+    {
+      "id": "reczz28SNcQOFIna",
+      "name": "Sola Cat",
+      "appName": "",
+      "avatar": "pax-avatars/Sola Cat.jpg"
+    },
+    {
+      "id": "reczz28SNcQOEjt5",
+      "name": "陳恩碩",
+      "appName": "",
+      "avatar": "pax-avatars/陳恩碩.jpg"
+    }
+  ],
+  "topFlyers": [
+    {
+      "name": "鄭家瑩",
+      "flights": 14,
+      "avatar": "pax-avatars/鄭家瑩.jpg"
+    },
+    {
+      "name": "Mother",
+      "flights": 8,
+      "avatar": "pax-avatars/Mother.jpg"
+    },
+    {
+      "name": "我",
+      "flights": 6,
+      "avatar": "pax-avatars/我.jpg"
+    },
+    {
+      "name": "Father",
+      "flights": 6,
+      "avatar": "pax-avatars/Father.jpg"
+    },
+    {
+      "name": "老婆",
+      "flights": 5,
+      "avatar": "pax-avatars/老婆.jpg"
+    },
+    {
+      "name": "姐姐",
+      "flights": 5,
+      "avatar": "pax-avatars/姐姐.jpg"
+    },
+    {
+      "name": "妹妹",
+      "flights": 5,
+      "avatar": "pax-avatars/妹妹.jpg"
+    },
+    {
+      "name": "沖舅父",
+      "flights": 5,
+      "avatar": "pax-avatars/沖舅父.jpg"
+    }
+  ],
+  "chinaAirports": {
+    "PEK": {
+      "city": "北京",
+      "name": "北京首都國際機場",
+      "lat": 40.0801,
+      "lng": 116.5846,
+      "hrs": 3.6,
+      "al": [
+        "CX"
+      ]
+    },
+    "SHA": {
+      "city": "上海（虹橋）",
+      "name": "上海虹橋國際機場",
+      "lat": 31.1979,
+      "lng": 121.3363,
+      "hrs": 2.3,
+      "al": [
+        "CX"
+      ]
+    },
+    "PVG": {
+      "city": "上海（浦東）",
+      "name": "上海浦東國際機場",
+      "lat": 31.1443,
+      "lng": 121.8083,
+      "hrs": 2.4,
+      "al": [
+        "CX"
+      ]
+    },
+    "XIY": {
+      "city": "西安",
+      "name": "西安咸陽國際機場",
+      "lat": 34.4471,
+      "lng": 108.7516,
+      "hrs": 3.0,
+      "al": [
+        "CX"
+      ]
+    },
+    "HGH": {
+      "city": "杭州",
+      "name": "杭州蕭山國際機場",
+      "lat": 30.2295,
+      "lng": 120.4344,
+      "hrs": 2.4,
+      "al": [
+        "CX"
+      ]
+    },
+    "NKG": {
+      "city": "南京",
+      "name": "南京祿口國際機場",
+      "lat": 31.7418,
+      "lng": 118.8585,
+      "hrs": 2.6,
+      "al": [
+        "CX"
+      ]
+    },
+    "NGB": {
+      "city": "寧波",
+      "name": "寧波櫟社國際機場",
+      "lat": 29.8267,
+      "lng": 121.4619,
+      "hrs": 2.5,
+      "al": [
+        "CX",
+        "UO"
+      ]
+    },
+    "CGO": {
+      "city": "鄭州",
+      "name": "鄭州新鄭國際機場",
+      "lat": 34.5197,
+      "lng": 113.8408,
+      "hrs": 2.8,
+      "al": [
+        "CX"
+      ]
+    },
+    "TAO": {
+      "city": "青島",
+      "name": "青島膠東國際機場",
+      "lat": 36.3663,
+      "lng": 120.0864,
+      "hrs": 3.1,
+      "al": [
+        "CX"
+      ]
+    },
+    "URC": {
+      "city": "烏魯木齊",
+      "name": "烏魯木齊天山國際機場",
+      "lat": 43.9071,
+      "lng": 87.4742,
+      "hrs": 5.4,
+      "al": [
+        "CX"
+      ]
+    },
+    "FOC": {
+      "city": "福州",
+      "name": "福州長樂國際機場",
+      "lat": 25.9351,
+      "lng": 119.6633,
+      "hrs": 1.6,
+      "al": [
+        "CX"
+      ]
+    },
+    "CAN": {
+      "city": "廣州",
+      "name": "廣州白雲國際機場",
+      "lat": 23.3924,
+      "lng": 113.2988,
+      "hrs": 1.1,
+      "al": [
+        "CX"
+      ]
+    },
+    "HAK": {
+      "city": "海口",
+      "name": "海口美蘭國際機場",
+      "lat": 19.9349,
+      "lng": 110.459,
+      "hrs": 1.7,
+      "al": [
+        "CX"
+      ]
+    },
+    "WNZ": {
+      "city": "溫州",
+      "name": "溫州龍灣國際機場",
+      "lat": 27.9122,
+      "lng": 120.8522,
+      "hrs": 2.2,
+      "al": [
+        "CX"
+      ]
+    },
+    "XMN": {
+      "city": "廈門",
+      "name": "廈門高崎國際機場",
+      "lat": 24.544,
+      "lng": 118.1277,
+      "hrs": 1.6,
+      "al": [
+        "CX"
+      ]
+    },
+    "CSX": {
+      "city": "長沙",
+      "name": "長沙黃花國際機場",
+      "lat": 28.1892,
+      "lng": 113.2196,
+      "hrs": 1.9,
+      "al": [
+        "CX"
+      ]
+    },
+    "CTU": {
+      "city": "成都（雙流）",
+      "name": "成都雙流國際機場",
+      "lat": 30.5785,
+      "lng": 103.9471,
+      "hrs": 2.9,
+      "al": [
+        "CX"
+      ]
+    },
+    "TFU": {
+      "city": "成都（天府）",
+      "name": "成都天府國際機場",
+      "lat": 30.3125,
+      "lng": 104.4414,
+      "hrs": 2.9,
+      "al": [
+        "CX"
+      ]
+    },
+    "CKG": {
+      "city": "重慶",
+      "name": "重慶江北國際機場",
+      "lat": 29.7192,
+      "lng": 106.6417,
+      "hrs": 2.7,
+      "al": [
+        "CX"
+      ]
+    },
+    "WUH": {
+      "city": "武漢",
+      "name": "武漢天河國際機場",
+      "lat": 30.7838,
+      "lng": 114.2081,
+      "hrs": 2.5,
+      "al": [
+        "CX"
+      ]
+    },
+    "HRB": {
+      "city": "哈爾濱",
+      "name": "哈爾濱太平國際機場",
+      "lat": 45.6234,
+      "lng": 126.2503,
+      "hrs": 4.3,
+      "al": [
+        "CX"
+      ]
+    },
+    "PKX": {
+      "city": "北京（大興）",
+      "name": "北京大興國際機場",
+      "lat": 39.5098,
+      "lng": 116.4105,
+      "hrs": 3.5,
+      "al": [
+        "UO"
+      ]
+    },
+    "YIW": {
+      "city": "義烏",
+      "name": "義烏機場",
+      "lat": 29.3447,
+      "lng": 120.0323,
+      "hrs": 2.3,
+      "al": [
+        "UO"
+      ]
+    },
+    "CZX": {
+      "city": "常州",
+      "name": "常州奔牛國際機場",
+      "lat": 31.9197,
+      "lng": 119.7785,
+      "hrs": 2.5,
+      "al": [
+        "UO"
+      ]
+    },
+    "WUX": {
+      "city": "無錫",
+      "name": "無錫碩放國際機場",
+      "lat": 31.4944,
+      "lng": 120.4292,
+      "hrs": 2.5,
+      "al": [
+        "UO"
+      ]
+    },
+    "SYX": {
+      "city": "三亞",
+      "name": "三亞鳳凰國際機場",
+      "lat": 18.3029,
+      "lng": 109.4123,
+      "hrs": 1.6,
+      "al": [
+        "UO"
+      ]
+    },
+    "HFE": {
+      "city": "合肥",
+      "name": "合肥新橋國際機場",
+      "lat": 31.78,
+      "lng": 116.9767,
+      "hrs": 2.2,
+      "al": [
+        "UO"
+      ]
+    },
+    "NTG": {
+      "city": "南通",
+      "name": "南通興東國際機場",
+      "lat": 32.0708,
+      "lng": 120.9756,
+      "hrs": 2.5,
+      "al": [
+        "UO"
+      ]
+    }
+  }
+}

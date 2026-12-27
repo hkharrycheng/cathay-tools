@@ -1,6 +1,6 @@
 {
   "version": "1.19",
-  "lastUpdate": "2026-12-27 08:22",
+  "lastUpdate": "2026-12-27 09:55",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "tripsTable": "tblW8jSdaVe6uF31",
@@ -19018,11 +19018,11 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%A4%9C%E6%B3%A1%E6%BA%AB%E6%B3%89",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Completed",
+              "statusRaw": "已完成"
             }
           ],
-          "completed": 11,
+          "completed": 12,
           "total": 12
         },
         {
@@ -19493,8 +19493,8 @@
               "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%85%AB%E5%B8%82%E8%B2%B7%E6%89%8B%E4%BF%A1",
               "images": [],
               "place": null,
-              "status": "Pending",
-              "statusRaw": "等待中"
+              "status": "Skipped",
+              "statusRaw": "跳過"
             },
             {
               "id": "reczz28lSyTWjTUW",
@@ -19605,7 +19605,7 @@
               "statusRaw": "等待中"
             }
           ],
-          "completed": 0,
+          "completed": 1,
           "total": 4
         }
       ],
@@ -21743,8 +21743,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%A4%9C%E6%B3%A1%E6%BA%AB%E6%B3%89",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         },
         {
           "id": "reczz28lSyTWgivT",
@@ -22202,8 +22202,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%85%AB%E5%B8%82%E8%B2%B7%E6%89%8B%E4%BF%A1",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWjTUW",
@@ -22315,7 +22315,7 @@
         }
       ],
       "itemsCount": 89,
-      "completedCount": 68,
+      "completedCount": 70,
       "shots": [
         {
           "token": "KxMWb6NB1oZ2uWxm6dbc1OMznt1",
@@ -22399,9 +22399,9 @@
     },
     "tips": []
   },
-  "nextId": "reczz28lSyTWgMM2",
+  "nextId": "reczz28lSyTWjTUW",
   "itemsCount": 89,
-  "completedCount": 68,
+  "completedCount": 70,
   "days": [
     {
       "label": "第1天",
@@ -24564,11 +24564,11 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%A4%9C%E6%B3%A1%E6%BA%AB%E6%B3%89",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Completed",
+          "statusRaw": "已完成"
         }
       ],
-      "completed": 11,
+      "completed": 12,
       "total": 12
     },
     {
@@ -25039,8 +25039,8 @@
           "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%85%AB%E5%B8%82%E8%B2%B7%E6%89%8B%E4%BF%A1",
           "images": [],
           "place": null,
-          "status": "Pending",
-          "statusRaw": "等待中"
+          "status": "Skipped",
+          "statusRaw": "跳過"
         },
         {
           "id": "reczz28lSyTWjTUW",
@@ -25151,7 +25151,7 @@
           "statusRaw": "等待中"
         }
       ],
-      "completed": 0,
+      "completed": 1,
       "total": 4
     }
   ],
@@ -27289,8 +27289,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A5%E6%9C%88%E8%B0%B7%E5%A4%9C%E6%B3%A1%E6%BA%AB%E6%B3%89",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Completed",
+      "statusRaw": "已完成"
     },
     {
       "id": "reczz28lSyTWgivT",
@@ -27748,8 +27748,8 @@
       "xhs": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%85%AB%E5%B8%82%E8%B2%B7%E6%89%8B%E4%BF%A1",
       "images": [],
       "place": null,
-      "status": "Pending",
-      "statusRaw": "等待中"
+      "status": "Skipped",
+      "statusRaw": "跳過"
     },
     {
       "id": "reczz28lSyTWjTUW",
