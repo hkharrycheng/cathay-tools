@@ -1,12 +1,1 @@
-{
-  "client": "agent-j01",
-  "updatedAt": "2026-12-27T00:20:59.775341Z",
-  "refreshOnly": true,
-  "paid": {},
-  "statuses": {},
-  "planStatus": {},
-  "planFields": {},
-  "planEdit": {},
-  "planCreates": [],
-  "planDeletes": []
-}
+{"client": "agent-j01", "updatedAt": "2026-12-27T00:21:37.818414Z", "refreshOnly": true, "paid": {}, "statuses": {}, "planStatus": {}, "planFields": {}, "planEdit": {}, "planCreates": [], "planDeletes": []}
