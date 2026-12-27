@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:54:07.864393+00:00",
+  "generatedAt": "2026-12-27T00:22:12.483942+00:00",
   "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
   "tables": {
     "tbl97F6lmemjat8V": [
@@ -10,7 +10,7 @@
           "Asia Miles Used": "7000",
           "Booked": "261",
           "Capacity": "262",
-          "Checked-In": "102",
+          "Checked-In": "109",
           "Discount %": 0.885041551246537,
           "Display Name": [
             {
@@ -48,6 +48,22 @@
               "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=EmpNbzTLyo9kb2xEvf0coXg0nTg",
               "type": "image/jpeg",
               "url": "https://open.feishu.cn/open-apis/drive/v1/medias/EmpNbzTLyo9kb2xEvf0coXg0nTg/download"
+            },
+            {
+              "file_token": "FGWDbFRHKoKG4xxO1k9cwLwxn9c",
+              "name": "cx977_0817.jpg",
+              "size": 507253,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=FGWDbFRHKoKG4xxO1k9cwLwxn9c",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/FGWDbFRHKoKG4xxO1k9cwLwxn9c/download"
+            },
+            {
+              "file_token": "XqDubBwLuoh2bAxsuhycaRRAnad",
+              "name": "CX977_20261227_0820.jpg",
+              "size": 441928,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=XqDubBwLuoh2bAxsuhycaRRAnad",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/XqDubBwLuoh2bAxsuhycaRRAnad/download"
             }
           ],
           "Outport Location": {
@@ -16669,6 +16685,14 @@
               "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=J3YSbusf0obC01xF2Fnc32EXnff",
               "type": "image/jpeg",
               "url": "https://open.feishu.cn/open-apis/drive/v1/medias/J3YSbusf0obC01xF2Fnc32EXnff/download"
+            },
+            {
+              "file_token": "Cf5zbXpRSoDc6ixq2HacwNeWnIx",
+              "name": "cx977_0817.jpg",
+              "size": 507253,
+              "tmp_url": "https://open.feishu.cn/open-apis/drive/v1/medias/batch_get_tmp_download_url?file_tokens=Cf5zbXpRSoDc6ixq2HacwNeWnIx",
+              "type": "image/jpeg",
+              "url": "https://open.feishu.cn/open-apis/drive/v1/medias/Cf5zbXpRSoDc6ixq2HacwNeWnIx/download"
             }
           ],
           "天數": "第6天",
@@ -16677,7 +16701,7 @@
             "text": "https://www.xiaohongshu.com/search_result?keyword=%E5%BB%88%E9%96%80%E5%9B%9E%E9%A6%99%E6%B8%AF"
           },
           "建议停留时长": null,
-          "文字詳細": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 排隊第 1；4 人 standby／1 席 available（更新於 27 Dec 00:14）。",
+          "文字詳細": "訂單 DHLF7C；CHENG/TSZ KIN MR；票號 160-2138679338；A330-300（33E）直飛·SA；成人 166 HKD；2PC；Standby：Priority 25 排隊第 1；4 人 standby／1 席 available（更新於 27 Dec 08:17）。",
           "時間": "12:15",
           "景點": null,
           "活動": "CX977 廈門 → 香港",
