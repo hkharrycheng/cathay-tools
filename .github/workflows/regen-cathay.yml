@@ -31,11 +31,16 @@ jobs:
           TRIPS_TABLE: tblW8jSdaVe6uF31
           PLAN_TABLE: tblCISrHCFswpWjv
           REQ_TABLE: tblsRYPi1RrCfokq
+          REST_TABLE: tblA0KtM62Dv3SmF
+          DETAIL_TABLE: tbl31S5BiBRJW4oO
+          VISIT_TABLE: tblg73ausDXuyg2V
+          SIGHT_TABLE: tbluzdjU7KLl0ddY
+          SIGHT_DETAIL_TABLE: tblfWS5BYexjXFdF
         run: python .github/scripts/regen_json.py
       - name: Commit updated JSON
         run: |
           git config user.name "cathay-bot"
           git config user.email "cathay-bot@users.noreply.github.com"
-          git add cathay.json itinerary.json
-          git diff --staged --quiet || git commit -m "auto: regenerate cathay.json + itinerary.json [skip ci]"
+          git add cathay.json itinerary.json foodplaces.json
+          git diff --staged --quiet || git commit -m "auto: regenerate cathay.json + itinerary.json + foodplaces.json [skip ci]"
           git push
