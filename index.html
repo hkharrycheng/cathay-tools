@@ -473,6 +473,8 @@ body {
 .tl-empty{color:var(--sub);text-align:center;padding:24px;font-size:13px}
 #tripMap{width:100%;height:430px}
 #tripMap .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.85)}
+#ratingMap{width:100%;height:430px}
+#ratingMap .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.85)}
 .trip-place-list{display:flex;flex-direction:column;gap:6px;margin-top:10px}
 .place-row{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 10px;cursor:pointer}
 .place-row.on{border-color:var(--accent);background:var(--card2)}
@@ -499,6 +501,43 @@ body {
 .add-grid input,.add-grid select,.add-grid textarea{background:#0e1420;border:1px solid #2b3648;border-radius:8px;color:#dbe3ef;padding:8px;font-size:12px;font-family:inherit}
 .add-grid textarea{min-height:54px;resize:vertical}
 .tl-btn.del{color:#ff9a9a;border-color:#4a2a30}
+/* ===== 吃喝榜 ===== */
+.food-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:800px){.food-grid{grid-template-columns:repeat(2,1fr)}}
+.food-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 14px;display:flex;flex-direction:column;gap:8px}
+.food-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.food-name{font-size:15px;font-weight:700;line-height:1.35}
+.food-chips{display:flex;gap:6px;flex-wrap:wrap}
+.food-chips span{background:var(--card2);border-radius:8px;padding:2px 8px;font-size:11px;color:var(--sub)}
+.food-chips span.score{color:var(--yellow);font-weight:700}
+.food-line{font-size:12px;color:var(--sub);line-height:1.55}
+.food-line a{color:#7eb0ff;text-decoration:none}
+.food-visit{background:var(--card2);border-radius:10px;padding:9px 10px;display:flex;flex-direction:column;gap:6px}
+.food-visit .fv-date{font-size:11px;color:var(--accent);font-weight:700}
+.food-visit .fv-amount{font-size:13px;font-weight:700;color:var(--green)}
+.food-thumbs{display:flex;gap:6px;flex-wrap:wrap}
+.food-thumbs img{width:74px;height:74px;object-fit:cover;border-radius:8px;cursor:pointer;border:1px solid var(--border)}
+.rating-card .food-card-head{display:flex;flex-direction:column;gap:8px;cursor:pointer}
+.rating-cover{width:100%;height:150px;object-fit:cover;border-radius:10px;border:1px solid var(--border)}
+.rating-cover-empty{display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:12px;background:var(--card2);height:96px}
+.rating-minimap{width:100%;height:150px;border-radius:10px;margin:4px 0;overflow:hidden}
+.rating-score-filter{margin:2px 0 4px}
+.rating-score-filter .chip{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:3px 10px;font-size:12px;color:var(--sub)}
+.rating-score-filter .chip b{color:var(--yellow)}
+.rating-score-filter .chip a{cursor:pointer;color:var(--accent);margin-left:4px}
+.rating-score-chart{height:220px;width:100%;margin:6px 0 10px}
+.rating-city-chips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 4px}
+.rating-city-chip{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:3px 10px;font-size:12px;color:var(--sub);cursor:pointer;user-select:none}
+.rating-city-chip .dot{width:9px;height:9px;border-radius:50%}
+.rating-city-chip b{font-weight:700}
+.rating-city-chip.off{opacity:.35}
+.rating-city-chip.active{border-color:var(--accent);color:var(--fg)}
+.food-visit .fv-score{font-size:13px;font-weight:700}
+.rating-detail{display:flex;flex-direction:column;gap:10px}
+.rating-detail-head{display:flex;flex-direction:column;gap:8px}
+.rating-detail-body{display:flex;flex-direction:column;gap:8px}
+.food-sights-group{margin-bottom:16px}
+.food-sights-group h4{font-size:13px;color:var(--sub);margin-bottom:8px;display:flex;gap:8px;align-items:center}
 </style>
 
 </head>
@@ -511,12 +550,12 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.39</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.47</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
 
-<div class="tab-panel active" id="panel-flights">
+<div class="tab-panel" id="panel-flights">
   <div class="container">
     <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:8px">
       <div class="section-title" style="margin-bottom:0">📋 全部航班記錄</div>
@@ -639,13 +678,7 @@ body {
       <button class="mini-btn" onclick="openAddActivity()">➕ 新增活動</button>
     </div>
     <div class="timeline" id="timeline"></div>
-    <div class="footer">Cathay Staff Tickets · J09</div>
-  </div>
-</div>
-
-<div class="tab-panel" id="panel-tripmap">
-  <div class="container">
-    <div class="section-title">🗺 設計行程圖</div>
+    <div class="section-title" style="margin-top:18px">🗺 行程地圖</div>
     <div class="filter-bar">
       <select id="tripDaySelect" class="combo" style="max-width:200px"></select>
       <select id="natureSelectMap" class="combo" style="max-width:190px" onchange="setTripNature(this.value)"><option value="ALL">全部活動性質</option></select>
@@ -653,6 +686,33 @@ body {
       <button class="mini-btn" onclick="fitTripZoom()">🔍 最近點放大</button>
     </div>
     <div class="map-wrap"><div id="tripMap"></div></div>
+    <div class="footer">Cathay Staff Tickets · J09</div>
+  </div>
+</div>
+
+<div class="tab-panel active" id="panel-rating">
+  <div class="container">
+    <div class="section-title">🏅 旅遊評級</div>
+    <div id="ratingScoreFilter" class="rating-score-filter" style="display:none"></div>
+    <div id="ratingCityChips" class="rating-city-chips"></div>
+    <div id="ratingScoreChart" class="rating-score-chart"></div>
+    <div class="filter-bar">
+      <div class="seg" id="ratingViewSeg">
+        <button class="seg-btn active" data-rview="card" onclick="setRatingView('card')">🗂 卡片</button>
+        <button class="seg-btn" data-rview="map" onclick="setRatingView('map')">🗺 地圖</button>
+      </div>
+      <div class="seg" id="ratingKindSeg">
+        <button class="seg-btn active" data-rkind="all" onclick="setRatingKind('all')">全部</button>
+        <button class="seg-btn" data-rkind="restaurant" onclick="setRatingKind('restaurant')">🍜 餐廳</button>
+        <button class="seg-btn" data-rkind="sight" onclick="setRatingKind('sight')">🏞 景點</button>
+      </div>
+      <select id="ratingYear" class="combo" onchange="setRatingYear(this.value)"><option value="ALL">全部年份</option></select>
+      <select id="ratingRegion" class="combo" onchange="setRatingRegion(this.value)"><option value="ALL">全部地區</option></select>
+      <input type="text" class="search-box" id="ratingSearch" placeholder="🔍 搜尋名稱 / 菜系 / 類型 / 備註..." oninput="setRatingQuery(this.value)">
+    </div>
+    <div class="map-wrap" id="ratingMapWrap" style="display:none"><div id="ratingMap"></div></div>
+    <div id="ratingWrap"><div class="tl-empty">載入中…</div></div>
+    <div id="ratingDetail" class="rating-detail" style="display:none"></div>
     <div class="footer">Cathay Staff Tickets · J09</div>
   </div>
 </div>
@@ -694,7 +754,11 @@ body {
 
 
 <nav class="tab-bar">
-  <button class="tab-btn active" data-tab="flights">
+  <button class="tab-btn active" data-tab="rating">
+    <span class="tab-icon">🏅</span>
+    <span>旅遊評級</span>
+  </button>
+  <button class="tab-btn" data-tab="flights">
     <span class="tab-icon">✈️</span>
     <span>航班</span>
   </button>
@@ -705,10 +769,6 @@ body {
   <button class="tab-btn" data-tab="itinerary">
     <span class="tab-icon">🧭</span>
     <span>設計行程</span>
-  </button>
-  <button class="tab-btn" data-tab="tripmap">
-    <span class="tab-icon">🗺</span>
-    <span>行程圖</span>
   </button>
 </nav>
 
@@ -737,7 +797,24 @@ body {
 </div>
 
 <script>
+const APP_BUILD_DATE = '2026-12-29 00:34';
 let DATA = null;
+let FOOD = null;
+let foodLoaded = false;
+let ratingView = 'card';
+let ratingKind = 'all';
+let ratingYear = 'ALL';
+let ratingRegion = 'ALL';
+let ratingQuery = '';
+let ratingScore = 'ALL';
+let ratingCity = 'ALL';
+let hiddenCities = {};
+let ratingMap = null;
+let ratingLayer = null;
+let ratingScoreChart = null;
+let ratingCardTimers = [];
+let ratingDetailId = null;
+const ratingDetailMap = {};
 const AIRPORTS = {
   HKG: { name: '香港國際機場', city: '香港', lat: 22.3080, lng: 113.9145, region: 'NEA' },
   KIX: { name: '關西國際機場', city: '大阪', lat: 34.4347, lng: 135.2300, region: 'NEA' },
@@ -1465,15 +1542,15 @@ function switchTab(tab) {
       if (!echarts.getInstanceByDom(document.getElementById('lineChart'))) renderLine();
       if (!echarts.getInstanceByDom(document.getElementById('topFlyersChart'))) renderTopFlyers();
     }
+    if (tab === 'rating') {
+      if (!foodLoaded) loadFood(); else renderRating();
+      setTimeout(() => { if (ratingScoreChart) ratingScoreChart.resize(); }, 80);
+    }
     if (tab === 'itinerary') {
       renderTripHeader(); renderTripProgress(); renderTimeline(); renderNextCard();
       if (nextMap) setTimeout(() => nextMap.invalidateSize(), 80);
-    }
-    if (tab === 'tripmap') {
       if (!tripMap) initTripMap();
-      setTimeout(() => {
-        if (tripMap) { tripMap.invalidateSize(); renderTripMap(); }
-      }, 90);
+      setTimeout(() => { if (tripMap) { tripMap.invalidateSize(); renderTripMap(); } }, 90);
     }
   }, 60);
 }
@@ -1745,6 +1822,8 @@ function clearGhTokenUi() {
 }
 
 loadData();
+loadFood();
+setHeaderTime(APP_BUILD_DATE);
 
 /* ================= J09 v1.21 旅程助手（設計行程 / 行程圖） ================= */
 const TRIP_SEL_KEY = 'j09TripId';
@@ -1807,6 +1886,7 @@ let tpEdit = null, tpValue = null;
 function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+function mdClean(s) { return String(s == null ? '' : s).replace(/\*\*/g, ''); }
 function pad2(n) { return (n < 10 ? '0' : '') + n; }
 function toast(msg, ms) {
   let el = document.getElementById('toast');
@@ -2520,7 +2600,7 @@ function copyTripAddress(id) {
 function focusPlace(id) {
   const it = ITEMS.find(x => x.id === id);
   if (!it || !it.place) return;
-  switchTab('tripmap');
+  switchTab('itinerary');
   setTimeout(() => {
     if (!tripMap) initTripMap();
     renderTripMap();
@@ -2644,6 +2724,341 @@ document.querySelectorAll('.trip-filter-btn').forEach(btn => {
   const addModal = document.getElementById('addModal');
   if (addModal) addModal.addEventListener('click', e => { if (e.target === addModal) closeAddActivity(); });
 })();
+
+/* ---------- 旅遊評級（餐廳 + 景點） ---------- */
+function foodMedia(token) { return J09_WORKER + '/api/media?token=' + encodeURIComponent(token); }
+
+async function loadFood() {
+  const wrap = document.getElementById('ratingWrap');
+  try {
+    const r = await fetch('foodplaces.json?v=' + Date.now());
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    FOOD = await r.json();
+    foodLoaded = true;
+    initRatingFilters();
+    renderRating();
+  } catch (e) {
+    if (wrap) wrap.innerHTML = '<div class="tl-empty">讀取 foodplaces.json 失敗：' + esc(e.message) + '</div>';
+  }
+}
+
+function allPlaces() {
+  const rest = (FOOD.restaurants || []).map(r => Object.assign({ kind: 'restaurant' }, r));
+  const sights = (FOOD.sights || []).map(s => Object.assign({ kind: 'sight' }, s));
+  return rest.concat(sights);
+}
+
+function placeYear(p) { return String(p.lastVisit || p.addedDate || '').slice(0, 4); }
+
+function initRatingFilters() {
+  const places = allPlaces();
+  const years = [...new Set(places.map(placeYear).filter(Boolean))].sort().reverse();
+  const ySel = document.getElementById('ratingYear');
+  if (ySel) ySel.innerHTML = '<option value="ALL">全部年份</option>' +
+    years.map(y => '<option value="' + esc(y) + '"' + (ratingYear === y ? ' selected' : '') + '>' + esc(y) + '</option>').join('');
+  const regions = [...new Set(places.map(p => p.region).filter(Boolean))].sort();
+  const rSel = document.getElementById('ratingRegion');
+  if (rSel) rSel.innerHTML = '<option value="ALL">全部地區</option>' +
+    regions.map(x => '<option value="' + esc(x) + '"' + (ratingRegion === x ? ' selected' : '') + '>' + esc(x) + '</option>').join('');
+}
+
+function filteredPlaces() {
+  const q = ratingQuery.trim().toLowerCase();
+  return allPlaces().filter(p => {
+    if (ratingKind !== 'all' && p.kind !== ratingKind) return false;
+    if (ratingScore !== 'ALL' && Math.round(p.score) !== Number(ratingScore)) return false;
+    if (ratingCity !== 'ALL' && (p.city || '未知') !== ratingCity) return false;
+    if (ratingYear !== 'ALL' && placeYear(p) !== ratingYear) return false;
+    if (ratingRegion !== 'ALL' && (p.region || '') !== ratingRegion) return false;
+    if (q) {
+      const hay = [p.name, p.city, p.cuisine, p.type, p.district, p.note, p.signature].join(' ').toLowerCase();
+      if (hay.indexOf(q) < 0) return false;
+    }
+    return true;
+  });
+}
+
+function setRatingView(v) { ratingView = v; document.querySelectorAll('#ratingViewSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rview === v)); renderRating(); }
+function setRatingKind(k) { ratingKind = k; ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; document.querySelectorAll('#ratingKindSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rkind === k)); renderRating(); }
+function setRatingYear(v) { ratingYear = v; renderRating(); }
+function setRatingRegion(v) { ratingRegion = v; renderRating(); }
+function setRatingQuery(q) { ratingQuery = q; renderRating(); }
+function setRatingScore(v) { ratingScore = v; renderRating(); }
+function setRatingCity(c) { ratingCity = c; renderRating(); }
+function setRatingCityAndScore(c, s) { ratingCity = c; ratingScore = s; renderRating(); }
+function toggleCityHidden(c) { hiddenCities[c] = !hiddenCities[c]; renderRatingScoreChart(); }
+function isolateCity(c) {
+  if (ratingCity === c) { ratingCity = 'ALL'; } else { ratingCity = c; }
+  hiddenCities = {};
+  renderRating();
+}
+
+function allRatingPhotos(p) {
+  const out = [];
+  (p.visits || []).forEach(oc => {
+    (oc.photos || []).concat(oc.receipts || []).forEach(t => { if (t && t.token) out.push(t.token); });
+  });
+  return out;
+}
+
+function scoreColor(score) {
+  if (score == null) return '#8d99ae';
+  const s = Math.max(1, Math.min(10, Number(score)));
+  const t = (s - 1) / 9;
+  const hue = 48 + t * 87;            // 48 淺黃 → 135 深綠
+  const sat = 90 - t * 30;             // 90% → 60%
+  const lit = 72 - t * 42;             // 72% 淺 → 30% 深
+  return 'hsl(' + hue.toFixed(0) + ',' + sat.toFixed(0) + '%,' + lit.toFixed(0) + '%)';
+}
+
+function clearRatingCardTimers() { ratingCardTimers.forEach(t => clearInterval(t)); ratingCardTimers = []; }
+
+function initRatingCardCarousels() {
+  clearRatingCardTimers();
+  document.querySelectorAll('#ratingWrap .rating-card').forEach(card => {
+    const img = card.querySelector('.rating-cover');
+    if (!img) return;
+    const tokens = JSON.parse(card.dataset.photos || '[]');
+    if (tokens.length < 2) return;
+    let cur = Math.floor(Math.random() * tokens.length);
+    img.src = foodMedia(tokens[cur]);
+    const t = setInterval(() => {
+      let n = Math.floor(Math.random() * tokens.length);
+      if (tokens.length > 1) { while (n === cur) n = Math.floor(Math.random() * tokens.length); }
+      cur = n; img.src = foodMedia(tokens[cur]);
+    }, 3000);
+    ratingCardTimers.push(t);
+  });
+}
+
+function renderRatingScoreChart() {
+  const el = document.getElementById('ratingScoreChart');
+  const chip = document.getElementById('ratingScoreFilter');
+  const chipsEl = document.getElementById('ratingCityChips');
+  if (chip) {
+    const parts = [];
+    if (ratingCity !== 'ALL') parts.push('城市：<b>' + esc(ratingCity) + '</b>');
+    if (ratingScore !== 'ALL') parts.push('評分：<b>' + esc(ratingScore) + ' 星</b>');
+    if (parts.length) {
+      chip.style.display = 'block';
+      chip.innerHTML = '<span class="chip">' + parts.join(' · ') + '<a onclick="clearRatingFilters()">清除 ✕</a></span>';
+    } else { chip.style.display = 'none'; chip.innerHTML = ''; }
+  }
+  if (!el || typeof echarts === 'undefined') return;
+  const kindMatch = ratingKind === 'sight' ? 'sight' : 'restaurant';
+  const rests = allPlaces().filter(p => p.kind === kindMatch && p.score != null);
+  const scores = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+  const cities = [...new Set(rests.map(p => p.city || '未知'))];
+  const palette = ['#ff9f43', '#4f8cff', '#26c6a7', '#e85a71', '#9b7bff', '#f5c542', '#5ec0eb', '#8d99ae'];
+  const colorOf = {}; cities.forEach((c, i) => { colorOf[c] = palette[i % palette.length]; });
+  const count = (c, s) => rests.filter(p => (p.city || '未知') === c && Math.round(p.score) === s).length;
+  const totalOf = c => rests.filter(p => (p.city || '未知') === c).length;
+  // 自訂城市圖例：單擊顯示／隱藏，雙擊只保留該城市
+  if (chipsEl) {
+    chipsEl.innerHTML = cities.map(c => {
+      const off = hiddenCities[c] ? ' off' : '';
+      const active = ratingCity === c ? ' active' : '';
+      return '<div class="rating-city-chip' + off + active + '" onclick="toggleCityHidden(\'' + esc(c) + '\')" ondblclick="isolateCity(\'' + esc(c) + '\')">'
+        + '<span class="dot" style="background:' + colorOf[c] + '"></span>' + esc(c) + ' <b>' + totalOf(c) + '</b></div>';
+    }).join('');
+  }
+  const visibleCities = cities.filter(c => {
+    if (ratingCity !== 'ALL' && c !== ratingCity) return false; // 隔離城市：圖表只留該城市
+    return !hiddenCities[c];
+  });
+  const series = visibleCities.map(c => ({
+    name: c, type: 'bar', stack: 'total', barMaxWidth: 26,
+    itemStyle: { color: colorOf[c] },
+    label: { show: true, color: '#fff', fontSize: 10, formatter: p => p.value || '' },
+    data: scores.map(s => count(c, s))
+  }));
+  if (!ratingScoreChart) ratingScoreChart = echarts.init(el);
+  ratingScoreChart.setOption({
+    grid: { left: 36, right: 16, top: 10, bottom: 24 },
+    legend: { show: false },
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+    xAxis: { type: 'value', splitLine: { lineStyle: { color: 'rgba(255,255,255,.08)' } }, axisLabel: { color: '#999' } },
+    yAxis: { type: 'category', data: scores.map(String), axisLabel: { color: '#999' } },
+    series: series
+  }, true);
+  ratingScoreChart.off('click');
+  ratingScoreChart.on('click', p => {
+    if (!p || p.componentType !== 'series') return;
+    const s = scores[p.dataIndex];
+    if (s != null) setRatingCityAndScore(p.seriesName, String(s));
+  });
+  setTimeout(() => ratingScoreChart && ratingScoreChart.resize(), 30);
+}
+
+function clearRatingFilters() { ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; renderRating(); }
+
+function renderRating() {
+  const wrap = document.getElementById('ratingWrap');
+  const mapWrap = document.getElementById('ratingMapWrap');
+  const detail = document.getElementById('ratingDetail');
+  if (!FOOD) { if (wrap) wrap.innerHTML = '<div class="tl-empty">載入中…</div>'; return; }
+  clearRatingCardTimers();
+  renderRatingScoreChart();
+  if (ratingDetailId) { renderRatingDetail(); return; }
+  if (detail) { detail.style.display = 'none'; detail.innerHTML = ''; }
+  const list = filteredPlaces();
+  if (ratingView === 'map') {
+    if (wrap) wrap.style.display = 'none';
+    if (mapWrap) mapWrap.style.display = 'block';
+    renderRatingMap(list);
+  } else {
+    if (mapWrap) mapWrap.style.display = 'none';
+    if (wrap) wrap.style.display = 'block';
+    if (!list.length) { wrap.innerHTML = '<div class="tl-empty">這裡還沒有符合條件的記錄</div>'; return; }
+    wrap.innerHTML = '<div class="food-grid">' + list.map(renderRatingCard).join('') + '</div>';
+    initRatingCardCarousels();
+  }
+}
+
+function openRatingDetail(id) { ratingDetailId = id; renderRating(); }
+
+function backRating() {
+  destroyRatingDetailMap();
+  ratingDetailId = null;
+  renderRating();
+}
+
+function renderRatingDetail() {
+  const wrap = document.getElementById('ratingWrap');
+  const mapWrap = document.getElementById('ratingMapWrap');
+  const detail = document.getElementById('ratingDetail');
+  const p = placeById(ratingDetailId);
+  if (!p) { backRating(); return; }
+  if (wrap) wrap.style.display = 'none';
+  if (mapWrap) mapWrap.style.display = 'none';
+  if (detail) { detail.style.display = 'block'; detail.innerHTML = ratingDetailPanel(p); }
+  setTimeout(() => initRatingDetailMap(p), 30);
+}
+
+function ratingVisitHtml(oc, p) {
+  const thumbs = (oc.photos || []).concat(oc.receipts || []).map(p2 =>
+    '<img src="' + foodMedia(p2.token) + '" alt="' + esc(p2.name || '') + '" loading="lazy" onclick="openLightbox(this.src)">').join('');
+  let h = '<div class="food-visit">'
+    + '<div class="fv-date">' + esc(oc.date || '') + (oc.record ? ' · ' + esc(oc.record) : '') + '</div>';
+  if (oc.score != null) h += '<div class="fv-score" style="color:' + scoreColor(oc.score) + '">⭐ ' + esc(oc.score) + '</div>';
+  if (oc.planLabel) h += '<div class="food-line">📋 行程：' + esc(mdClean(oc.planLabel)) + '</div>';
+  if (oc.tripLabel) h += '<div class="food-line">🧭 旅程：' + esc(mdClean(oc.tripLabel)) + '</div>';
+  if (oc.amount != null) h += '<div class="fv-amount">實付 ' + esc(oc.amount) + (p.currency ? ' ' + esc(p.currency) : '') + '</div>';
+  if (oc.summary) h += '<div class="food-line">' + esc(mdClean(oc.summary)) + '</div>';
+  if (oc.dishes) h += '<div class="food-line">🥘 ' + esc(mdClean(oc.dishes)) + '</div>';
+  if (oc.highlights) h += '<div class="food-line">✨ ' + esc(mdClean(oc.highlights)) + '</div>';
+  if (oc.review) h += '<div class="food-line">📝 ' + esc(mdClean(oc.review)) + '</div>';
+  if (oc.note) h += '<div class="food-line">💡 ' + esc(mdClean(oc.note)) + '</div>';
+  if (thumbs) h += '<div class="food-thumbs">' + thumbs + '</div>';
+  return h + '</div>';
+}
+
+function firstRatingPhoto(p) {
+  for (const oc of (p.visits || [])) {
+    const arr = (oc.photos || []).concat(oc.receipts || []);
+    if (arr.length) return arr[0];
+  }
+  return null;
+}
+
+function placeById(id) { return allPlaces().find(x => x.id === id); }
+
+function renderRatingCard(p) {
+  const tokens = allRatingPhotos(p);
+  const first = firstRatingPhoto(p);
+  const cover = first
+    ? '<img class="rating-cover" src="' + foodMedia(first.token) + '" alt="' + esc(first.name || '') + '" loading="lazy" onclick="event.stopPropagation();openLightbox(this.src)">'
+    : '<div class="rating-cover-empty">暫無圖片</div>';
+  const scoreChip = p.score != null ? '<span class="score" style="color:' + scoreColor(p.score) + '">⭐ ' + esc(p.score) + '</span>' : '';
+  return '<div class="food-card rating-card" data-pid="' + esc(p.id) + '" data-photos=\'' + esc(JSON.stringify(tokens)) + '\'>'
+    + '<div class="food-card-head" onclick="openRatingDetail(\'' + esc(p.id) + '\')">'
+    +   '<div class="food-name">' + esc(p.name || '未命名') + '</div>'
+    +   cover
+    +   '<div class="food-chips">' + scoreChip + '</div>'
+    + '</div>'
+    + '</div>';
+}
+
+function ratingDetailPanel(p) {
+  const isR = p.kind === 'restaurant';
+  const sub = [p.city, isR ? p.cuisine : p.type, p.district].filter(Boolean).join(' · ');
+  const scoreChip = p.score != null ? '<span class="score" style="color:' + scoreColor(p.score) + '">⭐ ' + esc(p.score) + '</span>' : '';
+  let h = '<div class="rating-detail-head">'
+    + '<button class="tl-btn" onclick="backRating()">← 返回列表</button>'
+    + '<div class="food-name">' + esc(p.name || '未命名') + '</div>'
+    + '<div class="food-chips">' + scoreChip + '</div>'
+    + (sub ? '<div class="food-line">' + esc(sub) + '</div>' : '')
+    + '</div>';
+  h += '<div class="rating-detail-body">';
+  const lines = [];
+  if (isR && p.avg != null) lines.push('<div class="food-line">人均 ' + esc(p.avg) + (p.currency ? ' ' + esc(p.currency) : '') + '</div>');
+  if (p.address) lines.push('<div class="food-line">📍 ' + esc(p.address) + '</div>');
+  if (p.amapLink) lines.push('<div class="food-line">🗺 <a href="' + esc(p.amapLink) + '" target="_blank" rel="noopener">高德地圖</a></div>');
+  if (isR && p.meituanLink) lines.push('<div class="food-line">📕 <a href="' + esc(p.meituanLink) + '" target="_blank" rel="noopener">美團</a></div>');
+  if (!isR && p.xhsLink) lines.push('<div class="food-line">📕 <a href="' + esc(p.xhsLink) + '" target="_blank" rel="noopener">小紅書</a></div>');
+  if (isR && p.signature) lines.push('<div class="food-line">🍽 招牌：' + esc(p.signature) + '</div>');
+  if (p.note) lines.push('<div class="food-line">💡 ' + esc(p.note) + '</div>');
+  const mapBlock = (p.lat != null && p.lng != null) ? '<div class="rating-minimap" id="rdmap"></div>' : '';
+  h += lines.join('') + mapBlock;
+  h += (p.visits || []).map(oc => ratingVisitHtml(oc, p)).join('');
+  h += '</div>';
+  return h;
+}
+
+function destroyRatingDetailMap() {
+  Object.values(ratingDetailMap).forEach(m => { try { m.remove(); } catch (e) { } });
+  Object.keys(ratingDetailMap).forEach(k => { delete ratingDetailMap[k]; });
+}
+
+function initRatingDetailMap(p) {
+  const el = document.getElementById('rdmap');
+  if (!el || !window.L || !p || p.lat == null || p.lng == null) return;
+  destroyRatingDetailMap();
+  const col = scoreColor(p.score);
+  const m = L.map(el, { zoomControl: false, attributionControl: false, scrollWheelZoom: false, dragging: true, tap: false }).setView([p.lat, p.lng], 13);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(m);
+  L.circleMarker([p.lat, p.lng], { radius: 9, color: col, weight: 3, fillColor: col, fillOpacity: .9 }).addTo(m).bindTooltip(p.name, { direction: 'top' });
+  ratingDetailMap['main'] = m;
+  setTimeout(() => m.invalidateSize(), 30);
+}
+
+function ratingPopup(p) {
+  const chips = [p.city, p.kind === 'restaurant' ? p.cuisine : p.type, p.district].filter(Boolean).join(' · ');
+  let h = '<b>' + esc(p.name || '未命名') + '</b>';
+  if (chips) h += '<br><span style="color:#9fb3c8">' + esc(chips) + '</span>';
+  if (p.address) h += '<br>📍 ' + esc(p.address);
+  if (p.score != null) h += '<br><span style="color:' + scoreColor(p.score) + '">⭐ ' + esc(p.score) + '</span>';
+  (p.visits || []).slice(0, 2).forEach(oc => {
+    if (oc.date) h += '<br>🗓 ' + esc(oc.date);
+    if (oc.planLabel) h += '<br>📋 ' + esc(mdClean(oc.planLabel));
+    if (oc.tripLabel) h += '<br>🧭 ' + esc(mdClean(oc.tripLabel));
+    if (oc.review) h += '<br>📝 ' + esc(mdClean(oc.review).slice(0, 60));
+  });
+  h += '<br><a href="#" onclick="event.preventDefault();openRatingDetail(\'' + esc(p.id) + '\')">查看詳情</a>';
+  return h;
+}
+
+function renderRatingMap(list) {
+  const el = document.getElementById('ratingMap');
+  if (!el || !window.L) return;
+  if (!ratingMap) {
+    ratingMap = L.map(el, { scrollWheelZoom: true, zoomControl: true }).setView([34.0, 110.0], 4);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(ratingMap);
+    ratingLayer = L.layerGroup().addTo(ratingMap);
+  }
+  ratingLayer.clearLayers();
+  const pts = [];
+  list.forEach(p => {
+    if (p.lat == null || p.lng == null) return;
+    const col = scoreColor(p.score);
+    const m = L.circleMarker([p.lat, p.lng], { radius: 8, color: col, weight: 2, fillColor: col, fillOpacity: .85 }).addTo(ratingLayer);
+    m.bindPopup(ratingPopup(p));
+    pts.push([p.lat, p.lng]);
+  });
+  setTimeout(() => ratingMap.invalidateSize(), 60);
+  if (pts.length > 1) ratingMap.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 14 });
+  else if (pts.length === 1) ratingMap.setView(pts[0], 12);
+}
 
 initTimePicker();
 loadItinerary().then(() => {
