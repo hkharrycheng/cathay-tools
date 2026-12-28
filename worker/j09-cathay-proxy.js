@@ -116,6 +116,8 @@ async function getFeishuToken(env) {
 
 function getPlanTable(env) { return env.PLAN_TABLE || 'tblCISrHCFswpWjv'; }
 function getTripsTable(env) { return env.TRIPS_TABLE || 'tblW8jSdaVe6uF31'; }
+function getSightTable(env) { return env.SIGHT_TABLE || 'tbluzdjU7KLl0ddY'; }
+function getSightDetailTable(env) { return env.SIGHT_DETAIL_TABLE || 'tblfWS5BYexjXFdF'; }
 
 function xhsValue(v) {
   if (!v) return null;
@@ -157,6 +159,11 @@ async function refreshRaw(env, token) {
     [getTripsTable(env)]: 'trips',
     [getPlanTable(env)]: 'plan',
     [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
+    [env.REST_TABLE || 'tblA0KtM62Dv3SmF']: 'rest',
+    [env.DETAIL_TABLE || 'tbl31S5BiBRJW4oO']: 'detail',
+    [env.VISIT_TABLE || 'tblg73ausDXuyg2V']: 'visit',
+    [getSightTable(env)]: 'sight',
+    [getSightDetailTable(env)]: 'sightdetail',
   };
   const snap = { generatedAt: new Date().toISOString(), baseToken: env.BASE_TOKEN, tables: {} };
   for (const tid of Object.keys(tables)) snap.tables[tid] = await listRecords(env, token, tid);
@@ -220,6 +227,11 @@ export default {
         [getTripsTable(env)]: 'trips',
         [getPlanTable(env)]: 'plan',
         [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
+        [env.REST_TABLE || 'tblA0KtM62Dv3SmF']: 'rest',
+        [env.DETAIL_TABLE || 'tbl31S5BiBRJW4oO']: 'detail',
+        [env.VISIT_TABLE || 'tblg73ausDXuyg2V']: 'visit',
+        [getSightTable(env)]: 'sight',
+        [getSightDetailTable(env)]: 'sightdetail',
       };
       const counts = {};
       let snap;
@@ -486,6 +498,11 @@ export default {
         [getTripsTable(env)]: 'trips',
         [getPlanTable(env)]: 'plan',
         [env.REQ_TABLE || 'tblsRYPi1RrCfokq']: 'req',
+        [env.REST_TABLE || 'tblA0KtM62Dv3SmF']: 'rest',
+        [env.DETAIL_TABLE || 'tbl31S5BiBRJW4oO']: 'detail',
+        [env.VISIT_TABLE || 'tblg73ausDXuyg2V']: 'visit',
+        [getSightTable(env)]: 'sight',
+        [getSightDetailTable(env)]: 'sightdetail',
       };
       const snap = { generatedAt: new Date().toISOString(), baseToken: env.BASE_TOKEN, tables: {} };
       const counts = {};
