@@ -347,12 +347,40 @@ try:
 except Exception as e:
     print(f'WARN itinerary: {e}')
 
+# ===== foodplaces.json (旅遊評級：餐廳 / 美食詳細 / 餐廳到訪 / 景點 / 景點詳細) =====
+REST_TABLE = os.environ.get('REST_TABLE', 'tblA0KtM62Dv3SmF')
+DETAIL_TABLE = os.environ.get('DETAIL_TABLE', 'tbl31S5BiBRJW4oO')
+VISIT_TABLE = os.environ.get('VISIT_TABLE', 'tblg73ausDXuyg2V')
+SIGHT_TABLE = os.environ.get('SIGHT_TABLE', 'tbluzdjU7KLl0ddY')
+SIGHT_DETAIL_TABLE = os.environ.get('SIGHT_DETAIL_TABLE', 'tblfWS5BYexjXFdF')
+try:
+    from food_builder import build_food
+    prev_food = {}
+    if os.path.exists('foodplaces.json'):
+        try:
+            with open('foodplaces.json', encoding='utf-8') as fp:
+                prev_food = json.load(fp)
+        except Exception:
+            prev_food = {}
+    food = build_food(snap_table(REST_TABLE, 'rest'), snap_table(DETAIL_TABLE, 'detail'),
+                      snap_table(VISIT_TABLE, 'visit'),
+                      snap_table(SIGHT_TABLE, 'sight'), snap_table(SIGHT_DETAIL_TABLE, 'sightdetail'),
+                      BASE_TOKEN, str(prev_food.get('version') or '1.00'),
+                      plan_rows=snap_table(PLAN_TABLE, 'plan'), trip_rows=snap_table(TRIPS_TABLE, 'trips'),
+                      rest_table=REST_TABLE, detail_table=DETAIL_TABLE, visit_table=VISIT_TABLE,
+                      sight_table=SIGHT_TABLE, sight_detail_table=SIGHT_DETAIL_TABLE)
+    with open('foodplaces.json', 'w', encoding='utf-8') as fp:
+        json.dump(food, fp, ensure_ascii=False, indent=2)
+    print(f"Wrote foodplaces.json: {food['stats']['restaurants']} restaurants, {food['stats']['sights']} sights, {food['stats']['visited']} visited")
+except Exception as e:
+    print(f'WARN foodplaces: {e}')
+
 # ===== 自行 commit + push（repo 內 workflow 的 commit 步驟只 add cathay.json）=====
 import subprocess
 
 
 def git_push_outputs():
-    files = [f for f in ('cathay.json', 'itinerary.json') if os.path.exists(f)]
+    files = [f for f in ('cathay.json', 'itinerary.json', 'foodplaces.json') if os.path.exists(f)]
     if not files:
         return
     try:
