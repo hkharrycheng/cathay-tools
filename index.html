@@ -543,6 +543,7 @@ body {
 .rating-card-tools .mini-btn{font-size:11px;padding:3px 8px}
 .rating-city-chip{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:3px 10px;font-size:12px;color:var(--sub);cursor:pointer;user-select:none}
 .rating-city-chip .dot{width:9px;height:9px;border-radius:50%}
+.rating-city-chip.more{border-style:dashed;color:var(--accent);background:transparent;opacity:.9}
 .rating-city-chip b{font-weight:700}
 .rating-city-chip.off{opacity:.35}
 .rating-city-chip.active{border-color:var(--accent);color:var(--fg)}
@@ -564,7 +565,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.48</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.49</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -709,10 +710,8 @@ body {
     <div class="section-title">🏅 旅遊評級</div>
     <div id="ratingScoreFilter" class="rating-score-filter" style="display:none"></div>
     <div id="ratingCityWrap" class="rating-city-wrap">
-      <div class="rating-city-tools">
-        <input type="text" class="search-box" id="ratingCitySearch" placeholder="🔍 找城市…" oninput="setCityChipQuery(this.value)">
-        <button class="mini-btn" onclick="showAllCities()">👁 全部顯示</button>
-        <span class="rating-city-hint">單擊隱藏 · 雙擊只看此城</span>
+      <div class="rating-city-tools" id="ratingCityTools">
+        <button class="mini-btn" id="ratingCityMore" onclick="toggleCityExpand()">＋ 其餘城市</button>
       </div>
       <div id="ratingCityChips" class="rating-city-chips"></div>
     </div>
@@ -837,7 +836,8 @@ let ratingCardTimers = [];
 let ratingDetailId = null;
 let ratingPage = 1;
 const RATING_PAGE_SIZE = 10;
-let cityChipQuery = '';
+let cityChipExpanded = false;
+const CITY_CHIP_TOP = 5;
 const ratingDetailMap = {};
 const AIRPORTS = {
   HKG: { name: '香港國際機場', city: '香港', lat: 22.3080, lng: 113.9145, region: 'NEA' },
@@ -2845,7 +2845,7 @@ function ratingPagerHtml(page, pages, total) {
 }
 
 function setRatingView(v) { ratingView = v; document.querySelectorAll('#ratingViewSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rview === v)); renderRating(); }
-function setRatingKind(k) { ratingKind = k; ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; ratingPage = 1; document.querySelectorAll('#ratingKindSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rkind === k)); renderRating(); }
+function setRatingKind(k) { ratingKind = k; ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; cityChipExpanded = false; ratingPage = 1; document.querySelectorAll('#ratingKindSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rkind === k)); renderRating(); }
 function setRatingYear(v) { ratingYear = v; ratingPage = 1; renderRating(); }
 function setRatingRegion(v) { ratingRegion = v; ratingPage = 1; renderRating(); }
 function setRatingQuery(q) { ratingQuery = q; ratingPage = 1; renderRating(); }
@@ -2859,14 +2859,7 @@ function isolateCity(c) {
   ratingPage = 1;
   renderRating();
 }
-function setCityChipQuery(q) { cityChipQuery = q; renderRatingScoreChart(); }
-function showAllCities() {
-  hiddenCities = {};
-  cityChipQuery = '';
-  const inp = document.getElementById('ratingCitySearch');
-  if (inp) inp.value = '';
-  renderRating();
-}
+function toggleCityExpand() { cityChipExpanded = !cityChipExpanded; renderRatingScoreChart(); }
 
 function allRatingPhotos(p) {
   const out = [];
@@ -2931,16 +2924,24 @@ function renderRatingScoreChart() {
   const totalOf = c => rests.filter(p => (p.city || '未知') === c).length;
   // 自訂城市圖例：單擊顯示／隱藏，雙擊只保留該城市
   if (chipsEl) {
-    const cq = zhFold(cityChipQuery.trim());
-    const shown = cities.filter(c => !cq || zhFold(c).indexOf(cq) >= 0);
-    const hiddenN = cities.filter(c => hiddenCities[c]).length;
-    chipsEl.innerHTML = (shown.length ? shown.map(c => {
+    const list = cityChipExpanded ? cities : cities.slice(0, CITY_CHIP_TOP);
+    const restN = Math.max(0, cities.length - list.length);
+    const offN = cities.filter(c => hiddenCities[c]).length;
+    let html = list.map(c => {
       const off = hiddenCities[c] ? ' off' : '';
       const active = ratingCity === c ? ' active' : '';
       return '<div class="rating-city-chip' + off + active + '" onclick="toggleCityHidden(\'' + esc(c) + '\')" ondblclick="isolateCity(\'' + esc(c) + '\')" title="單擊隱藏 · 雙擊只看此城">'
         + '<span class="dot" style="background:' + colorOf[c] + '"></span>' + esc(c) + ' <b>' + totalOf(c) + '</b></div>';
-    }).join('') : '<div class="rating-city-hint" style="padding:2px 0">沒有符合「' + esc(cityChipQuery) + '」的城市</div>')
-      + (hiddenN ? '<div class="rating-city-hint" style="padding:2px 0 0 2px">已隱藏 ' + hiddenN + ' 個城市（單擊城市可切換）</div>' : '');
+    }).join('');
+    html += (offN ? '<div class="rating-city-hint" style="padding:2px 0 0 2px">已隱藏 ' + offN + ' 個城市（單擊城市可切換）</div>' : '');
+    chipsEl.innerHTML = html;
+    const moreBtn = document.getElementById('ratingCityMore');
+    const toolsRow = document.getElementById('ratingCityTools');
+    if (moreBtn) {
+      moreBtn.style.display = cities.length > CITY_CHIP_TOP ? '' : 'none';
+      moreBtn.textContent = cityChipExpanded ? '－ 只看前 5 城' : '＋ 其餘 ' + Math.max(0, restN) + ' 城';
+    }
+    if (toolsRow) toolsRow.style.display = cities.length > CITY_CHIP_TOP ? '' : 'none';
   }
   const visibleCities = cities.filter(c => {
     if (ratingCity !== 'ALL' && c !== ratingCity) return false; // 隔離城市：圖表只留該城市
