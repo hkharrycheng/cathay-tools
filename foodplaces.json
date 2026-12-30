@@ -1,6 +1,6 @@
 {
-  "version": "1.16",
-  "lastUpdate": "2026-12-31 02:28",
+  "version": "1.17",
+  "lastUpdate": "2026-12-31 02:33",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -5075,7 +5075,18 @@
           "review": "以貝殼與海洋生物標本為主的專題館，適合小朋友；當日行程未留在日記相片，暫無相。",
           "highlights": "貝殼標本與海洋生物科普",
           "score": null,
-          "photos": [],
+          "photos": [
+            {
+              "token": "WMy4bp2tloeoCDxKTi7cckkGnhh",
+              "name": "J01_青島貝殼博物館_貝殼展櫃長廊.jpg",
+              "size": 98222
+            },
+            {
+              "token": "O4VnbAgMDoVddGxmQAwcwvHPncf",
+              "name": "J01_青島貝殼博物館_展廳標本櫃.jpg",
+              "size": 99001
+            }
+          ],
           "planLabel": "貝殼博物館",
           "tripLabel": "青島 2026 五天遊"
         }
@@ -5110,7 +5121,23 @@
           "review": "室內親子樂園，機動遊戲與互動展項為主；當日未留無肖像的場景相，暫無相。",
           "highlights": "親子主題樂園",
           "score": null,
-          "photos": [],
+          "photos": [
+            {
+              "token": "PmiFbHJlXoGsk1x21K9cNhoHnzg",
+              "name": "J01_奇妙山海間_高空馬術表演.jpg",
+              "size": 26078
+            },
+            {
+              "token": "YM7kbIIjnoBVXLxiRJjcLywGnwb",
+              "name": "J01_奇妙山海間_夜場街景.jpg",
+              "size": 82302
+            },
+            {
+              "token": "LheqbqYpmoD4zQx4heKcEfxmnFM",
+              "name": "J01_奇妙山海間_燈光造景.jpg",
+              "size": 74836
+            }
+          ],
           "planLabel": "奇妙山海間",
           "tripLabel": "青島 2026 五天遊"
         }
