@@ -7,6 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>國泰機票及旅遊助手</title>
+<link rel="icon" href="cathay-logo.png">
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -527,6 +528,19 @@ body {
 .rating-score-filter .chip a{cursor:pointer;color:var(--accent);margin-left:4px}
 .rating-score-chart{height:220px;width:100%;margin:6px 0 10px}
 .rating-city-chips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 4px}
+.rating-city-wrap{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:12px;padding:7px 9px;margin:2px 0 8px}
+.rating-city-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.rating-city-tools .search-box{flex:1 1 150px;min-width:120px;padding:4px 8px;font-size:12px;margin:0}
+.rating-city-hint{font-size:11px;color:var(--sub);opacity:.75}
+.rating-city-chips{max-height:88px;overflow-y:auto;padding-right:2px}
+.rating-pager{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:14px 0 2px}
+.rating-pager button{background:var(--card2);border:1px solid var(--border);color:var(--sub);border-radius:10px;padding:5px 10px;font-size:12px;cursor:pointer}
+.rating-pager button.cur{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.rating-pager button:disabled{opacity:.35;cursor:default}
+.rating-pager .pinfo{font-size:12px;color:var(--sub)}
+.rating-seq{font-size:11px;color:var(--sub);margin-top:2px}
+.rating-card-tools{display:flex;justify-content:flex-end;gap:6px;padding:6px 2px 0}
+.rating-card-tools .mini-btn{font-size:11px;padding:3px 8px}
 .rating-city-chip{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:3px 10px;font-size:12px;color:var(--sub);cursor:pointer;user-select:none}
 .rating-city-chip .dot{width:9px;height:9px;border-radius:50%}
 .rating-city-chip b{font-weight:700}
@@ -694,7 +708,14 @@ body {
   <div class="container">
     <div class="section-title">🏅 旅遊評級</div>
     <div id="ratingScoreFilter" class="rating-score-filter" style="display:none"></div>
-    <div id="ratingCityChips" class="rating-city-chips"></div>
+    <div id="ratingCityWrap" class="rating-city-wrap">
+      <div class="rating-city-tools">
+        <input type="text" class="search-box" id="ratingCitySearch" placeholder="🔍 找城市…" oninput="setCityChipQuery(this.value)">
+        <button class="mini-btn" onclick="showAllCities()">👁 全部顯示</button>
+        <span class="rating-city-hint">單擊隱藏 · 雙擊只看此城</span>
+      </div>
+      <div id="ratingCityChips" class="rating-city-chips"></div>
+    </div>
     <div id="ratingScoreChart" class="rating-score-chart"></div>
     <div class="filter-bar">
       <div class="seg" id="ratingViewSeg">
@@ -814,6 +835,9 @@ let ratingLayer = null;
 let ratingScoreChart = null;
 let ratingCardTimers = [];
 let ratingDetailId = null;
+let ratingPage = 1;
+const RATING_PAGE_SIZE = 10;
+let cityChipQuery = '';
 const ratingDetailMap = {};
 const AIRPORTS = {
   HKG: { name: '香港國際機場', city: '香港', lat: 22.3080, lng: 113.9145, region: 'NEA' },
@@ -2737,6 +2761,7 @@ async function loadFood() {
     foodLoaded = true;
     initRatingFilters();
     renderRating();
+    applyRatingHash();   // 直連：index.html#rating=<placeId>
   } catch (e) {
     if (wrap) wrap.innerHTML = '<div class="tl-empty">讀取 foodplaces.json 失敗：' + esc(e.message) + '</div>';
   }
@@ -2762,34 +2787,84 @@ function initRatingFilters() {
     regions.map(x => '<option value="' + esc(x) + '"' + (ratingRegion === x ? ' selected' : '') + '>' + esc(x) + '</option>').join('');
 }
 
+// 繁簡通查：搜尋時把常見異體字折疊成同一套，避免「厦 / 廈」這類單字差異搜不到
+const ZH_VARIANT = { '廈': '厦', '門': '门', '廣': '广', '東': '东', '遠': '远', '烏': '乌', '魯': '鲁', '齊': '齐', '島': '岛', '龍': '龙', '寧': '宁', '蘇': '苏', '貴': '贵', '陽': '阳', '雲': '云', '陝': '陕', '肅': '肃', '無': '无', '錫': '锡', '溫': '温', '濟': '济', '鄭': '郑', '長': '长', '豐': '丰', '興': '兴', '義': '义', '鹽': '盐', '臨': '临', '濱': '滨', '遼': '辽', '錦': '锦', '營': '营', '雞': '鸡', '鶴': '鹤', '岡': '冈', '鳳': '凤', '麗': '丽', '華': '华', '僑': '僑', '灣': '湾', '臺': '台', '粵': '粤', '瓊': '琼', '韓': '韩', '鮮': '鲜', '爾': '尔', '圖': '图', '達': '达', '贛': '赣', '閩': '闽', '陜': '陕' };
+function zhFold(s) {
+  return String(s == null ? '' : s).replace(/[\u4e00-\u9fff]/g, ch => ZH_VARIANT[ch] || ch).toLowerCase();
+}
+
 function filteredPlaces() {
-  const q = ratingQuery.trim().toLowerCase();
-  return allPlaces().filter(p => {
+  const q = zhFold(ratingQuery.trim());
+  const list = allPlaces().filter(p => {
     if (ratingKind !== 'all' && p.kind !== ratingKind) return false;
     if (ratingScore !== 'ALL' && Math.round(p.score) !== Number(ratingScore)) return false;
     if (ratingCity !== 'ALL' && (p.city || '未知') !== ratingCity) return false;
     if (ratingYear !== 'ALL' && placeYear(p) !== ratingYear) return false;
     if (ratingRegion !== 'ALL' && (p.region || '') !== ratingRegion) return false;
     if (q) {
-      const hay = [p.name, p.city, p.cuisine, p.type, p.district, p.note, p.signature].join(' ').toLowerCase();
+      const hay = zhFold([p.name, p.city, p.cuisine, p.type, p.district, p.note, p.signature].join(' '));
       if (hay.indexOf(q) < 0) return false;
     }
     return true;
   });
+  // 由新至舊：最新到訪排最前，未到訪者按加入日期，最後按名稱
+  const key = p => String(p.lastVisit || p.addedDate || '').replace(/[^0-9]/g, '');
+  list.sort((a, b) => {
+    const ka = key(a), kb = key(b);
+    if (ka !== kb) { if (!ka) return 1; if (!kb) return -1; return kb.localeCompare(ka); }
+    return String(a.name || '').localeCompare(String(b.name || ''), 'zh-Hant');
+  });
+  return list;
+}
+
+function setRatingPage(n) {
+  ratingPage = Math.max(1, Number(n) || 1);
+  renderRating();
+  const wrap = document.getElementById('ratingWrap');
+  if (wrap) wrap.scrollIntoView({ block: 'start', behavior: 'smooth' });
+}
+
+function ratingPagerHtml(page, pages, total) {
+  if (pages <= 1) return '<div class="rating-pager"><span class="pinfo">共 ' + total + ' 項</span></div>';
+  let btns = '';
+  const nums = [];
+  for (let i = 1; i <= pages; i++) {
+    if (i === 1 || i === pages || Math.abs(i - page) <= 2) nums.push(i);
+    else if (nums[nums.length - 1] !== '…') nums.push('…');
+  }
+  nums.forEach(n => {
+    if (n === '…') btns += '<span class="pinfo">…</span>';
+    else btns += '<button class="' + (n === page ? 'cur' : '') + '" onclick="setRatingPage(' + n + ')">' + n + '</button>';
+  });
+  return '<div class="rating-pager">'
+    + '<button onclick="setRatingPage(' + (page - 1) + ')"' + (page <= 1 ? ' disabled' : '') + '>◀ 上一頁</button>'
+    + btns
+    + '<button onclick="setRatingPage(' + (page + 1) + ')"' + (page >= pages ? ' disabled' : '') + '>下一頁 ▶</button>'
+    + '<span class="pinfo">第 ' + page + ' / ' + pages + ' 頁 · 共 ' + total + ' 項</span>'
+    + '</div>';
 }
 
 function setRatingView(v) { ratingView = v; document.querySelectorAll('#ratingViewSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rview === v)); renderRating(); }
-function setRatingKind(k) { ratingKind = k; ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; document.querySelectorAll('#ratingKindSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rkind === k)); renderRating(); }
-function setRatingYear(v) { ratingYear = v; renderRating(); }
-function setRatingRegion(v) { ratingRegion = v; renderRating(); }
-function setRatingQuery(q) { ratingQuery = q; renderRating(); }
-function setRatingScore(v) { ratingScore = v; renderRating(); }
-function setRatingCity(c) { ratingCity = c; renderRating(); }
-function setRatingCityAndScore(c, s) { ratingCity = c; ratingScore = s; renderRating(); }
+function setRatingKind(k) { ratingKind = k; ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; ratingPage = 1; document.querySelectorAll('#ratingKindSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rkind === k)); renderRating(); }
+function setRatingYear(v) { ratingYear = v; ratingPage = 1; renderRating(); }
+function setRatingRegion(v) { ratingRegion = v; ratingPage = 1; renderRating(); }
+function setRatingQuery(q) { ratingQuery = q; ratingPage = 1; renderRating(); }
+function setRatingScore(v) { ratingScore = v; ratingPage = 1; renderRating(); }
+function setRatingCity(c) { ratingCity = c; ratingPage = 1; renderRating(); }
+function setRatingCityAndScore(c, s) { ratingCity = c; ratingScore = s; ratingPage = 1; renderRating(); }
 function toggleCityHidden(c) { hiddenCities[c] = !hiddenCities[c]; renderRatingScoreChart(); }
 function isolateCity(c) {
   if (ratingCity === c) { ratingCity = 'ALL'; } else { ratingCity = c; }
   hiddenCities = {};
+  ratingPage = 1;
+  renderRating();
+}
+function setCityChipQuery(q) { cityChipQuery = q; renderRatingScoreChart(); }
+function showAllCities() {
+  hiddenCities = {};
+  cityChipQuery = '';
+  const inp = document.getElementById('ratingCitySearch');
+  if (inp) inp.value = '';
   renderRating();
 }
 
@@ -2848,19 +2923,24 @@ function renderRatingScoreChart() {
   const kindMatch = ratingKind === 'sight' ? 'sight' : 'restaurant';
   const rests = allPlaces().filter(p => p.kind === kindMatch && p.score != null);
   const scores = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
-  const cities = [...new Set(rests.map(p => p.city || '未知'))];
+  const cities = [...new Set(rests.map(p => p.city || '未知'))]
+    .sort((a, b) => (rests.filter(p => (p.city || '未知') === b).length - rests.filter(p => (p.city || '未知') === a).length) || a.localeCompare(b, 'zh-Hant'));
   const palette = ['#ff9f43', '#4f8cff', '#26c6a7', '#e85a71', '#9b7bff', '#f5c542', '#5ec0eb', '#8d99ae'];
   const colorOf = {}; cities.forEach((c, i) => { colorOf[c] = palette[i % palette.length]; });
   const count = (c, s) => rests.filter(p => (p.city || '未知') === c && Math.round(p.score) === s).length;
   const totalOf = c => rests.filter(p => (p.city || '未知') === c).length;
   // 自訂城市圖例：單擊顯示／隱藏，雙擊只保留該城市
   if (chipsEl) {
-    chipsEl.innerHTML = cities.map(c => {
+    const cq = zhFold(cityChipQuery.trim());
+    const shown = cities.filter(c => !cq || zhFold(c).indexOf(cq) >= 0);
+    const hiddenN = cities.filter(c => hiddenCities[c]).length;
+    chipsEl.innerHTML = (shown.length ? shown.map(c => {
       const off = hiddenCities[c] ? ' off' : '';
       const active = ratingCity === c ? ' active' : '';
-      return '<div class="rating-city-chip' + off + active + '" onclick="toggleCityHidden(\'' + esc(c) + '\')" ondblclick="isolateCity(\'' + esc(c) + '\')">'
+      return '<div class="rating-city-chip' + off + active + '" onclick="toggleCityHidden(\'' + esc(c) + '\')" ondblclick="isolateCity(\'' + esc(c) + '\')" title="單擊隱藏 · 雙擊只看此城">'
         + '<span class="dot" style="background:' + colorOf[c] + '"></span>' + esc(c) + ' <b>' + totalOf(c) + '</b></div>';
-    }).join('');
+    }).join('') : '<div class="rating-city-hint" style="padding:2px 0">沒有符合「' + esc(cityChipQuery) + '」的城市</div>')
+      + (hiddenN ? '<div class="rating-city-hint" style="padding:2px 0 0 2px">已隱藏 ' + hiddenN + ' 個城市（單擊城市可切換）</div>' : '');
   }
   const visibleCities = cities.filter(c => {
     if (ratingCity !== 'ALL' && c !== ratingCity) return false; // 隔離城市：圖表只留該城市
@@ -2910,16 +2990,59 @@ function renderRating() {
     if (mapWrap) mapWrap.style.display = 'none';
     if (wrap) wrap.style.display = 'block';
     if (!list.length) { wrap.innerHTML = '<div class="tl-empty">這裡還沒有符合條件的記錄</div>'; return; }
-    wrap.innerHTML = '<div class="food-grid">' + list.map(renderRatingCard).join('') + '</div>';
+    const total = list.length;
+    const pages = Math.max(1, Math.ceil(total / RATING_PAGE_SIZE));
+    if (ratingPage > pages) ratingPage = pages;
+    if (ratingPage < 1) ratingPage = 1;
+    const start = (ratingPage - 1) * RATING_PAGE_SIZE;
+    const pageList = list.slice(start, start + RATING_PAGE_SIZE);
+    wrap.innerHTML = '<div class="food-grid">' + pageList.map(renderRatingCard).join('') + '</div>'
+      + ratingPagerHtml(ratingPage, pages, total);
     initRatingCardCarousels();
   }
 }
 
-function openRatingDetail(id) { ratingDetailId = id; renderRating(); }
+// ── 卡片／詳情直連（#rating=<placeId>）──
+function ratingUrlFor(id) {
+  return location.pathname + location.search + (id ? '#rating=' + encodeURIComponent(id) : '');
+}
+function ratingIdFromHash() {
+  const m = /rating=([^&]+)/.exec(location.hash || '');
+  return m ? decodeURIComponent(m[1]) : null;
+}
+function pushRatingHash(id) {
+  try { history.pushState({ ratingId: id || null }, '', ratingUrlFor(id)); } catch (e) { }
+}
+function applyRatingHash() {
+  const id = ratingIdFromHash();
+  if (id && placeById(id)) {
+    if (typeof switchTab === 'function') switchTab('rating');
+    ratingDetailId = id;
+    renderRating();
+    return true;
+  }
+  return false;
+}
+function copyRatingLink(id) {
+  const url = location.origin + ratingUrlFor(id);
+  const done = () => { if (typeof toast === 'function') toast('已複製連結'); else alert('已複製連結：\n' + url); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(done).catch(() => prompt('複製此連結：', url));
+  } else {
+    prompt('複製此連結：', url);
+  }
+}
+window.addEventListener('popstate', () => {
+  const id = ratingIdFromHash();
+  if (id || ratingDetailId) { ratingDetailId = id; renderRating(); }
+});
+
+function openRatingDetail(id) { ratingDetailId = id; pushRatingHash(id); renderRating(); }
 
 function backRating() {
   destroyRatingDetailMap();
   ratingDetailId = null;
+  pushRatingHash(null);
   renderRating();
 }
 
@@ -2970,12 +3093,15 @@ function renderRatingCard(p) {
     ? '<img class="rating-cover" src="' + foodMedia(first.token) + '" alt="' + esc(first.name || '') + '" loading="lazy" onclick="event.stopPropagation();openLightbox(this.src)">'
     : '<div class="rating-cover-empty">暫無圖片</div>';
   const scoreChip = p.score != null ? '<span class="score" style="color:' + scoreColor(p.score) + '">⭐ ' + esc(p.score) + '</span>' : '';
+  const last = p.lastVisit ? '<div class="rating-seq">🗓 最近 ' + esc(String(p.lastVisit).slice(0, 10)) + '</div>' : '';
   return '<div class="food-card rating-card" data-pid="' + esc(p.id) + '" data-photos=\'' + esc(JSON.stringify(tokens)) + '\'>'
     + '<div class="food-card-head" onclick="openRatingDetail(\'' + esc(p.id) + '\')">'
     +   '<div class="food-name">' + esc(p.name || '未命名') + '</div>'
+    +   last
     +   cover
     +   '<div class="food-chips">' + scoreChip + '</div>'
     + '</div>'
+    + '<div class="rating-card-tools"><button class="mini-btn" onclick="event.stopPropagation();copyRatingLink(\'' + esc(p.id) + '\')">🔗 連結</button></div>'
     + '</div>';
 }
 
@@ -2984,7 +3110,10 @@ function ratingDetailPanel(p) {
   const sub = [p.city, isR ? p.cuisine : p.type, p.district].filter(Boolean).join(' · ');
   const scoreChip = p.score != null ? '<span class="score" style="color:' + scoreColor(p.score) + '">⭐ ' + esc(p.score) + '</span>' : '';
   let h = '<div class="rating-detail-head">'
-    + '<button class="tl-btn" onclick="backRating()">← 返回列表</button>'
+    + '<div style="display:flex;gap:8px;flex-wrap:wrap">'
+    +   '<button class="tl-btn" onclick="backRating()">← 返回列表</button>'
+    +   '<button class="mini-btn" onclick="copyRatingLink(\'' + esc(p.id) + '\')">🔗 複製此卡連結</button>'
+    + '</div>'
     + '<div class="food-name">' + esc(p.name || '未命名') + '</div>'
     + '<div class="food-chips">' + scoreChip + '</div>'
     + (sub ? '<div class="food-line">' + esc(sub) + '</div>' : '')
