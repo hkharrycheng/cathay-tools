@@ -248,7 +248,7 @@ body {
 }
 .mini-btn:hover { border-color: var(--accent); color: var(--text); }
 .mini-btn.on { background: var(--accent); border-color: var(--accent); color: #fff; }
-.map-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 8px; margin-bottom: 10px; overflow: hidden; }
+.map-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 8px; margin-bottom: 10px; overflow: hidden; position: relative; }
 #mapChart { width: 100%; height: 360px; }
 .airport-detail-panel {
   background: var(--card2); border: 1px solid var(--border); border-radius: 14px;
@@ -534,6 +534,17 @@ body {
 .rating-city-hint{font-size:11px;color:var(--sub);opacity:.75}
 .rating-city-chips{max-height:88px;overflow-y:auto;padding-right:2px}
 .rating-pager{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:14px 0 2px}
+.rating-pin{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;line-height:1;background:rgba(255,255,255,.82);border:2px solid rgba(255,255,255,.9);box-shadow:0 1px 5px rgba(0,0,0,.5);opacity:.95;color:#0d1726}
+.rating-pin svg,.map-legend-chip svg{display:block}
+.rating-pin svg{opacity:.82}
+.map-legend-chip .ico{display:flex;align-items:center}
+.map-legend{margin:0 0 7px;background:rgba(16,26,40,.92);border:1px solid rgba(255,255,255,.12);border-radius:11px;padding:7px 9px}
+.map-legend-title{font-size:11px;color:var(--sub);margin-bottom:5px;letter-spacing:.5px}
+.map-legend-items{display:flex;flex-wrap:wrap;gap:5px}
+.map-legend-chip{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--sub);border:1px solid rgba(255,255,255,.16);border-radius:11px;padding:2px 8px;cursor:pointer;user-select:none;background:rgba(255,255,255,.04)}
+.map-legend-chip .ico{font-size:12px}
+.map-legend-chip.on{border-color:var(--accent);color:#fff;background:rgba(79,140,255,.2)}
+.map-legend-chip.off{opacity:.42;text-decoration:line-through}
 .rating-pager button{background:var(--card2);border:1px solid var(--border);color:var(--sub);border-radius:10px;padding:5px 10px;font-size:12px;cursor:pointer}
 .rating-pager button.cur{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
 .rating-pager button:disabled{opacity:.35;cursor:default}
@@ -565,7 +576,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.49</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.50</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -730,7 +741,7 @@ body {
       <select id="ratingRegion" class="combo" onchange="setRatingRegion(this.value)"><option value="ALL">全部地區</option></select>
       <input type="text" class="search-box" id="ratingSearch" placeholder="🔍 搜尋名稱 / 菜系 / 類型 / 備註..." oninput="setRatingQuery(this.value)">
     </div>
-    <div class="map-wrap" id="ratingMapWrap" style="display:none"><div id="ratingMap"></div></div>
+    <div class="map-wrap" id="ratingMapWrap" style="display:none"><div class="map-legend" id="ratingMapLegend"></div><div id="ratingMap"></div></div>
     <div id="ratingWrap"><div class="tl-empty">載入中…</div></div>
     <div id="ratingDetail" class="rating-detail" style="display:none"></div>
     <div class="footer">Cathay Staff Tickets · J09</div>
@@ -838,6 +849,21 @@ let ratingPage = 1;
 const RATING_PAGE_SIZE = 10;
 let cityChipExpanded = false;
 const CITY_CHIP_TOP = 5;
+let ratingTypeFilter = {};
+const SIGHT_TYPE_ICON = { '歷史古蹟': 'history', '自然景點': 'nature', '展覽': 'museum', '主題樂園': 'park', '商圈': 'shop', '商城': 'shop', '舊區': 'oldtown', '運輸建設': 'ship', '美食': 'food', '宗教': 'temple', '海灘': 'beach', '山岳': 'nature', '公園': 'nature' };
+const TYPE_SVG_BODY = {
+  history: '<path d="M12 2 2 7.6h20L12 2Z"/><rect x="4" y="9.2" width="2.6" height="8"/><rect x="8.7" y="9.2" width="2.6" height="8"/><rect x="12.7" y="9.2" width="2.6" height="8"/><rect x="17.4" y="9.2" width="2.6" height="8"/><rect x="3" y="18.4" width="18" height="3.2"/>',
+  nature: '<path d="M2.2 20h19.6L15.4 6.6 12.4 12l-2.4-3.6L2.2 20Z"/><circle cx="18.6" cy="5.4" r="2.2"/>',
+  museum: '<rect x="3" y="4" width="18" height="14.4" rx="2"/><path d="M6 15.4l4.2-5.2 3 3 2.2-2.4 3.4 4.6H6Z"/>',
+  park: '<circle cx="12" cy="12" r="7.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.2"/><path d="M12 4.4v3M12 16.6v3M4.4 12h3M16.6 12h3"/>',
+  shop: '<path d="M5.6 8h12.8l1.2 12.4H4.4L5.6 8Z"/><path d="M8.8 8.4a3.2 3.2 0 0 1 6.4 0" fill="none" stroke="currentColor" stroke-width="1.9"/>',
+  oldtown: '<path d="M1.8 20.2V10.6L7 6.4l5.2 4.2v9.6H1.8Z"/><path d="M11.4 20.2V9l4.6-3.4L22.2 9v11.2h-10.8Z"/>',
+  ship: '<path d="M2.6 14.6h18.8l-2.6 5.4H5.2L2.6 14.6Z"/><rect x="7.2" y="7.6" width="9.6" height="6" rx="1.2"/><rect x="11" y="3.6" width="2.4" height="4"/>',
+  food: '<path d="M2.6 10.6h18.8a9.4 9.4 0 0 1-18.8 0Z"/><path d="M9 3.4v4M12 3.4v4M15 3.4v4" stroke="currentColor" stroke-width="1.6" fill="none"/>',
+  temple: '<path d="M12 2 3.6 8.6h16.8L12 2Z"/><rect x="7.4" y="9.8" width="9.2" height="9.4"/><rect x="5" y="19.6" width="14" height="2.6"/>',
+  beach: '<path d="M2 17.4c2.4 0 2.4 2 4.8 2s2.4-2 4.8-2 2.4 2 4.8 2 2.4-2 4.8-2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 14.6 12 4l6 10.6H6Z" opacity=".55"/>',
+  pin: '<path d="M12 2.4A7.4 7.4 0 0 1 12 17.2 7.4 7.4 0 0 1 12 2.4Z" opacity="0"/><circle cx="12" cy="9.6" r="4.2"/><path d="M12 21.6l-4-8h8l-4 8Z"/>'
+};
 const ratingDetailMap = {};
 const AIRPORTS = {
   HKG: { name: '香港國際機場', city: '香港', lat: 22.3080, lng: 113.9145, region: 'NEA' },
@@ -2845,7 +2871,7 @@ function ratingPagerHtml(page, pages, total) {
 }
 
 function setRatingView(v) { ratingView = v; document.querySelectorAll('#ratingViewSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rview === v)); renderRating(); }
-function setRatingKind(k) { ratingKind = k; ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; cityChipExpanded = false; ratingPage = 1; document.querySelectorAll('#ratingKindSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rkind === k)); renderRating(); }
+function setRatingKind(k) { ratingKind = k; ratingScore = 'ALL'; ratingCity = 'ALL'; hiddenCities = {}; cityChipExpanded = false; ratingTypeFilter = {}; ratingPage = 1; document.querySelectorAll('#ratingKindSeg .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.rkind === k)); renderRating(); }
 function setRatingYear(v) { ratingYear = v; ratingPage = 1; renderRating(); }
 function setRatingRegion(v) { ratingRegion = v; ratingPage = 1; renderRating(); }
 function setRatingQuery(q) { ratingQuery = q; ratingPage = 1; renderRating(); }
@@ -3177,17 +3203,69 @@ function renderRatingMap(list) {
     ratingLayer = L.layerGroup().addTo(ratingMap);
   }
   ratingLayer.clearLayers();
+  const activeTypes = Object.keys(ratingTypeFilter);
+  const sights = list.filter(p => p.kind === 'sight');
+  const typeCount = {};
+  sights.forEach(p => { const t = p.type || '未分類'; typeCount[t] = (typeCount[t] || 0) + 1; });
+  const legendEl = document.getElementById('ratingMapLegend');
+  if (legendEl) {
+    const types = Object.keys(typeCount).sort((a, b) => typeCount[b] - typeCount[a] || a.localeCompare(b, 'zh-Hant'));
+    if (types.length) {
+      legendEl.style.display = '';
+      legendEl.innerHTML = '<div class="map-legend-title">景區類型（點選篩選）' + (activeTypes.length ? ' · 已選 ' + activeTypes.length + ' 類' : '') + '</div>'
+        + '<div class="map-legend-items">'
+        + types.map(t => {
+          const on = activeTypes.indexOf(t) >= 0;
+          return '<div class="map-legend-chip' + (activeTypes.length ? (on ? ' on' : ' off') : '') + '" onclick="toggleRatingType(\'' + esc(t) + '\')" title="' + esc(t) + '">'
+            + '<span class="ico">' + typeSvg(t, 13) + '</span>' + esc(t) + ' <b>' + typeCount[t] + '</b></div>';
+        }).join('') + '</div>'
+        + '<div class="map-legend-title" style="margin:5px 0 0">餐廳用評分色圈（1 淺黃 → 10 深綠）</div>';
+    } else {
+      legendEl.style.display = 'none';
+      legendEl.innerHTML = '';
+    }
+  }
+  const shown = activeTypes.length ? list.filter(p => p.kind !== 'sight' || activeTypes.indexOf(p.type || '未分類') >= 0) : list;
   const pts = [];
-  list.forEach(p => {
+  shown.forEach(p => {
     if (p.lat == null || p.lng == null) return;
     const col = scoreColor(p.score);
-    const m = L.circleMarker([p.lat, p.lng], { radius: 8, color: col, weight: 2, fillColor: col, fillOpacity: .85 }).addTo(ratingLayer);
+    let m;
+    if (p.kind === 'sight') {
+      const ic = L.divIcon({
+        className: '',
+        html: '<div class="rating-pin sight" style="border-color:' + col + '">' + typeSvg(p.type, 17) + '</div>',
+        iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14]
+      });
+      m = L.marker([p.lat, p.lng], { icon: ic }).addTo(ratingLayer);
+    } else {
+      m = L.circleMarker([p.lat, p.lng], { radius: 8, color: col, weight: 2, fillColor: col, fillOpacity: .85 }).addTo(ratingLayer);
+    }
     m.bindPopup(ratingPopup(p));
     pts.push([p.lat, p.lng]);
   });
-  setTimeout(() => ratingMap.invalidateSize(), 60);
-  if (pts.length > 1) ratingMap.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 14 });
-  else if (pts.length === 1) ratingMap.setView(pts[0], 12);
+  setTimeout(() => {
+    ratingMap.invalidateSize();
+    if (pts.length > 1) ratingMap.fitBounds(L.latLngBounds(pts), { padding: [30, 30], maxZoom: 14 });
+    else if (pts.length === 1) ratingMap.setView(pts[0], 12);
+  }, 120);
+}
+
+function typeKey(t) {
+  if (!t) return 'pin';
+  const keys = Object.keys(SIGHT_TYPE_ICON);
+  for (let i = 0; i < keys.length; i++) { if (String(t).indexOf(keys[i]) >= 0) return SIGHT_TYPE_ICON[keys[i]]; }
+  return 'pin';
+}
+
+function typeSvg(t, size) {
+  const s = size || 16;
+  return '<svg class="type-ico" width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + (TYPE_SVG_BODY[typeKey(t)] || TYPE_SVG_BODY.pin) + '</svg>';
+}
+
+function toggleRatingType(t) {
+  if (ratingTypeFilter[t]) delete ratingTypeFilter[t]; else ratingTypeFilter[t] = true;
+  renderRating();
 }
 
 initTimePicker();
