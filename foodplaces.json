@@ -1,6 +1,6 @@
 {
-  "version": "1.14",
-  "lastUpdate": "2026-12-31 01:58",
+  "version": "1.16",
+  "lastUpdate": "2026-12-31 02:28",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -12,8 +12,8 @@
   "stats": {
     "restaurants": 65,
     "sights": 34,
-    "visited": 10,
-    "occasions": 105
+    "visited": 19,
+    "occasions": 126
   },
   "restaurants": [
     {
@@ -1388,13 +1388,13 @@
       "name": "馬風花大盤雞·露天燒烤·新疆菜",
       "city": "烏魯木齊",
       "region": "烏魯木齊",
-      "cuisine": "其他",
+      "cuisine": "新疆菜",
       "district": "新市區",
       "currency": "CNY",
       "avg": 88.0,
-      "score": 6.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "大盤雞（配皮帶麵）",
       "note": "清單：優質旅遊推介｜高德分類：（按店名歸類）",
       "address": "北站東路街道，新疆烏魯木齊新市",
       "lat": 43.894339,
@@ -1402,9 +1402,34 @@
       "amapLink": "https://www.amap.com/search?query=%E9%A9%AC%E9%A3%8E%E8%8A%B1%E5%A4%A7%E7%9B%98%E9%B8%A1%C2%B7%E9%9C%B2%E5%A4%A9%E7%83%A7%E7%83%A4%C2%B7%E6%96%B0%E7%96%86%E8%8F%9C",
       "meituanLink": "",
       "addedDate": "2026-12-20",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 1,
+      "lastVisit": "2026-08-23",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBxFx",
+          "visitId": "reczz28rqoqLnEnM",
+          "restId": "reczz28qt7DTwJoX",
+          "record": ":馬風花大盤雞·露天燒烤·新疆菜-大盤雞（配皮帶麵）",
+          "date": "2026-08-23",
+          "amount": null,
+          "review": "招牌大盤雞，雞塊與薯仔燉得入味，皮帶麵吸汁；相片為當晚餐桌全景（另有涼拌小菜、抓飯）。未留單據，實付金額待補。",
+          "dishes": "大盤雞（配皮帶麵）",
+          "score": null,
+          "summary": "2026/08/23-馬風花大盤雞·露天燒烤·新疆菜",
+          "note": "招牌大盤雞（配皮帶麵），另有涼拌小菜與抓飯。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "UFTOb20uXoj2yExqs9ncPaN3nib",
+              "name": "J01_馬風花_大盤雞.jpg",
+              "size": 103218
+            }
+          ],
+          "receipts": [],
+          "planLabel": "馬風花大盤雞",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -1412,13 +1437,13 @@
       "name": "絲路有約·優雅新疆菜(萬宴城店)",
       "city": "烏魯木齊",
       "region": "烏魯木齊",
-      "cuisine": "其他",
+      "cuisine": "新疆菜",
       "district": "天山區",
       "currency": "CNY",
       "avg": 79.0,
-      "score": 7.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "和田烤鴿子、羊肉串、烤包子",
       "note": "清單：優質旅遊推介｜高德分類：（按店名歸類）",
       "address": "萬宴城，新疆烏魯木齊天山",
       "lat": 43.794623,
@@ -1426,9 +1451,202 @@
       "amapLink": "https://www.amap.com/search?query=%E4%B8%9D%E8%B7%AF%E6%9C%89%E7%BA%A6%C2%B7%E4%BC%98%E9%9B%85%E6%96%B0%E7%96%86%E8%8F%9C%28%E4%B8%87%E5%AE%B4%E5%9F%8E%E5%BA%97%29",
       "meituanLink": "",
       "addedDate": "2026-12-20",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 9,
+      "lastVisit": "2026-08-26",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXAcqJ",
+          "visitId": "reczz28rqoqLopAP",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-燉肉主菜（相片菜式，菜名待補）",
+          "date": "2026-08-26",
+          "amount": null,
+          "review": "紅汁燉肉配洋蔥與辣椒，鐵盤上桌；當日未留單據、亦無菜單相，菜名待補。",
+          "dishes": "燉肉主菜（相片菜式，菜名待補）",
+          "score": null,
+          "summary": "2026/08/26-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "第二次到訪（8/26，天山大峽谷日）。未留單據、無菜單相，菜名待補，總金額待補。",
+          "photos": [
+            {
+              "token": "M08XbuuwUopIbTxa54uc6BVSn6q",
+              "name": "J01_絲路有約_燉肉主菜.jpg",
+              "size": 75579
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXAOuj",
+          "visitId": "reczz28rqoqLopAP",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-番茄沙律（相片菜式）",
+          "date": "2026-08-26",
+          "amount": null,
+          "review": "番茄切片配生菜與醬汁，盛於花紋深盤；同日同店另一道菜。",
+          "dishes": "番茄沙律（相片菜式）",
+          "score": null,
+          "summary": "2026/08/26-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "第二次到訪（8/26，天山大峽谷日）。未留單據、無菜單相，菜名待補，總金額待補。",
+          "photos": [
+            {
+              "token": "M7EXbo3OKocPmexDztMc0vGHnod",
+              "name": "J01_絲路有約_番茄沙律.jpg",
+              "size": 60265
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXABYv",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-阿克蘇蘋果雞胸肉蔬菜沙拉",
+          "date": "2026-08-22",
+          "amount": 32.0,
+          "review": "預結單第1行，1份 ¥32。蘋果粒與雞胸肉配生菜，清爽開胃。",
+          "dishes": "阿克蘇蘋果雞胸肉蔬菜沙拉",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBBSy",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-和田原味烤鴿子",
+          "date": "2026-08-22",
+          "amount": 48.0,
+          "review": "預結單第2行，1份 ¥48。皮脆肉嫩，味道較羊肉串清淡。",
+          "dishes": "和田原味烤鴿子",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8oZO",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-羊肉串（原味，3串）",
+          "date": "2026-08-22",
+          "amount": 30.0,
+          "review": "預結單第3行，3份共 ¥30（每串 ¥10）。炭火即烤，孜然味重、油香足；相片為上桌時的羊肉串。",
+          "dishes": "羊肉串（原味，3串）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [
+            {
+              "token": "R5qRbt5R7otKRlx0wfIcGcxhn5g",
+              "name": "J01_絲路有約_羊肉串.jpg",
+              "size": 76956
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBMCC",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-小份黃麵（不辣）",
+          "date": "2026-08-22",
+          "amount": 6.0,
+          "review": "預結單第4行，1份 ¥6，備註「不辣」。給小朋友食的湯麵。",
+          "dishes": "小份黃麵（不辣）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBoYe",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-小龍蝦肉烤包子（4個）",
+          "date": "2026-08-22",
+          "amount": 28.0,
+          "review": "預結單第5行，4份共 ¥28（每個 ¥7）。烤包子皮酥，內餡是小龍蝦肉。",
+          "dishes": "小龍蝦肉烤包子（4個）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBqIc",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-杏子醬夾心麵包（3個）",
+          "date": "2026-08-22",
+          "amount": 18.0,
+          "review": "預結單第6行，3份共 ¥18（每個 ¥6）。新疆杏子醬夾心，酸甜；相片為外賣袋與桌上酥皮麵包。",
+          "dishes": "杏子醬夾心麵包（3個）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [
+            {
+              "token": "REOWbPQjvo2cnyxPJXocMjyrnag",
+              "name": "J01_絲路有約_飲品與酥皮麵包.jpg",
+              "size": 27433
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8EmK",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-黃油卡瓦斯",
+          "date": "2026-08-22",
+          "amount": 18.0,
+          "review": "預結單第7行，1份 ¥18。新疆特色發酵飲品，帶蜜香與氣泡；相片為同桌上桌的飲品。",
+          "dishes": "黃油卡瓦斯",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [
+            {
+              "token": "LpuTb0dbWoACNnxQ9kFc4hwYnLb",
+              "name": "J01_絲路有約_飲品與酥皮麵包.jpg",
+              "size": 27433
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -1436,13 +1654,13 @@
       "name": "台東小吃街",
       "city": "青島",
       "region": "青島",
-      "cuisine": "其他",
+      "cuisine": "燒烤",
       "district": "市北區",
       "currency": "CNY",
       "avg": 48.0,
-      "score": 5.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "烤豬蹄、魷魚串",
       "note": "清單：優質旅遊推介｜高德分類：美食街",
       "address": "台東步行街，山東青島市北",
       "lat": 36.084385,
@@ -1450,9 +1668,28 @@
       "amapLink": "https://www.amap.com/search?query=%E5%8F%B0%E4%B8%9C%E5%B0%8F%E5%90%83%E8%A1%97",
       "meituanLink": "",
       "addedDate": "2026-12-20",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 1,
+      "lastVisit": "2026-07-02",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXB3kU",
+          "visitId": "reczz28rqoqLqKnT",
+          "restId": "reczz28qt7DTy3Wf",
+          "record": ":台東小吃街-夜市掃街小食（魷魚、串燒、烤豬蹄等）",
+          "date": "2026-07-02",
+          "amount": null,
+          "review": "台東步行街夜市邊行邊食，日記只留街景與烤豬蹄攤位相，無逐項菜式相、亦無單據。",
+          "dishes": "夜市掃街小食（魷魚、串燒、烤豬蹄等）",
+          "score": null,
+          "summary": "2026/07/02-台東小吃街",
+          "note": "台東步行街夜市掃街。日記只留街景與烤豬蹄攤位相，無菜式相、無單據，總金額待補。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "台東小吃街",
+          "tripLabel": "青島 2026 五天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -3161,13 +3398,13 @@
       "name": "馬有魚烤魚",
       "city": "烏魯木齊",
       "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
+      "cuisine": "新疆菜",
+      "district": "天山區",
+      "currency": "CNY",
       "avg": null,
-      "score": 5.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "烤魚（整條開邊烤）",
       "note": "",
       "address": "新疆烏魯木齊市天山區",
       "lat": 43.814725,
@@ -3175,9 +3412,58 @@
       "amapLink": "",
       "meituanLink": "",
       "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 2,
+      "lastVisit": "2026-08-24",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBMr0",
+          "visitId": "reczz28rqoqLo3O7",
+          "restId": "reczz28rqoMg1Ot1",
+          "record": ":馬有魚烤魚-烤魚（全魚，錫紙盤）",
+          "date": "2026-08-24",
+          "amount": null,
+          "review": "整條魚開邊烤，鋪洋蔥、辣椒與香料，錫紙盤上桌；相片為烤魚特寫。未留單據，實付金額待補。",
+          "dishes": "烤魚（全魚，錫紙盤）",
+          "score": null,
+          "summary": "2026/08/24-馬有魚烤魚",
+          "note": "天山天池日回程晚餐。整條烤魚（錫紙盤）配涼拌小菜。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "JtWsb78jzogKfFxZxzGc1N2SnCD",
+              "name": "J01_馬有魚_烤魚.jpg",
+              "size": 44782
+            }
+          ],
+          "receipts": [],
+          "planLabel": "馬有魚烤魚",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBuPO",
+          "visitId": "reczz28rqoqLo3O7",
+          "restId": "reczz28rqoMg1Ot1",
+          "record": ":馬有魚烤魚-涼拌小菜／餐前小碟",
+          "date": "2026-08-24",
+          "amount": null,
+          "review": "同餐桌上的涼拌小菜與小碟，配合烤魚食；相片為餐桌全景。",
+          "dishes": "涼拌小菜／餐前小碟",
+          "score": null,
+          "summary": "2026/08/24-馬有魚烤魚",
+          "note": "天山天池日回程晚餐。整條烤魚（錫紙盤）配涼拌小菜。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "TfynbA7K6o8bjExKMzqcWWs1nsf",
+              "name": "J01_馬有魚_餐桌涼菜.jpg",
+              "size": 44598
+            }
+          ],
+          "receipts": [],
+          "planLabel": "馬有魚烤魚",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -3185,13 +3471,13 @@
       "name": "十三式烤肉",
       "city": "烏魯木齊",
       "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
+      "cuisine": "韓餐",
+      "district": "沙依巴克區",
+      "currency": "CNY",
       "avg": null,
-      "score": 5.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "全牛華原切自助烤肉",
       "note": "",
       "address": "新疆烏魯木齊市沙依巴克區",
       "lat": 43.821947,
@@ -3199,9 +3485,63 @@
       "amapLink": "",
       "meituanLink": "",
       "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 2,
+      "lastVisit": "2026-08-25",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX9vAp",
+          "visitId": "reczz28rqoqLnQf5",
+          "restId": "reczz28rqoMfxezk",
+          "record": ":十三式烤肉-自助烤肉（牛肉、羊肉盤）",
+          "date": "2026-08-25",
+          "amount": 184.0,
+          "review": "美團「【一大一小】十三式全牛華原切烤肉自助」¥184（門市價 ¥298，6.2 折）；成人單人 ¥165、兒童 ¥104。相片為烤爐上的牛肉與配菜。",
+          "dishes": "自助烤肉（牛肉、羊肉盤）",
+          "score": null,
+          "summary": "2026/08/25-十三式烤肉",
+          "note": "美團「【一大一小】十三式全牛華原切烤肉自助」¥184（門市價 ¥298，6.2 折）；成人單人 ¥165、兒童 ¥104。",
+          "photos": [
+            {
+              "token": "EXDKbOyZHoFrgaxegArcFByrnWh",
+              "name": "J01_十三式_烤爐肉盤.jpg",
+              "size": 86274
+            },
+            {
+              "token": "LZLBb9UiKoaqMBxk0bhc3FKbnOf",
+              "name": "J01_十三式_烤爐烤肉截圖.jpg",
+              "size": 720750
+            }
+          ],
+          "receipts": [],
+          "planLabel": "十三式烤肉",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXAFyC",
+          "visitId": "reczz28rqoqLnQf5",
+          "restId": "reczz28rqoMfxezk",
+          "record": ":十三式烤肉-自助甜品杯（雪糕）",
+          "date": "2026-08-25",
+          "amount": 184.0,
+          "review": "自助吧的甜品杯，飯後自取；相片為雲呢拿雪糕杯。",
+          "dishes": "自助甜品杯（雪糕）",
+          "score": null,
+          "summary": "2026/08/25-十三式烤肉",
+          "note": "美團「【一大一小】十三式全牛華原切烤肉自助」¥184（門市價 ¥298，6.2 折）；成人單人 ¥165、兒童 ¥104。",
+          "photos": [
+            {
+              "token": "T1Zpbqy4CoUjgdxAsvbcsL30nyP",
+              "name": "J01_十三式_甜品杯.jpg",
+              "size": 39527
+            }
+          ],
+          "receipts": [],
+          "planLabel": "十三式烤肉",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -3209,13 +3549,13 @@
       "name": "養生火鍋",
       "city": "烏魯木齊",
       "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
+      "cuisine": "火鍋",
+      "district": "沙依巴克區",
+      "currency": "CNY",
       "avg": null,
-      "score": 5.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "一人一鍋養生湯底",
       "note": "",
       "address": "新疆烏魯木齊市沙依巴克區",
       "lat": 43.834402,
@@ -3223,9 +3563,34 @@
       "amapLink": "",
       "meituanLink": "",
       "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 1,
+      "lastVisit": "2026-08-27",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXA5zl",
+          "visitId": "reczz28rqoqLr4gN",
+          "restId": "reczz28rqoMfxZjq",
+          "record": ":養生火鍋-火鍋套餐（湯底＋肉盤）",
+          "date": "2026-08-27",
+          "amount": null,
+          "review": "一人一鍋的養生湯底，配現切牛肉／羊肉盤與蔬菜；相片為鍋底與肉盤。未留單據，實付金額待補。",
+          "dishes": "火鍋套餐（湯底＋肉盤）",
+          "score": null,
+          "summary": "2026/08/27-養生火鍋",
+          "note": "一人一鍋養生湯底，配現切牛肉／羊肉盤與蔬菜。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "Q1k2bJL0MoAXZ4xTADUc2DXSnSh",
+              "name": "J01_養生火鍋_火鍋與肉盤.jpg",
+              "size": 109665
+            }
+          ],
+          "receipts": [],
+          "planLabel": "養生火鍋",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -3233,13 +3598,13 @@
       "name": "君悅回府",
       "city": "烏魯木齊",
       "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
+      "cuisine": "新疆菜",
+      "district": "沙依巴克區",
+      "currency": "CNY",
       "avg": null,
-      "score": 5.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "烤包子、羊肉串",
       "note": "",
       "address": "新疆烏魯木齊市沙依巴克區",
       "lat": 43.809046,
@@ -3247,9 +3612,82 @@
       "amapLink": "",
       "meituanLink": "",
       "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 3,
+      "lastVisit": "2026-08-28",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8pGb",
+          "visitId": "reczz28rqoqLoHJr",
+          "restId": "reczz28rqoMg15Xt",
+          "record": ":君悅回府-湯配麵包（餐前）",
+          "date": "2026-08-28",
+          "amount": null,
+          "review": "清湯配烤麵包，先墊胃；相片為湯碗與麵包。",
+          "dishes": "湯配麵包（餐前）",
+          "score": null,
+          "summary": "2026/08/28-君悅回府",
+          "note": "回程前最後一餐：清湯配麵包、羊肉串、酥皮烤包子。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "AmvGb57z3o7npExX91lc70PcnP3",
+              "name": "J01_君悅回府_湯與麵包.jpg",
+              "size": 80621
+            }
+          ],
+          "receipts": [],
+          "planLabel": "君悅回府",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX9YRc",
+          "visitId": "reczz28rqoqLoHJr",
+          "restId": "reczz28rqoMg15Xt",
+          "record": ":君悅回府-羊肉串",
+          "date": "2026-08-28",
+          "amount": null,
+          "review": "炭烤羊肉串，孜然辣椒粉足；相片為兩串特寫。",
+          "dishes": "羊肉串",
+          "score": null,
+          "summary": "2026/08/28-君悅回府",
+          "note": "回程前最後一餐：清湯配麵包、羊肉串、酥皮烤包子。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "AFkkb9p2Kok8nvx38jFcAkG2nZg",
+              "name": "J01_君悅回府_羊肉串.jpg",
+              "size": 92427
+            }
+          ],
+          "receipts": [],
+          "planLabel": "君悅回府",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXC7i0",
+          "visitId": "reczz28rqoqLoHJr",
+          "restId": "reczz28rqoMg15Xt",
+          "record": ":君悅回府-烤包子（酥皮餃形）",
+          "date": "2026-08-28",
+          "amount": null,
+          "review": "長條餃形酥皮烤包子，一籃上桌；相片為木托板上的一籃烤包子。",
+          "dishes": "烤包子（酥皮餃形）",
+          "score": null,
+          "summary": "2026/08/28-君悅回府",
+          "note": "回程前最後一餐：清湯配麵包、羊肉串、酥皮烤包子。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "Bum7bTqgJoF5rCxlgaBcnGB0ncd",
+              "name": "J01_君悅回府_烤包子.jpg",
+              "size": 63933
+            }
+          ],
+          "receipts": [],
+          "planLabel": "君悅回府",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -3257,13 +3695,13 @@
       "name": "炙焰烤肉（青島海信廣場）",
       "city": "青島",
       "region": "青島",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
+      "cuisine": "韓餐",
+      "district": "市南區",
+      "currency": "CNY",
       "avg": null,
-      "score": 5.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "韓式烤肉套餐",
       "note": "",
       "address": "山東省青島市市南區香港中路海信廣場",
       "lat": 36.060291,
@@ -3271,9 +3709,34 @@
       "amapLink": "",
       "meituanLink": "",
       "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 1,
+      "lastVisit": "2026-07-03",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8pMo",
+          "visitId": "reczz28rqoqLpfzR",
+          "restId": "reczz28rqoMg0yuz",
+          "record": ":炙焰烤肉（青島海信廣場）-【經典】呼吸圈多多 2-3 人餐（韓式烤肉）",
+          "date": "2026-07-03",
+          "amount": 193.0,
+          "review": "美團團購 ¥193（門市價 ¥352，6.2 折），2026-07-03 於海信廣場店使用；相片為當日烤爐上的五花肉與配菜。",
+          "dishes": "【經典】呼吸圈多多 2-3 人餐（韓式烤肉）",
+          "score": null,
+          "summary": "2026/07/03-炙焰烤肉（青島海信廣場）",
+          "note": "美團「【經典】呼吸圈多多 2-3 人餐」¥193（門市價 ¥352，6.2 折），海信廣場店。如現場加點另計。",
+          "photos": [
+            {
+              "token": "RsaGbMB9Lo1Ghhx6fBwcbCQFnib",
+              "name": "J01_炙焰烤肉_韓式烤肉.jpg",
+              "size": 83897
+            }
+          ],
+          "receipts": [],
+          "planLabel": "海信廣場",
+          "tripLabel": "青島 2026 五天遊"
+        }
+      ]
     },
     {
       "kind": "restaurant",
@@ -3281,13 +3744,13 @@
       "name": "凱雪冰淇淋（青島老城區）",
       "city": "青島",
       "region": "青島",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
+      "cuisine": "甜品",
+      "district": "市南區",
+      "currency": "CNY",
       "avg": null,
-      "score": 5.0,
+      "score": null,
       "tags": [],
-      "signature": "",
+      "signature": "大盆冰淇淋",
       "note": "",
       "address": "山東省青島市市南區中山路一帶",
       "lat": 36.067795,
@@ -3295,9 +3758,28 @@
       "amapLink": "",
       "meituanLink": "",
       "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
+      "visitCount": 1,
+      "lastVisit": "2026-07-04",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBt92",
+          "visitId": "reczz28rqoqLoJIn",
+          "restId": "reczz28rqoMg0irO",
+          "record": ":凱雪冰淇淋（青島老城區）-大盆冰淇淋（單球／雙球）",
+          "date": "2026-07-04",
+          "amount": null,
+          "review": "老城區街邊雪糕店，牆上價目：單球 ¥10、雙球 ¥11–12、家庭裝 ¥50、大聖代 ¥20；未留單據，實付金額待補。",
+          "dishes": "大盆冰淇淋（單球／雙球）",
+          "score": null,
+          "summary": "2026/07/04-凱雪冰淇淋（青島老城區）",
+          "note": "老城區街邊雪糕店（招牌 E CAKE・冰淇淋 KAI XUE）。價目：單球 ¥10、雙球 ¥11–12、家庭裝 ¥50、大聖代 ¥20；未留單據，總金額待補。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "老城區",
+          "tripLabel": "青島 2026 五天遊"
+        }
+      ]
     }
   ],
   "sights": [
@@ -4064,11 +4546,22 @@
           "sightId": "reczz28rqnZ8qFiD",
           "record": "烏魯木齊-金泉商城-金泉商城",
           "date": "2026-08-28",
-          "review": "",
-          "highlights": "",
+          "review": "本地人買乾果、布料與日用品的批發商場，價錢比大巴扎實在；環境較樸素。",
+          "highlights": "本地批發商場，買乾果手信",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "PX0obw1sXoNeNDxAv0ncpmyAnGe",
+              "name": "J09_金泉商城_1.jpg",
+              "size": 137808
+            },
+            {
+              "token": "BkcTbQxbGoNATgx1WXcc7lYknIh",
+              "name": "J09_金泉商城_2.jpg",
+              "size": 94570
+            }
+          ],
+          "planLabel": "金泉商城",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4099,11 +4592,22 @@
           "sightId": "reczz28rqnZ8swl4",
           "record": "烏魯木齊-疆來城-疆來城",
           "date": "2026-08-28",
-          "review": "",
-          "highlights": "",
+          "review": "室內主題市集，乾果、奶製品與工藝品集中，環境乾淨有冷氣；適合最後補手信。",
+          "highlights": "室內市集，新疆特產集中",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "FfIGbAsYHob0KZxvizscBUnHncg",
+              "name": "J09_疆來城_1.jpg",
+              "size": 146683
+            },
+            {
+              "token": "HMpBbf564oUA3Xxny6GcnHdtnNb",
+              "name": "J09_疆來城_2.jpg",
+              "size": 105292
+            }
+          ],
+          "planLabel": "疆來城",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4134,11 +4638,17 @@
           "sightId": "reczz28rqnZ8qTAA",
           "record": "烏魯木齊-紅山大市場-紅山大市場",
           "date": "2026-08-28",
-          "review": "",
-          "highlights": "",
+          "review": "紅山附近的傳統市場，乾果、香料、饢與烤包子攤位密集，價錢平；環境擁擠、地面濕滑。",
+          "highlights": "乾果香料批發，最地道的市集",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "KTGMbWfvmoed81x1L67cKwucnoe",
+              "name": "J09_紅山大市場_1.jpg",
+              "size": 142267
+            }
+          ],
+          "planLabel": "紅山大市場",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4169,11 +4679,22 @@
           "sightId": "reczz28rqnZ8rFeQ",
           "record": "烏魯木齊-新疆地質礦產博物館-新疆地質礦產博物館",
           "date": "2026-08-27",
-          "review": "",
-          "highlights": "",
+          "review": "以地質與礦產為主，恐龍骨架、礦石標本與新疆礦脈分佈圖都有；規模不大，一小時可看完。",
+          "highlights": "恐龍化石與礦物標本",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "TUyBbgi2doAXL0xdXxbcioiSn7g",
+              "name": "J09_新疆地質礦產博物館_1.jpg",
+              "size": 117599
+            },
+            {
+              "token": "VVAEbJaczoHbe6xQAnsc3HCLnnc",
+              "name": "J09_新疆地質礦產博物館_2.jpg",
+              "size": 201091
+            }
+          ],
+          "planLabel": "新疆地質礦產博物館",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4204,11 +4725,27 @@
           "sightId": "reczz28rqnZ8quFc",
           "record": "烏魯木齊-天山明月城-天山明月城",
           "date": "2026-08-27",
-          "review": "",
-          "highlights": "",
+          "review": "仿古建築群的夜遊景區，街道兩旁燈籠與小店密集，晚上有歌舞與雜技表演；白天較曬。",
+          "highlights": "仿古城夜遊＋歌舞表演",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "QhqtbjImboUoWOxM4sqcwExjn6f",
+              "name": "J09_天山明月城_1.jpg",
+              "size": 129436
+            },
+            {
+              "token": "AU4tb8k0ho2N9dxyFKicz5VRnFc",
+              "name": "J09_天山明月城_2.jpg",
+              "size": 142090
+            },
+            {
+              "token": "TzqqbHqNPoMb0KxAAebcz4EAnGh",
+              "name": "J09_天山明月城_3.jpg",
+              "size": 134362
+            }
+          ],
+          "planLabel": "天山明月城",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4239,11 +4776,27 @@
           "sightId": "reczz28rqnZ8sx8C",
           "record": "烏魯木齊-天山大峽谷-天山大峽谷",
           "date": "2026-08-26",
-          "review": "",
-          "highlights": "",
+          "review": "峽谷兩側是赭紅色岩壁，中間溪流與瀑布連綿，沿棧道走約兩三小時；天鵝湖一段水色最清。",
+          "highlights": "紅色岩壁夾溪流，瀑布與棧道",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "CClEbOVFAozhIfx0DhucC3DEnze",
+              "name": "J09_天山大峽谷_1.jpg",
+              "size": 93912
+            },
+            {
+              "token": "KJ0LbtWeyoFdJcx41qvchdlHnk1",
+              "name": "J09_天山大峽谷_2.jpg",
+              "size": 99139
+            },
+            {
+              "token": "Wlz4bZgGroAN0dxYBb4cfNi8nHc",
+              "name": "J09_天山大峽谷_3.jpg",
+              "size": 52827
+            }
+          ],
+          "planLabel": "天山大峽谷",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4274,11 +4827,27 @@
           "sightId": "reczz28rqnZ8qF8M",
           "record": "烏魯木齊-新疆維吾爾自治區博物館-新疆維吾爾自治區博物館",
           "date": "2026-08-25",
-          "review": "",
-          "highlights": "",
+          "review": "一級博物館，絲路文物與新疆考古出土品最齊；乾屍陳列與壁畫復原窟是重點，館內中庭採光很好。",
+          "highlights": "絲路文物、乾屍與壁畫復原窟",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "TQWrbD7Sfo4uBGxlOSIcsVb4nef",
+              "name": "J09_新疆維吾爾自治區博物館_1.jpg",
+              "size": 138907
+            },
+            {
+              "token": "RmbQbxjq7on9d3x1mJNc7f2In5p",
+              "name": "J09_新疆維吾爾自治區博物館_2.jpg",
+              "size": 59438
+            },
+            {
+              "token": "SKmGbsyL0oRb6mx6q4icXwnSnDZ",
+              "name": "J09_新疆維吾爾自治區博物館_3.jpg",
+              "size": 108303
+            }
+          ],
+          "planLabel": "新彊博物館",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4309,11 +4878,27 @@
           "sightId": "reczz28rqnZ8qV3e",
           "record": "烏魯木齊-新疆國際大巴扎-新疆國際大巴扎",
           "date": "2026-08-25",
-          "review": "",
-          "highlights": "",
+          "review": "大巴扎以宣禮塔為中心，四周是賣乾果、地毯與工藝品的市集；入夜灯光亮起最好影，議價空間大。",
+          "highlights": "伊斯蘭風格市集＋觀光塔夜景",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "VDaUbz6ffoYTeWxLyibc2PaLnze",
+              "name": "J09_新疆國際大巴扎_1.jpg",
+              "size": 94465
+            },
+            {
+              "token": "FwdTbmWnMos1l3xA1MpcXW7VnGf",
+              "name": "J09_新疆國際大巴扎_2.jpg",
+              "size": 92608
+            },
+            {
+              "token": "DPhobW0LEoHg7Fx2fZDcWvlwnXf",
+              "name": "J09_新疆國際大巴扎_3.jpg",
+              "size": 110830
+            }
+          ],
+          "planLabel": "國際大巴扎",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4344,11 +4929,27 @@
           "sightId": "reczz28rqnZ8pwTG",
           "record": "烏魯木齊-天山天池-天山天池",
           "date": "2026-08-24",
-          "review": "",
-          "highlights": "",
+          "review": "海拔約 1900 米的高山湖，湖水藍綠、背後是博格達峰；湖邊棧道可分段走，另有多個觀景台。上山要坐區間車，山上較涼。",
+          "highlights": "高山湖泊，博格達峰倒影＋環湖棧道",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "OdTub2MdjoKK1kxAwhhcIq70nPg",
+              "name": "J09_天山天池_1.jpg",
+              "size": 65834
+            },
+            {
+              "token": "LITZbuOCZoBwNLxEuFrcg9aXnud",
+              "name": "J09_天山天池_2.jpg",
+              "size": 70290
+            },
+            {
+              "token": "J3CQbLyBnoPeRZxvnx4cksTfn2f",
+              "name": "J09_天山天池_3.jpg",
+              "size": 56205
+            }
+          ],
+          "planLabel": "天山天池",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4379,11 +4980,22 @@
           "sightId": "reczz28rqnZ8r2rZ",
           "record": "烏魯木齊-新疆古生態園（汗血寶馬基地）-新疆古生態園（汗血寶馬基地）",
           "date": "2026-08-23",
-          "review": "",
-          "highlights": "",
+          "review": "主打汗血寶馬，有馬術與名馬展示；園內矽化木群與隕石、草原石人亦值得看，表演有固定場次。",
+          "highlights": "汗血寶馬馬術表演＋矽化木林",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "Z9mabmkFSo9vZlxFM9qcBvEznld",
+              "name": "J09_新疆古生態園（汗血寶馬基地）_1.jpg",
+              "size": 129671
+            },
+            {
+              "token": "FOFfbhgW4oLucTxxv4pcn2HynNq",
+              "name": "J09_新疆古生態園（汗血寶馬基地）_2.jpg",
+              "size": 120124
+            }
+          ],
+          "planLabel": "新疆古生態園",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4414,11 +5026,22 @@
           "sightId": "reczz28rqnZ8qljh",
           "record": "烏魯木齊-紅山公園-紅山公園",
           "date": "2026-08-22",
-          "review": "",
-          "highlights": "",
+          "review": "市中心的紅砂岩山，山頂紅山塔是烏市標誌；可俯瞰整個市區與天山方向，上山有步道與電瓶車。",
+          "highlights": "紅山塔＋俯瞰烏魯木齊全市",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "SKtpbqh1RoLwP1xdUzgczfoCnIn",
+              "name": "J09_紅山公園_1.jpg",
+              "size": 56138
+            },
+            {
+              "token": "XRbSb0LZhoBEFAxLbJfcbIcpnCg",
+              "name": "J09_紅山公園_2.jpg",
+              "size": 75040
+            }
+          ],
+          "planLabel": "紅山公園",
           "tripLabel": "烏魯木齊 2026 八天遊"
         }
       ]
@@ -4449,11 +5072,11 @@
           "sightId": "reczz28rqnZ8tYpZ",
           "record": "青島-青島貝殼博物館-青島貝殼博物館",
           "date": "2026-07-05",
-          "review": "",
-          "highlights": "",
+          "review": "以貝殼與海洋生物標本為主的專題館，適合小朋友；當日行程未留在日記相片，暫無相。",
+          "highlights": "貝殼標本與海洋生物科普",
           "score": null,
           "photos": [],
-          "planLabel": null,
+          "planLabel": "貝殼博物館",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4484,11 +5107,11 @@
           "sightId": "reczz28rqnZ8tBWi",
           "record": "青島-奇妙山海間-奇妙山海間",
           "date": "2026-07-05",
-          "review": "",
-          "highlights": "",
+          "review": "室內親子樂園，機動遊戲與互動展項為主；當日未留無肖像的場景相，暫無相。",
+          "highlights": "親子主題樂園",
           "score": null,
           "photos": [],
-          "planLabel": null,
+          "planLabel": "奇妙山海間",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4519,11 +5142,22 @@
           "sightId": "reczz28rqnZ8r13d",
           "record": "青島-棧橋-棧橋",
           "date": "2026-07-04",
-          "review": "",
-          "highlights": "",
+          "review": "長堤直出海面，盡頭是八角重簷的回瀾閣；退潮時兩側可落海灘，清晨人最少。",
+          "highlights": "回瀾閣長堤伸入海中，青島地標",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "TDasb0KFEodZvsxCvf0cmHhAnKd",
+              "name": "J09_棧橋_1.jpg",
+              "size": 62943
+            },
+            {
+              "token": "BynXbPN69oz2GCxuRWEc42YXnub",
+              "name": "J09_棧橋_2.jpg",
+              "size": 70719
+            }
+          ],
+          "planLabel": "棧橋",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4554,11 +5188,22 @@
           "sightId": "reczz28rqnZ8s86a",
           "record": "青島-青島老城區-青島老城區",
           "date": "2026-07-04",
-          "review": "",
-          "highlights": "",
+          "review": "中山路至浙江路一帶，紅瓦屋頂與德式立面保存得好；天主教堂前廣場是打卡熱點，街邊有雪糕與小食店。",
+          "highlights": "德式紅瓦建築群，天主教堂一帶最好逛",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "SW3Cb4lXdoFLfQxpBNZc9XxenYe",
+              "name": "J09_青島老城區_1.jpg",
+              "size": 110884
+            },
+            {
+              "token": "UMFGbETzcoJVkNxbXNtc0GRLnjd",
+              "name": "J09_青島老城區_2.jpg",
+              "size": 61542
+            }
+          ],
+          "planLabel": "老城區",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4589,11 +5234,22 @@
           "sightId": "reczz28rqnZ8rMzw",
           "record": "青島-信號山公園-信號山公園",
           "date": "2026-07-04",
-          "review": "",
-          "highlights": "",
+          "review": "山頂三個紅色蘑菇狀觀景台，可俯瞰老城紅瓦屋頂、棧橋與遠處海灣；上山步道不長但有點斜。",
+          "highlights": "登頂可 360 度俯瞰紅瓦綠樹與海灣",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "BayTbktEgo8RtJxx3XJcZxgQnFc",
+              "name": "J09_信號山公園_1.jpg",
+              "size": 68585
+            },
+            {
+              "token": "D9vBb61PaoWXetxaUwCcT8zen4q",
+              "name": "J09_信號山公園_2.jpg",
+              "size": 155160
+            }
+          ],
+          "planLabel": "信號山公園",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4624,11 +5280,22 @@
           "sightId": "reczz28rqnZ8pcyc",
           "record": "青島-五四廣場-五四廣場",
           "date": "2026-07-04",
-          "review": "",
-          "highlights": "",
+          "review": "廣場臨海，主雕塑「五月的風」是青島新地標；入夜後浮山灣一帶高樓灯光齊亮，沿海邊走最舒服。",
+          "highlights": "「五月的風」雕塑＋浮山灣灯光秀",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "KXe8bmGtFojo0lx8lrZcj1oTnNd",
+              "name": "J09_五四廣場_1.jpg",
+              "size": 42027
+            },
+            {
+              "token": "NbqkbIuJGof4YixLMrzcQsS3nXg",
+              "name": "J09_五四廣場_2.jpg",
+              "size": 38018
+            }
+          ],
+          "planLabel": "五四廣場",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4659,11 +5326,22 @@
           "sightId": "reczz28rqnZ8ridT",
           "record": "青島-金沙灘-金沙灘",
           "date": "2026-07-03",
-          "review": "",
-          "highlights": "",
+          "review": "黃島金沙灘，沙粒細、坡度平，落水玩沙最舒服；夏天人多，遮陽傘與沖洗設施齊。",
+          "highlights": "金沙細軟、灘面闊，適合玩水踏沙",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "ZAwfbMfAOov3YvxTGbBclqAKnhf",
+              "name": "J09_金沙灘_1.jpg",
+              "size": 71455
+            },
+            {
+              "token": "CtNTb9WOwoS3j6x3FWUcEbEYnJf",
+              "name": "J09_金沙灘_2.jpg",
+              "size": 73756
+            }
+          ],
+          "planLabel": "金沙灘",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4694,11 +5372,22 @@
           "sightId": "reczz28rqnZ8sDGs",
           "record": "青島-銀沙灘-銀沙灘",
           "date": "2026-07-03",
-          "review": "",
-          "highlights": "",
+          "review": "與金沙灘相鄰但遊人較少，灘面較窄，適合影相與慢行；風大時浪聲很響。",
+          "highlights": "沙色偏銀、人較少，看海最靜",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "WPZKbMG8boX3PKxQlxuc53qgnJ9",
+              "name": "J09_銀沙灘_1.jpg",
+              "size": 37429
+            },
+            {
+              "token": "Vh6abnOTyoJY1ox1qNNcj1epnzg",
+              "name": "J09_銀沙灘_2.jpg",
+              "size": 58821
+            }
+          ],
+          "planLabel": "銀沙灘",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4729,11 +5418,27 @@
           "sightId": "reczz28rqnZ8paPe",
           "record": "青島-中國院子-中國院子",
           "date": "2026-07-03",
-          "review": "",
-          "highlights": "",
+          "review": "唐島灣畔的江南式園林建築群，亭台水榭沿水面排開，門窗磚雕與木構細節多，行一圈約一小時。",
+          "highlights": "南方園林格局＋北方合院，磚雕木雕精細",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "RBztbFWqcoJTI0xBYOlcDTQAnwf",
+              "name": "J09_中國院子_1.jpg",
+              "size": 66891
+            },
+            {
+              "token": "CzP2bIBr5occKJxeXM7c8nLonzg",
+              "name": "J09_中國院子_2.jpg",
+              "size": 67118
+            },
+            {
+              "token": "H0VWb0xszoYqa2x3vJscfSPjn0e",
+              "name": "J09_中國院子_3.jpg",
+              "size": 111609
+            }
+          ],
+          "planLabel": "中國院子",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4764,11 +5469,22 @@
           "sightId": "reczz28rqnZ8sGuB",
           "record": "青島-青島海信廣場-青島海信廣場",
           "date": "2026-07-03",
-          "review": "",
-          "highlights": "",
+          "review": "晚飯與購物的主要落腳點，外面有摩天輪與廣場夜景；炙焰烤肉就在此場內。",
+          "highlights": "大型商場，食肆集中，晚間有摩天輪夜景",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "HcBCbV0zqoz592x88ReclZHInVb",
+              "name": "J09_青島海信廣場_1.jpg",
+              "size": 93343
+            },
+            {
+              "token": "CdxHbte5ho7HY0xasUJcmCesnNg",
+              "name": "J09_青島海信廣場_2.jpg",
+              "size": 106690
+            }
+          ],
+          "planLabel": "海信廣場",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -4799,11 +5515,22 @@
           "sightId": "reczz28rqnZ8s9eJ",
           "record": "青島-青島啤酒博物館-青島啤酒博物館",
           "date": "2026-07-02",
-          "review": "",
-          "highlights": "",
+          "review": "用原青島啤酒廠舊址改建，館內保留銅製糖化鍋、發酵罐與老包裝線；行完可換一杯原漿。門票與品酒已包。",
+          "highlights": "1903 年老廠房＋糖化車間與發酵罐，尾段有品酒",
           "score": null,
-          "photos": [],
-          "planLabel": null,
+          "photos": [
+            {
+              "token": "JWwPbpvtooC7Bqxjdj3cFdZNnYc",
+              "name": "J09_青島啤酒博物館_1.jpg",
+              "size": 35180
+            },
+            {
+              "token": "GHxYbZh8ToIdRTxSouXcudmxn3b",
+              "name": "J09_青島啤酒博物館_2.jpg",
+              "size": 75270
+            }
+          ],
+          "planLabel": "啤酒博物館",
           "tripLabel": "青島 2026 五天遊"
         }
       ]
@@ -6772,6 +7499,704 @@
           "tripLabel": null
         }
       ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rqoMg15Xt",
+      "name": "君悅回府",
+      "city": "烏魯木齊",
+      "region": "烏魯木齊",
+      "cuisine": "新疆菜",
+      "district": "沙依巴克區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [],
+      "signature": "烤包子、羊肉串",
+      "note": "",
+      "address": "新疆烏魯木齊市沙依巴克區",
+      "lat": 43.809046,
+      "lng": 87.593371,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 3,
+      "lastVisit": "2026-08-28",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8pGb",
+          "visitId": "reczz28rqoqLoHJr",
+          "restId": "reczz28rqoMg15Xt",
+          "record": ":君悅回府-湯配麵包（餐前）",
+          "date": "2026-08-28",
+          "amount": null,
+          "review": "清湯配烤麵包，先墊胃；相片為湯碗與麵包。",
+          "dishes": "湯配麵包（餐前）",
+          "score": null,
+          "summary": "2026/08/28-君悅回府",
+          "note": "回程前最後一餐：清湯配麵包、羊肉串、酥皮烤包子。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "AmvGb57z3o7npExX91lc70PcnP3",
+              "name": "J01_君悅回府_湯與麵包.jpg",
+              "size": 80621
+            }
+          ],
+          "receipts": [],
+          "planLabel": "君悅回府",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX9YRc",
+          "visitId": "reczz28rqoqLoHJr",
+          "restId": "reczz28rqoMg15Xt",
+          "record": ":君悅回府-羊肉串",
+          "date": "2026-08-28",
+          "amount": null,
+          "review": "炭烤羊肉串，孜然辣椒粉足；相片為兩串特寫。",
+          "dishes": "羊肉串",
+          "score": null,
+          "summary": "2026/08/28-君悅回府",
+          "note": "回程前最後一餐：清湯配麵包、羊肉串、酥皮烤包子。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "AFkkb9p2Kok8nvx38jFcAkG2nZg",
+              "name": "J01_君悅回府_羊肉串.jpg",
+              "size": 92427
+            }
+          ],
+          "receipts": [],
+          "planLabel": "君悅回府",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXC7i0",
+          "visitId": "reczz28rqoqLoHJr",
+          "restId": "reczz28rqoMg15Xt",
+          "record": ":君悅回府-烤包子（酥皮餃形）",
+          "date": "2026-08-28",
+          "amount": null,
+          "review": "長條餃形酥皮烤包子，一籃上桌；相片為木托板上的一籃烤包子。",
+          "dishes": "烤包子（酥皮餃形）",
+          "score": null,
+          "summary": "2026/08/28-君悅回府",
+          "note": "回程前最後一餐：清湯配麵包、羊肉串、酥皮烤包子。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "Bum7bTqgJoF5rCxlgaBcnGB0ncd",
+              "name": "J01_君悅回府_烤包子.jpg",
+              "size": 63933
+            }
+          ],
+          "receipts": [],
+          "planLabel": "君悅回府",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rqoMfxZjq",
+      "name": "養生火鍋",
+      "city": "烏魯木齊",
+      "region": "烏魯木齊",
+      "cuisine": "火鍋",
+      "district": "沙依巴克區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [],
+      "signature": "一人一鍋養生湯底",
+      "note": "",
+      "address": "新疆烏魯木齊市沙依巴克區",
+      "lat": 43.834402,
+      "lng": 87.515991,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 1,
+      "lastVisit": "2026-08-27",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXA5zl",
+          "visitId": "reczz28rqoqLr4gN",
+          "restId": "reczz28rqoMfxZjq",
+          "record": ":養生火鍋-火鍋套餐（湯底＋肉盤）",
+          "date": "2026-08-27",
+          "amount": null,
+          "review": "一人一鍋的養生湯底，配現切牛肉／羊肉盤與蔬菜；相片為鍋底與肉盤。未留單據，實付金額待補。",
+          "dishes": "火鍋套餐（湯底＋肉盤）",
+          "score": null,
+          "summary": "2026/08/27-養生火鍋",
+          "note": "一人一鍋養生湯底，配現切牛肉／羊肉盤與蔬菜。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "Q1k2bJL0MoAXZ4xTADUc2DXSnSh",
+              "name": "J01_養生火鍋_火鍋與肉盤.jpg",
+              "size": 109665
+            }
+          ],
+          "receipts": [],
+          "planLabel": "養生火鍋",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28qt7DTwjAr",
+      "name": "絲路有約·優雅新疆菜(萬宴城店)",
+      "city": "烏魯木齊",
+      "region": "烏魯木齊",
+      "cuisine": "新疆菜",
+      "district": "天山區",
+      "currency": "CNY",
+      "avg": 79.0,
+      "score": null,
+      "tags": [],
+      "signature": "和田烤鴿子、羊肉串、烤包子",
+      "note": "清單：優質旅遊推介｜高德分類：（按店名歸類）",
+      "address": "萬宴城，新疆烏魯木齊天山",
+      "lat": 43.794623,
+      "lng": 87.621395,
+      "amapLink": "https://www.amap.com/search?query=%E4%B8%9D%E8%B7%AF%E6%9C%89%E7%BA%A6%C2%B7%E4%BC%98%E9%9B%85%E6%96%B0%E7%96%86%E8%8F%9C%28%E4%B8%87%E5%AE%B4%E5%9F%8E%E5%BA%97%29",
+      "meituanLink": "",
+      "addedDate": "2026-12-20",
+      "visitCount": 9,
+      "lastVisit": "2026-08-26",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXAcqJ",
+          "visitId": "reczz28rqoqLopAP",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-燉肉主菜（相片菜式，菜名待補）",
+          "date": "2026-08-26",
+          "amount": null,
+          "review": "紅汁燉肉配洋蔥與辣椒，鐵盤上桌；當日未留單據、亦無菜單相，菜名待補。",
+          "dishes": "燉肉主菜（相片菜式，菜名待補）",
+          "score": null,
+          "summary": "2026/08/26-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "第二次到訪（8/26，天山大峽谷日）。未留單據、無菜單相，菜名待補，總金額待補。",
+          "photos": [
+            {
+              "token": "M08XbuuwUopIbTxa54uc6BVSn6q",
+              "name": "J01_絲路有約_燉肉主菜.jpg",
+              "size": 75579
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXAOuj",
+          "visitId": "reczz28rqoqLopAP",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-番茄沙律（相片菜式）",
+          "date": "2026-08-26",
+          "amount": null,
+          "review": "番茄切片配生菜與醬汁，盛於花紋深盤；同日同店另一道菜。",
+          "dishes": "番茄沙律（相片菜式）",
+          "score": null,
+          "summary": "2026/08/26-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "第二次到訪（8/26，天山大峽谷日）。未留單據、無菜單相，菜名待補，總金額待補。",
+          "photos": [
+            {
+              "token": "M7EXbo3OKocPmexDztMc0vGHnod",
+              "name": "J01_絲路有約_番茄沙律.jpg",
+              "size": 60265
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXABYv",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-阿克蘇蘋果雞胸肉蔬菜沙拉",
+          "date": "2026-08-22",
+          "amount": 32.0,
+          "review": "預結單第1行，1份 ¥32。蘋果粒與雞胸肉配生菜，清爽開胃。",
+          "dishes": "阿克蘇蘋果雞胸肉蔬菜沙拉",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBBSy",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-和田原味烤鴿子",
+          "date": "2026-08-22",
+          "amount": 48.0,
+          "review": "預結單第2行，1份 ¥48。皮脆肉嫩，味道較羊肉串清淡。",
+          "dishes": "和田原味烤鴿子",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8oZO",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-羊肉串（原味，3串）",
+          "date": "2026-08-22",
+          "amount": 30.0,
+          "review": "預結單第3行，3份共 ¥30（每串 ¥10）。炭火即烤，孜然味重、油香足；相片為上桌時的羊肉串。",
+          "dishes": "羊肉串（原味，3串）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [
+            {
+              "token": "R5qRbt5R7otKRlx0wfIcGcxhn5g",
+              "name": "J01_絲路有約_羊肉串.jpg",
+              "size": 76956
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBMCC",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-小份黃麵（不辣）",
+          "date": "2026-08-22",
+          "amount": 6.0,
+          "review": "預結單第4行，1份 ¥6，備註「不辣」。給小朋友食的湯麵。",
+          "dishes": "小份黃麵（不辣）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBoYe",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-小龍蝦肉烤包子（4個）",
+          "date": "2026-08-22",
+          "amount": 28.0,
+          "review": "預結單第5行，4份共 ¥28（每個 ¥7）。烤包子皮酥，內餡是小龍蝦肉。",
+          "dishes": "小龍蝦肉烤包子（4個）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBqIc",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-杏子醬夾心麵包（3個）",
+          "date": "2026-08-22",
+          "amount": 18.0,
+          "review": "預結單第6行，3份共 ¥18（每個 ¥6）。新疆杏子醬夾心，酸甜；相片為外賣袋與桌上酥皮麵包。",
+          "dishes": "杏子醬夾心麵包（3個）",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [
+            {
+              "token": "REOWbPQjvo2cnyxPJXocMjyrnag",
+              "name": "J01_絲路有約_飲品與酥皮麵包.jpg",
+              "size": 27433
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8EmK",
+          "visitId": "reczz28rqoqLnxyE",
+          "restId": "reczz28qt7DTwjAr",
+          "record": ":絲路有約·優雅新疆菜(萬宴城店)-黃油卡瓦斯",
+          "date": "2026-08-22",
+          "amount": 18.0,
+          "review": "預結單第7行，1份 ¥18。新疆特色發酵飲品，帶蜜香與氣泡；相片為同桌上桌的飲品。",
+          "dishes": "黃油卡瓦斯",
+          "score": null,
+          "summary": "2026/08/22-絲路有約·優雅新疆菜(萬宴城店)",
+          "note": "預結單：桌號 L區-L2、人數 4、單號 181046472608220203；菜品合計 180、應付 180（實付 180）。逐道菜已拆成 7 行，與本行金額不可相加。",
+          "photos": [
+            {
+              "token": "LpuTb0dbWoACNnxQ9kFc4hwYnLb",
+              "name": "J01_絲路有約_飲品與酥皮麵包.jpg",
+              "size": 27433
+            }
+          ],
+          "receipts": [],
+          "planLabel": "絲路有約",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rqoMfxezk",
+      "name": "十三式烤肉",
+      "city": "烏魯木齊",
+      "region": "烏魯木齊",
+      "cuisine": "韓餐",
+      "district": "沙依巴克區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [],
+      "signature": "全牛華原切自助烤肉",
+      "note": "",
+      "address": "新疆烏魯木齊市沙依巴克區",
+      "lat": 43.821947,
+      "lng": 87.590409,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 2,
+      "lastVisit": "2026-08-25",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX9vAp",
+          "visitId": "reczz28rqoqLnQf5",
+          "restId": "reczz28rqoMfxezk",
+          "record": ":十三式烤肉-自助烤肉（牛肉、羊肉盤）",
+          "date": "2026-08-25",
+          "amount": 184.0,
+          "review": "美團「【一大一小】十三式全牛華原切烤肉自助」¥184（門市價 ¥298，6.2 折）；成人單人 ¥165、兒童 ¥104。相片為烤爐上的牛肉與配菜。",
+          "dishes": "自助烤肉（牛肉、羊肉盤）",
+          "score": null,
+          "summary": "2026/08/25-十三式烤肉",
+          "note": "美團「【一大一小】十三式全牛華原切烤肉自助」¥184（門市價 ¥298，6.2 折）；成人單人 ¥165、兒童 ¥104。",
+          "photos": [
+            {
+              "token": "EXDKbOyZHoFrgaxegArcFByrnWh",
+              "name": "J01_十三式_烤爐肉盤.jpg",
+              "size": 86274
+            },
+            {
+              "token": "LZLBb9UiKoaqMBxk0bhc3FKbnOf",
+              "name": "J01_十三式_烤爐烤肉截圖.jpg",
+              "size": 720750
+            }
+          ],
+          "receipts": [],
+          "planLabel": "十三式烤肉",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXAFyC",
+          "visitId": "reczz28rqoqLnQf5",
+          "restId": "reczz28rqoMfxezk",
+          "record": ":十三式烤肉-自助甜品杯（雪糕）",
+          "date": "2026-08-25",
+          "amount": 184.0,
+          "review": "自助吧的甜品杯，飯後自取；相片為雲呢拿雪糕杯。",
+          "dishes": "自助甜品杯（雪糕）",
+          "score": null,
+          "summary": "2026/08/25-十三式烤肉",
+          "note": "美團「【一大一小】十三式全牛華原切烤肉自助」¥184（門市價 ¥298，6.2 折）；成人單人 ¥165、兒童 ¥104。",
+          "photos": [
+            {
+              "token": "T1Zpbqy4CoUjgdxAsvbcsL30nyP",
+              "name": "J01_十三式_甜品杯.jpg",
+              "size": 39527
+            }
+          ],
+          "receipts": [],
+          "planLabel": "十三式烤肉",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rqoMg1Ot1",
+      "name": "馬有魚烤魚",
+      "city": "烏魯木齊",
+      "region": "烏魯木齊",
+      "cuisine": "新疆菜",
+      "district": "天山區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [],
+      "signature": "烤魚（整條開邊烤）",
+      "note": "",
+      "address": "新疆烏魯木齊市天山區",
+      "lat": 43.814725,
+      "lng": 87.614749,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 2,
+      "lastVisit": "2026-08-24",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBMr0",
+          "visitId": "reczz28rqoqLo3O7",
+          "restId": "reczz28rqoMg1Ot1",
+          "record": ":馬有魚烤魚-烤魚（全魚，錫紙盤）",
+          "date": "2026-08-24",
+          "amount": null,
+          "review": "整條魚開邊烤，鋪洋蔥、辣椒與香料，錫紙盤上桌；相片為烤魚特寫。未留單據，實付金額待補。",
+          "dishes": "烤魚（全魚，錫紙盤）",
+          "score": null,
+          "summary": "2026/08/24-馬有魚烤魚",
+          "note": "天山天池日回程晚餐。整條烤魚（錫紙盤）配涼拌小菜。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "JtWsb78jzogKfFxZxzGc1N2SnCD",
+              "name": "J01_馬有魚_烤魚.jpg",
+              "size": 44782
+            }
+          ],
+          "receipts": [],
+          "planLabel": "馬有魚烤魚",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBuPO",
+          "visitId": "reczz28rqoqLo3O7",
+          "restId": "reczz28rqoMg1Ot1",
+          "record": ":馬有魚烤魚-涼拌小菜／餐前小碟",
+          "date": "2026-08-24",
+          "amount": null,
+          "review": "同餐桌上的涼拌小菜與小碟，配合烤魚食；相片為餐桌全景。",
+          "dishes": "涼拌小菜／餐前小碟",
+          "score": null,
+          "summary": "2026/08/24-馬有魚烤魚",
+          "note": "天山天池日回程晚餐。整條烤魚（錫紙盤）配涼拌小菜。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "TfynbA7K6o8bjExKMzqcWWs1nsf",
+              "name": "J01_馬有魚_餐桌涼菜.jpg",
+              "size": 44598
+            }
+          ],
+          "receipts": [],
+          "planLabel": "馬有魚烤魚",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28qt7DTwJoX",
+      "name": "馬風花大盤雞·露天燒烤·新疆菜",
+      "city": "烏魯木齊",
+      "region": "烏魯木齊",
+      "cuisine": "新疆菜",
+      "district": "新市區",
+      "currency": "CNY",
+      "avg": 88.0,
+      "score": null,
+      "tags": [],
+      "signature": "大盤雞（配皮帶麵）",
+      "note": "清單：優質旅遊推介｜高德分類：（按店名歸類）",
+      "address": "北站東路街道，新疆烏魯木齊新市",
+      "lat": 43.894339,
+      "lng": 87.522607,
+      "amapLink": "https://www.amap.com/search?query=%E9%A9%AC%E9%A3%8E%E8%8A%B1%E5%A4%A7%E7%9B%98%E9%B8%A1%C2%B7%E9%9C%B2%E5%A4%A9%E7%83%A7%E7%83%A4%C2%B7%E6%96%B0%E7%96%86%E8%8F%9C",
+      "meituanLink": "",
+      "addedDate": "2026-12-20",
+      "visitCount": 1,
+      "lastVisit": "2026-08-23",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBxFx",
+          "visitId": "reczz28rqoqLnEnM",
+          "restId": "reczz28qt7DTwJoX",
+          "record": ":馬風花大盤雞·露天燒烤·新疆菜-大盤雞（配皮帶麵）",
+          "date": "2026-08-23",
+          "amount": null,
+          "review": "招牌大盤雞，雞塊與薯仔燉得入味，皮帶麵吸汁；相片為當晚餐桌全景（另有涼拌小菜、抓飯）。未留單據，實付金額待補。",
+          "dishes": "大盤雞（配皮帶麵）",
+          "score": null,
+          "summary": "2026/08/23-馬風花大盤雞·露天燒烤·新疆菜",
+          "note": "招牌大盤雞（配皮帶麵），另有涼拌小菜與抓飯。無單據，總金額待補。",
+          "photos": [
+            {
+              "token": "UFTOb20uXoj2yExqs9ncPaN3nib",
+              "name": "J01_馬風花_大盤雞.jpg",
+              "size": 103218
+            }
+          ],
+          "receipts": [],
+          "planLabel": "馬風花大盤雞",
+          "tripLabel": "烏魯木齊 2026 八天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rqoMg0irO",
+      "name": "凱雪冰淇淋（青島老城區）",
+      "city": "青島",
+      "region": "青島",
+      "cuisine": "甜品",
+      "district": "市南區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [],
+      "signature": "大盆冰淇淋",
+      "note": "",
+      "address": "山東省青島市市南區中山路一帶",
+      "lat": 36.067795,
+      "lng": 120.318205,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 1,
+      "lastVisit": "2026-07-04",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXBt92",
+          "visitId": "reczz28rqoqLoJIn",
+          "restId": "reczz28rqoMg0irO",
+          "record": ":凱雪冰淇淋（青島老城區）-大盆冰淇淋（單球／雙球）",
+          "date": "2026-07-04",
+          "amount": null,
+          "review": "老城區街邊雪糕店，牆上價目：單球 ¥10、雙球 ¥11–12、家庭裝 ¥50、大聖代 ¥20；未留單據，實付金額待補。",
+          "dishes": "大盆冰淇淋（單球／雙球）",
+          "score": null,
+          "summary": "2026/07/04-凱雪冰淇淋（青島老城區）",
+          "note": "老城區街邊雪糕店（招牌 E CAKE・冰淇淋 KAI XUE）。價目：單球 ¥10、雙球 ¥11–12、家庭裝 ¥50、大聖代 ¥20；未留單據，總金額待補。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "老城區",
+          "tripLabel": "青島 2026 五天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rqoMg0yuz",
+      "name": "炙焰烤肉（青島海信廣場）",
+      "city": "青島",
+      "region": "青島",
+      "cuisine": "韓餐",
+      "district": "市南區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [],
+      "signature": "韓式烤肉套餐",
+      "note": "",
+      "address": "山東省青島市市南區香港中路海信廣場",
+      "lat": 36.060291,
+      "lng": 120.396111,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 1,
+      "lastVisit": "2026-07-03",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBX8pMo",
+          "visitId": "reczz28rqoqLpfzR",
+          "restId": "reczz28rqoMg0yuz",
+          "record": ":炙焰烤肉（青島海信廣場）-【經典】呼吸圈多多 2-3 人餐（韓式烤肉）",
+          "date": "2026-07-03",
+          "amount": 193.0,
+          "review": "美團團購 ¥193（門市價 ¥352，6.2 折），2026-07-03 於海信廣場店使用；相片為當日烤爐上的五花肉與配菜。",
+          "dishes": "【經典】呼吸圈多多 2-3 人餐（韓式烤肉）",
+          "score": null,
+          "summary": "2026/07/03-炙焰烤肉（青島海信廣場）",
+          "note": "美團「【經典】呼吸圈多多 2-3 人餐」¥193（門市價 ¥352，6.2 折），海信廣場店。如現場加點另計。",
+          "photos": [
+            {
+              "token": "RsaGbMB9Lo1Ghhx6fBwcbCQFnib",
+              "name": "J01_炙焰烤肉_韓式烤肉.jpg",
+              "size": 83897
+            }
+          ],
+          "receipts": [],
+          "planLabel": "海信廣場",
+          "tripLabel": "青島 2026 五天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28qt7DTy3Wf",
+      "name": "台東小吃街",
+      "city": "青島",
+      "region": "青島",
+      "cuisine": "燒烤",
+      "district": "市北區",
+      "currency": "CNY",
+      "avg": 48.0,
+      "score": null,
+      "tags": [],
+      "signature": "烤豬蹄、魷魚串",
+      "note": "清單：優質旅遊推介｜高德分類：美食街",
+      "address": "台東步行街，山東青島市北",
+      "lat": 36.084385,
+      "lng": 120.355961,
+      "amapLink": "https://www.amap.com/search?query=%E5%8F%B0%E4%B8%9C%E5%B0%8F%E5%90%83%E8%A1%97",
+      "meituanLink": "",
+      "addedDate": "2026-12-20",
+      "visitCount": 1,
+      "lastVisit": "2026-07-02",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rrDBXB3kU",
+          "visitId": "reczz28rqoqLqKnT",
+          "restId": "reczz28qt7DTy3Wf",
+          "record": ":台東小吃街-夜市掃街小食（魷魚、串燒、烤豬蹄等）",
+          "date": "2026-07-02",
+          "amount": null,
+          "review": "台東步行街夜市邊行邊食，日記只留街景與烤豬蹄攤位相，無逐項菜式相、亦無單據。",
+          "dishes": "夜市掃街小食（魷魚、串燒、烤豬蹄等）",
+          "score": null,
+          "summary": "2026/07/02-台東小吃街",
+          "note": "台東步行街夜市掃街。日記只留街景與烤豬蹄攤位相，無菜式相、無單據，總金額待補。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "台東小吃街",
+          "tripLabel": "青島 2026 五天遊"
+        }
+      ]
     }
   ],
   "saved": [
@@ -6897,54 +8322,6 @@
     },
     {
       "kind": "restaurant",
-      "id": "reczz28rqoMg0irO",
-      "name": "凱雪冰淇淋（青島老城區）",
-      "city": "青島",
-      "region": "青島",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
-      "avg": null,
-      "score": 5.0,
-      "tags": [],
-      "signature": "",
-      "note": "",
-      "address": "山東省青島市市南區中山路一帶",
-      "lat": 36.067795,
-      "lng": 120.318205,
-      "amapLink": "",
-      "meituanLink": "",
-      "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
-      "id": "reczz28rqoMfxezk",
-      "name": "十三式烤肉",
-      "city": "烏魯木齊",
-      "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
-      "avg": null,
-      "score": 5.0,
-      "tags": [],
-      "signature": "",
-      "note": "",
-      "address": "新疆烏魯木齊市沙依巴克區",
-      "lat": 43.821947,
-      "lng": 87.590409,
-      "amapLink": "",
-      "meituanLink": "",
-      "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
       "id": "reczz28qt7DTwHYz",
       "name": "南信牛奶甜品專家",
       "city": "廣州",
@@ -6993,30 +8370,6 @@
     },
     {
       "kind": "restaurant",
-      "id": "reczz28qt7DTy3Wf",
-      "name": "台東小吃街",
-      "city": "青島",
-      "region": "青島",
-      "cuisine": "其他",
-      "district": "市北區",
-      "currency": "CNY",
-      "avg": 48.0,
-      "score": 5.0,
-      "tags": [],
-      "signature": "",
-      "note": "清單：優質旅遊推介｜高德分類：美食街",
-      "address": "台東步行街，山東青島市北",
-      "lat": 36.084385,
-      "lng": 120.355961,
-      "amapLink": "https://www.amap.com/search?query=%E5%8F%B0%E4%B8%9C%E5%B0%8F%E5%90%83%E8%A1%97",
-      "meituanLink": "",
-      "addedDate": "2026-12-20",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
       "id": "reczz28qt7DTwNf2",
       "name": "同仁四季椰子雞(坂田萬科廣場店)",
       "city": "深圳",
@@ -7035,30 +8388,6 @@
       "amapLink": "https://www.amap.com/search?query=%E5%90%8C%E4%BB%81%E5%9B%9B%E5%AD%A3%E6%A4%B0%E5%AD%90%E9%B8%A1%28%E5%9D%82%E7%94%B0%E4%B8%87%E7%A7%91%E5%B9%BF%E5%9C%BA%E5%BA%97%29",
       "meituanLink": "",
       "addedDate": "2026-12-20",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
-      "id": "reczz28rqoMg15Xt",
-      "name": "君悅回府",
-      "city": "烏魯木齊",
-      "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
-      "avg": null,
-      "score": 5.0,
-      "tags": [],
-      "signature": "",
-      "note": "",
-      "address": "新疆烏魯木齊市沙依巴克區",
-      "lat": 43.809046,
-      "lng": 87.593371,
-      "amapLink": "",
-      "meituanLink": "",
-      "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
       "visits": []
@@ -7593,30 +8922,6 @@
     },
     {
       "kind": "restaurant",
-      "id": "reczz28rqoMg0yuz",
-      "name": "炙焰烤肉（青島海信廣場）",
-      "city": "青島",
-      "region": "青島",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
-      "avg": null,
-      "score": 5.0,
-      "tags": [],
-      "signature": "",
-      "note": "",
-      "address": "山東省青島市市南區香港中路海信廣場",
-      "lat": 36.060291,
-      "lng": 120.396111,
-      "amapLink": "",
-      "meituanLink": "",
-      "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
       "id": "reczz28qt7DTx0Z7",
       "name": "炳勝品味(珠江新城旗艦店)",
       "city": "廣州",
@@ -7657,30 +8962,6 @@
       "lat": 22.359166,
       "lng": 113.591704,
       "amapLink": "https://www.amap.com/search?query=%E7%99%BD%E9%A9%AC%E7%83%A4%E9%B1%BC%E5%88%9B%E6%84%8F%E9%A4%90%E5%8E%85",
-      "meituanLink": "",
-      "addedDate": "2026-12-20",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
-      "id": "reczz28qt7DTwjAr",
-      "name": "絲路有約·優雅新疆菜(萬宴城店)",
-      "city": "烏魯木齊",
-      "region": "烏魯木齊",
-      "cuisine": "其他",
-      "district": "天山區",
-      "currency": "CNY",
-      "avg": 79.0,
-      "score": 7.0,
-      "tags": [],
-      "signature": "",
-      "note": "清單：優質旅遊推介｜高德分類：（按店名歸類）",
-      "address": "萬宴城，新疆烏魯木齊天山",
-      "lat": 43.794623,
-      "lng": 87.621395,
-      "amapLink": "https://www.amap.com/search?query=%E4%B8%9D%E8%B7%AF%E6%9C%89%E7%BA%A6%C2%B7%E4%BC%98%E9%9B%85%E6%96%B0%E7%96%86%E8%8F%9C%28%E4%B8%87%E5%AE%B4%E5%9F%8E%E5%BA%97%29",
       "meituanLink": "",
       "addedDate": "2026-12-20",
       "visitCount": 0,
@@ -7969,78 +9250,6 @@
       "lat": 22.518308,
       "lng": 113.937635,
       "amapLink": "https://www.amap.com/search?query=%E4%BA%91%E6%BD%87%E6%BD%87%E6%8A%9A%E4%BB%99%E6%B9%96%E7%9F%B3%E9%94%85%E9%B1%BC%28%E6%B7%B1%E5%9C%B3%E6%B5%B7%E5%B2%B8%E5%9F%8E%E5%BA%97%29",
-      "meituanLink": "",
-      "addedDate": "2026-12-20",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
-      "id": "reczz28rqoMfxZjq",
-      "name": "養生火鍋",
-      "city": "烏魯木齊",
-      "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
-      "avg": null,
-      "score": 5.0,
-      "tags": [],
-      "signature": "",
-      "note": "",
-      "address": "新疆烏魯木齊市沙依巴克區",
-      "lat": 43.834402,
-      "lng": 87.515991,
-      "amapLink": "",
-      "meituanLink": "",
-      "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
-      "id": "reczz28rqoMg1Ot1",
-      "name": "馬有魚烤魚",
-      "city": "烏魯木齊",
-      "region": "烏魯木齊",
-      "cuisine": "",
-      "district": "",
-      "currency": "",
-      "avg": null,
-      "score": 5.0,
-      "tags": [],
-      "signature": "",
-      "note": "",
-      "address": "新疆烏魯木齊市天山區",
-      "lat": 43.814725,
-      "lng": 87.614749,
-      "amapLink": "",
-      "meituanLink": "",
-      "addedDate": "2026-12-31",
-      "visitCount": 0,
-      "lastVisit": null,
-      "visits": []
-    },
-    {
-      "kind": "restaurant",
-      "id": "reczz28qt7DTwJoX",
-      "name": "馬風花大盤雞·露天燒烤·新疆菜",
-      "city": "烏魯木齊",
-      "region": "烏魯木齊",
-      "cuisine": "其他",
-      "district": "新市區",
-      "currency": "CNY",
-      "avg": 88.0,
-      "score": 6.0,
-      "tags": [],
-      "signature": "",
-      "note": "清單：優質旅遊推介｜高德分類：（按店名歸類）",
-      "address": "北站東路街道，新疆烏魯木齊新市",
-      "lat": 43.894339,
-      "lng": 87.522607,
-      "amapLink": "https://www.amap.com/search?query=%E9%A9%AC%E9%A3%8E%E8%8A%B1%E5%A4%A7%E7%9B%98%E9%B8%A1%C2%B7%E9%9C%B2%E5%A4%A9%E7%83%A7%E7%83%A4%C2%B7%E6%96%B0%E7%96%86%E8%8F%9C",
       "meituanLink": "",
       "addedDate": "2026-12-20",
       "visitCount": 0,
