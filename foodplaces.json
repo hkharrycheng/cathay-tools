@@ -1,6 +1,6 @@
 {
-  "version": "1.10",
-  "lastUpdate": "2026-12-29 00:23",
+  "version": "1.12",
+  "lastUpdate": "2026-12-30 23:03",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -10,10 +10,10 @@
     "sightDetailTable": "tblfWS5BYexjXFdF"
   },
   "stats": {
-    "restaurants": 51,
-    "sights": 1,
-    "visited": 2,
-    "occasions": 14
+    "restaurants": 59,
+    "sights": 12,
+    "visited": 10,
+    "occasions": 83
   },
   "restaurants": [
     {
@@ -92,7 +92,7 @@
           "detailId": "reczz28r1vU3EEu8",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "6-凱撒沙拉（1 份）",
+          "record": "6:牛角(歡樂港灣店)-凱撒沙拉（1 份）",
           "date": "2026-12-19",
           "amount": 39.0,
           "review": "套餐小菜，1 份，標價 ¥39。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -121,7 +121,7 @@
           "detailId": "reczz28r1vU3F9j2",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "6-日式辣白菜（1 份）",
+          "record": "6:牛角(歡樂港灣店)-日式辣白菜（1 份）",
           "date": "2026-12-19",
           "amount": 9.9,
           "review": "套餐小菜，1 份，標價 ¥9.9。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -150,7 +150,7 @@
           "detailId": "reczz28r1vU3FPcL",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-王様橫隔膜（招牌・120g）",
+          "record": "8:牛角(歡樂港灣店)-王様橫隔膜（招牌・120g）",
           "date": "2026-12-19",
           "amount": 109.0,
           "review": "套餐招牌燒肉，120g，標價 ¥109。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -179,7 +179,7 @@
           "detailId": "reczz28r1vU3FqCZ",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-特製味噌牛肋排（招牌・130g）",
+          "record": "8:牛角(歡樂港灣店)-特製味噌牛肋排（招牌・130g）",
           "date": "2026-12-19",
           "amount": 99.0,
           "review": "套餐招牌燒肉，130g，標價 ¥99。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -208,7 +208,7 @@
           "detailId": "reczz28r1vU3C0v1",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-精選安格斯板腱（100g）",
+          "record": "8:牛角(歡樂港灣店)-精選安格斯板腱（100g）",
           "date": "2026-12-19",
           "amount": 59.0,
           "review": "套餐燒肉，100g，標價 ¥59。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -237,7 +237,7 @@
           "detailId": "reczz28r1vU3D2vL",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-松阪豬（100g）",
+          "record": "8:牛角(歡樂港灣店)-松阪豬（100g）",
           "date": "2026-12-19",
           "amount": 29.0,
           "review": "套餐燒肉，100g，標價 ¥29；平台列為推薦菜 TOP9・招牌菜。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -266,7 +266,7 @@
           "detailId": "reczz28r1vU3DlC0",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-雞腿肉（100g）",
+          "record": "8:牛角(歡樂港灣店)-雞腿肉（100g）",
           "date": "2026-12-19",
           "amount": 22.0,
           "review": "套餐燒肉，100g，標價 ¥22。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -295,7 +295,7 @@
           "detailId": "reczz28r1vU3FPVh",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-牛角海苔飯（招牌・2 份）",
+          "record": "8:牛角(歡樂港灣店)-牛角海苔飯（招牌・2 份）",
           "date": "2026-12-19",
           "amount": 76.0,
           "review": "套餐主食，38 元／份 × 2 份 = 76。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -324,7 +324,7 @@
           "detailId": "reczz28r1vU3DFZU",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "6-精美甜品（2 份）",
+          "record": "6:牛角(歡樂港灣店)-精美甜品（2 份）",
           "date": "2026-12-19",
           "amount": 48.0,
           "review": "套餐甜品，24 元／份 × 2 份 = 48。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -1506,7 +1506,7 @@
           "detailId": "reczz28r1LHZ2gQE",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "6-蠔仔煎蛋（海蠣煎）",
+          "record": "6:海鮮小白樓·嵐島菜（平潭店）-蠔仔煎蛋（海蠣煎）",
           "date": "2026-12-22",
           "amount": 48.0,
           "review": "手寫單 0004591 第1行「蠔仔煎蛋 48」:蛋漿厚而滑，邊位煎得香脆；蠔仔（海蠣）落得足，咬落鮮甜帶海水味，配辣椒醬食更開胃。約 8 吋碟，四人（我、Dyna、Cici、Coco）分。",
@@ -1536,7 +1536,7 @@
           "detailId": "reczz28r1LHZ4dHv",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "8-蒜蓉粉絲蒸扇貝（6 隻）",
+          "record": "8:海鮮小白樓·嵐島菜（平潭店）-蒜蓉粉絲蒸扇貝（6 隻）",
           "date": "2026-12-22",
           "amount": 48.0,
           "review": "手寫單 0004591 第2行「扇貝 6 個 8×6」: 6 隻，8 元／隻。粉絲吸滿蒜蓉豉油，扇貝肉細但鮮甜，蒸得剛熟不韌；殼擺盤整齊，一籠上枱。",
@@ -1566,7 +1566,7 @@
           "detailId": "reczz28r1LHZ4jHz",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "5-炒麵（炒米粉）",
+          "record": "5:海鮮小白樓·嵐島菜（平潭店）-炒麵（炒米粉）",
           "date": "2026-12-22",
           "amount": 58.0,
           "review": "手寫單 0004591 第3行「炒麵 58」: 落蠔仔、腸仔、銀芽、冬菇同蛋碎一齊炒，鑊氣足、油偏多；份量大，四人分都夠。平潭家常炒法，麵身較粗。",
@@ -1596,7 +1596,7 @@
           "detailId": "reczz28r1LHZ2faO",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "6-炸甜地瓜（6 件）",
+          "record": "6:海鮮小白樓·嵐島菜（平潭店）-炸甜地瓜（6 件）",
           "date": "2026-12-22",
           "amount": 19.0,
           "review": "手寫單 0004591 第4行「甜地瓜 19」: 炸地瓜角，外皮脆、內裏粉甜軟糯；一碟 6 件 19 元，四人都爭住食。",
@@ -1622,9 +1622,2222 @@
           "tripLabel": "福州+廈門 2026 六天遊"
         }
       ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rOvsKqick",
+      "name": "Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "其他",
+      "district": "其他",
+      "currency": "CNY",
+      "avg": 50.0,
+      "score": 5.6,
+      "tags": [],
+      "signature": "海鮮大滿貫、蒜蓉小青龍、小炒黃牛肉",
+      "note": "2026-12-23 午餐（4 人：我、Dyna、Cici、Coco）。美團雙人餐 ¥198（套餐標價 422.6）給 4 人食，人均 50。白牆拱窗海景位，上層另有花房露台（木亭、三角梅、白色桌椅），可下望石厝村與教堂尖頂。店在最美環島路段旁。",
+      "address": "福建省福州市平潭縣北嵐嶺 98 號（最美環島路段旁）",
+      "lat": 25.601314,
+      "lng": 119.831947,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-23",
+      "visitCount": 7,
+      "lastVisit": "2026-12-23",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gK25",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-蒜蓉小青龍",
+          "date": "2026-12-23",
+          "amount": 138.0,
+          "review": "原隻小青龍開邊，蒜蓉鋪滿，粉絲墊底吸汁；肉質彈，蒜香偏重。",
+          "dishes": "蒜蓉小青龍",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "KaRmb7MhPoyQtjxvRxLchCLynMc",
+              "name": "SEAU_1_蒜蓉小青龍.jpg",
+              "size": 101159
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7glml",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "7:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-海鮮大滿貫",
+          "date": "2026-12-23",
+          "amount": 98.0,
+          "review": "銅盤上桌，深海大蝦、黃金扇貝、青口貝、肥蛤鋪面，娃娃菜與豆芽墊底；份量足夠 4 人分。",
+          "dishes": "海鮮大滿貫",
+          "score": 7.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "RIvObLtIsoHZBsxGCnGc2uTsnGf",
+              "name": "SEAU_2_海鮮大滿貫.jpg",
+              "size": 193495
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7iw3V",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-小炒黃牛肉",
+          "date": "2026-12-23",
+          "amount": 58.0,
+          "review": "平潭地標菜，黃牛肉片炒得嫩，微辣帶醬香，很下飯。",
+          "dishes": "小炒黃牛肉",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "EeTNbQmV7oXN48xuEnYc43fBnjb",
+              "name": "SEAU_4_小炒黃牛肉.jpg",
+              "size": 74570
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hqI2",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "6:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-海鮮卷",
+          "date": "2026-12-23",
+          "amount": 38.0,
+          "review": "炸至金黃，外皮脆，內裡海鮮餡偏淡。",
+          "dishes": "海鮮卷",
+          "score": 6.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "RZM6b3xjcobwyLxZHwJc1AT8nqh",
+              "name": "SEAU_6_海鮮卷.jpg",
+              "size": 59067
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gmqU",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-清炒時蔬",
+          "date": "2026-12-23",
+          "amount": 28.0,
+          "review": "當日青菜，清甜爽脆。",
+          "dishes": "清炒時蔬",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "Avqcb0qz4oLuq8xXd3SctqgZnxe",
+              "name": "SEAU_3_清炒時蔬.jpg",
+              "size": 180051
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gbDw",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-粒粒香米飯（2 碗）",
+          "date": "2026-12-23",
+          "amount": 6.0,
+          "review": "兩碗白飯，配小炒黃牛肉剛好。",
+          "dishes": "粒粒香米飯（2 碗）",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "SWE3bIKHiouKmBxGTG3cjw1LnLf",
+              "name": "SEAU_5_米飯.jpg",
+              "size": 87765
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hkrI",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "6:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-藍眼淚氣泡水（2 杯）",
+          "date": "2026-12-23",
+          "amount": 56.0,
+          "review": "杯身印「平潭」，藍色氣泡水，打卡用；味道偏甜。",
+          "dishes": "藍眼淚氣泡水（2 杯）",
+          "score": 6.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "OJ5ubJnOtoaPvExW59fcMfIAn2k",
+              "name": "SEAU_7_藍眼淚氣泡水.jpg",
+              "size": 82144
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rOvsKr9iI",
+      "name": "醉得意·油炒土雞（平潭店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "其他",
+      "district": "其他",
+      "currency": "CNY",
+      "avg": 47.0,
+      "score": 5.0,
+      "tags": [],
+      "signature": "山茶油炒土雞、武夷山笋乾煲、客家紅燒肉",
+      "note": "2026-12-23 晚餐（4 人）。美團四人餐 ¥188（A20 招牌四人餐，標價 225.9），人均 47。相片只見「醉得意 油炒土雞」招牌與對面「富貴商業城」霓虹，分店名未經相片證實；平潭有「平潭縣吾悦醉得意餐飲店」工商登記（2024-04-29 成立）。套餐內各項在券上標價 ¥0，逐菜消費金額留空。",
+      "address": "福建省福州市平潭縣城（近富貴商業城；分店名未證實）",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-23",
+      "visitCount": 7,
+      "lastVisit": "2026-12-23",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gn7t",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-山茶油炒土雞（半隻）",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "鐵鍋上桌，鍋底印「中国炒鸡醉得意」；山茶油香突出，雞肉結實，微辣。",
+          "dishes": "山茶油炒土雞（半隻）",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "T01ubjJgQosfwPxv1XEcRApCnrg",
+              "name": "ZDY_1_土雞.jpg",
+              "size": 146869
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gtE2",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-客家紅燒肉",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "配腐竹，肥瘦相間，醬色深，偏甜。",
+          "dishes": "客家紅燒肉",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "J7kWbhlFPoa7uQxhNV8cIhuCnxc",
+              "name": "ZDY_2_紅燒肉.jpg",
+              "size": 153439
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hSdj",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-武夷山笋乾煲",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "笋乾吸滿湯汁，最有驚喜的一道。",
+          "dishes": "武夷山笋乾煲",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "Kd3bbtyyUoNfKXxMloQc4vzdnTd",
+              "name": "ZDY_3_笋乾煲.jpg",
+              "size": 139542
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7jGyz",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-茶油肉末蒸蛋",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "滑蛋加肉末，兩女撈飯食。",
+          "dishes": "茶油肉末蒸蛋",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "IAzTbJo6gounXDxxbDHcM5rAnkn",
+              "name": "ZDY_4_蒸蛋.jpg",
+              "size": 100408
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7iJKl",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-時令蔬菜",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "清炒，解膩。",
+          "dishes": "時令蔬菜",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hFwk",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-紅糖小糍粑",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "外脆內軟，紅糖香，兩女爭住食。",
+          "dishes": "紅糖小糍粑",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7jAx5",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-自助米飯水果飲料（4 份）",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "自助吧，米飯、水果、飲料任取。",
+          "dishes": "自助米飯水果飲料（4 份）",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rPb33ty6D",
+      "name": "安泰樓酒家（三坊七巷店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "其他",
+      "district": "鼓樓區",
+      "currency": "CNY",
+      "avg": 58.2,
+      "score": 5.4,
+      "tags": [],
+      "signature": "安泰佛跳牆、蒜醬拌魚唇、傳統炒米粉",
+      "note": "2026-12-24 午餐（4 人：我、Dyna、Cici、Coco）。美團「打卡佛跳牆 雙人豪華餐」¥232.8，券上標價合計 329（佛跳牆 168、蒜醬拌魚唇 49、炒米粉 39、香芋泥 2 份 16、時令蔬 19、茶水費 38），雙人餐 4 人食，人均 58.2。創於清光緒年間（1896 年），因擇地唐代安泰古橋之畔得名；「佛跳牆製作技藝」2008 年列入非物質文化遺產名錄。門面宗祠式，大堂木椅、園林牆、燈籠。",
+      "address": "福建省福州市鼓樓區吉庇路 39 號（三坊七巷，安泰古橋畔）",
+      "lat": 26.080774,
+      "lng": 119.300361,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-24",
+      "visitCount": 5,
+      "lastVisit": "2026-12-24",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pyNhF",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "6:安泰樓酒家（三坊七巷店）-安泰佛跳牆（300 克）",
+          "date": "2026-12-24",
+          "amount": 168.0,
+          "review": "草繩紮住小瓦罈上桌，揭蓋湯濃、膠質厚；十八種主料、二十種輔料大補之品，招牌 TOP1。",
+          "dishes": "安泰佛跳牆（300 克）",
+          "score": 6.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [
+            {
+              "token": "C3XCbDpsxoK8saxvRCdcIcfun8f",
+              "name": "ATL_3_佛跳牆.jpg",
+              "size": 119236
+            }
+          ],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pvQCk",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "6:安泰樓酒家（三坊七巷店）-蒜醬拌魚唇",
+          "date": "2026-12-24",
+          "amount": 49.0,
+          "review": "招牌菜，魚唇爽滑帶膠，蒜醬鹹香開胃。",
+          "dishes": "蒜醬拌魚唇",
+          "score": 6.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [
+            {
+              "token": "DcKlbppQXoGFzoxDvGKcC55AnHb",
+              "name": "ATL_2_蒜醬拌魚唇.jpg",
+              "size": 64349
+            }
+          ],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pwObR",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "5:安泰樓酒家（三坊七巷店）-傳統炒米粉",
+          "date": "2026-12-24",
+          "amount": 39.0,
+          "review": "福州傳統炒米粉，鑊氣足、米粉乾爽不黏，配滷味小菜與辣醬。",
+          "dishes": "傳統炒米粉",
+          "score": 5.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [
+            {
+              "token": "ZFMcbszE3oKq0pxSPkWceVRyn3f",
+              "name": "ATL_1_傳統炒米粉.jpg",
+              "size": 177996
+            }
+          ],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pvaxZ",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "5:安泰樓酒家（三坊七巷店）-非遺香芋泥（2 份）",
+          "date": "2026-12-24",
+          "amount": 16.0,
+          "review": "推薦菜 TOP4，芋泥綿滑、甜度適中，兩女一人一份。",
+          "dishes": "非遺香芋泥（2 份）",
+          "score": 5.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pxS4Q",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "5:安泰樓酒家（三坊七巷店）-撈炒時令蔬",
+          "date": "2026-12-24",
+          "amount": 19.0,
+          "review": "當日時蔬，清炒解膩。",
+          "dishes": "撈炒時令蔬",
+          "score": 5.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rPb33rrxF",
+      "name": "椿野糖水（上下杭店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "甜品",
+      "district": "台江區",
+      "currency": "CNY",
+      "avg": 7.0,
+      "score": 5.0,
+      "tags": [],
+      "signature": "海鹽芝士芒果冰",
+      "note": "2026-12-24 晚上 21:12 下單，微信「訂單已完成」截圖為憑（訂單號 102612242106630405900038）。海鹽芝士芒果冰 ¥28 ×1，座位 B4，就餐人數 4 人，人均 7。店在上下杭文化街區內。",
+      "address": "福建省福州市台江區上下杭歷史文化街區（椿野糖水 上下杭店）",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-24",
+      "visitCount": 1,
+      "lastVisit": "2026-12-24",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pvdvm",
+          "visitId": "reczz28rPb5wmZiN",
+          "restId": "reczz28rPb33rrxF",
+          "record": "5:椿野糖水（上下杭店）-海鹽芝士芒果冰",
+          "date": "2026-12-24",
+          "amount": 28.0,
+          "review": "海鹽芝士奶蓋鋪面、芒果粒與珍珠墊底，甜中帶鹹；四人分住食。",
+          "dishes": "海鹽芝士芒果冰",
+          "score": 5.0,
+          "summary": "2026/12/24-椿野糖水（上下杭店）",
+          "note": "2026-12-24 21:12 微信下單（椿野糖水 上下杭店），訂單已完成。海鹽芝士芒果冰 ×1 ¥28，座位 B4，4 人分。\n總金額 28、人均 7（28÷4）。非堂食套餐，屬街區內糖水店；相片只有訂單截圖。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "NzXnbUBtRof9zOx5VyHcb44cnLW",
+              "name": "Screenshot_20261224_213246_WeChat.jpg",
+              "size": 84494
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rQNjd9gXd",
+      "name": "白玉・朝鮮族烤串（SM 廈門海滄店）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "燒烤",
+      "district": "海滄區",
+      "currency": "CNY",
+      "avg": 50.8,
+      "score": 6.5,
+      "tags": [],
+      "signature": "招牌白玉串、雞脆骨、羊肉串",
+      "note": "2026-12-25 午餐。美團「純肉串雙人組合【15 款 40 串】」實付 ¥203（券碼 0333 5634 4260，有效期至 12-31；券面逐項標價合計 227，另調料費 2 位 ¥12），四人食，人均 50.8。自動旋轉烤爐，店門有朝鮮族花拱門打卡位。營業 11:00–14:00、17:00–22:00。",
+      "address": "福建省廈門市海滄區東孚街道孚蓮路 1818 號 SM 廈門海滄城市廣場",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": null,
+      "visitCount": 16,
+      "lastVisit": "2026-12-25",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDLy8L",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-招牌白玉串（半打）",
+          "date": "2026-12-25",
+          "amount": 35.0,
+          "review": "肥瘦相間，邊位微焦。",
+          "dishes": "招牌白玉串（半打）",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDM14H",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-珲春串",
+          "date": "2026-12-25",
+          "amount": 11.0,
+          "review": "",
+          "dishes": "珲春串",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDND2u",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-黑椒牛排串",
+          "date": "2026-12-25",
+          "amount": 11.0,
+          "review": "",
+          "dishes": "黑椒牛排串",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDO1a3",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-麻辣牛肉串",
+          "date": "2026-12-25",
+          "amount": 11.0,
+          "review": "",
+          "dishes": "麻辣牛肉串",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNDr2",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-羊肉串",
+          "date": "2026-12-25",
+          "amount": 9.6,
+          "review": "羶香夠，孜然落得足。",
+          "dishes": "羊肉串",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNjqU",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-羊肋條肉",
+          "date": "2026-12-25",
+          "amount": 9.6,
+          "review": "",
+          "dishes": "羊肋條肉",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOT0P",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-伊比利亞黑豬梅花肉",
+          "date": "2026-12-25",
+          "amount": 13.6,
+          "review": "",
+          "dishes": "伊比利亞黑豬梅花肉",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNINj",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-香辣五花肉",
+          "date": "2026-12-25",
+          "amount": 18.0,
+          "review": "",
+          "dishes": "香辣五花肉",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDMq7d",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-爆汁豬油邊",
+          "date": "2026-12-25",
+          "amount": 12.0,
+          "review": "",
+          "dishes": "爆汁豬油邊",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNA5t",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-蒜香豬頸肉",
+          "date": "2026-12-25",
+          "amount": 10.0,
+          "review": "",
+          "dishes": "蒜香豬頸肉",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOZ2z",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-雞脆骨",
+          "date": "2026-12-25",
+          "amount": 20.0,
+          "review": "兩女最搶手。",
+          "dishes": "雞脆骨",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDM0Cu",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-香辣雞肉串",
+          "date": "2026-12-25",
+          "amount": 18.0,
+          "review": "",
+          "dishes": "香辣雞肉串",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDO4Lf",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-精品牛肋條",
+          "date": "2026-12-25",
+          "amount": 15.6,
+          "review": "",
+          "dishes": "精品牛肋條",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNgTu",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-墨魚丸",
+          "date": "2026-12-25",
+          "amount": 7.0,
+          "review": "",
+          "dishes": "墨魚丸",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOFom",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-爆汁豬肉腸",
+          "date": "2026-12-25",
+          "amount": 13.6,
+          "review": "",
+          "dishes": "爆汁豬肉腸",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOWTR",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "5:白玉・朝鮮族烤串（SM 廈門海滄店）-調料費（2 位）",
+          "date": "2026-12-25",
+          "amount": 12.0,
+          "review": "",
+          "dishes": "調料費（2 位）",
+          "score": 5.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rQNjdBIOh",
+      "name": "閩壹・閩宴樓（海滄旗艦店）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "其他",
+      "district": "海滄區",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.5,
+      "tags": [],
+      "signature": "天鵝貝（蘿蔔絲湯）、油肚包蛋、乳鴿、廈門沙茶全家福",
+      "note": "2026-12-25 晚餐，6 人（另兩位團友同行）。單號 180226252612250023、桌號 一樓-18。菜式：燕麥焗金瓜、廈門沙茶全家福（大）、東山巴浪魚 ×2（鹽焗・對半）、泉州手工茶、油肚包蛋（中）、乳鴿 ×2（一開四）、天鵝貝（蘿蔔絲湯・大）、餐茶費 ×6。收據未印總金額，總額與人均待補。點評 4.7 分／427 條，人均 ¥84；美團 100 元代金券 ¥82（8.2 折，限用 3 張）。",
+      "address": "福建省廈門市海滄區新陽街道新垵村西片 451-1-101 號",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": null,
+      "visitCount": 8,
+      "lastVisit": "2026-12-25",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNFa3",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "7:閩壹・閩宴樓（海滄旗艦店）-燕麥焗金瓜",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "燕麥焗金瓜",
+          "score": 7.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "WWjEbzS31obgS5xehD8cjo6enod",
+              "name": "MYL_1_燕麥焗金瓜.jpg",
+              "size": 194948
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDMKLr",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "7:閩壹・閩宴樓（海滄旗艦店）-廈門沙茶全家福（大份）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "橙紅沙茶湯，有豬血、魷魚、肉片、豆卜。",
+          "dishes": "廈門沙茶全家福（大份）",
+          "score": 7.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "DFiZb3FOBo8fV2xApMAcnsa9nLf",
+              "name": "MYL_2_沙茶全家福.jpg",
+              "size": 160580
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDODk0",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "4:閩壹・閩宴樓（海滄旗艦店）-東山巴浪魚（鹽焗・對半）×2",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "東山巴浪魚（鹽焗・對半）×2",
+          "score": 4.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDN7TJ",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-泉州手工茶",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "泉州手工茶",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDPMDJ",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-油肚包蛋（中份）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "炸到外層酥，灑滿蒜酥。",
+          "dishes": "油肚包蛋（中份）",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNP5X",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "6:閩壹・閩宴樓（海滄旗艦店）-乳鴿（一開四）×2",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "皮脆，一開四剛好一人一件。",
+          "dishes": "乳鴿（一開四）×2",
+          "score": 6.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "U40KbvET8oOv6QxdLKScmMwsnUc",
+              "name": "MYL_3_乳鴿.jpg",
+              "size": 190414
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDPcDB",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-天鵝貝（蘿蔔絲湯・大）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "奶白湯浮白蘿蔔與芹菜段，貝肉片得薄。",
+          "dishes": "天鵝貝（蘿蔔絲湯・大）",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "LDR0bErBCo9be1xdYEEcyvz8nxd",
+              "name": "MYL_4_天鵝貝蘿蔔絲湯.jpg",
+              "size": 102893
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDMAkk",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-餐茶費（6 位）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "餐茶費（6 位）",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rRSwmqvGo",
+      "name": "宴遇（廈門萬象城店）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "其他",
+      "district": "思明區",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.3,
+      "tags": [],
+      "signature": "海蠣煎、砂鍋薑母鴨、海鮮炒飯、濃湯麵線",
+      "note": "2026-12-26 晚餐，6 人（Harry、Dyna、Cici、Coco＋阿軒、TANSY）。門面石紋牆金字「宴遇」與英文 YANYU，右邊玻璃門、左邊綠木格柵；店內包間與大廳。六道菜：海蠣煎、砂鍋薑母鴨、海鮮炒飯、甜豆炒核桃、蒸籠煎春卷、濃湯麵線。大眾點評人均 ¥141、評分 4.5；這一餐無單據，總額與人均待補。營業 11:00–21:00。",
+      "address": "福建省廈門市思明區湖濱東路 99 號廈門萬象城 L3 層 L327",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-26",
+      "visitCount": 6,
+      "lastVisit": "2026-12-26",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUQw4y",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "6:宴遇（廈門萬象城店）-海蠣煎",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "蠔仔配蛋同芹菜粒，邊位煎到焦香，蠔仔飽滿；配一撮香菜。",
+          "dishes": "海蠣煎",
+          "score": 6.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "BeSTbDqtnoRaH7xfNDecVaXunEF",
+              "name": "DSC_6618-20261226.jpg",
+              "size": 368747
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUSN6x",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-砂鍋薑母鴨",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "老薑片同鴨件在砂鍋收濃汁，鴨肉軟腍、薑味厚，湯汁掛勺。",
+          "dishes": "砂鍋薑母鴨",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "ApNobRGVkoIdZkxH8r0cUEUxnld",
+              "name": "DSC_6619-20261226.jpg",
+              "size": 380423
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUR3aI",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-海鮮炒飯",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "蝦仁、帶子粒同蛋炒飯，飯粒乾身分明，鑊氣足。",
+          "dishes": "海鮮炒飯",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "C2ARb6YfzoZ1DJxX2uLciRGtnse",
+              "name": "DSC_6621-20261226.jpg",
+              "size": 310773
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUQW6K",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-甜豆炒核桃",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "甜豆爽脆、核桃炸香，中間夾幾片淮山，清口小炒。",
+          "dishes": "甜豆炒核桃",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "H8KHbUiOhotNB3xDDlechYk3nqm",
+              "name": "DSC_6622-20261226.jpg",
+              "size": 303294
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUR4jC",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-蒸籠煎春卷",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "韭菜餡春卷排滿蒸籠，皮煎到金黃脆身，一開二上桌。",
+          "dishes": "蒸籠煎春卷",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "MSWrbrwzho5Ufjxw0pCcpYNknIb",
+              "name": "DSC_6623-20261226.jpg",
+              "size": 275088
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUPCer",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "6:宴遇（廈門萬象城店）-濃湯麵線",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "橙色濃湯底灑炸紅蔥頭，麵線滑身吸湯，一人一碗。",
+          "dishes": "濃湯麵線",
+          "score": 6.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "VRJcbPMsHo47hrxYUqrcwOiJnUh",
+              "name": "DSC_6624-20261226.jpg",
+              "size": 293891
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rZ4rVRHLK",
+      "name": "局口拌面（中山路局口街）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "麵點粥粉",
+      "district": "思明區",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.0,
+      "tags": [],
+      "signature": "拌面、豬雜湯、海蠣煎",
+      "note": "2026-12-27 11:52 午餐，2 人（阿軒、TANSY；家庭 4 人 10:33 已往機場搭 CX977）。老排擋藏思明南路旁窄巷，紅色招牌「局口拌面 生燙 拌面 清湯面 米粉湯」，枱凳擺路邊、巷口排隊；拌面淋花生醬與甜辣醬（約 ¥6 一碗），湯按加料計價（豬雜、魚丸、豬肝、粉腸）。營業 11:00–翌日 02:00；大眾點評／Trip.com 4.5 分，人均約 ¥25–50。這一餐無單據，總額與人均待補。",
+      "address": "福建省廈門市思明區思明南路 28-102 號旁窄巷（近中山路步行街、蓮歡海蠣煎）",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-27",
+      "visitCount": 3,
+      "lastVisit": "2026-12-27",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rZ4uIul9L",
+          "visitId": "reczz28rZ504tUL6",
+          "restId": "reczz28rZ4rVRHLK",
+          "record": "5:局口拌面（中山路局口街）-拌面",
+          "date": "2026-12-27",
+          "amount": null,
+          "review": "花生醬配甜辣醬拌開，麵身滑身掛醬，一碗份量不大。",
+          "dishes": "拌面",
+          "score": 5.0,
+          "summary": "2026/12/27-局口拌面（中山路局口街）",
+          "note": "Dyna、Cici、Coco 與阿軒、TANSY 五人；11:52 食完同往廈門站乘 G925 14:10（Dyna 一家三口 06 車往普寧 16:12；阿軒、TANSY 07 車往西九龍 18:17）",
+          "photos": [
+            {
+              "token": "SdF5bN0qcoj7WtxI3bxcdma7nEg",
+              "name": "圖片_20261227115229_199_19.jpg",
+              "size": 151250
+            }
+          ],
+          "receipts": [],
+          "planLabel": "局口拌面（中山路局口街）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rZ4uIroYn",
+          "visitId": "reczz28rZ504tUL6",
+          "restId": "reczz28rZ4rVRHLK",
+          "record": "5:局口拌面（中山路局口街）-豬雜湯（豬肝・手打魚丸・粉腸）",
+          "date": "2026-12-27",
+          "amount": null,
+          "review": "清湯底浮住豬肝片、手打魚丸與粉腸，湯色清、料新鮮。",
+          "dishes": "豬雜湯（豬肝・手打魚丸・粉腸）",
+          "score": 5.0,
+          "summary": "2026/12/27-局口拌面（中山路局口街）",
+          "note": "Dyna、Cici、Coco 與阿軒、TANSY 五人；11:52 食完同往廈門站乘 G925 14:10（Dyna 一家三口 06 車往普寧 16:12；阿軒、TANSY 07 車往西九龍 18:17）",
+          "photos": [
+            {
+              "token": "C3ZjbrXE0o3dUux23lrcHRXCn6g",
+              "name": "圖片_20261227115228_198_19.jpg",
+              "size": 156407
+            }
+          ],
+          "receipts": [],
+          "planLabel": "局口拌面（中山路局口街）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rZ4uIsMAf",
+          "visitId": "reczz28rZ504tUL6",
+          "restId": "reczz28rZ4rVRHLK",
+          "record": "5:局口拌面（中山路局口街）-海蠣煎",
+          "date": "2026-12-27",
+          "amount": null,
+          "review": "蠔仔配蛋同芹菜粒煎香，邊位焦脆，蘸紅色甜辣醬。",
+          "dishes": "海蠣煎",
+          "score": 5.0,
+          "summary": "2026/12/27-局口拌面（中山路局口街）",
+          "note": "Dyna、Cici、Coco 與阿軒、TANSY 五人；11:52 食完同往廈門站乘 G925 14:10（Dyna 一家三口 06 車往普寧 16:12；阿軒、TANSY 07 車往西九龍 18:17）",
+          "photos": [
+            {
+              "token": "AMdnbGEsuoMEaGx9jT5cYWrInwe",
+              "name": "圖片_20261227115230_200_19.jpg",
+              "size": 199047
+            }
+          ],
+          "receipts": [],
+          "planLabel": "局口拌面（中山路局口街）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
     }
   ],
   "sights": [
+    {
+      "kind": "sight",
+      "id": "reczz28rRT9G0cno",
+      "name": "廈門思明區-鼓浪嶼",
+      "city": "廈門",
+      "region": "福建",
+      "type": "歷史古蹟",
+      "district": "思明區",
+      "score": 6.0,
+      "tags": [],
+      "note": "2026-12-26 14:30–16:45。世界文化遺產；島上無車，靠步行與觀光電瓶車。龍頭路一帶洋樓群（紅磚圓角、拱窗、羅馬柱）；日光岩為全島制高點（海拔 92.7 米），紅瓦綠樹舖滿山坡，對岸廈門 CBD 玻璃幕牆一線排開。渡輪三丘田進、三丘田出，東渡→三丘田約 20 分鐘。",
+      "address": "福建省廈門市思明區鼓浪嶼",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2026-12-26",
+      "visitCount": 1,
+      "lastVisit": "2026-12-26",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rRTBwi1l0",
+          "sightId": "reczz28rRT9G0cno",
+          "record": "廈門思明區-鼓浪嶼-日光岩（日光岩寺・摩崖石刻・古避暑洞・山頂觀景台・清代古炮）",
+          "date": "2026-12-26",
+          "review": "先到日光岩寺山門，紅柱綠瓦、石額「日光岩寺」；石階兩旁摩崖石刻「鼓浪洞天」「九夏生寒」「古避暑洞」，紅字刻在花崗岩上，石階被遊人踏到發亮；經過石砌寨門與城牆（花崗石乾砌、門洞一人高）。山頂觀景台整個鼓浪嶼舖滿紅瓦與綠樹，對岸廈門 CBD 一排玻璃幕牆，海面船影點點；台邊一座清代古炮鐵炮身石基座對著海；下山路旁一對青銅戰馬雕塑，鞍韉齊全、前蹄提起。",
+          "highlights": "摩崖石刻「鼓浪洞天」「古避暑洞」；山頂 360 度紅瓦全景；清代古炮；青銅戰馬",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "UB9GbevspoN2qaxuHuTcXPGinrd",
+              "name": "DSC_6562-20261226.jpg",
+              "size": 503745
+            },
+            {
+              "token": "J1APbr7TuoznxFxNem5ctRU5n1c",
+              "name": "DSC_6571-20261226.jpg",
+              "size": 485561
+            },
+            {
+              "token": "XqbgbgI8poPwxexflGfc6s24nmd",
+              "name": "DSC_6595-20261226.jpg",
+              "size": 504094
+            }
+          ],
+          "planLabel": "鼓浪嶼",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rRT9FyPSS",
+      "name": "廈門思明區-中山路步行街",
+      "city": "廈門",
+      "region": "福建",
+      "type": "歷史古蹟",
+      "district": "思明區",
+      "score": 6.0,
+      "tags": [],
+      "note": "2026-12-26 12:00–13:10 及 21:30–22:00。騎樓立面一路排開：粉紅與米白拱窗、紅磚牆、羅馬柱、「新華書店」舊式招牌、金舖與鐘錶行；夜間整條街燈飾全開，LOVE IN XIAMEN 大樓與金鷺首飾招牌最搶眼，樹上掛滿小燈籠。午餐沿街解決。",
+      "address": "福建省廈門市思明區中山路",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2026-12-26",
+      "visitCount": 1,
+      "lastVisit": "2026-12-26",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rRTBweIEi",
+          "sightId": "reczz28rRT9FyPSS",
+          "record": "廈門思明區-中山路步行街-中山路騎樓街區（日間＋夜景燈飾）",
+          "date": "2026-12-26",
+          "review": "12:00 日間：騎樓立面一路排開：粉紅與米白拱窗、紅磚牆、羅馬柱、「新華書店」舊式招牌同金舖、鐘錶行；斑馬線、車流、行人交錯。午餐就在街邊解決。\n21:30 夜景：地鐵鎮海路落車後穿過中山路返酒店：整條街騎樓燈飾全開，LOVE IN XIAMEN 大樓立面打燈，金鷺首飾招牌通紅，樹上掛滿小燈籠與紫花裝飾；街上仍人來人往。",
+          "highlights": "騎樓拱窗立面；新華書店舊招牌；LOVE IN XIAMEN 打燈立面；金鷺首飾招牌；樹上燈籠",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "GJCAbZQuwoMGGtxXIfhceKxSnye",
+              "name": "DSC_6491-20261226.jpg",
+              "size": 487321
+            },
+            {
+              "token": "Xty7bZ85ao9109xYbixcIt1fnAc",
+              "name": "DSC_6632-20261226.jpg",
+              "size": 503803
+            },
+            {
+              "token": "PiU5bAu8IofzrRx0n3wcfLRWnWe",
+              "name": "DSC_6636-20261226.jpg",
+              "size": 494259
+            },
+            {
+              "token": "O3k2bwfkDopbBexzuHIce8uBnlg",
+              "name": "DSC_6646-20261226.jpg",
+              "size": 508866
+            }
+          ],
+          "planLabel": "中山路步行街散步",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rRT9FyPnh",
+      "name": "廈門思明區-東渡客運碼頭",
+      "city": "廈門",
+      "region": "福建",
+      "type": "運輸建設",
+      "district": "思明區",
+      "score": 6.0,
+      "tags": [],
+      "note": "2026-12-26 13:30–14:10 候船。往鼓浪嶼的遊客航線由此出發；白色鋼棚頂、銀灰支柱，入口一排安檢閘與電子屏；碼頭外小花園有藍色水景、白石灘與黃色航海造型公仔；候船廳藍色曲線燈帶天花、藍白波浪紋柱身，牆上大字「遇見廈門」；LED 大屏播綠林瀑布與白鋼琴，地面投影成水波；明信片牆黑白老廈門與彩色鼓浪嶼逐格吊起。",
+      "address": "福建省廈門市思明區東渡路 2 號",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2026-12-26",
+      "visitCount": 2,
+      "lastVisit": "2026-12-26",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rRTBwhYOL",
+          "sightId": "reczz28rRT9FyPnh",
+          "record": "廈門思明區-東渡客運碼頭-東渡客運碼頭候船廳・明信片牆",
+          "date": "2026-12-26",
+          "review": "白色鋼棚頂配銀灰支柱，入口一排安檢閘與電子屏；碼頭外小花園藍色水景、白石灘、黃色航海造型公仔。候船廳天花一條條藍色曲線燈帶，柱身包藍白波浪紋，牆上大字「遇見廈門」；LED 大屏播綠林瀑布與白鋼琴，地面投影成水波；再入一面明信片牆，黑白老廈門照片與彩色鼓浪嶼相片一格一格吊住。",
+          "highlights": "「遇見廈門」大字牆；藍色曲線燈帶天花；明信片影像牆",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "HoSdb2MQ9o9lyfxfUXXcPKrmnt9",
+              "name": "DSC_6496-20261226.jpg",
+              "size": 478819
+            },
+            {
+              "token": "LK2sbttK8o59QoxB6qtcbe4dnTd",
+              "name": "DSC_6498-20261226.jpg",
+              "size": 502729
+            },
+            {
+              "token": "JfNDb4qSVoltoRxJk6pcxekYnTd",
+              "name": "DSC_6500-20261226.jpg",
+              "size": 490333
+            }
+          ],
+          "planLabel": "酒店 → 東渡碼頭",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "sight",
+          "detailId": "reczz28rRTBweHko",
+          "sightId": "reczz28rRT9FyPnh",
+          "record": "廈門思明區-東渡客運碼頭-東渡→三丘田海上航段（廈門灣望廈門島）",
+          "date": "2026-12-26",
+          "review": "開船後回望廈門島：懸索橋、摩天輪、貨櫃碼頭一路退後，世茂海峽大廈雙塔與國際中心沿海岸排開；海面有海警船，天上不時有航機進近；靠岸前見岩礁上紅白相間燈塔，「閩江」號渡輪剛靠泊，另一邊是鼓浪嶼別墅群紅頂白牆。船程約 20 分鐘。",
+          "highlights": "海上望懸索橋與摩天輪；紅白燈塔；閩江號渡輪",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "G0Q2bvxPJotBkoxBf5ic3HPvnme",
+              "name": "DSC_6508-20261226.jpg",
+              "size": 346373
+            },
+            {
+              "token": "Bg2xbFW6UoN0qOx3GVMcXJOInNg",
+              "name": "DSC_6509-20261226.jpg",
+              "size": 422250
+            },
+            {
+              "token": "B0rqb6o9DoQDYkx869kcx0sKneh",
+              "name": "DSC_6512-20261226.jpg",
+              "size": 475097
+            }
+          ],
+          "planLabel": "東渡 → 三丘田（鼓浪嶼）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rQNsyX92R",
+      "name": "廈門海滄區-日月谷溫泉渡假村",
+      "city": "廈門",
+      "region": "福建",
+      "type": "自然景點",
+      "district": "海滄區",
+      "score": 7.0,
+      "tags": [],
+      "note": "2026-12-25 全日。中國五級溫泉、國家 AAAA 級旅遊景區；溫泉公園 10:00–22:00。大堂東南亞風（泰式浮雕柱、蓮花座佛像），房內設六角石砌溫泉池；園區有茗香泉（朱紅茶壺石雕）、茅草六角亭湯池、石板浴、會所室內池；當日全日有雨。套餐 A 訂單 5044046398076093255／套餐 B 1307 4112 7935 439。",
+      "address": "福建省廈門市海滄區東孚街道孚蓮路 1888 號",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": null,
+      "visitCount": 2,
+      "lastVisit": "2026-12-25",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rQOr3113W",
+          "sightId": "reczz28rQNsyX92R",
+          "record": "廈門海滄區-日月谷溫泉渡假村-日月谷溫泉公園（日湯・石板浴＋夜泡茗香泉）",
+          "date": "2026-12-25",
+          "review": "10:40 日湯：室外落雨，池面滿是雨點圈；池邊紅傘、棕櫚芭蕉。入口有黃色小鴨雕塑與康體中心導覽圖，石階下冷水池與瀑布牆。\n19:30 夜泡：入夜打燈，石砌花牆暖光、燈牌「花」「蝶」「來」；茗香泉朱紅茶壺石雕（Tea Garden 茗香泉）配石蟾蜍；茅草六角亭罩圓池、池面霧氣；木棧道紅白布藝沙發與吊床。",
+          "highlights": "雨中露天湯池；木棧道濕滑反光；茗香泉茶壺石雕；茅草亭湯池霧氣；夜燈下的石板路",
+          "score": 8.0,
+          "photos": [
+            {
+              "token": "UtKtbSm7LoM3PJxV1E4cXXbqn8g",
+              "name": "20261225_152222-20261225.jpg",
+              "size": 450559
+            },
+            {
+              "token": "Nusgby8cjonmEPxMsnQcyQQunZe",
+              "name": "20261225_152629-20261225.jpg",
+              "size": 489215
+            },
+            {
+              "token": "OcuFbztwfoJWpuxs0fTcDZ2tn8b",
+              "name": "20261225_152640-20261225.jpg",
+              "size": 448260
+            },
+            {
+              "token": "SNkXb0XPro60IYxqTATc2lu0nDL",
+              "name": "20261225_210344-20261225.jpg",
+              "size": 482028
+            },
+            {
+              "token": "VNmlb5VVSo9XkLxVmH3cIhgwnHg",
+              "name": "20261225_213609-20261225.jpg",
+              "size": 410196
+            },
+            {
+              "token": "KlEwbWTGioEtjKxogEfcC3eanUc",
+              "name": "20261225_214724-20261225.jpg",
+              "size": 469022
+            },
+            {
+              "token": "MRWlbASmjosP1cxlP5YcnhN1n6f",
+              "name": "20261225_215241-20261225.jpg",
+              "size": 394193
+            },
+            {
+              "token": "FIoabGsDGoxX2VxEZG0cmDC1nOc",
+              "name": "20261225_215820-20261225.jpg",
+              "size": 363010
+            }
+          ],
+          "planLabel": "泡湯、石板浴",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "sight",
+          "detailId": "reczz28rQOr31j8U",
+          "sightId": "reczz28rQNsyX92R",
+          "record": "廈門海滄區-日月谷溫泉渡假村-日月谷會所溫泉（室內湯池）",
+          "date": "2026-12-25",
+          "review": "室內池水溫分幾格，雨聲隔在玻璃外。",
+          "highlights": "雨天備用室內池",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "UtKtbSm7LoM3PJxV1E4cXXbqn8g",
+              "name": "20261225_152222-20261225.jpg",
+              "size": 450559
+            },
+            {
+              "token": "Nusgby8cjonmEPxMsnQcyQQunZe",
+              "name": "20261225_152629-20261225.jpg",
+              "size": 489215
+            },
+            {
+              "token": "OcuFbztwfoJWpuxs0fTcDZ2tn8b",
+              "name": "20261225_152640-20261225.jpg",
+              "size": 448260
+            }
+          ],
+          "planLabel": "會所浸溫泉",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rQNsyVGl5",
+      "name": "廈門海滄區-SM 廈門海滄城市廣場",
+      "city": "廈門",
+      "region": "福建",
+      "type": "商圈",
+      "district": "海滄區",
+      "score": 5.0,
+      "tags": [],
+      "note": "2026-12-25 午後。中庭巨型水晶「樹」吊燈（玻璃片與燈珠砌成，傘狀散開三層樓高）、聖誕樹與紅白禮物球中庭、馴鹿燈飾；白玉・朝鮮族烤串在商場內。逛超市補給。",
+      "address": "福建省廈門市海滄區東孚街道孚蓮路 1818 號",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": null,
+      "visitCount": 1,
+      "lastVisit": "2026-12-25",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rQOr2zwJF",
+          "sightId": "reczz28rQNsyVGl5",
+          "record": "廈門海滄區-SM 廈門海滄城市廣場-SM 海滄城市廣場中庭・超市",
+          "date": "2026-12-25",
+          "review": "中庭水晶樹吊燈傘狀散開三層樓高，聖誕樹圍紅白禮物球；樓層白色欄河配木色牆。超市買水、生果與零食。",
+          "highlights": "巨型水晶樹吊燈；聖誕中庭",
+          "score": 5.0,
+          "photos": [
+            {
+              "token": "F9u2b9QJrosT4ixl76zcJLVYnhc",
+              "name": "DSC_6412-20261225.jpg",
+              "size": 501841
+            }
+          ],
+          "planLabel": "SM海滄城市廣場 超市",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rPcPvBduA",
+      "name": "福州鼓樓區-三坊七巷歷史文化街區",
+      "city": "福州",
+      "region": "福建",
+      "type": "歷史古蹟",
+      "district": "鼓樓區",
+      "score": 6.0,
+      "tags": [],
+      "note": "2026-12-24 下午 15:00–17:00。主街南後街，石牌坊入街，兩旁木構騎樓、紅燈籠；巷弄有塔巷、黃巷、宮巷等。區內館舍（林覺民・冰心故居、二梅書屋、嚴復故居、小黃樓、沈葆楨故居、林則徐紀念館）當日行程標跳過，只行外圍。座標取街區中心。",
+      "address": "福建省福州市鼓樓區南後街（三坊七巷歷史文化街區）",
+      "lat": 26.085355,
+      "lng": 119.297237,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2025-12-25",
+      "visitCount": 2,
+      "lastVisit": "2026-12-24",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rPcuUv01p",
+          "sightId": "reczz28rPcPvBduA",
+          "record": "福州鼓樓區-三坊七巷歷史文化街區-南後街（三坊七巷主街）",
+          "date": "2026-12-24",
+          "review": "2026-12-24 下午 15:00–15:50。石牌坊上刻「南後街」，入街石板路面、兩旁木樓紅燈籠。Cici 在紀念品店試帽、買狐狸面具；街邊買綠色「福州」字樣雪糕。街上有紫砂壺展館（南瓜形壺，展牌估值 1,500 萬元）。",
+          "highlights": "石牌坊、木構騎樓紅燈籠、「同利肉燕」招牌、福州字樣雪糕、紫砂壺展館",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "RNNfb91xModvXCxYcMrcMj7hnFh",
+              "name": "DSC_6241-20261224.jpg",
+              "size": 497952
+            }
+          ],
+          "planLabel": "三坊七巷 南後街（路線圖）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "sight",
+          "detailId": "reczz28rPcuUuKgF",
+          "sightId": "reczz28rPcPvBduA",
+          "record": "福州鼓樓區-三坊七巷歷史文化街區-塔巷（閩台歷史文化研究院＋林徽因主題館）",
+          "date": "2026-12-24",
+          "review": "2026-12-24 下午 16:15–17:00。白牆石板小巷、牆腳青苔，轉角一間茶室（木枱木椅、茶具、字畫）。一間打卡館有巨型白色狗雕塑與三坊七巷街景壁畫。同利肉燕老鋪食魚丸湯＋肉燕湯；榕佳宴門口見師傅整手工線麵。",
+          "highlights": "白牆石板小巷、茶室、白狗雕塑打卡館、同利肉燕老鋪、榕佳宴線麵",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "SpMfbNqKLo1uymxL9Qtcs9vRnmb",
+              "name": "DSC_6253-20261224.jpg",
+              "size": 354588
+            }
+          ],
+          "planLabel": "④ 塔巷：閩台歷史文化研究院＋林徽因主題館",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rPcPvCqVL",
+      "name": "福州鼓樓區-達明美食街",
+      "city": "福州",
+      "region": "福建",
+      "type": "舊區",
+      "district": "鼓樓區",
+      "score": 7.0,
+      "tags": [],
+      "note": "2026-12-24 晚上 18:00–18:50 掃街。街口「台灣美食 Taste of Taiwan」霓虹牌樓、台北 101 造型燈牌；沿街小食攤（一休生煎等）、林氏麻糍、壹號煎包（達明路 28 號）。",
+      "address": "福建省福州市鼓樓區達明路（達明美食街）",
+      "lat": 26.088868,
+      "lng": 119.295582,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2025-12-25",
+      "visitCount": 1,
+      "lastVisit": "2026-12-24",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rPcuUw0M3",
+          "sightId": "reczz28rPcPvCqVL",
+          "record": "福州鼓樓區-達明美食街-達明美食街掃街",
+          "date": "2026-12-24",
+          "review": "2026-12-24 晚上 18:00–18:50。街口「台灣美食 Taste of Taiwan」霓虹牌樓，左邊台北 101 造型燈牌，牌樓下「歡喜台灣」紅底大字。壹號煎包（達明路 28 號，24 小時）叫煎包與湯，隔壁檔口一盤生蠔；街上小食攤亮到成條街。",
+          "highlights": "台灣美食牌樓與台北 101 燈牌、林氏麻糍、壹號煎包、路邊一盤生蠔、綠色大象霓虹",
+          "score": 7.0,
+          "photos": [
+            {
+              "token": "QF51b7qBLo15p6xNrnrcAPNEnBb",
+              "name": "DSC_6294-20261224.jpg",
+              "size": 462310
+            }
+          ],
+          "planLabel": "達明美食街掃街",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rPcPvE3St",
+      "name": "福州台江區-上下杭歷史文化街區",
+      "city": "福州",
+      "region": "福建",
+      "type": "歷史古蹟",
+      "district": "台江區",
+      "score": 7.0,
+      "tags": [],
+      "note": "2026-12-24 晚上 19:00–21:30。金銀里廣場光影投射、三捷河內河紅船、三通橋、「上下杭」木牌樓；區內鼓山・福建老酒博物館（2026-06-17 開館，免費）與椿野糖水。座標未取，暫留空。",
+      "address": "福建省福州市台江區上下杭歷史文化街區（上杭路／下杭路一帶）",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2025-12-25",
+      "visitCount": 2,
+      "lastVisit": "2026-12-24",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rPcuUuFED",
+          "sightId": "reczz28rPcPvE3St",
+          "record": "福州台江區-上下杭歷史文化街區-鼓山・福建老酒博物館（上下杭）",
+          "date": "2026-12-24",
+          "review": "2026-12-24 晚上 19:00–19:40。免費參觀，2026-06-17 開館。木構走廊掛滿寫字布幡，牆上老照片；釀酒雕像場景（木車推酒罈、黑釉罈散地）；酒罈長廊、發光層架罈牆；禮盒與 15 年罈結紅綢花。福建老酒源自 1842 年下渡大興酒坊，雙曲發酵（紅曲＋藥白曲），2026 年入選省級非物質文化遺產。",
+          "highlights": "木構走廊文字布幡、釀酒雕像場景、酒罈長廊與發光罈牆、15 年罈禮盒",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "VRlGbmGVvontebxfWe3cl8nLnug",
+              "name": "DSC_6312-20261224.jpg",
+              "size": 412900
+            },
+            {
+              "token": "YHkXbtR94o9oOvxoudQcocQEnTh",
+              "name": "DSC_6316-20261224.jpg",
+              "size": 330173
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "sight",
+          "detailId": "reczz28rPcuUxaXh",
+          "sightId": "reczz28rPcPvE3St",
+          "record": "福州台江區-上下杭歷史文化街區-上下杭金銀里・三捷河內河夜景",
+          "date": "2026-12-24",
+          "review": "2026-12-24 晚上 20:00–21:00。金銀里廣場磚牆 3D 光影投射、石刻「上下杭・金銀里」、紅色聖誕裝飾與歐式白樓。三捷河兩岸紅燈籠石欄、老樹倒影；花巷紫藤花串垂落（招牌「馬上發財」）。三通橋石拱橋、烏篷紅船泊岸，白牆寫「福滿金秋　遇見福州遇見你」；再上行「上下杭」木牌樓夜景，橋上影雙拱倒影。",
+          "highlights": "磚牆 3D 光影投射、三捷河紅燈籠石欄、花巷紫藤、三通橋烏篷紅船、「上下杭」牌樓",
+          "score": 8.0,
+          "photos": [
+            {
+              "token": "WYRBbGIwPoZHFIxzRKGcjPNGnGe",
+              "name": "DSC_6377-20261224.jpg",
+              "size": 458914
+            },
+            {
+              "token": "NlSdbcnmoo4iWFxs5sCce9Qznqe",
+              "name": "DSC_6379-20261224.jpg",
+              "size": 453511
+            },
+            {
+              "token": "VM9TbP1ejowEvFxcuc0cHlTFn5g",
+              "name": "DSC_6384-20261224.jpg",
+              "size": 424277
+            }
+          ],
+          "planLabel": "上下杭夜景",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rOw160QMU",
+      "name": "福州平潭-鏡沙（小冰島）",
+      "city": "福州",
+      "region": "福建",
+      "type": "自然景點",
+      "district": "平潭",
+      "score": 6.0,
+      "tags": [],
+      "note": "2026-12-23 上午 10:30–11:10。黑礁石灘，浪打石起白沫，海蝕洞多；沙粒灰藍帶貝殼碎。海堤路邊有共享電單車。風大，冬天要厚外套。",
+      "address": "君山镇，福建福州平潭",
+      "lat": 25.615767,
+      "lng": 119.813611,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2026-12-23",
+      "visitCount": 1,
+      "lastVisit": "2026-12-23",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rOw3m4cSb",
+          "sightId": "reczz28rOw160QMU",
+          "record": "福州平潭-鏡沙（小冰島）-鏡沙黑沙灘",
+          "date": "2026-12-23",
+          "review": "2026-12-23 上午 10:30–11:10。黑礁石一塊接一塊，浪打上來起白沫，海蝕洞一個接一個；灘上沙粒灰藍，混貝殼碎。兩女爬上黑石影相、在灘上玩沙執貝殼。沿環島路過來一路是離岸風機與灣位沙灘，風大。幾多垃圾",
+          "highlights": "黑礁石灘與海蝕洞；浪打石白沫；灰藍貝殼沙；海堤路共享電單車",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "Afr4big9mo84ZaxhdexchDQRnod",
+              "name": "20261223_1125_鏡沙黑礁石浪花.jpg",
+              "size": 366319
+            },
+            {
+              "token": "TjtnbJCAjoCSWPx5Lukce9p2nYf",
+              "name": "20261223_1110_風車岩島空景.jpg",
+              "size": 207714
+            },
+            {
+              "token": "THtdbziSloKwjAxxT1Pc6T0Mnhf",
+              "name": "20261223_1145_環島路遠景.jpg",
+              "size": 353107
+            }
+          ],
+          "planLabel": "鏡沙（小冰島）黑沙灘",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rOw15ycGQ",
+      "name": "福州平潭-北嵐嶺（最美環島路段）",
+      "city": "福州",
+      "region": "福建",
+      "type": "自然景點",
+      "district": "平潭",
+      "score": 5.0,
+      "tags": [],
+      "note": "2026-12-23 中午 11:20–11:50。環島路一段，可下望石厝村與教堂尖頂，海面遠處風車。Sea U 餐廳上層有花房露台（木亭、三角梅、白色桌椅）。",
+      "address": "君山镇，福建福州平潭",
+      "lat": 25.601314,
+      "lng": 119.831947,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2026-12-23",
+      "visitCount": 1,
+      "lastVisit": "2026-12-23",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rOw3m5DCl",
+          "sightId": "reczz28rOw15ycGQ",
+          "record": "福州平潭-北嵐嶺（最美環島路段）-北嵐嶺最美環島路段＋Sea U 花房露台",
+          "date": "2026-12-23",
+          "review": "2026-12-23 上午 11:20–11:50。先沿最美環島路段行一段，再上 Sea U 花房露台：木亭、三角梅、白色桌椅，下望一排石厝與教堂尖頂，海面遠處風車。光線好，適合影相；風比海邊細。",
+          "highlights": "環島路海景；石厝村與教堂尖頂；Sea U 花房露台（木亭、三角梅）",
+          "score": 5.0,
+          "photos": [
+            {
+              "token": "AtxSbyMkDoC5cJxAmv4cXPJPnwh",
+              "name": "20261223_1240_SeaU望石厝村.jpg",
+              "size": 354813
+            }
+          ],
+          "planLabel": "北嵐嶺．最美環島路段＋Sea U 花房露台拍照",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28rOw15xhE6",
+      "name": "福州平潭-龍王頭（海壇街道）",
+      "city": "福州",
+      "region": "福建",
+      "type": "自然景點",
+      "district": "平潭",
+      "score": 6.0,
+      "tags": [],
+      "note": "2026-12-23 下午 14:30–16:30。70 海里觀光小火車龍王頭站（來回成人 38、兒童 19）＋龍王頭沙灘。沙灘長而平，旁有電單車道；黃昏出雙彩虹。",
+      "address": "海坛街道，福建福州平潭",
+      "lat": 25.507749,
+      "lng": 119.809106,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": "2026-12-23",
+      "visitCount": 2,
+      "lastVisit": "2026-12-23",
+      "visits": [
+        {
+          "kind": "sight",
+          "detailId": "reczz28rOw3m303k",
+          "sightId": "reczz28rOw15xhE6",
+          "record": "福州平潭-龍王頭（海壇街道）-70 海里觀光小火車（龍王頭站來回）",
+          "date": "2026-12-23",
+          "review": "2026-12-23 下午 14:30–15:20，來回約 50 分鐘，成人 38、兒童 19。綠皮車改裝，紅皮長椅、木地板、吊環扶手，窗外一路是海。車廂內「無臉男」與兩個動漫人偶，兩女逐個合照。站外藍色「沖洗沖腳區」小巴車頭爬滿桃紅假花，旁邊白色建築寫「No theatre… Seaside」。",
+          "highlights": "舊綠皮車廂改裝（紅皮長椅、木地板、吊環）；無臉男與動漫人偶；藍色沖腳區花牆；「No theatre… Seaside」白樓",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "ADW5bLAgSoIh6AxveaJcrYnmnKj",
+              "name": "20261223_1510_70海里拱門.jpg",
+              "size": 356773
+            },
+            {
+              "token": "Rx1gb9sCkow93zxycekc2m4cnZd",
+              "name": "20261223_1515_火車紅皮座椅.jpg",
+              "size": 402722
+            },
+            {
+              "token": "ILqWbn0ZQo49U1xxNhCc7o5yn1f",
+              "name": "20261223_1525_火車車頭.jpg",
+              "size": 372954
+            }
+          ],
+          "planLabel": "70 海里觀光小火車（龍王頭站．來回）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "sight",
+          "detailId": "reczz28rOw3m2jFi",
+          "sightId": "reczz28rOw15xhE6",
+          "record": "福州平潭-龍王頭（海壇街道）-龍王頭沙灘",
+          "date": "2026-12-23",
+          "review": "2026-12-23 下午 15:50–16:30。沙灘又長又平，一路行到水邊；兩女玩沙、執貝殼，Coco 爬上礁石。海面遠處一排風車，沙灘旁是電單車道，遠處停着火車車廂。17:15 天色轉暗出雙彩虹，橫跨整個海灣。",
+          "highlights": "長沙灘；遠處風車；電單車道與火車車廂；黃昏雙彩虹",
+          "score": 6.0,
+          "photos": [
+            {
+              "token": "W3XSbt94wobMY7x8BA6czuSen1n",
+              "name": "20261223_1550_龍王頭長沙灘.jpg",
+              "size": 235396
+            },
+            {
+              "token": "BxcubcK38oQ56gx7JApcKCxrncb",
+              "name": "20261223_1615_電單車與火車.jpg",
+              "size": 342888
+            },
+            {
+              "token": "S48hbSDY1oCf42xKoNXcK0Mzn9g",
+              "name": "20261223_1715_雙彩虹.jpg",
+              "size": 186267
+            }
+          ],
+          "planLabel": "龍王頭沙灘玩沙／拍照",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
     {
       "kind": "sight",
       "id": "reczz28r0ko8NDIm",
@@ -1685,6 +3898,1538 @@
   "visited": [
     {
       "kind": "restaurant",
+      "id": "reczz28rZ4rVRHLK",
+      "name": "局口拌面（中山路局口街）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "麵點粥粉",
+      "district": "思明區",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.0,
+      "tags": [],
+      "signature": "拌面、豬雜湯、海蠣煎",
+      "note": "2026-12-27 11:52 午餐，2 人（阿軒、TANSY；家庭 4 人 10:33 已往機場搭 CX977）。老排擋藏思明南路旁窄巷，紅色招牌「局口拌面 生燙 拌面 清湯面 米粉湯」，枱凳擺路邊、巷口排隊；拌面淋花生醬與甜辣醬（約 ¥6 一碗），湯按加料計價（豬雜、魚丸、豬肝、粉腸）。營業 11:00–翌日 02:00；大眾點評／Trip.com 4.5 分，人均約 ¥25–50。這一餐無單據，總額與人均待補。",
+      "address": "福建省廈門市思明區思明南路 28-102 號旁窄巷（近中山路步行街、蓮歡海蠣煎）",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-27",
+      "visitCount": 3,
+      "lastVisit": "2026-12-27",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rZ4uIul9L",
+          "visitId": "reczz28rZ504tUL6",
+          "restId": "reczz28rZ4rVRHLK",
+          "record": "5:局口拌面（中山路局口街）-拌面",
+          "date": "2026-12-27",
+          "amount": null,
+          "review": "花生醬配甜辣醬拌開，麵身滑身掛醬，一碗份量不大。",
+          "dishes": "拌面",
+          "score": 5.0,
+          "summary": "2026/12/27-局口拌面（中山路局口街）",
+          "note": "Dyna、Cici、Coco 與阿軒、TANSY 五人；11:52 食完同往廈門站乘 G925 14:10（Dyna 一家三口 06 車往普寧 16:12；阿軒、TANSY 07 車往西九龍 18:17）",
+          "photos": [
+            {
+              "token": "SdF5bN0qcoj7WtxI3bxcdma7nEg",
+              "name": "圖片_20261227115229_199_19.jpg",
+              "size": 151250
+            }
+          ],
+          "receipts": [],
+          "planLabel": "局口拌面（中山路局口街）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rZ4uIroYn",
+          "visitId": "reczz28rZ504tUL6",
+          "restId": "reczz28rZ4rVRHLK",
+          "record": "5:局口拌面（中山路局口街）-豬雜湯（豬肝・手打魚丸・粉腸）",
+          "date": "2026-12-27",
+          "amount": null,
+          "review": "清湯底浮住豬肝片、手打魚丸與粉腸，湯色清、料新鮮。",
+          "dishes": "豬雜湯（豬肝・手打魚丸・粉腸）",
+          "score": 5.0,
+          "summary": "2026/12/27-局口拌面（中山路局口街）",
+          "note": "Dyna、Cici、Coco 與阿軒、TANSY 五人；11:52 食完同往廈門站乘 G925 14:10（Dyna 一家三口 06 車往普寧 16:12；阿軒、TANSY 07 車往西九龍 18:17）",
+          "photos": [
+            {
+              "token": "C3ZjbrXE0o3dUux23lrcHRXCn6g",
+              "name": "圖片_20261227115228_198_19.jpg",
+              "size": 156407
+            }
+          ],
+          "receipts": [],
+          "planLabel": "局口拌面（中山路局口街）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rZ4uIsMAf",
+          "visitId": "reczz28rZ504tUL6",
+          "restId": "reczz28rZ4rVRHLK",
+          "record": "5:局口拌面（中山路局口街）-海蠣煎",
+          "date": "2026-12-27",
+          "amount": null,
+          "review": "蠔仔配蛋同芹菜粒煎香，邊位焦脆，蘸紅色甜辣醬。",
+          "dishes": "海蠣煎",
+          "score": 5.0,
+          "summary": "2026/12/27-局口拌面（中山路局口街）",
+          "note": "Dyna、Cici、Coco 與阿軒、TANSY 五人；11:52 食完同往廈門站乘 G925 14:10（Dyna 一家三口 06 車往普寧 16:12；阿軒、TANSY 07 車往西九龍 18:17）",
+          "photos": [
+            {
+              "token": "AMdnbGEsuoMEaGx9jT5cYWrInwe",
+              "name": "圖片_20261227115230_200_19.jpg",
+              "size": 199047
+            }
+          ],
+          "receipts": [],
+          "planLabel": "局口拌面（中山路局口街）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rRSwmqvGo",
+      "name": "宴遇（廈門萬象城店）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "其他",
+      "district": "思明區",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.3,
+      "tags": [],
+      "signature": "海蠣煎、砂鍋薑母鴨、海鮮炒飯、濃湯麵線",
+      "note": "2026-12-26 晚餐，6 人（Harry、Dyna、Cici、Coco＋阿軒、TANSY）。門面石紋牆金字「宴遇」與英文 YANYU，右邊玻璃門、左邊綠木格柵；店內包間與大廳。六道菜：海蠣煎、砂鍋薑母鴨、海鮮炒飯、甜豆炒核桃、蒸籠煎春卷、濃湯麵線。大眾點評人均 ¥141、評分 4.5；這一餐無單據，總額與人均待補。營業 11:00–21:00。",
+      "address": "福建省廈門市思明區湖濱東路 99 號廈門萬象城 L3 層 L327",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-26",
+      "visitCount": 6,
+      "lastVisit": "2026-12-26",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUQw4y",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "6:宴遇（廈門萬象城店）-海蠣煎",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "蠔仔配蛋同芹菜粒，邊位煎到焦香，蠔仔飽滿；配一撮香菜。",
+          "dishes": "海蠣煎",
+          "score": 6.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "BeSTbDqtnoRaH7xfNDecVaXunEF",
+              "name": "DSC_6618-20261226.jpg",
+              "size": 368747
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUSN6x",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-砂鍋薑母鴨",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "老薑片同鴨件在砂鍋收濃汁，鴨肉軟腍、薑味厚，湯汁掛勺。",
+          "dishes": "砂鍋薑母鴨",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "ApNobRGVkoIdZkxH8r0cUEUxnld",
+              "name": "DSC_6619-20261226.jpg",
+              "size": 380423
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUR3aI",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-海鮮炒飯",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "蝦仁、帶子粒同蛋炒飯，飯粒乾身分明，鑊氣足。",
+          "dishes": "海鮮炒飯",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "C2ARb6YfzoZ1DJxX2uLciRGtnse",
+              "name": "DSC_6621-20261226.jpg",
+              "size": 310773
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUQW6K",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-甜豆炒核桃",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "甜豆爽脆、核桃炸香，中間夾幾片淮山，清口小炒。",
+          "dishes": "甜豆炒核桃",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "H8KHbUiOhotNB3xDDlechYk3nqm",
+              "name": "DSC_6622-20261226.jpg",
+              "size": 303294
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUR4jC",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "5:宴遇（廈門萬象城店）-蒸籠煎春卷",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "韭菜餡春卷排滿蒸籠，皮煎到金黃脆身，一開二上桌。",
+          "dishes": "蒸籠煎春卷",
+          "score": 5.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "MSWrbrwzho5Ufjxw0pCcpYNknIb",
+              "name": "DSC_6623-20261226.jpg",
+              "size": 275088
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rRSzUPCer",
+          "visitId": "reczz28rRT2rT9wS",
+          "restId": "reczz28rRSwmqvGo",
+          "record": "6:宴遇（廈門萬象城店）-濃湯麵線",
+          "date": "2026-12-26",
+          "amount": null,
+          "review": "橙色濃湯底灑炸紅蔥頭，麵線滑身吸湯，一人一碗。",
+          "dishes": "濃湯麵線",
+          "score": 6.0,
+          "summary": "2026/12/26-宴遇（廈門萬象城店）",
+          "note": "6 人食六道菜（Harry、Dyna、Cici、Coco＋阿軒、TANSY）；大眾點評人均 ¥141、評分 4.5。這一餐無單據，總金額與人均待補。由萬象城 L3 步行至地鐵湖濱東路站 20:55 上車。",
+          "photos": [
+            {
+              "token": "VRJcbPMsHo47hrxYUqrcwOiJnUh",
+              "name": "DSC_6624-20261226.jpg",
+              "size": 293891
+            }
+          ],
+          "receipts": [],
+          "planLabel": "宴遇（廈門萬象城店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rQNjd9gXd",
+      "name": "白玉・朝鮮族烤串（SM 廈門海滄店）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "燒烤",
+      "district": "海滄區",
+      "currency": "CNY",
+      "avg": 50.8,
+      "score": 6.5,
+      "tags": [],
+      "signature": "招牌白玉串、雞脆骨、羊肉串",
+      "note": "2026-12-25 午餐。美團「純肉串雙人組合【15 款 40 串】」實付 ¥203（券碼 0333 5634 4260，有效期至 12-31；券面逐項標價合計 227，另調料費 2 位 ¥12），四人食，人均 50.8。自動旋轉烤爐，店門有朝鮮族花拱門打卡位。營業 11:00–14:00、17:00–22:00。",
+      "address": "福建省廈門市海滄區東孚街道孚蓮路 1818 號 SM 廈門海滄城市廣場",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": null,
+      "visitCount": 16,
+      "lastVisit": "2026-12-25",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDLy8L",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-招牌白玉串（半打）",
+          "date": "2026-12-25",
+          "amount": 35.0,
+          "review": "肥瘦相間，邊位微焦。",
+          "dishes": "招牌白玉串（半打）",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDM14H",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-珲春串",
+          "date": "2026-12-25",
+          "amount": 11.0,
+          "review": "",
+          "dishes": "珲春串",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDND2u",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-黑椒牛排串",
+          "date": "2026-12-25",
+          "amount": 11.0,
+          "review": "",
+          "dishes": "黑椒牛排串",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDO1a3",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-麻辣牛肉串",
+          "date": "2026-12-25",
+          "amount": 11.0,
+          "review": "",
+          "dishes": "麻辣牛肉串",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNDr2",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-羊肉串",
+          "date": "2026-12-25",
+          "amount": 9.6,
+          "review": "羶香夠，孜然落得足。",
+          "dishes": "羊肉串",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNjqU",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-羊肋條肉",
+          "date": "2026-12-25",
+          "amount": 9.6,
+          "review": "",
+          "dishes": "羊肋條肉",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOT0P",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-伊比利亞黑豬梅花肉",
+          "date": "2026-12-25",
+          "amount": 13.6,
+          "review": "",
+          "dishes": "伊比利亞黑豬梅花肉",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNINj",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-香辣五花肉",
+          "date": "2026-12-25",
+          "amount": 18.0,
+          "review": "",
+          "dishes": "香辣五花肉",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDMq7d",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-爆汁豬油邊",
+          "date": "2026-12-25",
+          "amount": 12.0,
+          "review": "",
+          "dishes": "爆汁豬油邊",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNA5t",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-蒜香豬頸肉",
+          "date": "2026-12-25",
+          "amount": 10.0,
+          "review": "",
+          "dishes": "蒜香豬頸肉",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOZ2z",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-雞脆骨",
+          "date": "2026-12-25",
+          "amount": 20.0,
+          "review": "兩女最搶手。",
+          "dishes": "雞脆骨",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDM0Cu",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-香辣雞肉串",
+          "date": "2026-12-25",
+          "amount": 18.0,
+          "review": "",
+          "dishes": "香辣雞肉串",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDO4Lf",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "6:白玉・朝鮮族烤串（SM 廈門海滄店）-精品牛肋條",
+          "date": "2026-12-25",
+          "amount": 15.6,
+          "review": "",
+          "dishes": "精品牛肋條",
+          "score": 6.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNgTu",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-墨魚丸",
+          "date": "2026-12-25",
+          "amount": 7.0,
+          "review": "",
+          "dishes": "墨魚丸",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOFom",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "7:白玉・朝鮮族烤串（SM 廈門海滄店）-爆汁豬肉腸",
+          "date": "2026-12-25",
+          "amount": 13.6,
+          "review": "",
+          "dishes": "爆汁豬肉腸",
+          "score": 7.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDOWTR",
+          "visitId": "reczz28rQNmK1GFP",
+          "restId": "reczz28rQNjd9gXd",
+          "record": "5:白玉・朝鮮族烤串（SM 廈門海滄店）-調料費（2 位）",
+          "date": "2026-12-25",
+          "amount": 12.0,
+          "review": "",
+          "dishes": "調料費（2 位）",
+          "score": 5.0,
+          "summary": "2026/12/25-白玉・朝鮮族烤串（SM 廈門海滄店）",
+          "note": "美團券實付 203（券面標價 227，另調料費 2 位 12）。雙人套餐 4 人食。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "XLysbLuCYob0cixBN4Wc2WEFnOf",
+              "name": "Screenshot_20261225_120856_Meituan.jpg",
+              "size": 135717
+            }
+          ],
+          "planLabel": "白玉·朝鮮族烤串（SM海滄）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rQNjdBIOh",
+      "name": "閩壹・閩宴樓（海滄旗艦店）",
+      "city": "廈門",
+      "region": "廈門",
+      "cuisine": "其他",
+      "district": "海滄區",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.5,
+      "tags": [],
+      "signature": "天鵝貝（蘿蔔絲湯）、油肚包蛋、乳鴿、廈門沙茶全家福",
+      "note": "2026-12-25 晚餐，6 人（另兩位團友同行）。單號 180226252612250023、桌號 一樓-18。菜式：燕麥焗金瓜、廈門沙茶全家福（大）、東山巴浪魚 ×2（鹽焗・對半）、泉州手工茶、油肚包蛋（中）、乳鴿 ×2（一開四）、天鵝貝（蘿蔔絲湯・大）、餐茶費 ×6。收據未印總金額，總額與人均待補。點評 4.7 分／427 條，人均 ¥84；美團 100 元代金券 ¥82（8.2 折，限用 3 張）。",
+      "address": "福建省廈門市海滄區新陽街道新垵村西片 451-1-101 號",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": null,
+      "visitCount": 8,
+      "lastVisit": "2026-12-25",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNFa3",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "7:閩壹・閩宴樓（海滄旗艦店）-燕麥焗金瓜",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "燕麥焗金瓜",
+          "score": 7.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "WWjEbzS31obgS5xehD8cjo6enod",
+              "name": "MYL_1_燕麥焗金瓜.jpg",
+              "size": 194948
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDMKLr",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "7:閩壹・閩宴樓（海滄旗艦店）-廈門沙茶全家福（大份）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "橙紅沙茶湯，有豬血、魷魚、肉片、豆卜。",
+          "dishes": "廈門沙茶全家福（大份）",
+          "score": 7.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "DFiZb3FOBo8fV2xApMAcnsa9nLf",
+              "name": "MYL_2_沙茶全家福.jpg",
+              "size": 160580
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDODk0",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "4:閩壹・閩宴樓（海滄旗艦店）-東山巴浪魚（鹽焗・對半）×2",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "東山巴浪魚（鹽焗・對半）×2",
+          "score": 4.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDN7TJ",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-泉州手工茶",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "泉州手工茶",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDPMDJ",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-油肚包蛋（中份）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "炸到外層酥，灑滿蒜酥。",
+          "dishes": "油肚包蛋（中份）",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDNP5X",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "6:閩壹・閩宴樓（海滄旗艦店）-乳鴿（一開四）×2",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "皮脆，一開四剛好一人一件。",
+          "dishes": "乳鴿（一開四）×2",
+          "score": 6.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "U40KbvET8oOv6QxdLKScmMwsnUc",
+              "name": "MYL_3_乳鴿.jpg",
+              "size": 190414
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDPcDB",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-天鵝貝（蘿蔔絲湯・大）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "奶白湯浮白蘿蔔與芹菜段，貝肉片得薄。",
+          "dishes": "天鵝貝（蘿蔔絲湯・大）",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [
+            {
+              "token": "LDR0bErBCo9be1xdYEEcyvz8nxd",
+              "name": "MYL_4_天鵝貝蘿蔔絲湯.jpg",
+              "size": 102893
+            }
+          ],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rQNpDMAkk",
+          "visitId": "reczz28rQNmK2nbL",
+          "restId": "reczz28rQNjdBIOh",
+          "record": "5:閩壹・閩宴樓（海滄旗艦店）-餐茶費（6 位）",
+          "date": "2026-12-25",
+          "amount": null,
+          "review": "",
+          "dishes": "餐茶費（6 位）",
+          "score": 5.0,
+          "summary": "2026/12/25-閩壹・閩宴樓（海滄旗艦店）",
+          "note": "6 人同桌（Harry、Dyna、Cici、Coco＋阿軒、TANSY），收據未印總金額，總額與人均待補；使用 100 元代金券 ¥82（限用 3 張）。",
+          "photos": [],
+          "receipts": [],
+          "planLabel": "閩壹·閩宴樓（海滄旗艦店）晚餐",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rPb33ty6D",
+      "name": "安泰樓酒家（三坊七巷店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "其他",
+      "district": "鼓樓區",
+      "currency": "CNY",
+      "avg": 58.2,
+      "score": 5.4,
+      "tags": [],
+      "signature": "安泰佛跳牆、蒜醬拌魚唇、傳統炒米粉",
+      "note": "2026-12-24 午餐（4 人：我、Dyna、Cici、Coco）。美團「打卡佛跳牆 雙人豪華餐」¥232.8，券上標價合計 329（佛跳牆 168、蒜醬拌魚唇 49、炒米粉 39、香芋泥 2 份 16、時令蔬 19、茶水費 38），雙人餐 4 人食，人均 58.2。創於清光緒年間（1896 年），因擇地唐代安泰古橋之畔得名；「佛跳牆製作技藝」2008 年列入非物質文化遺產名錄。門面宗祠式，大堂木椅、園林牆、燈籠。",
+      "address": "福建省福州市鼓樓區吉庇路 39 號（三坊七巷，安泰古橋畔）",
+      "lat": 26.080774,
+      "lng": 119.300361,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-24",
+      "visitCount": 5,
+      "lastVisit": "2026-12-24",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pyNhF",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "6:安泰樓酒家（三坊七巷店）-安泰佛跳牆（300 克）",
+          "date": "2026-12-24",
+          "amount": 168.0,
+          "review": "草繩紮住小瓦罈上桌，揭蓋湯濃、膠質厚；十八種主料、二十種輔料大補之品，招牌 TOP1。",
+          "dishes": "安泰佛跳牆（300 克）",
+          "score": 6.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [
+            {
+              "token": "C3XCbDpsxoK8saxvRCdcIcfun8f",
+              "name": "ATL_3_佛跳牆.jpg",
+              "size": 119236
+            }
+          ],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pvQCk",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "6:安泰樓酒家（三坊七巷店）-蒜醬拌魚唇",
+          "date": "2026-12-24",
+          "amount": 49.0,
+          "review": "招牌菜，魚唇爽滑帶膠，蒜醬鹹香開胃。",
+          "dishes": "蒜醬拌魚唇",
+          "score": 6.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [
+            {
+              "token": "DcKlbppQXoGFzoxDvGKcC55AnHb",
+              "name": "ATL_2_蒜醬拌魚唇.jpg",
+              "size": 64349
+            }
+          ],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pwObR",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "5:安泰樓酒家（三坊七巷店）-傳統炒米粉",
+          "date": "2026-12-24",
+          "amount": 39.0,
+          "review": "福州傳統炒米粉，鑊氣足、米粉乾爽不黏，配滷味小菜與辣醬。",
+          "dishes": "傳統炒米粉",
+          "score": 5.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [
+            {
+              "token": "ZFMcbszE3oKq0pxSPkWceVRyn3f",
+              "name": "ATL_1_傳統炒米粉.jpg",
+              "size": 177996
+            }
+          ],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pvaxZ",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "5:安泰樓酒家（三坊七巷店）-非遺香芋泥（2 份）",
+          "date": "2026-12-24",
+          "amount": 16.0,
+          "review": "推薦菜 TOP4，芋泥綿滑、甜度適中，兩女一人一份。",
+          "dishes": "非遺香芋泥（2 份）",
+          "score": 5.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pxS4Q",
+          "visitId": "reczz28rPb5wik04",
+          "restId": "reczz28rPb33ty6D",
+          "record": "5:安泰樓酒家（三坊七巷店）-撈炒時令蔬",
+          "date": "2026-12-24",
+          "amount": 19.0,
+          "review": "當日時蔬，清炒解膩。",
+          "dishes": "撈炒時令蔬",
+          "score": 5.0,
+          "summary": "2026/12/24-安泰樓酒家（三坊七巷店）",
+          "note": "2026-12-24 三坊七巷午餐，12:35–13:40。4 人（我、Dyna、Cici、Coco）。\n美團「打卡佛跳牆 雙人豪華餐」¥232.8（套餐標價合計 329）：安泰佛跳牆 168、蒜醬拌魚唇 49、傳統炒米粉 39、非遺香芋泥 2 份 16、撈炒時令蔬 19、茶水費 38。\n總金額 232.8、人均 58.2（232.8÷4）。菜行金額係券上標價，唔可以相加當賬單；茶水費不列菜行。\n相片來源：Nikon Z6_3（DSC_6188–6200）＋美團券截圖（12:32）",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "BwQubYhJNoeHjnx93nmclksQntt",
+              "name": "Screenshot_20261224_123221_Meituan.jpg",
+              "size": 154145
+            }
+          ],
+          "planLabel": "安泰樓酒家（三坊七巷店）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rPb33rrxF",
+      "name": "椿野糖水（上下杭店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "甜品",
+      "district": "台江區",
+      "currency": "CNY",
+      "avg": 7.0,
+      "score": 5.0,
+      "tags": [],
+      "signature": "海鹽芝士芒果冰",
+      "note": "2026-12-24 晚上 21:12 下單，微信「訂單已完成」截圖為憑（訂單號 102612242106630405900038）。海鹽芝士芒果冰 ¥28 ×1，座位 B4，就餐人數 4 人，人均 7。店在上下杭文化街區內。",
+      "address": "福建省福州市台江區上下杭歷史文化街區（椿野糖水 上下杭店）",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-24",
+      "visitCount": 1,
+      "lastVisit": "2026-12-24",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rPb8pvdvm",
+          "visitId": "reczz28rPb5wmZiN",
+          "restId": "reczz28rPb33rrxF",
+          "record": "5:椿野糖水（上下杭店）-海鹽芝士芒果冰",
+          "date": "2026-12-24",
+          "amount": 28.0,
+          "review": "海鹽芝士奶蓋鋪面、芒果粒與珍珠墊底，甜中帶鹹；四人分住食。",
+          "dishes": "海鹽芝士芒果冰",
+          "score": 5.0,
+          "summary": "2026/12/24-椿野糖水（上下杭店）",
+          "note": "2026-12-24 21:12 微信下單（椿野糖水 上下杭店），訂單已完成。海鹽芝士芒果冰 ×1 ¥28，座位 B4，4 人分。\n總金額 28、人均 7（28÷4）。非堂食套餐，屬街區內糖水店；相片只有訂單截圖。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "NzXnbUBtRof9zOx5VyHcb44cnLW",
+              "name": "Screenshot_20261224_213246_WeChat.jpg",
+              "size": 84494
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rOvsKqick",
+      "name": "Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "其他",
+      "district": "其他",
+      "currency": "CNY",
+      "avg": 50.0,
+      "score": 5.6,
+      "tags": [],
+      "signature": "海鮮大滿貫、蒜蓉小青龍、小炒黃牛肉",
+      "note": "2026-12-23 午餐（4 人：我、Dyna、Cici、Coco）。美團雙人餐 ¥198（套餐標價 422.6）給 4 人食，人均 50。白牆拱窗海景位，上層另有花房露台（木亭、三角梅、白色桌椅），可下望石厝村與教堂尖頂。店在最美環島路段旁。",
+      "address": "福建省福州市平潭縣北嵐嶺 98 號（最美環島路段旁）",
+      "lat": 25.601314,
+      "lng": 119.831947,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-23",
+      "visitCount": 7,
+      "lastVisit": "2026-12-23",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gK25",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-蒜蓉小青龍",
+          "date": "2026-12-23",
+          "amount": 138.0,
+          "review": "原隻小青龍開邊，蒜蓉鋪滿，粉絲墊底吸汁；肉質彈，蒜香偏重。",
+          "dishes": "蒜蓉小青龍",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "KaRmb7MhPoyQtjxvRxLchCLynMc",
+              "name": "SEAU_1_蒜蓉小青龍.jpg",
+              "size": 101159
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7glml",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "7:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-海鮮大滿貫",
+          "date": "2026-12-23",
+          "amount": 98.0,
+          "review": "銅盤上桌，深海大蝦、黃金扇貝、青口貝、肥蛤鋪面，娃娃菜與豆芽墊底；份量足夠 4 人分。",
+          "dishes": "海鮮大滿貫",
+          "score": 7.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "RIvObLtIsoHZBsxGCnGc2uTsnGf",
+              "name": "SEAU_2_海鮮大滿貫.jpg",
+              "size": 193495
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7iw3V",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-小炒黃牛肉",
+          "date": "2026-12-23",
+          "amount": 58.0,
+          "review": "平潭地標菜，黃牛肉片炒得嫩，微辣帶醬香，很下飯。",
+          "dishes": "小炒黃牛肉",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "EeTNbQmV7oXN48xuEnYc43fBnjb",
+              "name": "SEAU_4_小炒黃牛肉.jpg",
+              "size": 74570
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hqI2",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "6:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-海鮮卷",
+          "date": "2026-12-23",
+          "amount": 38.0,
+          "review": "炸至金黃，外皮脆，內裡海鮮餡偏淡。",
+          "dishes": "海鮮卷",
+          "score": 6.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "RZM6b3xjcobwyLxZHwJc1AT8nqh",
+              "name": "SEAU_6_海鮮卷.jpg",
+              "size": 59067
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gmqU",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-清炒時蔬",
+          "date": "2026-12-23",
+          "amount": 28.0,
+          "review": "當日青菜，清甜爽脆。",
+          "dishes": "清炒時蔬",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "Avqcb0qz4oLuq8xXd3SctqgZnxe",
+              "name": "SEAU_3_清炒時蔬.jpg",
+              "size": 180051
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gbDw",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "5:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-粒粒香米飯（2 碗）",
+          "date": "2026-12-23",
+          "amount": 6.0,
+          "review": "兩碗白飯，配小炒黃牛肉剛好。",
+          "dishes": "粒粒香米飯（2 碗）",
+          "score": 5.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "SWE3bIKHiouKmBxGTG3cjw1LnLf",
+              "name": "SEAU_5_米飯.jpg",
+              "size": 87765
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hkrI",
+          "visitId": "reczz28rOvvA5WWL",
+          "restId": "reczz28rOvsKqick",
+          "record": "6:Sea U 雲頂海景餐廳（平潭北嵐嶺店）-藍眼淚氣泡水（2 杯）",
+          "date": "2026-12-23",
+          "amount": 56.0,
+          "review": "杯身印「平潭」，藍色氣泡水，打卡用；味道偏甜。",
+          "dishes": "藍眼淚氣泡水（2 杯）",
+          "score": 6.0,
+          "summary": "2026/12/23-Sea U 雲頂海景餐廳（平潭北嵐嶺店）",
+          "note": "2026-12-23 平潭午餐，11:50–13:20。4 人（我、Dyna、Cici、Coco）。\n美團雙人餐 ¥198（套餐標價合計 422.6）：蒜蓉小青龍 138、海鮮大滿貫 98、小炒黃牛肉 58、海鮮卷 38、清炒時蔬 28、粒粒香米飯 ×2 共 6、藍眼淚氣泡水 ×2 共 56。\n總金額 198、人均 50（198÷4）。菜行金額為券上標價，不可相加當賬單。\n相片來源：Nikon Z6_3（DSC_6056–6075）＋美團券截圖 2 張",
+          "photos": [
+            {
+              "token": "OJ5ubJnOtoaPvExW59fcMfIAn2k",
+              "name": "SEAU_7_藍眼淚氣泡水.jpg",
+              "size": 82144
+            }
+          ],
+          "receipts": [
+            {
+              "token": "WOSyb7oLqo59uKxuF82cElfqn8c",
+              "name": "20261229_2226_美團SeaU雙人餐券.jpg",
+              "size": 105702
+            }
+          ],
+          "planLabel": "Sea U 云顶海景餐厅（最美环岛路店）（午餐）",
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28rOvsKr9iI",
+      "name": "醉得意·油炒土雞（平潭店）",
+      "city": "福州",
+      "region": "福州",
+      "cuisine": "其他",
+      "district": "其他",
+      "currency": "CNY",
+      "avg": 47.0,
+      "score": 5.0,
+      "tags": [],
+      "signature": "山茶油炒土雞、武夷山笋乾煲、客家紅燒肉",
+      "note": "2026-12-23 晚餐（4 人）。美團四人餐 ¥188（A20 招牌四人餐，標價 225.9），人均 47。相片只見「醉得意 油炒土雞」招牌與對面「富貴商業城」霓虹，分店名未經相片證實；平潭有「平潭縣吾悦醉得意餐飲店」工商登記（2024-04-29 成立）。套餐內各項在券上標價 ¥0，逐菜消費金額留空。",
+      "address": "福建省福州市平潭縣城（近富貴商業城；分店名未證實）",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-23",
+      "visitCount": 7,
+      "lastVisit": "2026-12-23",
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gn7t",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-山茶油炒土雞（半隻）",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "鐵鍋上桌，鍋底印「中国炒鸡醉得意」；山茶油香突出，雞肉結實，微辣。",
+          "dishes": "山茶油炒土雞（半隻）",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "T01ubjJgQosfwPxv1XEcRApCnrg",
+              "name": "ZDY_1_土雞.jpg",
+              "size": 146869
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7gtE2",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-客家紅燒肉",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "配腐竹，肥瘦相間，醬色深，偏甜。",
+          "dishes": "客家紅燒肉",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "J7kWbhlFPoa7uQxhNV8cIhuCnxc",
+              "name": "ZDY_2_紅燒肉.jpg",
+              "size": 153439
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hSdj",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-武夷山笋乾煲",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "笋乾吸滿湯汁，最有驚喜的一道。",
+          "dishes": "武夷山笋乾煲",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "Kd3bbtyyUoNfKXxMloQc4vzdnTd",
+              "name": "ZDY_3_笋乾煲.jpg",
+              "size": 139542
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7jGyz",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-茶油肉末蒸蛋",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "滑蛋加肉末，兩女撈飯食。",
+          "dishes": "茶油肉末蒸蛋",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [
+            {
+              "token": "IAzTbJo6gounXDxxbDHcM5rAnkn",
+              "name": "ZDY_4_蒸蛋.jpg",
+              "size": 100408
+            }
+          ],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7iJKl",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-時令蔬菜",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "清炒，解膩。",
+          "dishes": "時令蔬菜",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7hFwk",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-紅糖小糍粑",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "外脆內軟，紅糖香，兩女爭住食。",
+          "dishes": "紅糖小糍粑",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28rOvy7jAx5",
+          "visitId": "reczz28rOvvA5KNk",
+          "restId": "reczz28rOvsKr9iI",
+          "record": "5:醉得意·油炒土雞（平潭店）-自助米飯水果飲料（4 份）",
+          "date": "2026-12-23",
+          "amount": 188.0,
+          "review": "自助吧，米飯、水果、飲料任取。",
+          "dishes": "自助米飯水果飲料（4 份）",
+          "score": 5.0,
+          "summary": "2026/12/23-醉得意·油炒土雞（平潭店）",
+          "note": "2026-12-23 平潭縣城晚餐，約 19:00。4 人（我、Dyna、Cici、Coco）。\n美團四人餐 ¥188（A20 招牌四人餐，標價 225.9）：山茶油炒土雞半隻／片片魚二選一（選炒土雞）、客家紅燒肉、武夷山笋乾煲、茶油肉末蒸蛋、時令蔬菜、紅糖小糍粑、自助米飯水果飲料 ×4。\n總金額 188、人均 47（188÷4）。原 J09 行程 17:00–18:30「金福華·鮮切牛肉海鮮火鍋（平潭店）」已跳過，實際食本店。\n相片來源：Nikon Z6_3（DSC_6157、6162）＋美團券截圖",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "R2PjbJ2zUooePPxgS8LcjGjcnXh",
+              "name": "20261229_2226_美團醉得意四人餐券.jpg",
+              "size": 129910
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": "福州+廈門 2026 六天遊"
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
       "id": "reczz28r0kHAeqnv",
       "name": "海鮮小白樓·嵐島菜（平潭店）",
       "city": "福州",
@@ -1711,7 +5456,7 @@
           "detailId": "reczz28r1LHZ2gQE",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "6-蠔仔煎蛋（海蠣煎）",
+          "record": "6:海鮮小白樓·嵐島菜（平潭店）-蠔仔煎蛋（海蠣煎）",
           "date": "2026-12-22",
           "amount": 48.0,
           "review": "手寫單 0004591 第1行「蠔仔煎蛋 48」:蛋漿厚而滑，邊位煎得香脆；蠔仔（海蠣）落得足，咬落鮮甜帶海水味，配辣椒醬食更開胃。約 8 吋碟，四人（我、Dyna、Cici、Coco）分。",
@@ -1741,7 +5486,7 @@
           "detailId": "reczz28r1LHZ4dHv",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "8-蒜蓉粉絲蒸扇貝（6 隻）",
+          "record": "8:海鮮小白樓·嵐島菜（平潭店）-蒜蓉粉絲蒸扇貝（6 隻）",
           "date": "2026-12-22",
           "amount": 48.0,
           "review": "手寫單 0004591 第2行「扇貝 6 個 8×6」: 6 隻，8 元／隻。粉絲吸滿蒜蓉豉油，扇貝肉細但鮮甜，蒸得剛熟不韌；殼擺盤整齊，一籠上枱。",
@@ -1771,7 +5516,7 @@
           "detailId": "reczz28r1LHZ4jHz",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "5-炒麵（炒米粉）",
+          "record": "5:海鮮小白樓·嵐島菜（平潭店）-炒麵（炒米粉）",
           "date": "2026-12-22",
           "amount": 58.0,
           "review": "手寫單 0004591 第3行「炒麵 58」: 落蠔仔、腸仔、銀芽、冬菇同蛋碎一齊炒，鑊氣足、油偏多；份量大，四人分都夠。平潭家常炒法，麵身較粗。",
@@ -1801,7 +5546,7 @@
           "detailId": "reczz28r1LHZ2faO",
           "visitId": "reczz28r0kSnOqmE",
           "restId": "reczz28r0kHAeqnv",
-          "record": "6-炸甜地瓜（6 件）",
+          "record": "6:海鮮小白樓·嵐島菜（平潭店）-炸甜地瓜（6 件）",
           "date": "2026-12-22",
           "amount": 19.0,
           "review": "手寫單 0004591 第4行「甜地瓜 19」: 炸地瓜角，外皮脆、內裏粉甜軟糯；一碟 6 件 19 元，四人都爭住食。",
@@ -1856,7 +5601,7 @@
           "detailId": "reczz28r1vU3EEu8",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "6-凱撒沙拉（1 份）",
+          "record": "6:牛角(歡樂港灣店)-凱撒沙拉（1 份）",
           "date": "2026-12-19",
           "amount": 39.0,
           "review": "套餐小菜，1 份，標價 ¥39。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -1885,7 +5630,7 @@
           "detailId": "reczz28r1vU3F9j2",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "6-日式辣白菜（1 份）",
+          "record": "6:牛角(歡樂港灣店)-日式辣白菜（1 份）",
           "date": "2026-12-19",
           "amount": 9.9,
           "review": "套餐小菜，1 份，標價 ¥9.9。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -1914,7 +5659,7 @@
           "detailId": "reczz28r1vU3FPcL",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-王様橫隔膜（招牌・120g）",
+          "record": "8:牛角(歡樂港灣店)-王様橫隔膜（招牌・120g）",
           "date": "2026-12-19",
           "amount": 109.0,
           "review": "套餐招牌燒肉，120g，標價 ¥109。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -1943,7 +5688,7 @@
           "detailId": "reczz28r1vU3FqCZ",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-特製味噌牛肋排（招牌・130g）",
+          "record": "8:牛角(歡樂港灣店)-特製味噌牛肋排（招牌・130g）",
           "date": "2026-12-19",
           "amount": 99.0,
           "review": "套餐招牌燒肉，130g，標價 ¥99。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -1972,7 +5717,7 @@
           "detailId": "reczz28r1vU3C0v1",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-精選安格斯板腱（100g）",
+          "record": "8:牛角(歡樂港灣店)-精選安格斯板腱（100g）",
           "date": "2026-12-19",
           "amount": 59.0,
           "review": "套餐燒肉，100g，標價 ¥59。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -2001,7 +5746,7 @@
           "detailId": "reczz28r1vU3D2vL",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-松阪豬（100g）",
+          "record": "8:牛角(歡樂港灣店)-松阪豬（100g）",
           "date": "2026-12-19",
           "amount": 29.0,
           "review": "套餐燒肉，100g，標價 ¥29；平台列為推薦菜 TOP9・招牌菜。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -2030,7 +5775,7 @@
           "detailId": "reczz28r1vU3DlC0",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-雞腿肉（100g）",
+          "record": "8:牛角(歡樂港灣店)-雞腿肉（100g）",
           "date": "2026-12-19",
           "amount": 22.0,
           "review": "套餐燒肉，100g，標價 ¥22。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -2059,7 +5804,7 @@
           "detailId": "reczz28r1vU3FPVh",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "8-牛角海苔飯（招牌・2 份）",
+          "record": "8:牛角(歡樂港灣店)-牛角海苔飯（招牌・2 份）",
           "date": "2026-12-19",
           "amount": 76.0,
           "review": "套餐主食，38 元／份 × 2 份 = 76。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
@@ -2088,7 +5833,7 @@
           "detailId": "reczz28r1vU3DFZU",
           "visitId": "reczz28qt90or4UO",
           "restId": "reczz28qt7DTuvVx",
-          "record": "6-精美甜品（2 份）",
+          "record": "6:牛角(歡樂港灣店)-精美甜品（2 份）",
           "date": "2026-12-19",
           "amount": 48.0,
           "review": "套餐甜品，24 元／份 × 2 份 = 48。（美團 2 人餐項目；當日無單獨相片亦無逐項單據，只記套餐標價與份量，唔評味道）",
