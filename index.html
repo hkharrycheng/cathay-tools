@@ -119,7 +119,7 @@ body {
   background: var(--card);
   border-top: 1px solid var(--border);
   display: flex;
-  z-index: 100;
+  z-index: 1400;
   padding-bottom: env(safe-area-inset-bottom);
 }
 .tab-btn {
@@ -474,7 +474,8 @@ body {
 .tl-empty{color:var(--sub);text-align:center;padding:24px;font-size:13px}
 #tripMap{width:100%;height:430px}
 #tripMap .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.85)}
-#ratingMap{width:100%;height:430px}
+#ratingMap{width:100%;height:430px;position:relative;z-index:0}
+#nextMap{position:relative;z-index:0}
 #ratingMap .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.85)}
 .trip-place-list{display:flex;flex-direction:column;gap:6px;margin-top:10px}
 .place-row{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 10px;cursor:pointer}
@@ -521,7 +522,7 @@ body {
 .rating-card .food-card-head{display:flex;flex-direction:column;gap:8px;cursor:pointer}
 .rating-cover{width:100%;height:150px;object-fit:cover;border-radius:10px;border:1px solid var(--border)}
 .rating-cover-empty{display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:12px;background:var(--card2);height:96px}
-.rating-minimap{width:100%;height:150px;border-radius:10px;margin:4px 0;overflow:hidden}
+.rating-minimap{width:100%;height:150px;border-radius:10px;margin:4px 0;overflow:hidden;position:relative;z-index:0}
 .rating-score-filter{margin:2px 0 4px}
 .rating-score-filter .chip{display:inline-flex;align-items:center;gap:6px;background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:3px 10px;font-size:12px;color:var(--sub)}
 .rating-score-filter .chip b{color:var(--yellow)}
@@ -564,6 +565,29 @@ body {
 .rating-detail-body{display:flex;flex-direction:column;gap:8px}
 .food-sights-group{margin-bottom:16px}
 .food-sights-group h4{font-size:13px;color:var(--sub);margin-bottom:8px;display:flex;gap:8px;align-items:center}
+.rd-sec{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 2px;padding-top:8px;border-top:1px solid var(--border)}
+.rd-sec-title{font-size:13px;font-weight:700;color:var(--accent)}
+.rd-sec-sub{font-size:11px;color:var(--sub);opacity:.85}
+.dish-sort{display:flex;gap:6px}
+.dish-sort button{font-size:11px;padding:3px 9px;border-radius:999px;border:1px solid var(--border);background:var(--card2);color:var(--sub);cursor:pointer}
+.dish-sort button.active{border-color:var(--accent);color:var(--fg);background:rgba(79,140,255,.18);font-weight:700}
+.dish-card{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin:10px 0;align-items:start}
+.dish-photo{position:relative;background:#0b1120;cursor:zoom-in;height:min(25vh,230px)}
+.dish-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.dish-photo-empty{display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:var(--sub)}
+.dish-photo.is-empty{height:auto;min-height:76px;align-self:stretch}
+.dish-pcount{position:absolute;right:8px;bottom:8px;font-size:11px;font-weight:700;color:#fff;background:rgba(0,0,0,.62);border-radius:999px;padding:1px 8px}
+.dish-info{padding:11px 13px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.dish-title{font-size:14px;font-weight:700;color:var(--fg);line-height:1.4}
+.dish-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:11.5px;color:var(--sub)}
+.dish-meta b{color:var(--green);font-weight:700}
+.dish-times{font-size:10px;font-weight:700;color:var(--yellow);border:1px solid var(--yellow);border-radius:8px;padding:0 5px;margin-left:6px;vertical-align:1px}
+.dish-text{font-size:12px;line-height:1.55;color:var(--text);opacity:.92}
+.dish-text.muted{color:var(--sub);opacity:1}
+.dish-sub{margin-top:auto;border-top:1px dashed var(--border);padding-top:6px;display:flex;flex-direction:column;gap:4px}
+.dish-subitem{font-size:11px;color:var(--sub);line-height:1.5}
+@media(max-width:700px){.dish-card{grid-template-columns:1fr}.dish-photo{min-height:200px}}
+.rd-empty{font-size:12px;color:var(--sub);background:var(--card2);border-radius:10px;padding:9px 10px}
 </style>
 
 </head>
@@ -576,7 +600,7 @@ body {
       國泰機票及旅遊助手
     </h1>
     <div class="meta">
-      <div><span class="version" id="version">v1.50</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
+      <div><span class="version" id="version">v1.54</span> &nbsp;|&nbsp; 更新：<span id="lastUpdate">-</span></div>
     </div>
   </div>
 </div>
@@ -1038,6 +1062,15 @@ function renderTopFlyers() {
 let currentFilter = 'all';
 let currentSearch = '';
 let currentSort = 'time_desc';
+let flightPage = 1;
+const FLIGHT_PAGE_SIZE = 20;
+
+function setFlightPage(n) {
+  flightPage = Math.max(1, Number(n) || 1);
+  renderTickets(currentFilter, currentSearch);
+  const list = document.getElementById('ticketList');
+  if (list) list.scrollIntoView({ block: 'start', behavior: 'smooth' });
+}
 
 function discOf(t) {
   const origV = t.yListedHk != null ? Number(t.yListedHk) : null;
@@ -1073,11 +1106,17 @@ function renderTickets(filter, search) {
     return currentSort === 'disc_asc' ? d : -d;
   });
   if (!rows.length) { list.innerHTML = '<div class="empty">無符合記錄</div>'; return; }
-  list.innerHTML = rows.map(t => ticketCard(t)).join('');
+  const pages = Math.max(1, Math.ceil(rows.length / FLIGHT_PAGE_SIZE));
+  if (flightPage > pages) flightPage = pages;
+  if (flightPage < 1) flightPage = 1;
+  const startIdx = (flightPage - 1) * FLIGHT_PAGE_SIZE;
+  list.innerHTML = rows.slice(startIdx, startIdx + FLIGHT_PAGE_SIZE).map(t => ticketCard(t)).join('')
+    + pagerHtml(flightPage, pages, rows.length, 'setFlightPage');
 }
 
 document.getElementById('sortSelect').addEventListener('change', e => {
   currentSort = e.target.value;
+  flightPage = 1;
   renderTickets(currentFilter, currentSearch);
 });
 
@@ -1166,12 +1205,14 @@ document.querySelectorAll('.filter-btn').forEach(btn => {
     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     currentFilter = btn.dataset.filter;
+    flightPage = 1;
     renderTickets(currentFilter, currentSearch);
   });
 });
 
 document.getElementById('searchBox').addEventListener('input', e => {
   currentSearch = e.target.value;
+  flightPage = 1;
   renderTickets(currentFilter, currentSearch);
 });
 
@@ -3064,7 +3105,7 @@ window.addEventListener('popstate', () => {
   if (id || ratingDetailId) { ratingDetailId = id; renderRating(); }
 });
 
-function openRatingDetail(id) { ratingDetailId = id; pushRatingHash(id); renderRating(); }
+function openRatingDetail(id) { ratingDetailId = id; dishPage = 1; visitPage = 1; pushRatingHash(id); renderRating(); }
 
 function backRating() {
   destroyRatingDetailMap();
@@ -3132,6 +3173,152 @@ function renderRatingCard(p) {
     + '</div>';
 }
 
+/* ===== 美食詳細：同一餐廳同一菜品 GROUP，可切換排序 ===== */
+let dishSort = 'score';
+let dishPage = 1, visitPage = 1;
+const DETAIL_PAGE_SIZE = 10;
+function pagerHtml(page, pages, total, fn) {
+  if (pages <= 1) return '<div class="rating-pager"><span class="pinfo">共 ' + total + ' 項</span></div>';
+  let btns = '';
+  const nums = [];
+  for (let i = 1; i <= pages; i++) {
+    if (i === 1 || i === pages || Math.abs(i - page) <= 2) nums.push(i);
+    else if (nums[nums.length - 1] !== '…') nums.push('…');
+  }
+  nums.forEach(n => {
+    if (n === '…') btns += '<span class="pinfo">…</span>';
+    else btns += '<button class="' + (n === page ? 'cur' : '') + '" onclick="' + fn + '(' + n + ')">' + n + '</button>';
+  });
+  return '<div class="rating-pager">'
+    + '<button onclick="' + fn + '(' + (page - 1) + ')"' + (page <= 1 ? ' disabled' : '') + '>◀ 上一頁</button>'
+    + btns
+    + '<button onclick="' + fn + '(' + (page + 1) + ')"' + (page >= pages ? ' disabled' : '') + '>下一頁 ▶</button>'
+    + '<span class="pinfo">第 ' + page + ' / ' + pages + ' 頁 · 共 ' + total + ' 項</span>'
+    + '</div>';
+}
+function jumpDetailTop() {
+  const d = document.getElementById('ratingDetail');
+  if (d) d.scrollIntoView({ block: 'start', behavior: 'smooth' });
+}
+function setDishPage(n) { dishPage = Math.max(1, Number(n) || 1); renderRatingDetail(); jumpDetailTop(); }
+function setVisitPage(n) { visitPage = Math.max(1, Number(n) || 1); renderRatingDetail(); jumpDetailTop(); }
+function dishSortSet(k) {
+  dishSort = k;
+  dishPage = 1;
+  if (ratingDetailId) renderRatingDetail();
+}
+function dishKeyOf(s) { return String(s || '').trim().toLowerCase().replace(/\s+/g, ''); }
+
+function dishGroups(p) {
+  const map = new Map();
+  (p.visits || []).forEach(oc => {
+    const name = String(oc.dishes || '').trim();
+    if (!name) return;
+    const k = dishKeyOf(name);
+    if (!map.has(k)) map.set(k, { name: name, entries: [] });
+    map.get(k).entries.push(oc);
+  });
+  const arr = [...map.values()];
+  arr.forEach(g => {
+    g.times = g.entries.length;
+    const sc = g.entries.filter(e => e.score != null && e.score !== '').map(e => Number(e.score)).filter(n => !isNaN(n));
+    g.best = sc.length ? Math.max(...sc) : null;
+    g.avg = sc.length ? Math.round(sc.reduce((a, b) => a + b, 0) / sc.length * 10) / 10 : null;
+    g.lastDate = g.entries.map(e => String(e.date || '')).sort().pop() || '';
+    const am = g.entries.filter(e => e.amount != null && e.amount !== '' && !isNaN(Number(e.amount))).map(e => Number(e.amount));
+    g.maxAmount = am.length ? Math.max(...am) : null;
+    g.entries.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  });
+  const byDate = (a, b) => String(b.lastDate).localeCompare(String(a.lastDate));
+  arr.sort((a, b) => {
+    if (dishSort === 'date') return byDate(a, b) || String(a.name).localeCompare(String(b.name), 'zh-Hant');
+    if (dishSort === 'price') {
+      const pa = a.maxAmount == null ? -1 : a.maxAmount, pb = b.maxAmount == null ? -1 : b.maxAmount;
+      if (pb !== pa) return pb - pa;
+      return byDate(a, b) || String(a.name).localeCompare(String(b.name), 'zh-Hant');
+    }
+    const sa = a.best == null ? -1 : a.best, sb = b.best == null ? -1 : b.best;
+    if (sb !== sa) return sb - sa;
+    return byDate(a, b) || String(a.name).localeCompare(String(b.name), 'zh-Hant');
+  });
+  return arr;
+}
+
+function dishGroupHtml(g, p) {
+  const cur = p.currency ? ' ' + esc(p.currency) : '';
+  const cur0 = g.entries[0] || {};
+  const allPhotos = [];
+  g.entries.forEach(oc => (oc.photos || []).concat(oc.receipts || []).forEach(x => allPhotos.push(x)));
+  const photo = allPhotos.length
+    ? '<div class="dish-photo" onclick="openLightbox(\'' + foodMedia(allPhotos[0].token) + '\')">'
+      + '<img src="' + foodMedia(allPhotos[0].token) + '" alt="' + esc(allPhotos[0].name || '') + '" loading="lazy">'
+      + (allPhotos.length > 1 ? '<span class="dish-pcount">+ ' + (allPhotos.length - 1) + '</span>' : '')
+      + '</div>'
+    : '<div class="dish-photo is-empty"><div class="dish-photo-empty">暫無相片</div></div>';
+
+  const scoreChip = g.best != null
+    ? '<span class="fv-score" style="color:' + scoreColor(g.best) + '">⭐ ' + esc(g.best)
+      + (g.times > 1 && g.avg != null && g.avg !== g.best ? '（平均 ' + esc(g.avg) + '）' : '') + '</span>'
+    : '<span style="color:#8d99ae">未評分</span>';
+  const times = g.times > 1 ? '<span class="dish-times">×' + g.times + ' 次</span>' : '';
+  const dateTxt = g.times > 1 ? g.lastDate + '（最近）' : String(cur0.date || '');
+  const priceTxt = g.times > 1
+    ? (g.maxAmount != null ? '最高 <b>' + esc(g.maxAmount) + cur + '</b>' : '金額待補')
+    : (cur0.amount != null && cur0.amount !== '' ? '實付 <b>' + esc(cur0.amount) + cur + '</b>' : '金額待補');
+
+  let h = '<div class="dish-card">' + photo + '<div class="dish-info">'
+    + '<div class="dish-title">' + esc(mdClean(g.name)) + times + '</div>'
+    + '<div class="dish-meta">' + scoreChip + '<span>' + esc(dateTxt) + '</span><span>' + priceTxt + '</span></div>';
+
+  if (cur0.review) h += '<div class="dish-text">' + esc(mdClean(cur0.review)) + '</div>';
+  if (cur0.note) h += '<div class="dish-text muted">💡 ' + esc(mdClean(cur0.note)) + '</div>';
+
+  if (g.times > 1) {
+    h += '<div class="dish-sub">' + g.entries.map(oc => {
+      const bits = [esc(oc.date || '')];
+      if (oc.amount != null && oc.amount !== '') bits.push('實付 ' + esc(oc.amount) + cur);
+      if (oc.score != null && oc.score !== '') bits.push('⭐ ' + esc(oc.score));
+      if (oc.planLabel) bits.push(esc(mdClean(oc.planLabel)));
+      return '<div class="dish-subitem">· ' + bits.join(' · ') + '</div>';
+    }).join('') + '</div>';
+  }
+  return h + '</div></div>';
+}
+
+function ratingVisitLineHtml(oc, p) {
+  const cur = p.currency ? ' ' + esc(p.currency) : '';
+  let h = '<div class="food-visit">'
+    + '<div class="fv-date">' + esc(oc.date || '') + '</div>';
+  if (oc.planLabel) h += '<div class="food-line">📋 行程：' + esc(mdClean(oc.planLabel)) + '</div>';
+  if (oc.tripLabel) h += '<div class="food-line">🧭 旅程：' + esc(mdClean(oc.tripLabel)) + '</div>';
+  if (oc.amount != null && oc.amount !== '') h += '<div class="fv-amount">實付 ' + esc(oc.amount) + cur + '</div>';
+  if (oc.score != null && oc.score !== '') h += '<div class="fv-score" style="color:' + scoreColor(oc.score) + '">⭐ ' + esc(oc.score) + '</div>';
+  if (oc.note) h += '<div class="food-line">💡 ' + esc(mdClean(oc.note)) + '</div>';
+  return h + '</div>';
+}
+
+function ratingVisitGroups(p) {
+  /* 同一「到訪」被拆成多道菜時，只計一次到訪；金額加總、評分取平均 */
+  const map = new Map();
+  (p.visits || []).forEach(oc => {
+    const k = oc.visitId || (String(oc.date || '') + '|' + String(oc.amount == null ? '' : oc.amount));
+    if (!map.has(k)) map.set(k, { date: oc.date || '', planLabel: oc.planLabel, tripLabel: oc.tripLabel, note: oc.note, amounts: [], scores: [] });
+    const g = map.get(k);
+    if (!g.planLabel && oc.planLabel) g.planLabel = oc.planLabel;
+    if (!g.tripLabel && oc.tripLabel) g.tripLabel = oc.tripLabel;
+    if (!g.note && oc.note) g.note = oc.note;
+    if (oc.amount != null && oc.amount !== '' && !isNaN(Number(oc.amount))) g.amounts.push(Number(oc.amount));
+    if (oc.score != null && oc.score !== '' && !isNaN(Number(oc.score))) g.scores.push(Number(oc.score));
+  });
+  const arr = [...map.values()].map(g => ({
+    date: g.date, planLabel: g.planLabel, tripLabel: g.tripLabel, note: g.note,
+    amount: g.amounts.length ? Math.round(g.amounts.reduce((a, b) => a + b, 0) * 100) / 100 : null,
+    score: g.scores.length ? Math.round(g.scores.reduce((a, b) => a + b, 0) / g.scores.length * 10) / 10 : null
+  }));
+  arr.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  return arr;
+}
+
 function ratingDetailPanel(p) {
   const isR = p.kind === 'restaurant';
   const sub = [p.city, isR ? p.cuisine : p.type, p.district].filter(Boolean).join(' · ');
@@ -3156,7 +3343,35 @@ function ratingDetailPanel(p) {
   if (p.note) lines.push('<div class="food-line">💡 ' + esc(p.note) + '</div>');
   const mapBlock = (p.lat != null && p.lng != null) ? '<div class="rating-minimap" id="rdmap"></div>' : '';
   h += lines.join('') + mapBlock;
-  h += (p.visits || []).map(oc => ratingVisitHtml(oc, p)).join('');
+
+  if (isR) {
+    const groups = dishGroups(p);
+    const sBtn = (k, label) => '<button class="' + (dishSort === k ? 'active' : '') + '" onclick="dishSortSet(\'' + k + '\')">' + label + '</button>';
+    h += '<div class="rd-sec"><span class="rd-sec-title">🍽 美食詳細（' + groups.length + ' 道）</span>'
+      + '<span class="dish-sort">' + sBtn('score', '⭐ 評分') + sBtn('date', '🗓 日期') + sBtn('price', '💰 價錢') + '</span></div>';
+    h += groups.length
+      ? (() => {
+        const pages = Math.max(1, Math.ceil(groups.length / DETAIL_PAGE_SIZE));
+        if (dishPage > pages) dishPage = pages;
+        if (dishPage < 1) dishPage = 1;
+        const start = (dishPage - 1) * DETAIL_PAGE_SIZE;
+        return groups.slice(start, start + DETAIL_PAGE_SIZE).map(g => dishGroupHtml(g, p)).join('')
+          + pagerHtml(dishPage, pages, groups.length, 'setDishPage');
+      })()
+      : '<div class="rd-empty">此餐廳暫無美食詳細紀錄（可在「美食詳細」表補菜品與評分）</div>';
+    const visits = ratingVisitGroups(p);
+    if (visits.length) {
+      h += '<div class="rd-sec"><span class="rd-sec-title">🗓 到訪紀錄（' + visits.length + ' 次）</span></div>';
+      const vpages = Math.max(1, Math.ceil(visits.length / DETAIL_PAGE_SIZE));
+      if (visitPage > vpages) visitPage = vpages;
+      if (visitPage < 1) visitPage = 1;
+      const vs = (visitPage - 1) * DETAIL_PAGE_SIZE;
+      h += visits.slice(vs, vs + DETAIL_PAGE_SIZE).map(v => ratingVisitLineHtml(v, p)).join('')
+        + pagerHtml(visitPage, vpages, visits.length, 'setVisitPage');
+    }
+  } else {
+    h += (p.visits || []).map(oc => ratingVisitHtml(oc, p)).join('');
+  }
   h += '</div>';
   return h;
 }
