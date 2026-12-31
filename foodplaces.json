@@ -1,6 +1,6 @@
 {
-  "version": "1.20",
-  "lastUpdate": "2026-12-31 14:54",
+  "version": "1.21",
+  "lastUpdate": "2026-12-31 15:01",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -5201,7 +5201,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-06",
-      "harry": true,
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5237,7 +5237,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-05",
-      "harry": true,
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5273,7 +5273,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-04",
-      "harry": true,
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
