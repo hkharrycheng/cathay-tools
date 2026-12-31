@@ -1,6 +1,6 @@
 {
-  "version": "1.23",
-  "lastUpdate": "2026-12-31 21:15",
+  "version": "1.24",
+  "lastUpdate": "2026-12-31 21:42",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -10,10 +10,10 @@
     "sightDetailTable": "tblfWS5BYexjXFdF"
   },
   "stats": {
-    "restaurants": 74,
+    "restaurants": 75,
     "sights": 65,
-    "visited": 25,
-    "occasions": 167
+    "visited": 26,
+    "occasions": 169
   },
   "restaurants": [
     {
@@ -4286,6 +4286,82 @@
       "lastVisit": null,
       "harry": false,
       "visits": []
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28sAoEyWHqj",
+      "name": "好鍋日子（東薈城）",
+      "city": "香港",
+      "region": "香港",
+      "cuisine": "火鍋",
+      "district": "離島區",
+      "currency": "HKD",
+      "avg": 103.4,
+      "score": null,
+      "tags": [
+        "適合朋友"
+      ],
+      "signature": "好鍋日和・豚雞、巨大・牛盛（火鍋套餐）",
+      "note": "電話 +852 2628 9800；東薈城名店倉 7 樓 706 號舖；2026-12-30 與 JOE 二人晚餐",
+      "address": "香港東涌達東路 20 號東薈城名店倉 7 樓 706 號舖",
+      "lat": 22.2901,
+      "lng": 113.9399,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 2,
+      "lastVisit": "2026-12-30",
+      "harry": false,
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sAoQqID3c",
+          "visitId": "reczz28sAoKneE91",
+          "restId": "reczz28sAoEyWHqj",
+          "record": ":好鍋日子（東薈城）-好鍋日和・豚雞（套餐，配當歸杞子湯）",
+          "date": "2026-12-30",
+          "amount": 76.0,
+          "review": "豚雞火鍋套餐，配當歸杞子湯；湯底屬套餐內含（單上標 +$8.0，冇另加錢）。",
+          "dishes": "好鍋日和・豚雞（套餐，配當歸杞子湯）",
+          "score": null,
+          "summary": "香港-好鍋日子（東薈城）",
+          "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "YH03beoeuo518Axf38NckElPnkh",
+              "name": "20261230_haoguo_receipt.jpg",
+              "size": 103690
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sAoTpTVwt",
+          "visitId": "reczz28sAoKneE91",
+          "restId": "reczz28sAoEyWHqj",
+          "record": ":好鍋日子（東薈城）-巨大・牛盛（套餐，配生烏冬）",
+          "date": "2026-12-30",
+          "amount": 112.0,
+          "review": "牛肉火鍋套餐，配生烏冬（木盆裝白色烏冬）；烏冬屬套餐內含（單上標 +$4.0，冇另加錢）。",
+          "dishes": "巨大・牛盛（套餐，配生烏冬）",
+          "score": null,
+          "summary": "香港-好鍋日子（東薈城）",
+          "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "YH03beoeuo518Axf38NckElPnkh",
+              "name": "20261230_haoguo_receipt.jpg",
+              "size": 103690
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        }
+      ]
     }
   ],
   "sights": [
@@ -6793,7 +6869,28 @@
           "review": "回程前最後一站，逛商場與天台花園，之後返港。",
           "highlights": "天台花園、商場",
           "score": 5.0,
-          "photos": [],
+          "photos": [
+            {
+              "token": "GW5TbJRO3oXbQgxcZyBcFaztnHe",
+              "name": "image111.jpeg",
+              "size": 80226
+            },
+            {
+              "token": "MLEPbAi7cojEWOxA3hlcYR9RnTh",
+              "name": "image110.jpeg",
+              "size": 104066
+            },
+            {
+              "token": "XVytbgNYToYpXOxaZgGcxtUOn7f",
+              "name": "image115.jpeg",
+              "size": 146677
+            },
+            {
+              "token": "EHkBbUhqJo9lsYxjcHOc2XIZnJe",
+              "name": "image114.jpeg",
+              "size": 84528
+            }
+          ],
           "planLabel": null,
           "tripLabel": "廣州 2026 四天遊（4月4-7日）"
         }
@@ -6829,7 +6926,28 @@
           "review": "西關舊城活化區，青磚屋、麻石街與小店；旁邊是粵劇藝術博物館與恩寧路騎樓。",
           "highlights": "西關青磚屋、麻石街、文創小店",
           "score": null,
-          "photos": [],
+          "photos": [
+            {
+              "token": "DFiNbfEZLot9ZXxAB3ncZugRnRh",
+              "name": "image63.jpeg",
+              "size": 232958
+            },
+            {
+              "token": "VMC0bcE2domEsaxoJ3GcxIEfndb",
+              "name": "image65.jpeg",
+              "size": 167153
+            },
+            {
+              "token": "V3cUbuW0MormZQxsa39c1u1qnQT",
+              "name": "image73.jpeg",
+              "size": 119891
+            },
+            {
+              "token": "ArXlb1lTdoNgsPxqR23cgyCcnOb",
+              "name": "image72.jpeg",
+              "size": 197931
+            }
+          ],
           "planLabel": null,
           "tripLabel": "廣州 2026 四天遊（4月4-7日）"
         }
@@ -6865,7 +6983,23 @@
           "review": "歐陸建築群小島，林蔭大道兩旁是舊領事館與教堂建築；由白天鵝賓館步行可達。",
           "highlights": "歐陸建築群、林蔭大道",
           "score": 7.0,
-          "photos": [],
+          "photos": [
+            {
+              "token": "KVrubMFOyocySNxGz26c7Bn1nZd",
+              "name": "image87.jpeg",
+              "size": 235265
+            },
+            {
+              "token": "WwHrbHY6koIHYix2PEgcsStmn0e",
+              "name": "image88.jpeg",
+              "size": 237082
+            },
+            {
+              "token": "HtmubESxsoeYYexHngYc0XLongh",
+              "name": "image92.jpeg",
+              "size": 126863
+            }
+          ],
           "planLabel": null,
           "tripLabel": "廣州 2026 四天遊（4月4-7日）"
         }
@@ -7431,6 +7565,82 @@
     }
   ],
   "visited": [
+    {
+      "kind": "restaurant",
+      "id": "reczz28sAoEyWHqj",
+      "name": "好鍋日子（東薈城）",
+      "city": "香港",
+      "region": "香港",
+      "cuisine": "火鍋",
+      "district": "離島區",
+      "currency": "HKD",
+      "avg": 103.4,
+      "score": null,
+      "tags": [
+        "適合朋友"
+      ],
+      "signature": "好鍋日和・豚雞、巨大・牛盛（火鍋套餐）",
+      "note": "電話 +852 2628 9800；東薈城名店倉 7 樓 706 號舖；2026-12-30 與 JOE 二人晚餐",
+      "address": "香港東涌達東路 20 號東薈城名店倉 7 樓 706 號舖",
+      "lat": 22.2901,
+      "lng": 113.9399,
+      "amapLink": "",
+      "meituanLink": "",
+      "addedDate": "2026-12-31",
+      "visitCount": 2,
+      "lastVisit": "2026-12-30",
+      "harry": false,
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sAoQqID3c",
+          "visitId": "reczz28sAoKneE91",
+          "restId": "reczz28sAoEyWHqj",
+          "record": ":好鍋日子（東薈城）-好鍋日和・豚雞（套餐，配當歸杞子湯）",
+          "date": "2026-12-30",
+          "amount": 76.0,
+          "review": "豚雞火鍋套餐，配當歸杞子湯；湯底屬套餐內含（單上標 +$8.0，冇另加錢）。",
+          "dishes": "好鍋日和・豚雞（套餐，配當歸杞子湯）",
+          "score": null,
+          "summary": "香港-好鍋日子（東薈城）",
+          "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "YH03beoeuo518Axf38NckElPnkh",
+              "name": "20261230_haoguo_receipt.jpg",
+              "size": 103690
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sAoTpTVwt",
+          "visitId": "reczz28sAoKneE91",
+          "restId": "reczz28sAoEyWHqj",
+          "record": ":好鍋日子（東薈城）-巨大・牛盛（套餐，配生烏冬）",
+          "date": "2026-12-30",
+          "amount": 112.0,
+          "review": "牛肉火鍋套餐，配生烏冬（木盆裝白色烏冬）；烏冬屬套餐內含（單上標 +$4.0，冇另加錢）。",
+          "dishes": "巨大・牛盛（套餐，配生烏冬）",
+          "score": null,
+          "summary": "香港-好鍋日子（東薈城）",
+          "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "YH03beoeuo518Axf38NckElPnkh",
+              "name": "20261230_haoguo_receipt.jpg",
+              "size": 103690
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        }
+      ]
+    },
     {
       "kind": "restaurant",
       "id": "reczz28rZ4rVRHLK",
