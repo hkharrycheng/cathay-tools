@@ -1,6 +1,6 @@
 {
-  "version": "1.19",
-  "lastUpdate": "2026-12-31 14:12",
+  "version": "1.20",
+  "lastUpdate": "2026-12-31 14:54",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -11,7 +11,7 @@
   },
   "stats": {
     "restaurants": 74,
-    "sights": 64,
+    "sights": 65,
     "visited": 25,
     "occasions": 167
   },
@@ -38,6 +38,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -62,6 +63,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -86,6 +88,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 9,
       "lastVisit": "2026-12-19",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -372,6 +375,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -396,6 +400,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -420,6 +425,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -444,6 +450,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -468,6 +475,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -492,6 +500,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -516,6 +525,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -540,6 +550,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -564,6 +575,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -588,6 +600,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -612,6 +625,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -636,6 +650,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -660,6 +675,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -684,6 +700,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -708,6 +725,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -732,6 +750,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -756,6 +775,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -780,6 +800,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -804,6 +825,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -828,6 +850,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -852,6 +875,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -876,6 +900,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -900,6 +925,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -924,6 +950,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -948,6 +975,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -972,6 +1000,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -996,6 +1025,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1020,6 +1050,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1044,6 +1075,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1068,6 +1100,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1092,6 +1125,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1116,6 +1150,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1140,6 +1175,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1164,6 +1200,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1188,6 +1225,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1212,6 +1250,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1236,6 +1275,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1260,6 +1300,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-01-11",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -1309,6 +1350,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1333,6 +1375,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1357,6 +1400,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -1381,6 +1425,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1405,6 +1450,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-06-19",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -1454,6 +1500,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-08-23",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -1503,6 +1550,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 9,
       "lastVisit": "2026-08-26",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -1720,6 +1768,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-07-02",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -1763,6 +1812,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -1787,6 +1837,7 @@
       "addedDate": "2026-12-22",
       "visitCount": 4,
       "lastVisit": "2026-12-22",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -1932,6 +1983,7 @@
       "addedDate": "2026-12-23",
       "visitCount": 7,
       "lastVisit": "2026-12-23",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -2167,6 +2219,7 @@
       "addedDate": "2026-12-23",
       "visitCount": 7,
       "lastVisit": "2026-12-23",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -2384,6 +2437,7 @@
       "addedDate": "2026-12-24",
       "visitCount": 5,
       "lastVisit": "2026-12-24",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -2547,6 +2601,7 @@
       "addedDate": "2026-12-24",
       "visitCount": 1,
       "lastVisit": "2026-12-24",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -2596,6 +2651,7 @@
       "addedDate": null,
       "visitCount": 16,
       "lastVisit": "2026-12-25",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3005,6 +3061,7 @@
       "addedDate": null,
       "visitCount": 8,
       "lastVisit": "2026-12-25",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3198,6 +3255,7 @@
       "addedDate": "2026-12-26",
       "visitCount": 6,
       "lastVisit": "2026-12-26",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3367,6 +3425,7 @@
       "addedDate": "2026-12-27",
       "visitCount": 3,
       "lastVisit": "2026-12-27",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3464,6 +3523,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-08-24",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3537,6 +3597,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-08-25",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3615,6 +3676,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-27",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3664,6 +3726,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 3,
       "lastVisit": "2026-08-28",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3761,6 +3824,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-03",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3810,6 +3874,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-04",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -3853,6 +3918,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -3877,6 +3943,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -3901,6 +3968,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -3925,6 +3993,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 3,
       "lastVisit": "2026-10-15",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -4004,6 +4073,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-10-19",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -4065,6 +4135,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 3,
       "lastVisit": "2026-10-23",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -4144,6 +4215,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-26",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -4187,6 +4259,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -4211,6 +4284,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     }
   ],
@@ -4234,6 +4308,7 @@
       "addedDate": "2026-12-26",
       "visitCount": 1,
       "lastVisit": "2026-12-26",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4285,6 +4360,7 @@
       "addedDate": "2026-12-26",
       "visitCount": 1,
       "lastVisit": "2026-12-26",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4341,6 +4417,7 @@
       "addedDate": "2026-12-26",
       "visitCount": 2,
       "lastVisit": "2026-12-26",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4421,6 +4498,7 @@
       "addedDate": null,
       "visitCount": 2,
       "lastVisit": "2026-12-25",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4526,6 +4604,7 @@
       "addedDate": null,
       "visitCount": 1,
       "lastVisit": "2026-12-25",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4567,6 +4646,7 @@
       "addedDate": "2025-12-25",
       "visitCount": 2,
       "lastVisit": "2026-12-24",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4627,6 +4707,7 @@
       "addedDate": "2025-12-25",
       "visitCount": 1,
       "lastVisit": "2026-12-24",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4668,6 +4749,7 @@
       "addedDate": "2025-12-25",
       "visitCount": 2,
       "lastVisit": "2026-12-24",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4743,6 +4825,7 @@
       "addedDate": "2026-12-23",
       "visitCount": 1,
       "lastVisit": "2026-12-23",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4794,6 +4877,7 @@
       "addedDate": "2026-12-23",
       "visitCount": 1,
       "lastVisit": "2026-12-23",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4835,6 +4919,7 @@
       "addedDate": "2026-12-23",
       "visitCount": 2,
       "lastVisit": "2026-12-23",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4915,6 +5000,7 @@
       "addedDate": "2026-12-22",
       "visitCount": 1,
       "lastVisit": "2026-12-22",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -4971,6 +5057,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-26",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5006,6 +5093,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-20",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5041,6 +5129,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-17",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5076,6 +5165,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-12",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5111,6 +5201,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-06",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5146,6 +5237,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-05",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5181,6 +5273,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-11-04",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5216,6 +5309,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-26",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5251,6 +5345,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-24",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5286,6 +5381,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-23",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5321,6 +5417,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-22",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5356,6 +5453,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-19",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5391,6 +5489,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-18",
+      "harry": false,
       "visits": [
         {
           "kind": "sight",
@@ -5426,6 +5525,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-28",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5472,6 +5572,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-28",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5518,6 +5619,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-28",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5559,6 +5661,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-27",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5605,6 +5708,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-27",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5656,6 +5760,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-26",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5707,6 +5812,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-25",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5758,6 +5864,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-25",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5809,6 +5916,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-24",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5860,6 +5968,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-23",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5906,6 +6015,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-22",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5952,6 +6062,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-05",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -5998,6 +6109,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-05",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6049,6 +6161,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-04",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6095,6 +6208,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-04",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6141,6 +6255,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-04",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6187,6 +6302,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-04",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6233,6 +6349,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-03",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6279,6 +6396,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-03",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6325,6 +6443,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-03",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6376,6 +6495,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-03",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6422,6 +6542,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-02",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6468,6 +6589,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-06-21",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6509,6 +6631,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-06-20",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6555,6 +6678,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-06-19",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6606,6 +6730,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-06-19",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6657,6 +6782,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-04-07",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6692,6 +6818,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-04-06",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6727,6 +6854,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-04-06",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6762,6 +6890,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-04-05",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6797,6 +6926,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-04-04",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6832,6 +6962,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-04-03",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6898,6 +7029,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-04-03",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6933,6 +7065,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-03-21",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -6999,6 +7132,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-01-17",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -7090,6 +7224,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-01-11",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -7151,6 +7286,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-01-11",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -7186,6 +7322,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-01-10",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -7221,6 +7358,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-01-10",
+      "harry": true,
       "visits": [
         {
           "kind": "sight",
@@ -7236,6 +7374,28 @@
           "tripLabel": "珠海 2026 兩天遊"
         }
       ]
+    },
+    {
+      "kind": "sight",
+      "id": "reczz28s3xqzQuiU",
+      "name": "-",
+      "city": "",
+      "region": "",
+      "type": "",
+      "district": "",
+      "score": null,
+      "tags": [],
+      "note": "",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "amapLink": "",
+      "xhsLink": "",
+      "addedDate": null,
+      "visitCount": 0,
+      "lastVisit": null,
+      "harry": false,
+      "visits": []
     }
   ],
   "visited": [
@@ -7261,6 +7421,7 @@
       "addedDate": "2026-12-27",
       "visitCount": 3,
       "lastVisit": "2026-12-27",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -7358,6 +7519,7 @@
       "addedDate": "2026-12-26",
       "visitCount": 6,
       "lastVisit": "2026-12-26",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -7527,6 +7689,7 @@
       "addedDate": null,
       "visitCount": 16,
       "lastVisit": "2026-12-25",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -7936,6 +8099,7 @@
       "addedDate": null,
       "visitCount": 8,
       "lastVisit": "2026-12-25",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -8129,6 +8293,7 @@
       "addedDate": "2026-12-24",
       "visitCount": 5,
       "lastVisit": "2026-12-24",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -8292,6 +8457,7 @@
       "addedDate": "2026-12-24",
       "visitCount": 1,
       "lastVisit": "2026-12-24",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -8341,6 +8507,7 @@
       "addedDate": "2026-12-23",
       "visitCount": 7,
       "lastVisit": "2026-12-23",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -8576,6 +8743,7 @@
       "addedDate": "2026-12-23",
       "visitCount": 7,
       "lastVisit": "2026-12-23",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -8793,6 +8961,7 @@
       "addedDate": "2026-12-22",
       "visitCount": 4,
       "lastVisit": "2026-12-22",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -8938,6 +9107,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 9,
       "lastVisit": "2026-12-19",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -9224,6 +9394,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-10-26",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -9267,6 +9438,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 3,
       "lastVisit": "2026-10-23",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -9346,6 +9518,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-10-19",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -9407,6 +9580,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 3,
       "lastVisit": "2026-10-15",
+      "harry": false,
       "visits": [
         {
           "kind": "restaurant",
@@ -9486,6 +9660,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 3,
       "lastVisit": "2026-08-28",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -9583,6 +9758,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-08-27",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -9632,6 +9808,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 9,
       "lastVisit": "2026-08-26",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -9849,6 +10026,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-08-25",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -9927,6 +10105,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-08-24",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -10000,6 +10179,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-08-23",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -10049,6 +10229,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-04",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -10092,6 +10273,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 1,
       "lastVisit": "2026-07-03",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -10141,6 +10323,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-07-02",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -10184,6 +10367,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-06-19",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -10233,6 +10417,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 1,
       "lastVisit": "2026-01-11",
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -10284,6 +10469,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10308,6 +10494,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -10332,6 +10519,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10356,6 +10544,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10380,6 +10569,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10404,6 +10594,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10428,6 +10619,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10452,6 +10644,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10476,6 +10669,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10500,6 +10694,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10524,6 +10719,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10548,6 +10744,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10572,6 +10769,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10596,6 +10794,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10620,6 +10819,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10644,6 +10844,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10668,6 +10869,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10692,6 +10894,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10716,6 +10919,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10740,6 +10944,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10764,6 +10969,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10788,6 +10994,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10812,6 +11019,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10836,6 +11044,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10860,6 +11069,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10884,6 +11094,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10908,6 +11119,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10932,6 +11144,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10956,6 +11169,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -10980,6 +11194,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11004,6 +11219,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -11028,6 +11244,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11052,6 +11269,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11076,6 +11294,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -11100,6 +11319,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11124,6 +11344,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11148,6 +11369,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11172,6 +11394,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11196,6 +11419,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11220,6 +11444,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -11244,6 +11469,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11268,6 +11494,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": true,
       "visits": []
     },
     {
@@ -11292,6 +11519,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11316,6 +11544,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11340,6 +11569,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11364,6 +11594,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11388,6 +11619,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11412,6 +11644,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     },
     {
@@ -11436,6 +11669,7 @@
       "addedDate": "2026-12-20",
       "visitCount": 0,
       "lastVisit": null,
+      "harry": false,
       "visits": []
     }
   ],
