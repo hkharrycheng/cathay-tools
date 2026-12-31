@@ -1,6 +1,6 @@
 {
-  "version": "1.22",
-  "lastUpdate": "2026-12-31 21:14",
+  "version": "1.23",
+  "lastUpdate": "2026-12-31 21:15",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -6908,9 +6908,9 @@
               "size": 207990
             },
             {
-              "token": "EUOqb1VgkodyojxlfBxcVw1Fn0d",
-              "name": "image29.jpeg",
-              "size": 176227
+              "token": "TsWDbf1k2oqYVyxEFzJcLvzXnpg",
+              "name": "image23.jpeg",
+              "size": 210076
             }
           ],
           "planLabel": null,
