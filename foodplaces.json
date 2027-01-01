@@ -1,6 +1,6 @@
 {
-  "version": "1.24",
-  "lastUpdate": "2026-12-31 21:42",
+  "version": "1.25",
+  "lastUpdate": "2027-01-01 10:51",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -10,10 +10,10 @@
     "sightDetailTable": "tblfWS5BYexjXFdF"
   },
   "stats": {
-    "restaurants": 75,
+    "restaurants": 76,
     "sights": 65,
-    "visited": 26,
-    "occasions": 169
+    "visited": 27,
+    "occasions": 177
   },
   "restaurants": [
     {
@@ -4311,7 +4311,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-12-30",
-      "harry": false,
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
@@ -4356,6 +4356,269 @@
               "token": "YH03beoeuo518Axf38NckElPnkh",
               "name": "20261230_haoguo_receipt.jpg",
               "size": 103690
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28sOPwOohVi",
+      "name": "九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+      "city": "惠州",
+      "region": "惠州",
+      "cuisine": "點心",
+      "district": "惠城區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [
+        "抵食",
+        "新開"
+      ],
+      "signature": "九如蝦餃皇（每一口都有蝦）、XO醬鳳爪（入口脫骨鹹香）",
+      "note": "全名：九如軒·廣式茶點·臻品粵菜（紅花湖店）。位於惠民九如康養綜合體服務樓 1-2 層，供應地道早晚茶／點心。2027-01-01 經抖音團購到訪。",
+      "address": "廣東省惠州市惠城區龍豐街道福康路5號惠民九如康養綜合體服務樓1至2層",
+      "lat": 23.060065,
+      "lng": 114.380141,
+      "amapLink": "https://www.amap.com/search?query=%E4%B9%9D%E5%A6%82%E8%BB%92",
+      "meituanLink": "",
+      "addedDate": "2027-01-01",
+      "visitCount": 8,
+      "lastVisit": "2027-01-01",
+      "harry": false,
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRxBhp",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-九如蝦餃皇",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 7 項，1 份＝一籠 4 隻。皮薄透光、頂位點橙紅蝦子，餡料飽滿見蝦肉（點單紙寫「每一口都有蝦」）。2027-01-01 10:18 拍攝。",
+          "dishes": "九如蝦餃皇",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "AiGhbFj9No7JgdxgSRNcW3nYnIg",
+              "name": "J01_九如軒_九如蝦餃皇.jpg",
+              "size": 146240
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRymE4",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-XO醬鳳爪",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 8 項，1 份。鳳爪炆至深褐軟腍、墊底花生，微辣帶 XO 醬鹹香（點單紙寫「入口脫骨鹹香」）。10:18 拍攝。",
+          "dishes": "XO醬鳳爪",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "JNCDbPyXtoAsGaxxIf7c0XDCn6N",
+              "name": "J01_九如軒_XO醬鳳爪.jpg",
+              "size": 167031
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRyLdO",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-醬汁蒸排骨",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 5 項，1 份。排骨肥瘦相間、墊底豆豉汁，面放青紅椒圈（點單紙寫「每日新鮮現拿品質肋排」）。10:18 拍攝。",
+          "dishes": "醬汁蒸排骨",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "Rge4bRVUhoIMxvxn9mbcy1Cbntg",
+              "name": "J01_九如軒_醬汁蒸排骨.jpg",
+              "size": 94959
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRxmXY",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-皮蛋瘦肉粥",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 1 項，1 份。粥底綿滑，可見皮蛋粒與瘦肉絲；用戶評語「熱辣辣」。10:18 拍攝。",
+          "dishes": "皮蛋瘦肉粥",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "VL7Ab1uw2oVfccx7zl6cnxA1n8s",
+              "name": "J01_九如軒_皮蛋瘦肉粥.jpg",
+              "size": 97147
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGS07Wg",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼田園生菜",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 3 項，1 份。生菜灼至翠綠、淋豉油面撒炸蒜。09:56 拍攝。",
+          "dishes": "白灼田園生菜",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "QKyObHF3PoLJLCxCjyzc16ktntc",
+              "name": "J01_九如軒_白灼田園生菜.jpg",
+              "size": 150028
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGS0JEz",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼鯪魚丸",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 4 項，1 份。6 粒鯪魚丸墊生菜，配豉油碟；魚丸內見香芹碎。09:56 拍攝。",
+          "dishes": "白灼鯪魚丸",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "HzBsb57TGozkpZxACXqcLFXMnrd",
+              "name": "J01_九如軒_白灼鯪魚丸.jpg",
+              "size": 85890
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRyBja",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-香蔥餐包皇",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 2 項，1 份。3 個圓餐包面撒芝麻，烘至金黃。09:56 拍攝。",
+          "dishes": "香蔥餐包皇",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "Xy7Pb3hHFoUHZsxPzCpcLZRen8b",
+              "name": "J01_九如軒_香蔥餐包皇.jpg",
+              "size": 73332
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGS0LKe",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-脆皮鮮蝦紅米腸",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 6 項，1 份（點單紙寫「現點現蒸」）。本組相片未拍到，食物相留「沒有相」，待補。",
+          "dishes": "脆皮鮮蝦紅米腸",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
             }
           ],
           "planLabel": null,
@@ -7567,6 +7830,269 @@
   "visited": [
     {
       "kind": "restaurant",
+      "id": "reczz28sOPwOohVi",
+      "name": "九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+      "city": "惠州",
+      "region": "惠州",
+      "cuisine": "點心",
+      "district": "惠城區",
+      "currency": "CNY",
+      "avg": null,
+      "score": null,
+      "tags": [
+        "抵食",
+        "新開"
+      ],
+      "signature": "九如蝦餃皇（每一口都有蝦）、XO醬鳳爪（入口脫骨鹹香）",
+      "note": "全名：九如軒·廣式茶點·臻品粵菜（紅花湖店）。位於惠民九如康養綜合體服務樓 1-2 層，供應地道早晚茶／點心。2027-01-01 經抖音團購到訪。",
+      "address": "廣東省惠州市惠城區龍豐街道福康路5號惠民九如康養綜合體服務樓1至2層",
+      "lat": 23.060065,
+      "lng": 114.380141,
+      "amapLink": "https://www.amap.com/search?query=%E4%B9%9D%E5%A6%82%E8%BB%92",
+      "meituanLink": "",
+      "addedDate": "2027-01-01",
+      "visitCount": 8,
+      "lastVisit": "2027-01-01",
+      "harry": false,
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRxBhp",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-九如蝦餃皇",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 7 項，1 份＝一籠 4 隻。皮薄透光、頂位點橙紅蝦子，餡料飽滿見蝦肉（點單紙寫「每一口都有蝦」）。2027-01-01 10:18 拍攝。",
+          "dishes": "九如蝦餃皇",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "AiGhbFj9No7JgdxgSRNcW3nYnIg",
+              "name": "J01_九如軒_九如蝦餃皇.jpg",
+              "size": 146240
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRymE4",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-XO醬鳳爪",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 8 項，1 份。鳳爪炆至深褐軟腍、墊底花生，微辣帶 XO 醬鹹香（點單紙寫「入口脫骨鹹香」）。10:18 拍攝。",
+          "dishes": "XO醬鳳爪",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "JNCDbPyXtoAsGaxxIf7c0XDCn6N",
+              "name": "J01_九如軒_XO醬鳳爪.jpg",
+              "size": 167031
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRyLdO",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-醬汁蒸排骨",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 5 項，1 份。排骨肥瘦相間、墊底豆豉汁，面放青紅椒圈（點單紙寫「每日新鮮現拿品質肋排」）。10:18 拍攝。",
+          "dishes": "醬汁蒸排骨",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "Rge4bRVUhoIMxvxn9mbcy1Cbntg",
+              "name": "J01_九如軒_醬汁蒸排骨.jpg",
+              "size": 94959
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRxmXY",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-皮蛋瘦肉粥",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 1 項，1 份。粥底綿滑，可見皮蛋粒與瘦肉絲；用戶評語「熱辣辣」。10:18 拍攝。",
+          "dishes": "皮蛋瘦肉粥",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "VL7Ab1uw2oVfccx7zl6cnxA1n8s",
+              "name": "J01_九如軒_皮蛋瘦肉粥.jpg",
+              "size": 97147
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGS07Wg",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼田園生菜",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 3 項，1 份。生菜灼至翠綠、淋豉油面撒炸蒜。09:56 拍攝。",
+          "dishes": "白灼田園生菜",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "QKyObHF3PoLJLCxCjyzc16ktntc",
+              "name": "J01_九如軒_白灼田園生菜.jpg",
+              "size": 150028
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGS0JEz",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼鯪魚丸",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 4 項，1 份。6 粒鯪魚丸墊生菜，配豉油碟；魚丸內見香芹碎。09:56 拍攝。",
+          "dishes": "白灼鯪魚丸",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "HzBsb57TGozkpZxACXqcLFXMnrd",
+              "name": "J01_九如軒_白灼鯪魚丸.jpg",
+              "size": 85890
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGRyBja",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-香蔥餐包皇",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 2 項，1 份。3 個圓餐包面撒芝麻，烘至金黃。09:56 拍攝。",
+          "dishes": "香蔥餐包皇",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [
+            {
+              "token": "Xy7Pb3hHFoUHZsxPzCpcLZRen8b",
+              "name": "J01_九如軒_香蔥餐包皇.jpg",
+              "size": 73332
+            }
+          ],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28sOQGS0LKe",
+          "visitId": "reczz28sOPyqxpdi",
+          "restId": "reczz28sOPwOohVi",
+          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-脆皮鮮蝦紅米腸",
+          "date": "2027-01-01",
+          "amount": null,
+          "review": "套餐第 6 項，1 份（點單紙寫「現點現蒸」）。本組相片未拍到，食物相留「沒有相」，待補。",
+          "dishes": "脆皮鮮蝦紅米腸",
+          "score": null,
+          "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
+          "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
+          "photos": [],
+          "receipts": [
+            {
+              "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
+              "name": "J01_九如軒_點單紙.jpg",
+              "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
       "id": "reczz28sAoEyWHqj",
       "name": "好鍋日子（東薈城）",
       "city": "香港",
@@ -7589,7 +8115,7 @@
       "addedDate": "2026-12-31",
       "visitCount": 2,
       "lastVisit": "2026-12-30",
-      "harry": false,
+      "harry": true,
       "visits": [
         {
           "kind": "restaurant",
