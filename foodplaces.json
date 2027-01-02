@@ -1,6 +1,6 @@
 {
-  "version": "1.25",
-  "lastUpdate": "2027-01-01 10:51",
+  "version": "1.26",
+  "lastUpdate": "2027-01-02 20:00",
   "source": {
     "baseToken": "C2x4byTkEaN3Ths9FXwcagDSn5e",
     "restTable": "tblA0KtM62Dv3SmF",
@@ -10,10 +10,10 @@
     "sightDetailTable": "tblfWS5BYexjXFdF"
   },
   "stats": {
-    "restaurants": 76,
+    "restaurants": 77,
     "sights": 65,
-    "visited": 27,
-    "occasions": 177
+    "visited": 28,
+    "occasions": 185
   },
   "restaurants": [
     {
@@ -4297,7 +4297,7 @@
       "district": "離島區",
       "currency": "HKD",
       "avg": 103.4,
-      "score": null,
+      "score": 6.0,
       "tags": [
         "適合朋友"
       ],
@@ -4318,12 +4318,12 @@
           "detailId": "reczz28sAoQqID3c",
           "visitId": "reczz28sAoKneE91",
           "restId": "reczz28sAoEyWHqj",
-          "record": ":好鍋日子（東薈城）-好鍋日和・豚雞（套餐，配當歸杞子湯）",
+          "record": "6:好鍋日子（東薈城）-好鍋日和・豚雞（套餐，配當歸杞子湯）",
           "date": "2026-12-30",
           "amount": 76.0,
           "review": "豚雞火鍋套餐，配當歸杞子湯；湯底屬套餐內含（單上標 +$8.0，冇另加錢）。",
           "dishes": "好鍋日和・豚雞（套餐，配當歸杞子湯）",
-          "score": null,
+          "score": 6.0,
           "summary": "香港-好鍋日子（東薈城）",
           "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
           "photos": [],
@@ -4342,12 +4342,12 @@
           "detailId": "reczz28sAoTpTVwt",
           "visitId": "reczz28sAoKneE91",
           "restId": "reczz28sAoEyWHqj",
-          "record": ":好鍋日子（東薈城）-巨大・牛盛（套餐，配生烏冬）",
+          "record": "6:好鍋日子（東薈城）-巨大・牛盛（套餐，配生烏冬）",
           "date": "2026-12-30",
           "amount": 112.0,
           "review": "牛肉火鍋套餐，配生烏冬（木盆裝白色烏冬）；烏冬屬套餐內含（單上標 +$4.0，冇另加錢）。",
           "dishes": "巨大・牛盛（套餐，配生烏冬）",
-          "score": null,
+          "score": 6.0,
           "summary": "香港-好鍋日子（東薈城）",
           "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
           "photos": [],
@@ -4373,7 +4373,7 @@
       "district": "惠城區",
       "currency": "CNY",
       "avg": null,
-      "score": null,
+      "score": 5.0,
       "tags": [
         "抵食",
         "新開"
@@ -4395,12 +4395,12 @@
           "detailId": "reczz28sOQGRxBhp",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-九如蝦餃皇",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-九如蝦餃皇",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 7 項，1 份＝一籠 4 隻。皮薄透光、頂位點橙紅蝦子，餡料飽滿見蝦肉（點單紙寫「每一口都有蝦」）。2027-01-01 10:18 拍攝。",
           "dishes": "九如蝦餃皇",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -4425,12 +4425,12 @@
           "detailId": "reczz28sOQGRymE4",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-XO醬鳳爪",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-XO醬鳳爪",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 8 項，1 份。鳳爪炆至深褐軟腍、墊底花生，微辣帶 XO 醬鹹香（點單紙寫「入口脫骨鹹香」）。10:18 拍攝。",
           "dishes": "XO醬鳳爪",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -4455,12 +4455,12 @@
           "detailId": "reczz28sOQGRyLdO",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-醬汁蒸排骨",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-醬汁蒸排骨",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 5 項，1 份。排骨肥瘦相間、墊底豆豉汁，面放青紅椒圈（點單紙寫「每日新鮮現拿品質肋排」）。10:18 拍攝。",
           "dishes": "醬汁蒸排骨",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -4485,12 +4485,12 @@
           "detailId": "reczz28sOQGRxmXY",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-皮蛋瘦肉粥",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-皮蛋瘦肉粥",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 1 項，1 份。粥底綿滑，可見皮蛋粒與瘦肉絲；用戶評語「熱辣辣」。10:18 拍攝。",
           "dishes": "皮蛋瘦肉粥",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -4515,12 +4515,12 @@
           "detailId": "reczz28sOQGS07Wg",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼田園生菜",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼田園生菜",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 3 項，1 份。生菜灼至翠綠、淋豉油面撒炸蒜。09:56 拍攝。",
           "dishes": "白灼田園生菜",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -4545,12 +4545,12 @@
           "detailId": "reczz28sOQGS0JEz",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼鯪魚丸",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼鯪魚丸",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 4 項，1 份。6 粒鯪魚丸墊生菜，配豉油碟；魚丸內見香芹碎。09:56 拍攝。",
           "dishes": "白灼鯪魚丸",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -4575,12 +4575,12 @@
           "detailId": "reczz28sOQGRyBja",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-香蔥餐包皇",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-香蔥餐包皇",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 2 項，1 份。3 個圓餐包面撒芝麻，烘至金黃。09:56 拍攝。",
           "dishes": "香蔥餐包皇",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -4605,12 +4605,12 @@
           "detailId": "reczz28sOQGS0LKe",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-脆皮鮮蝦紅米腸",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-脆皮鮮蝦紅米腸",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 6 項，1 份（點單紙寫「現點現蒸」）。本組相片未拍到，食物相留「沒有相」，待補。",
           "dishes": "脆皮鮮蝦紅米腸",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [],
@@ -4619,6 +4619,316 @@
               "token": "AiJ5bPu0XobZWNxNuUIckdXPnse",
               "name": "J01_九如軒_點單紙.jpg",
               "size": 122436
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
+      "id": "reczz28swJail4Fo",
+      "name": "友情山莊",
+      "city": "惠州",
+      "region": "惠州",
+      "cuisine": "火鍋",
+      "district": "博羅縣",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.0,
+      "tags": [
+        "抵食",
+        "適合家庭",
+        "新開"
+      ],
+      "signature": "果園雞（白切）、生蠔",
+      "note": "博羅羅陽街道橫坑村農莊，主打果園雞／生蠔邊爐，抖音標示 4.9 超讚。場內有大棚用餐區、戶外草坪座位、兒童遊樂（熊貓滑梯／網床鞦韆）及池塘餵鴨。",
+      "address": "廣東省惠州市博羅縣羅陽街道橫坑村橫坑小組對門嶺老屋16-19號",
+      "lat": 23.150292,
+      "lng": 114.293726,
+      "amapLink": "https://www.amap.com/search?query=%E5%8F%8B%E6%83%85%E5%B1%B1%E8%8E%8A",
+      "meituanLink": "",
+      "addedDate": "2027-01-02",
+      "visitCount": 8,
+      "lastVisit": "2027-01-02",
+      "harry": false,
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr3MDA",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-白切果園雞",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "整隻斬件上碟，皮黃肉白、皮下帶薄脂，屬團購套餐主打「果園雞」；上桌時為熟件，可直接食或落鍋翻熱。11:55 拍攝。",
+          "dishes": "白切果園雞",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "CGWBbK1omoG8n2xhbxPcYPozn8A",
+              "name": "J01_友情山莊_白切果園雞.jpg",
+              "size": 189886
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr5pCF",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-生蠔",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "約 6 隻帶殼開半的生蠔，肉厚飽滿，鋪生菜上桌，屬套餐主打。11:55 拍攝。",
+          "dishes": "生蠔",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "Q0U5b1fttobKbUx6rQSc1E1Ingf",
+              "name": "J01_友情山莊_生蠔.jpg",
+              "size": 178133
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr4Buf",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-手打丸（疑為蝦丸）",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "5 粒白色手打丸，表面光滑；團購標題列有「蝦」但相片未能確認成分，暫按外觀記錄，待核實。11:55 拍攝。",
+          "dishes": "手打丸（疑為蝦丸）",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "E1rgbQZP4oyQ87x6kRQc81EDnJd",
+              "name": "J01_友情山莊_手打丸.jpg",
+              "size": 181497
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr7F9w",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-鮮牛肉片",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "一碟切片鮮牛肉，色澤紅潤，鋪生菜，屬邊爐生料。11:55 拍攝。",
+          "dishes": "鮮牛肉片",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "M4WrbOceZoC76ExkzrrctNgunyg",
+              "name": "J01_友情山莊_鮮牛肉片.jpg",
+              "size": 240083
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr6pjA",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-腐竹・豆腐・蘿蔔拼盤",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "碟內有乾腐竹（豆皮卷）、白豆腐切片與蘿蔔片，屬邊爐配料。11:58 拍攝。",
+          "dishes": "腐竹・豆腐・蘿蔔拼盤",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "V0vSbCaK8o0rjjxS0g4cqgAPn8d",
+              "name": "J01_友情山莊_腐竹豆腐蘿蔔.jpg",
+              "size": 134326
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr72WN",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-時蔬（生菜・菜心）",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "紅籃盛生菜與菜心，葉片翠綠，屬邊爐菜。11:58 拍攝。",
+          "dishes": "時蔬（生菜・菜心）",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "JwOSbJbjgokjqrxopKlchj4en2d",
+              "name": "J01_友情山莊_時蔬.jpg",
+              "size": 193805
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr6aWj",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-公仔麵",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "一整個未煮的即食麵餅，最後落鍋。11:55 拍攝。",
+          "dishes": "公仔麵",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "VyN2bkWiqoQ7ONxa2V5c7Z8Qnxg",
+              "name": "J01_友情山莊_公仔麵.jpg",
+              "size": 182884
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr4JoW",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-湯底（清湯・粟米・紅蘿蔔）",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "黑色砂鍋清湯底，內有粟米段、紅蘿蔔與幾粒紅棗／杞子，配湯勺；電磁爐加熱。11:55 拍攝。",
+          "dishes": "湯底（清湯・粟米・紅蘿蔔）",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "UYYTbFfUxoSX7oxP7gqcPrg9nUb",
+              "name": "J01_友情山莊_湯底.jpg",
+              "size": 148863
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
             }
           ],
           "planLabel": null,
@@ -7830,6 +8140,316 @@
   "visited": [
     {
       "kind": "restaurant",
+      "id": "reczz28swJail4Fo",
+      "name": "友情山莊",
+      "city": "惠州",
+      "region": "惠州",
+      "cuisine": "火鍋",
+      "district": "博羅縣",
+      "currency": "CNY",
+      "avg": null,
+      "score": 5.0,
+      "tags": [
+        "抵食",
+        "適合家庭",
+        "新開"
+      ],
+      "signature": "果園雞（白切）、生蠔",
+      "note": "博羅羅陽街道橫坑村農莊，主打果園雞／生蠔邊爐，抖音標示 4.9 超讚。場內有大棚用餐區、戶外草坪座位、兒童遊樂（熊貓滑梯／網床鞦韆）及池塘餵鴨。",
+      "address": "廣東省惠州市博羅縣羅陽街道橫坑村橫坑小組對門嶺老屋16-19號",
+      "lat": 23.150292,
+      "lng": 114.293726,
+      "amapLink": "https://www.amap.com/search?query=%E5%8F%8B%E6%83%85%E5%B1%B1%E8%8E%8A",
+      "meituanLink": "",
+      "addedDate": "2027-01-02",
+      "visitCount": 8,
+      "lastVisit": "2027-01-02",
+      "harry": false,
+      "visits": [
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr3MDA",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-白切果園雞",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "整隻斬件上碟，皮黃肉白、皮下帶薄脂，屬團購套餐主打「果園雞」；上桌時為熟件，可直接食或落鍋翻熱。11:55 拍攝。",
+          "dishes": "白切果園雞",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "CGWBbK1omoG8n2xhbxPcYPozn8A",
+              "name": "J01_友情山莊_白切果園雞.jpg",
+              "size": 189886
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr5pCF",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-生蠔",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "約 6 隻帶殼開半的生蠔，肉厚飽滿，鋪生菜上桌，屬套餐主打。11:55 拍攝。",
+          "dishes": "生蠔",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "Q0U5b1fttobKbUx6rQSc1E1Ingf",
+              "name": "J01_友情山莊_生蠔.jpg",
+              "size": 178133
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr4Buf",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-手打丸（疑為蝦丸）",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "5 粒白色手打丸，表面光滑；團購標題列有「蝦」但相片未能確認成分，暫按外觀記錄，待核實。11:55 拍攝。",
+          "dishes": "手打丸（疑為蝦丸）",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "E1rgbQZP4oyQ87x6kRQc81EDnJd",
+              "name": "J01_友情山莊_手打丸.jpg",
+              "size": 181497
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr7F9w",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-鮮牛肉片",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "一碟切片鮮牛肉，色澤紅潤，鋪生菜，屬邊爐生料。11:55 拍攝。",
+          "dishes": "鮮牛肉片",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "M4WrbOceZoC76ExkzrrctNgunyg",
+              "name": "J01_友情山莊_鮮牛肉片.jpg",
+              "size": 240083
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr6pjA",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-腐竹・豆腐・蘿蔔拼盤",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "碟內有乾腐竹（豆皮卷）、白豆腐切片與蘿蔔片，屬邊爐配料。11:58 拍攝。",
+          "dishes": "腐竹・豆腐・蘿蔔拼盤",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "V0vSbCaK8o0rjjxS0g4cqgAPn8d",
+              "name": "J01_友情山莊_腐竹豆腐蘿蔔.jpg",
+              "size": 134326
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr72WN",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-時蔬（生菜・菜心）",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "紅籃盛生菜與菜心，葉片翠綠，屬邊爐菜。11:58 拍攝。",
+          "dishes": "時蔬（生菜・菜心）",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "JwOSbJbjgokjqrxopKlchj4en2d",
+              "name": "J01_友情山莊_時蔬.jpg",
+              "size": 193805
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr6aWj",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-公仔麵",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "一整個未煮的即食麵餅，最後落鍋。11:55 拍攝。",
+          "dishes": "公仔麵",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "VyN2bkWiqoQ7ONxa2V5c7Z8Qnxg",
+              "name": "J01_友情山莊_公仔麵.jpg",
+              "size": 182884
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        },
+        {
+          "kind": "restaurant",
+          "detailId": "reczz28swJzr4JoW",
+          "visitId": "reczz28swJdf8oA8",
+          "restId": "reczz28swJail4Fo",
+          "record": ":友情山莊-湯底（清湯・粟米・紅蘿蔔）",
+          "date": "2027-01-02",
+          "amount": 88.0,
+          "review": "黑色砂鍋清湯底，內有粟米段、紅蘿蔔與幾粒紅棗／杞子，配湯勺；電磁爐加熱。11:55 拍攝。",
+          "dishes": "湯底（清湯・粟米・紅蘿蔔）",
+          "score": null,
+          "summary": "惠州-友情山莊",
+          "note": "【套餐】抖音團購－【新店沖量|王炸福利】3-4 人餐｜果園雞＋生蠔＋蝦＋…；實付 ¥88（原價 ¥260.16，3.4 折，共省 ¥172.16）。另有【店長力薦】招牌紅葱頭蒸雞＋豆腐＋生菜＋例湯 ¥98 套餐（本次未用）。\n用戶原話：「J01: Mother在惠州」。\n現場時間 11:07–11:58（相片浮水印 2027-01-02）；同行僅 Mother。無旅程關聯（即日到訪），不掛旅程總表。\n另收 2 段短片（熊貓網床遊樂區、池塘餵鴨），屬場地玩樂、非食物，未上載 J09。",
+          "photos": [
+            {
+              "token": "UYYTbFfUxoSX7oxP7gqcPrg9nUb",
+              "name": "J01_友情山莊_湯底.jpg",
+              "size": 148863
+            }
+          ],
+          "receipts": [
+            {
+              "token": "SIgRbqSU7o06yixZI80cqsQrnvd",
+              "name": "J01_友情山莊_抖音店頁.jpg",
+              "size": 1299102
+            },
+            {
+              "token": "BLc1bPketopFklxFLAucrciDnrd",
+              "name": "J01_友情山莊_團購套餐詳情.jpg",
+              "size": 1879334
+            }
+          ],
+          "planLabel": null,
+          "tripLabel": null
+        }
+      ]
+    },
+    {
+      "kind": "restaurant",
       "id": "reczz28sOPwOohVi",
       "name": "九如軒·廣式茶點·臻品粵菜（紅花湖店）",
       "city": "惠州",
@@ -7838,7 +8458,7 @@
       "district": "惠城區",
       "currency": "CNY",
       "avg": null,
-      "score": null,
+      "score": 5.0,
       "tags": [
         "抵食",
         "新開"
@@ -7860,12 +8480,12 @@
           "detailId": "reczz28sOQGRxBhp",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-九如蝦餃皇",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-九如蝦餃皇",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 7 項，1 份＝一籠 4 隻。皮薄透光、頂位點橙紅蝦子，餡料飽滿見蝦肉（點單紙寫「每一口都有蝦」）。2027-01-01 10:18 拍攝。",
           "dishes": "九如蝦餃皇",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -7890,12 +8510,12 @@
           "detailId": "reczz28sOQGRymE4",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-XO醬鳳爪",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-XO醬鳳爪",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 8 項，1 份。鳳爪炆至深褐軟腍、墊底花生，微辣帶 XO 醬鹹香（點單紙寫「入口脫骨鹹香」）。10:18 拍攝。",
           "dishes": "XO醬鳳爪",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -7920,12 +8540,12 @@
           "detailId": "reczz28sOQGRyLdO",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-醬汁蒸排骨",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-醬汁蒸排骨",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 5 項，1 份。排骨肥瘦相間、墊底豆豉汁，面放青紅椒圈（點單紙寫「每日新鮮現拿品質肋排」）。10:18 拍攝。",
           "dishes": "醬汁蒸排骨",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -7950,12 +8570,12 @@
           "detailId": "reczz28sOQGRxmXY",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-皮蛋瘦肉粥",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-皮蛋瘦肉粥",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 1 項，1 份。粥底綿滑，可見皮蛋粒與瘦肉絲；用戶評語「熱辣辣」。10:18 拍攝。",
           "dishes": "皮蛋瘦肉粥",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -7980,12 +8600,12 @@
           "detailId": "reczz28sOQGS07Wg",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼田園生菜",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼田園生菜",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 3 項，1 份。生菜灼至翠綠、淋豉油面撒炸蒜。09:56 拍攝。",
           "dishes": "白灼田園生菜",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -8010,12 +8630,12 @@
           "detailId": "reczz28sOQGS0JEz",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼鯪魚丸",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-白灼鯪魚丸",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 4 項，1 份。6 粒鯪魚丸墊生菜，配豉油碟；魚丸內見香芹碎。09:56 拍攝。",
           "dishes": "白灼鯪魚丸",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -8040,12 +8660,12 @@
           "detailId": "reczz28sOQGRyBja",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-香蔥餐包皇",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-香蔥餐包皇",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 2 項，1 份。3 個圓餐包面撒芝麻，烘至金黃。09:56 拍攝。",
           "dishes": "香蔥餐包皇",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [
@@ -8070,12 +8690,12 @@
           "detailId": "reczz28sOQGS0LKe",
           "visitId": "reczz28sOPyqxpdi",
           "restId": "reczz28sOPwOohVi",
-          "record": ":九如軒·廣式茶點·臻品粵菜（紅花湖店）-脆皮鮮蝦紅米腸",
+          "record": "5:九如軒·廣式茶點·臻品粵菜（紅花湖店）-脆皮鮮蝦紅米腸",
           "date": "2027-01-01",
           "amount": null,
           "review": "套餐第 6 項，1 份（點單紙寫「現點現蒸」）。本組相片未拍到，食物相留「沒有相」，待補。",
           "dishes": "脆皮鮮蝦紅米腸",
-          "score": null,
+          "score": 5.0,
           "summary": "惠州-九如軒·廣式茶點·臻品粵菜（紅花湖店）",
           "note": "【套餐】抖音團購－【新店開業-第一波售完即止】惠州地道早晚茶 3-4 人套餐｜8 款經典茶點一步到位；單號 171795962701010037；茶位 4 位；含大型停車場免費停車、紙巾。\n8 款茶點：皮蛋瘦肉粥、香蔥餐包皇、白灼田園生菜、白灼鯪魚丸、醬汁蒸排骨、脆皮鮮蝦紅米腸、九如蝦餃皇、XO醬鳳爪。\n用戶原話：「點心大碟，熱辣辣味道超正。今日惠州 14° 飲茶食點心啱啱好。今日係 1 月 1 號，所以呢間餐廳生意非常之好。但係佢個味道冇變喎，仍然咁好味。」\n同行：Mother、Father。本筆無旅程關聯（2027-01-01 即日飲茶），故不掛旅程總表。團體消費金額／人均未提供，未填。",
           "photos": [],
@@ -8101,7 +8721,7 @@
       "district": "離島區",
       "currency": "HKD",
       "avg": 103.4,
-      "score": null,
+      "score": 6.0,
       "tags": [
         "適合朋友"
       ],
@@ -8122,12 +8742,12 @@
           "detailId": "reczz28sAoQqID3c",
           "visitId": "reczz28sAoKneE91",
           "restId": "reczz28sAoEyWHqj",
-          "record": ":好鍋日子（東薈城）-好鍋日和・豚雞（套餐，配當歸杞子湯）",
+          "record": "6:好鍋日子（東薈城）-好鍋日和・豚雞（套餐，配當歸杞子湯）",
           "date": "2026-12-30",
           "amount": 76.0,
           "review": "豚雞火鍋套餐，配當歸杞子湯；湯底屬套餐內含（單上標 +$8.0，冇另加錢）。",
           "dishes": "好鍋日和・豚雞（套餐，配當歸杞子湯）",
-          "score": null,
+          "score": 6.0,
           "summary": "香港-好鍋日子（東薈城）",
           "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
           "photos": [],
@@ -8146,12 +8766,12 @@
           "detailId": "reczz28sAoTpTVwt",
           "visitId": "reczz28sAoKneE91",
           "restId": "reczz28sAoEyWHqj",
-          "record": ":好鍋日子（東薈城）-巨大・牛盛（套餐，配生烏冬）",
+          "record": "6:好鍋日子（東薈城）-巨大・牛盛（套餐，配生烏冬）",
           "date": "2026-12-30",
           "amount": 112.0,
           "review": "牛肉火鍋套餐，配生烏冬（木盆裝白色烏冬）；烏冬屬套餐內含（單上標 +$4.0，冇另加錢）。",
           "dishes": "巨大・牛盛（套餐，配生烏冬）",
-          "score": null,
+          "score": 6.0,
           "summary": "香港-好鍋日子（東薈城）",
           "note": "A1 枱，單號 20261230175634G90，2 人；小計 $188 + 服務費 10% $18.8 = $206.8，人均 $103.4（HKD）；侍應 Wing Fong、Rain",
           "photos": [],
